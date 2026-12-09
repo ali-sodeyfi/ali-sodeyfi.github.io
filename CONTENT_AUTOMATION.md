@@ -11,11 +11,11 @@ For the overall system map (runtime/style modules, generator, tests), see
 
 ## Current queue snapshot (2026-12-09)
 
-<!-- docs-snapshot: catalog=548 book-summaries=423 scheduled-site=455 scheduled-from=2026-12-10 scheduled-through=2028-03-08 test-files=33 -->
+<!-- docs-snapshot: catalog=583 book-summaries=458 scheduled-site=490 scheduled-from=2026-12-10 scheduled-through=2028-04-12 test-files=33 -->
 
-The catalog holds 548 articles (423 book summaries). The queue holds 704
-items: 542 site items (87 published, 455 scheduled daily at 06:00
-Asia/Tehran from 2026-12-10 through 2028-03-08) and 162 external items
+The catalog holds 583 articles (458 book summaries). The queue holds 739
+items: 577 site items (87 published, 490 scheduled daily at 06:00
+Asia/Tehran from 2026-12-10 through 2028-04-12) and 162 external items
 (81 LinkedIn, 81 Instagram story) held as `blocked/needs-login` — no
 social account is connected, so they are preparation only and the cron
 never promotes them (it only promotes `scheduled` items). When a batch

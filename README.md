@@ -51,9 +51,9 @@ and Node scripts that generate the static output committed to this repo.
 
 ## Current state (2026-12-09)
 
-Snapshot, kept in sync by `scripts/docs-audit.test.mjs`: 548 catalog
-articles (423 book summaries), 455 scheduled site items running daily
-from 2026-12-10 to 2028-03-08, and 146 tests in 33 test files. The queue
+Snapshot, kept in sync by `scripts/docs-audit.test.mjs`: 583 catalog
+articles (458 book summaries), 490 scheduled site items running daily
+from 2026-12-10 to 2028-04-12, and 146 tests in 33 test files. The queue
 details live in `CONTENT_AUTOMATION.md`.
 
 ## Development
