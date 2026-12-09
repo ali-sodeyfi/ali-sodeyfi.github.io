@@ -579,6 +579,11 @@
   display: none;
 }
 
+/* Static topic-page links share the filter pill look. */
+.article-topic-links a {
+  text-decoration: none;
+}
+
 .article-topic-filter {
   display: inline-flex;
   flex: 0 0 auto;

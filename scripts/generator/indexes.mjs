@@ -111,6 +111,16 @@ export function getTopicPageHtml(data, category, language) {
       const summary = article.summary?.[language] ?? "";
       return `      <li><a href="${escapeHtml(url)}">${escapeHtml(article.seoTitle?.[language] ?? article.title)}</a><p>${escapeHtml(summary)}</p></li>`;
     }).join("\n");
+  const topicsLabel = { fa: "موضوع‌های دیگر", en: "Other topics", ar: "مواضيع أخرى" }[language];
+  const otherTopics = data.articleCategories
+    .filter((item) => item.id !== category.id)
+    .map((item) => `<a href="/topics/${item.id}/${language}/">${escapeHtml(item.label[language] ?? item.label.fa)}</a>`)
+    .join(" · ");
+  const languageNames = { fa: "فارسی", en: "English", ar: "العربية" };
+  const languageLinks = ["fa", "en", "ar"]
+    .filter((item) => item !== language)
+    .map((item) => `<a href="/topics/${category.id}/${item}/" hreflang="${item}" lang="${item}">${languageNames[item]}</a>`)
+    .join(" · ");
   return `<!doctype html>
 <html lang="${language}" dir="${direction}">
   <head>
@@ -151,6 +161,10 @@ ${alternates}
       <ul>
 ${items}
       </ul>
+      <nav aria-label="${escapeHtml(topicsLabel)}">
+        <p>${escapeHtml(topicsLabel)}: ${otherTopics}</p>
+        <p>${languageLinks}</p>
+      </nav>
     </main>
     ${serviceWorkerRegistration}
   </body>

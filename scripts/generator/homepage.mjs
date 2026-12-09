@@ -21,9 +21,25 @@ function renderStaticArticleLinks(data, language) {
   return `<!-- STATIC_ARTICLE_LINKS_START -->${cards}\n        <!-- STATIC_ARTICLE_LINKS_END -->`;
 }
 
+function renderStaticTopicLinks(data, language) {
+  const dictionary = getDictionary(data, language);
+  const links = (data.articleCategories ?? [])
+    .map((category) =>
+      `            <a class="article-topic-filter" href="/topics/${category.id}/${language}/">${escapeHtml(category.label[language] ?? category.label.fa)}</a>`)
+    .join("\n");
+  return `<!-- STATIC_TOPIC_LINKS_START -->
+          <nav class="article-topic-filters article-topic-links" aria-label="${escapeHtml(dictionary.articleBrowseTopicsLabel ?? "Topics")}">
+${links}
+          </nav>
+          <!-- STATIC_TOPIC_LINKS_END -->`;
+}
+
 export function injectStaticArticleLinks(source, data, language) {
   const marker = /<!-- STATIC_ARTICLE_LINKS_START -->[\s\S]*?<!-- STATIC_ARTICLE_LINKS_END -->/;
-  return source.replace(marker, renderStaticArticleLinks(data, language));
+  const topicMarker = /<!-- STATIC_TOPIC_LINKS_START -->[\s\S]*?<!-- STATIC_TOPIC_LINKS_END -->/;
+  return source
+    .replace(marker, renderStaticArticleLinks(data, language))
+    .replace(topicMarker, renderStaticTopicLinks(data, language));
 }
 
 function replaceMetaContent(html, selector, value) {
