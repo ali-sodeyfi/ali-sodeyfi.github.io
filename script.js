@@ -3367,6 +3367,263 @@ const articleCatalog = [
     "url": "https://www.penguinrandomhouse.com/books/801035/thinking-in-systems-by-donella-meadows/",
     "year": "2008"
   },
+  {
+    "author": "Ben Horowitz",
+    "bookTitle": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers",
+    "category": "building",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب The Hard Thing About Hard Things | القيادة في القرارات الصعبة",
+      "en": "The Hard Thing About Hard Things Summary | Leading Through Difficult Decisions",
+      "fa": "خلاصه کتاب The Hard Thing About Hard Things | رهبری در تصمیم‌های دشوار"
+    },
+    "source": "Harper Business (HarperCollins)",
+    "summary": {
+      "ar": "موجز أصيل قصير يستند إلى تقديم الناشر والمؤلف، لا إلى قراءة كاملة، حول قيادة العمل حين لا يوجد جواب جاهز بلا كلفة.",
+      "en": "A short original synthesis, based on the publisher and author presentation rather than a full reading, about leading a business when no ready-made or costless answer exists.",
+      "fa": "سنتزی کوتاه و اصیل بر پایه معرفی ناشر و توضیحات نویسنده درباره رهبری کسب‌وکار در موقعیت‌هایی که پاسخ آماده و بی‌هزینه وجود ندارد؛ این متن گزارش خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "القيادة",
+        "ريادة الأعمال",
+        "اتخاذ القرار"
+      ],
+      "en": [
+        "leadership",
+        "entrepreneurship",
+        "decision-making"
+      ],
+      "fa": [
+        "رهبری",
+        "کارآفرینی",
+        "تصمیم‌گیری"
+      ]
+    },
+    "title": "The Hard Thing About Hard Things",
+    "url": "https://www.harpercollins.com/products/the-hard-thing-about-hard-things-ben-horowitz",
+    "year": "2014"
+  },
+  {
+    "author": "Ryan Singer",
+    "bookTitle": "Shape Up: Stop Running in Circles and Ship Work that Matters",
+    "category": "product",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Shape Up | تشكيل العمل ودورات تطوير المنتج",
+      "en": "Shape Up Summary | Shaping Work and Product Development Cycles",
+      "fa": "خلاصه کتاب Shape Up | شکل‌دادن به کار و چرخه‌های توسعه محصول"
+    },
+    "source": "Basecamp (37signals)",
+    "summary": {
+      "ar": "موجز أصيل قصير يستند إلى تقديم المؤلف وبيسكامب، لا إلى قراءة كاملة، حول تشكيل العمل وتحديد شهية الوقت والبناء في دورات محددة.",
+      "en": "A short original synthesis, based on the author and Basecamp presentation rather than a full reading, of shaping work, setting a time appetite, and building in defined cycles.",
+      "fa": "سنتزی کوتاه و اصیل بر پایه معرفی نویسنده و بیس‌کمپ از روش شکل‌دادن به مسئله، تعیین اشتها برای زمان و ساخت در چرخه‌های مشخص؛ این متن گزارش خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "تطوير المنتج",
+        "إدارة المشاريع",
+        "بيسكامب"
+      ],
+      "en": [
+        "product development",
+        "project management",
+        "Basecamp"
+      ],
+      "fa": [
+        "توسعه محصول",
+        "مدیریت پروژه",
+        "بیس‌کمپ"
+      ]
+    },
+    "title": "Shape Up",
+    "url": "https://basecamp.com/shapeup",
+    "year": "2019"
+  },
+  {
+    "author": "Andrew Chen",
+    "bookTitle": "The Cold Start Problem",
+    "category": "growth",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب مشكلة البداية الباردة لأندرو تشين",
+      "en": "The Cold Start Problem by Andrew Chen: Book Summary",
+      "fa": "خلاصه کتاب مسئله شروع سرد اندرو چن | اثر شبکه‌ای و رشد"
+    },
+    "source": "HarperCollins",
+    "summary": {
+      "ar": "خلاصة تركيبية قصيرة تستند إلى وصف الناشر لكتاب أندرو تشين عن إطلاق المنتجات الشبكية والانتقال من المستخدمين الأوائل إلى نمو مستدام؛ وليست قراءة كاملة للكتاب.",
+      "en": "A short synthesis, based on the publisher description of Andrew Chen book on launching networked products and moving from early users to durable growth; this is not a full reading of the book.",
+      "fa": "سنتزی کوتاه بر پایه معرفی ناشر از کتاب اندرو چن درباره دشواری راه‌اندازی محصول‌های شبکه‌ای و گذار از کاربران نخستین به رشد پایدار؛ این متن خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "تأثيرات الشبكة",
+        "نمو المنتج",
+        "البداية الباردة"
+      ],
+      "en": [
+        "network effects",
+        "product growth",
+        "cold start"
+      ],
+      "fa": [
+        "اثر شبکه‌ای",
+        "رشد محصول",
+        "شروع سرد"
+      ]
+    },
+    "title": "The Cold Start Problem",
+    "url": "https://www.harpercollins.com/products/the-cold-start-problem-andrew-chen?variant=33007723642914",
+    "year": "2021"
+  },
+  {
+    "author": "Will Larson",
+    "bookTitle": "An Elegant Puzzle",
+    "category": "leadership",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب لغز أنيق لويل لارسون",
+      "en": "An Elegant Puzzle by Will Larson: Book Summary",
+      "fa": "خلاصه کتاب معمای ظریف ویل لارسون | مدیریت مهندسی"
+    },
+    "source": "Stripe Press",
+    "summary": {
+      "ar": "خلاصة تركيبية قصيرة تستند إلى وصف الناشر لكتاب ويل لارسون عن أنظمة إدارة الهندسة، من حجم الفرق والدين التقني إلى نمو الأفراد والخلافة؛ وليست قراءة كاملة.",
+      "en": "A short synthesis, based on the publisher description of Will Larson book on engineering management systems, from team sizing and technical debt to growth and succession; this is not a full reading.",
+      "fa": "سنتزی کوتاه بر پایه معرفی ناشر از کتاب ویل لارسون درباره نظام‌های مدیریت مهندسی، از اندازه تیم و بدهی فنی تا رشد افراد و جانشینی؛ این متن خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "إدارة الهندسة",
+        "قيادة الفرق",
+        "تصميم المنظمات"
+      ],
+      "en": [
+        "engineering management",
+        "team leadership",
+        "organization design"
+      ],
+      "fa": [
+        "مدیریت مهندسی",
+        "رهبری تیم",
+        "طراحی سازمان"
+      ]
+    },
+    "title": "An Elegant Puzzle",
+    "url": "https://press.stripe.com/an-elegant-puzzle?ref=codydjango.com",
+    "year": "2019"
+  },
+  {
+    "author": "Paul Graham",
+    "category": "ideas",
+    "seoTitle": {
+      "ar": "كيف نمارس الفلسفة؟ ملخص مقال بول غراهام",
+      "en": "How to Do Philosophy: A Summary of Paul Graham's Essay",
+      "fa": "چگونه فلسفه بورزیم؟ خلاصه جستار پل گراهام"
+    },
+    "source": "Paul Graham",
+    "summary": {
+      "ar": "يتساءل بول غراهام عن سبب تعثر كثير من النقاشات الفلسفية، ويقترح السعي إلى أعم الأقوال النافعة بدل التجريد لذاته.",
+      "en": "Paul Graham asks why many philosophical debates stall and proposes pursuing the most general useful claims rather than abstract generalities for their own sake.",
+      "fa": "پل گراهام در این جستار می‌پرسد چرا بسیاری از بحث‌های فلسفی به نتیجه نمی‌رسند و پیشنهاد می‌کند به‌جای تعقیب کلی‌ترین حقیقت‌های انتزاعی، کلی‌ترین گزاره‌های مفید را دنبال کنیم."
+    },
+    "tags": {
+      "ar": [
+        "الفلسفة",
+        "وضوح المفاهيم",
+        "التفكير النقدي"
+      ],
+      "en": [
+        "philosophy",
+        "conceptual clarity",
+        "critical thinking"
+      ],
+      "fa": [
+        "فلسفه",
+        "وضوح مفهومی",
+        "تفکر انتقادی"
+      ]
+    },
+    "title": "How to Do Philosophy",
+    "url": "https://www.paulgraham.com/philosophy.html",
+    "year": "2007"
+  },
+  {
+    "author": "Sebastian Mallaby",
+    "bookTitle": "The Power Law",
+    "category": "funding",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب قانون القوة لسباستيان مالابي",
+      "en": "The Power Law by Sebastian Mallaby: Book Summary",
+      "fa": "خلاصه کتاب قانون توان؛ سرمایه‌گذاری خطرپذیر چگونه کار می‌کند؟"
+    },
+    "source": "Penguin Press",
+    "summary": {
+      "ar": "يروي سباستيان مالابي تاريخ رأس المال المغامر ويبين كيف تعوض نجاحات قليلة ضخمة إخفاقات كثيرة في هذه الصناعة.",
+      "en": "Sebastian Mallaby traces the history of venture capital and shows how a very small number of outsized successes offset the industry's many failures.",
+      "fa": "سباستین مالابی تاریخ سرمایه‌گذاری خطرپذیر را روایت می‌کند و نشان می‌دهد چگونه موفقیت‌های انگشت‌شمار و بسیار بزرگ، شکست‌های فراوان این صنعت را جبران می‌کنند."
+    },
+    "tags": {
+      "ar": [
+        "رأس المال المغامر",
+        "قانون القوة",
+        "وادي السيليكون"
+      ],
+      "en": [
+        "venture capital",
+        "power law",
+        "Silicon Valley"
+      ],
+      "fa": [
+        "سرمایه‌گذاری خطرپذیر",
+        "قانون توان",
+        "سیلیکون‌ولی"
+      ]
+    },
+    "title": "The Power Law",
+    "url": "https://www.penguinrandomhouse.com/books/580120/the-power-law-by-sebastian-mallaby/?ref=philomaths.tech",
+    "year": "2022"
+  },
+  {
+    "author": "Tony Fadell",
+    "bookTitle": "Build",
+    "category": "building",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Build لتوني فادل",
+      "en": "Build by Tony Fadell: Book Summary",
+      "fa": "خلاصه کتاب Build تونی فادل؛ ساختن چیزهای ارزشمند"
+    },
+    "source": "Harper Business",
+    "summary": {
+      "ar": "يجمع توني فادل خبرة عقود في بناء المنتجات وقيادة الفرق في إرشاد عملي لمراحل مختلفة من الحياة المهنية.",
+      "en": "Tony Fadell distills decades of product building and team leadership into practical guidance for different stages of a working life.",
+      "fa": "تونی فادل تجربه چند دهه ساختن محصول و رهبری تیم را در راهنمایی عملی برای مراحل گوناگون مسیر حرفه‌ای گرد آورده است."
+    },
+    "tags": {
+      "ar": [
+        "بناء المنتجات",
+        "القيادة",
+        "الإرشاد"
+      ],
+      "en": [
+        "product building",
+        "leadership",
+        "mentorship"
+      ],
+      "fa": [
+        "ساختن محصول",
+        "رهبری",
+        "منتورینگ"
+      ]
+    },
+    "title": "Build",
+    "url": "https://www.harpercollins.com/products/build-tony-fadell?variant=39741204856866",
+    "year": "2022"
+  },
 ];
 
 const articleEssays = {
@@ -9873,6 +10130,341 @@ const articleEssays = {
         "به جای سرزنش افراد، ساختار تولیدکننده رفتار را بررسی کنید.",
         "نقاط اهرمی، مداخله کوچک اما مؤثر را ممکن می‌کنند.",
         "مدل ذهنی باید با رفتار واقعی سیستم اصلاح شود."
+      ]
+    }
+  },
+  "The Hard Thing About Hard Things": {
+    "ar": {
+      "paragraphs": [
+        "هذا موجز أصيل قصير يستند إلى تقديم الناشر والمؤلف، ولا يدعي قراءة الكتاب كاملا. يعرض بن هورويتز خبرته في بناء الشركات وإدارتها ويركز على مشكلات لا تظهر كثيرا في التعليم الرسمي للإدارة.",
+        "الفكرة المحورية أن القيادة الصعبة لا تتعلق باختيار استراتيجية أنيقة فقط، بل تشمل قرارات مؤلمة تخص الأشخاص والأزمات والثقافة حين يكون لكل خيار ثمن. تسمية المشكلة مبكرا وشرحها بوضوح جزء من تحمل المسؤولية.",
+        "لذلك ترتبط موضوعات التوظيف وإنهاء العلاقة مع بعض العاملين وبناء الثقافة والحفاظ على تركيز الفريق بعضها ببعض تحت الضغط، ولا تعمل بوصفها وصفات منفصلة.",
+        "قراءتنا التحريرية، وهي منفصلة عن ادعاءات المؤلف، أن الكتاب يفيد بوصفه لغة لوصف المواقف الصعبة لا دليلا صالحا لكل منظمة. ينبغي اختبار دروسه في ضوء السوق والموارد والفريق في كل حالة."
+      ],
+      "takeaways": [
+        "وضح المشكلة الصعبة وكلفة كل خيار.",
+        "تأجيل الأخبار السيئة يقلل الخيارات المتاحة غالبا.",
+        "تتشكل الثقافة من سلوك المديرين المتكرر.",
+        "كيف خبرة الآخرين مع سياق منظمتك ولا تنسخها كما هي."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short original synthesis based on the publisher and author presentation, not a report of a complete reading. Ben Horowitz draws on his experience building and running companies to examine problems that formal management education often leaves in the background.",
+        "The central concern is not simply choosing an elegant strategy. Leaders also face painful people decisions, crises, cultural drift, and moments when every available option carries a cost. Naming the problem early and communicating it plainly are presented as part of responsible leadership.",
+        "Hiring, parting with people, building culture, and keeping a team focused therefore belong to the same managerial task. The practical value lies in seeing how these issues interact under pressure, rather than treating each one as an isolated technique.",
+        "Our editorial reading, separate from the author claims, is to use the book as a vocabulary for difficult situations instead of a universal playbook. Its lessons still need to be tested against the size, market, resources, and obligations of a particular organization.",
+        "That caution matters because one founder and investor path, however instructive, cannot replace direct knowledge of a team and its customers. The book is most useful when it sharpens questions rather than supplying borrowed certainty."
+      ],
+      "takeaways": [
+        "State the hard problem and the cost of each option clearly.",
+        "Delaying bad news usually reduces the available choices.",
+        "Culture is shaped by repeated managerial behavior.",
+        "Adapt experience from another context instead of copying it."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این نوشته سنتزی کوتاه و اصیل بر پایه معرفی ناشر و توضیحات نویسنده است و ادعای خوانش کامل کتاب را ندارد. محور آن تجربه بن هوروویتز در ساختن و اداره کسب‌وکار و دشواری‌هایی است که در آموزش‌های رسمی مدیریت کمتر دیده می‌شوند.",
+        "ایده مرکزی این است که بخش سخت رهبری فقط انتخاب راهبرد درست نیست؛ گاهی مسئله انسانی، زمانی و احساسی است و هر گزینه هزینه‌ای دارد. مدیر باید واقعیت ناخوشایند را زود ببیند، آن را روشن بیان کند و مسئولیت پیامد تصمیم را بپذیرد.",
+        "کتاب، بر اساس معرفی رسمی آن، به موضوع‌هایی مانند استخدام و کنارگذاشتن افراد، ساختن فرهنگ، اداره بحران و حفظ تمرکز تیم می‌پردازد. ارزش این مباحث در اتصال آن‌ها به تجربه عملی است، نه در ارائه فرمولی که برای همه شرکت‌ها یکسان کار کند.",
+        "در چنین نگاهی، صداقت فقط یک فضیلت اخلاقی نیست؛ ابزار اداره سازمان هم هست. پنهان‌کردن خبر بد، تصمیم را حذف نمی‌کند و معمولاً زمان واکنش را کمتر و هزینه اصلاح را بیشتر می‌کند.",
+        "برداشت تحریریه ما، جدا از ادعاهای نویسنده، این است که خواننده بهتر است کتاب را دفترچه نام‌گذاری مسئله‌ها بداند، نه دستورالعمل قطعی. پرسش مفید پس از هر فصل این است که کدام بخش از تجربه نویسنده با زمینه، اندازه و محدودیت‌های سازمان ما واقعاً قابل انتقال است.",
+        "محدودیت مهم نیز همین زمینه‌مندی است. تجربه یک بنیان‌گذار و سرمایه‌گذار در بازار و دوره‌ای خاص، هرچند آموزنده، جای شناخت مستقیم مشتری، تیم و منابع هر کسب‌وکار را نمی‌گیرد."
+      ],
+      "takeaways": [
+        "در تصمیم دشوار، نخست واقعیت و هزینه هر گزینه را روشن کنید.",
+        "خبر بد را به تعویق نیندازید؛ تأخیر معمولاً گزینه‌ها را کمتر می‌کند.",
+        "فرهنگ سازمان در رفتارهای تکرارشونده مدیران ساخته می‌شود.",
+        "تجربه نویسنده را با زمینه سازمان خود بسنجید و بی‌واسطه تعمیم ندهید.",
+        "این خلاصه بر معرفی ناشر و نویسنده تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "Shape Up": {
+    "ar": {
+      "paragraphs": [
+        "هذا موجز أصيل قصير يستند إلى تقديم المؤلف وبيسكامب، ولا يدعي قراءة الكتاب كاملا. يشرح رايان سينغر طريقة لتطوير المنتج تستثمر الجهد في تعريف المشكلة ورسم حدود الحل قبل تكليف فريق بالبناء.",
+        "في مرحلة التشكيل يوضح أشخاص ذوو خبرة المشكلة وعناصر الحل الأساسية والمخاطر المحتملة من دون تحديد كل التفاصيل. الهدف أن يكون العمل محدودا بما يكفي ليتخذ الفريق قرارات أثناء التنفيذ.",
+        "يغير مفهوم الشهية سؤال التخطيط؛ فبدلا من تقدير زمن نطاق ثابت، تحدد المنظمة مقدار الوقت الذي تستحقه المشكلة ثم تكيف النطاق معه. بعد قرار الرهان يعمل فريق صغير في دورة مركزة من ستة أسابيع تليها فترة تهدئة.",
+        "إذا لم يجهز العمل في نهاية الدورة فلا يمدد تلقائيا، مما يدفع الفريق إلى تقليص النطاق وتقديم الجزء الضروري. قراءتنا التحريرية، المنفصلة عن ادعاءات المؤلف، أن نجاح الطريقة يتوقف على خبرة التشكيل ووضوح صلاحية القرار والقدرة الحقيقية على الرفض."
+      ],
+      "takeaways": [
+        "شكل المشكلة وحدود الحل قبل البناء.",
+        "حدد شهية الوقت وكيف النطاق معها.",
+        "احم العمل المقبول بوقت مركز بلا مقاطعات.",
+        "تجنب التمديد التلقائي وقلص النطاق لتقديم الجزء الضروري."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short original synthesis based on the author and Basecamp presentation, not a report of a complete reading. Ryan Singer describes a product development method that invests effort in defining a problem and outlining a solution before a team is committed to build it.",
+        "During shaping, experienced people clarify the problem, sketch the main elements at a useful level of abstraction, and look for risks or rabbit holes. The aim is not to specify every detail, but to make the work bounded enough for a team to exercise judgment.",
+        "Appetite reverses a familiar planning question. Instead of estimating how long a fixed scope will take, the organization decides how much time the problem is worth and shapes the scope to fit. A betting decision then allocates a focused six-week cycle, followed by cool-down time.",
+        "If the work is not ready when the cycle ends, extension is not automatic. That circuit breaker encourages smaller scope and protects the organization from open-ended commitments.",
+        "Our editorial reading, separate from the author claims, is that the method depends on senior shaping, clear decision rights, and a real ability to decline work. A six-week calendar alone will not repair weak prioritization."
+      ],
+      "takeaways": [
+        "Shape the problem and solution boundaries before building.",
+        "Set a time appetite and adjust scope to fit it.",
+        "Protect accepted work with focused, uninterrupted time.",
+        "Avoid automatic extensions; cut scope to ship the essential part."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این نوشته سنتزی کوتاه و اصیل بر پایه معرفی نویسنده و بیس‌کمپ است و ادعای خوانش کامل کتاب را ندارد. رایان سینگر روش توسعه محصول بیس‌کمپ را توضیح می‌دهد؛ روشی که پیش از سپردن کار به تیم، برای مسئله و مرزهای راه‌حل وقت می‌گذارد.",
+        "در مرحله شکل‌دهی، گروهی کوچک و باتجربه مسئله را روشن می‌کند، عناصر اصلی راه‌حل را در سطحی کلی ترسیم می‌کند و خطرها و نقاط مبهم را پیش از تعهد بررسی می‌کند. هدف، طراحی همه جزئیات نیست؛ آماده‌کردن کاری است که تیم بتواند در آن تصمیم بگیرد و جلو برود.",
+        "مفهوم اشتها جهت پرسش را عوض می‌کند. به جای برآورد زمانی برای یک دامنه ثابت، تیم می‌پرسد این مسئله چقدر زمان می‌ارزد و سپس دامنه را متناسب با همان زمان شکل می‌دهد. بنابراین زمان ثابت‌تر و دامنه انعطاف‌پذیرتر است.",
+        "پس از شکل‌گیری پیشنهاد، تصمیم‌گیرندگان روی آن شرط‌بندی می‌کنند و در صورت پذیرش، تیمی کوچک برای یک چرخه شش‌هفته‌ای بدون وقفه‌های معمول کار می‌کند. میان چرخه‌ها نیز دوره خنک‌شدن برای اصلاح، بررسی و آماده‌سازی قرار می‌گیرد.",
+        "اگر کار در پایان چرخه آماده نباشد، تمدید خودکار فرض پیش‌فرض نیست. این قطع‌کننده مدار تیم را وادار می‌کند دامنه را کوچک کند، بخش‌های ضروری را جدا کند و از تبدیل هر پروژه به تعهدی بی‌پایان جلوگیری کند.",
+        "برداشت تحریریه ما، جدا از ادعاهای نویسنده، این است که قدرت روش به کیفیت شکل‌دهی و اختیار واقعی تصمیم‌گیرندگان وابسته است. بدون افراد باتجربه، مرز روشن و توان گفتن نه، چرخه شش‌هفته‌ای به تنهایی مشکل اولویت‌بندی را حل نمی‌کند."
+      ],
+      "takeaways": [
+        "پیش از ساخت، مسئله و مرزهای راه‌حل را شکل دهید.",
+        "اشتها برای زمان را مشخص کنید و دامنه را با آن متناسب کنید.",
+        "برای کار پذیرفته‌شده، زمان متمرکز و بدون وقفه فراهم کنید.",
+        "تمدید خودکار نداشته باشید؛ دامنه را کوچک و بخش ضروری را عرضه کنید.",
+        "این خلاصه بر معرفی نویسنده و بیس‌کمپ تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "The Cold Start Problem": {
+    "ar": {
+      "paragraphs": [
+        "هذه خلاصة تركيبية أصلية وقصيرة تستند إلى وصف الناشر، وليست إعادة نشر للكتاب ولا تقريرا عن قراءة كاملة له. يقدم الناشر كتاب أندرو تشين بوصفه عملا عن بدء تأثيرات الشبكة وتوسيعها، مستندا إلى خبرة المؤلف في الاستثمار والعمل التنفيذي. والسؤال المركزي هو كيف يجد المستخدمون الأوائل قيمة كافية في منتج تعتمد قيمته على وجود الآخرين.",
+        "المشكلة في البداية ليست نقص العدد فقط، بل نقص الروابط المفيدة بين المستخدمين. فقد يكون المنتج جاهزا تقنيا، لكنه يبدو فارغا لكل قادم جديد. لذلك يبدأ النمو من نواة صغيرة وكثيفة يعمل فيها التفاعل لمجموعة محددة، لا من انتشار واسع وسطحي.",
+        "يفرق وصف الناشر أيضا بين بناء البرمجيات وإطلاق المنتج وتوسيعه. فالأدوات لا تحل مشكلة التنسيق والثقة بين الناس. ويبقى على الفريق تحديد من يأتي أولا، ولماذا يشارك، وما السلوك الذي يخلق القيمة، وما الدليل على أن الشبكة بدأت تستمر بذاتها.",
+        "قراءتنا التحريرية هي أن الدرس العملي يتمثل في تصميم كثافة مفيدة قبل مطاردة الانتشار الواسع، مع الانتباه إلى أن التوسع قد يضخم الازدحام أو ضعف التجربة أيضا. وهذا تفسير تحريري لوصف الناشر، لا ادعاء مباشر منسوب إلى المؤلف. ولا تغطي هذه الخلاصة حجج الكتاب وأمثلته التفصيلية."
+      ],
+      "takeaways": [
+        "الروابط المفيدة أهم من العدد الخام للمستخدمين في البداية.",
+        "النواة الصغيرة الكثيفة قد تخلق القيمة قبل التوسع الواسع.",
+        "بناء البرمجيات لا يحل وحده مشكلة التنسيق بين المستخدمين.",
+        "هذه خلاصة تستند إلى وصف الناشر ولا تغني عن قراءة الكتاب."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is an original short synthesis based on the publisher description, not a republication of the book and not a report of a complete reading. HarperCollins presents Andrew Chen book as a guide to starting and scaling network effects, drawing on his work as an investor and operator. Its central tension is clear: when a product becomes valuable because other people use it, how can the first users find enough value to stay?",
+        "The early problem is not simply a shortage of users. It is a shortage of useful connections among them. A marketplace, community, or communication product may be technically ready yet still feel empty to each newcomer. Growth therefore begins with a small, dense nucleus where interaction works for a specific group, rather than with broad but thin adoption.",
+        "The publisher description also separates building software from launching and scaling a product. That distinction matters because tools do not solve coordination. A team still has to identify who should arrive first, why they would participate, which behavior creates value, and what evidence shows that the network is becoming self-sustaining.",
+        "Our editorial reading is that the practical lesson is to design useful density before chasing reach. Ask what smallest interaction is valuable enough to repeat, then expand from there. This is an editorial interpretation of the publisher framing, not a direct claim attributed to the author. Network effects also need quality controls, because scale can amplify congestion, distrust, or poor experiences as readily as value.",
+        "For readers interested in growth, the appeal of the book lies in its framework for the fragile beginning of a network. This summary covers only the publisher description and does not reproduce the book arguments, examples, or chapter-level detail; a full judgment requires reading the book itself."
+      ],
+      "takeaways": [
+        "Useful connections matter more than raw user counts at the start.",
+        "A dense early nucleus can create value before broad scale arrives.",
+        "Building software does not by itself solve user coordination.",
+        "Editorial view: find the smallest repeatable valuable interaction before expanding reach."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این یادداشت سنتزی اصیل و کوتاه بر اساس معرفی رسمی ناشر است، نه بازنشر متن کتاب و نه گزارش خوانش کامل آن. ناشر، کتاب اندرو چن را اثری درباره چگونگی آغاز و گسترش اثرهای شبکه‌ای معرفی می‌کند و بر تجربه نویسنده در سرمایه‌گذاری و فعالیت اجرایی تکیه دارد. پرسش مرکزی ساده اما سخت است: محصولی که ارزشش به حضور دیگران وابسته است، پیش از آن‌که جمعیت کافی داشته باشد چگونه برای نخستین کاربران ارزشمند می‌شود؟",
+        "در آغاز، مسئله فقط کمبود کاربر نیست؛ کمبود رابطه معنادار میان کاربران است. یک بازار، اجتماع یا بستر ارتباطی ممکن است از نظر فنی آماده باشد، اما اگر هر تازه‌وارد با فضای خالی روبه‌رو شود، دلیل ماندنش ضعیف می‌شود. از این منظر، رشد شبکه‌ای با انباشت عددی شروع نمی‌شود، بلکه با ساختن یک هسته کوچک آغاز می‌شود که در آن عرضه، تقاضا یا تعامل برای گروهی مشخص واقعاً کار کند.",
+        "معرفی ناشر بر این نکته تأکید دارد که ساخت نرم‌افزار آسان‌تر شده، اما راه‌اندازی و مقیاس‌پذیرکردن محصول همچنان دشوار است. این تمایز مهم است: ابزار ساخت، مسئله هماهنگی میان انسان‌ها را حل نمی‌کند. تیم باید بداند کدام گروه نخستین، با چه انگیزه‌ای می‌آید، چه رفتاری ارزش ایجاد می‌کند و چه نشانه‌ای نشان می‌دهد شبکه از مرحله شکننده عبور کرده است.",
+        "برداشت تحریریه ما این است که درس عملی کتاب برای سازندگان محصول، جابه‌جایی تمرکز از تبلیغ گسترده به طراحی تراکم مفید است. به‌جای پرسیدن این‌که چگونه افراد بیشتری وارد شوند، باید پرسید در کوچک‌ترین واحد ممکن، چه تعاملی آن‌قدر سودمند است که تکرار شود. این برداشت، تفسیر تحریریه از معرفی کتاب است و نباید به‌عنوان ادعای مستقیم نویسنده خوانده شود.",
+        "همچنین اثر شبکه‌ای همیشه مزیت نیست؛ اگر کیفیت تعامل پایین باشد، همان سازوکار می‌تواند نارضایتی، ازدحام یا خروج کاربران را تقویت کند. بنابراین رشد سالم به قواعد، اعتماد و تجربه‌ای نیاز دارد که با بزرگ‌شدن شبکه فرسوده نشود. پرسش مقیاس فقط این نیست که شبکه چقدر بزرگ می‌شود، بلکه این است که آیا ارزش هر پیوند تازه همچنان مثبت می‌ماند یا نه.",
+        "در جمع‌بندی، ارزش این کتاب برای خواننده علاقه‌مند به رشد در چارچوبی است که برای فهم مرحله آغازین شبکه‌ها پیشنهاد می‌کند. این خلاصه فقط بر معرفی ناشر تکیه دارد و جزئیات استدلال‌ها، نمونه‌ها و فصل‌های کتاب را پوشش نمی‌دهد؛ برای داوری کامل باید خود کتاب خوانده شود."
+      ],
+      "takeaways": [
+        "در محصول شبکه‌ای، رابطه معنادار میان کاربران از تعداد خام آنان مهم‌تر است.",
+        "آغاز موفق به هسته‌ای کوچک و متراکم نیاز دارد که در آن ارزش واقعاً تجربه شود.",
+        "ساخت محصول با حل مسئله هماهنگی و اعتماد میان کاربران یکی نیست.",
+        "برداشت تحریریه: پیش از گسترش تبلیغ، کوچک‌ترین تعامل تکرارپذیر و سودمند را پیدا کنید.",
+        "این سنتز بر معرفی ناشر استوار است و جای خوانش کامل کتاب را نمی‌گیرد."
+      ]
+    }
+  },
+  "An Elegant Puzzle": {
+    "ar": {
+      "paragraphs": [
+        "هذه خلاصة تركيبية أصلية وقصيرة تستند إلى وصف الناشر، وليست إعادة نشر للكتاب ولا تقريرا عن قراءة كاملة له. يقدم الناشر كتاب ويل لارسون بوصفه بحثا في أنظمة إدارة الهندسة، ولا سيما في البيئات سريعة النمو حيث ترتبط القرارات اليومية بالبنية والعمليات وتطور الأفراد.",
+        "يبرز وصف الناشر مسائل مثل حجم الفرق، والدين التقني، وعمليات الانتقال الطويلة، وسرعة نمو المهندسين. ويشير اجتماع هذه الموضوعات إلى أن إدارة الهندسة ليست إدارة للأشخاص فقط، بل موازنة بين قدرة الفريق وصحة النظام التقني ومستقبل المنظمة.",
+        "البنية التنظيمية في هذا الإطار أداة لتوضيح المسؤولية وتقليل الاحتكاك. فالفريق غير المناسب الحجم أو المسؤوليات الغامضة قد يعيقان أشخاصا أكفاء. ومهمة المدير هي اختيار ترتيب يناسب طبيعة العمل ومرحلة نمو المنظمة.",
+        "قراءتنا التحريرية هي أن قوة هذا الإطار تكمن في الجمع بين مبادئ منظمة وتفكير يركز على الإنسان، وهو توازن يؤكده وصف الناشر. وهذا تفسير تحريري لا ادعاء مباشر منسوب إلى المؤلف. ولا تغطي هذه الخلاصة حجج الكتاب وأمثلته التفصيلية."
+      ],
+      "takeaways": [
+        "إدارة الهندسة تصميم لنظام، لا مجرد إدارة للأشخاص.",
+        "حجم الفريق والدين التقني والانتقال والنمو مسائل مترابطة.",
+        "البنية الواضحة تحسن المسؤولية واتخاذ القرار.",
+        "هذه خلاصة تستند إلى وصف الناشر ولا تغني عن قراءة الكتاب."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is an original short synthesis based on the publisher description, not a republication of the book and not a report of a complete reading. Stripe Press presents Will Larson book as an exploration of engineering management systems, especially in high-growth environments where everyday decisions connect to structure, process, and people development.",
+        "The publisher description highlights team sizing, technical debt, long migrations, and the pace at which engineers grow. Together, these topics suggest that engineering management is not only people management. A leader must balance team capacity, technical health, and the future of the organization without treating any one of them as expendable.",
+        "Organization structure, in this framing, is a tool for clarifying ownership and reducing friction. Teams that are poorly sized or responsibilities that remain ambiguous can trap capable people in an ineffective system. The managerial task is to find an arrangement that fits both the work and the organization stage of growth.",
+        "Our editorial reading is that the appeal of the framework lies in joining structured principles with human-centered thinking, a balance the publisher description emphasizes. Good systems should not reduce people to interchangeable parts, while care for people should not become a series of unprincipled exceptions. This is an editorial interpretation, not a direct claim attributed to the author.",
+        "Succession and growth complete the picture: resilient organizations do not depend indefinitely on a few indispensable individuals. This summary covers only the publisher description and does not reproduce the book arguments, examples, or chapter-level detail."
+      ],
+      "takeaways": [
+        "Engineering management is system design, not only people administration.",
+        "Team size, technical debt, migrations, and growth belong in one frame.",
+        "Clear structure improves ownership and decision-making.",
+        "Editorial view: strong systems remain both principled and human-centered."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این یادداشت سنتزی اصیل و کوتاه بر اساس معرفی رسمی ناشر است، نه بازنشر متن کتاب و نه گزارش خوانش کامل آن. Stripe Press کتاب ویل لارسون را اثری درباره نظام‌های مدیریت مهندسی معرفی می‌کند؛ موضوعی که در محیط‌های پررشد، از تصمیم‌های روزمره فراتر می‌رود و به طراحی ساختار، فرایند و مسیر رشد افراد مربوط می‌شود.",
+        "معرفی ناشر چند مسئله مشخص را برجسته می‌کند: اندازه مناسب تیم، زمان و شیوه پرداخت بدهی فنی، مهاجرت‌های فنی طولانی، و سرعت رشد هر مهندس. کنار هم قرار گرفتن این موضوع‌ها نشان می‌دهد مدیریت مهندسی فقط اداره افراد نیست؛ مدیر باید میان ظرفیت تیم، سلامت فنی و آینده سازمان تعادل برقرار کند، بی‌آن‌که یکی را به‌طور کامل قربانی دیگری کند.",
+        "در چنین نگاهی، ساختار سازمان یک نمودار ثابت نیست، بلکه ابزاری برای روشن‌کردن مسئولیت، کاهش اصطکاک و ایجاد امکان تصمیم‌گیری است. اگر تیم بیش از حد بزرگ یا کوچک باشد، یا مالکیت کارها روشن نباشد، حتی افراد توانمند نیز در نظامی ناکارآمد گرفتار می‌شوند. مسئله مدیر، یافتن آرایشی است که با مرحله رشد سازمان و ماهیت کار تناسب داشته باشد.",
+        "برداشت تحریریه ما این است که جذابیت اصلی این چارچوب در پیوند میان اصول ساخت‌یافته و توجه انسانی است؛ تعبیری که معرفی ناشر نیز بر آن تکیه دارد. نظام خوب نباید انسان‌ها را به اجزای قابل تعویض فروبکاهد، و توجه به انسان نیز نباید به تصمیم‌های موردی و بدون قاعده تبدیل شود. این برداشت، تفسیر تحریریه از معرفی کتاب است و ادعای مستقیم نویسنده محسوب نمی‌شود.",
+        "جانشینی و رشد افراد نیز در همین نظام معنا پیدا می‌کند. سازمانی که فقط بر چند فرد کلیدی تکیه دارد، در برابر تغییر آسیب‌پذیر است؛ در مقابل، مسیر روشن رشد و انتقال مسئولیت، هم تاب‌آوری سازمان را بیشتر می‌کند و هم تجربه کاری معنادارتری می‌سازد. مدیریت، در این معنا، طراحی شرایطی است که در آن کار خوب به حضور دائمی یک قهرمان وابسته نباشد.",
+        "این خلاصه فقط بر معرفی ناشر استوار است و استدلال‌ها، نمونه‌ها و جزئیات فصل‌های کتاب را پوشش نمی‌دهد. برای ارزیابی کامل روش لارسون و میزان تناسب آن با هر سازمان، خواندن خود کتاب ضروری است."
+      ],
+      "takeaways": [
+        "مدیریت مهندسی طراحی نظام است، نه فقط اداره افراد و پروژه‌ها.",
+        "اندازه تیم، بدهی فنی، مهاجرت و رشد افراد باید در کنار هم دیده شوند.",
+        "ساختار روشن، مسئولیت و تصمیم‌گیری را آسان‌تر می‌کند.",
+        "برداشت تحریریه: نظام خوب هم قاعده‌مند است و هم انسان‌محور می‌ماند.",
+        "این سنتز بر معرفی ناشر استوار است و جای خوانش کامل کتاب را نمی‌گیرد."
+      ]
+    }
+  },
+  "How to Do Philosophy": {
+    "ar": {
+      "paragraphs": [
+        "ينطلق بول غراهام من تجربته في دراسة الفلسفة، إذ دخلها متوقعا أعمق الأسئلة ثم خلص إلى أن قسما كبيرا من الجدل الكلاسيكي يتغذى على غموض الكلمات اليومية. فالفلسفة عنده لا تملك، بخلاف الرياضيات أو التاريخ، نواة معرفية متفقا عليها.",
+        "المفاهيم العادية صُنعت للحياة العملية وحدودها غير حادة، فإذا ضغطنا عليها بأسئلة مجردة تفككت ونشأت ألغاز تبدو عميقة وقد لا تخفي مشكلة حقيقية. واقتراحه أن نبحث عن أعم الأقوال النافعة بدل أعم الحقائق بأي ثمن، وأن يكون اختبار النفع تغييرا في القرار أو الفعل.",
+        "قراءة تحريرية: يصلح هذا الاختبار لنقاشات العمل أيضا، فتعريف كل مصطلح بالقرار المرتبط به يذيب بعض الخلافات ويُظهر المشكلة الحقيقية الباقية. غير أن الوضوح وحده لا يكفي، إذ ينبغي للسؤال الجيد أن يقود إلى فهم أو عمل أفضل."
+      ],
+      "takeaways": [
+        "كثير من الجدل العقيم مصدره غموض الكلمات لا اختلاف حقيقي.",
+        "المفاهيم اليومية حدودها غير حادة وتنهار تحت الضغط المجرد.",
+        "الهدف هو أعم قول نافع، لا التجريد لذاته.",
+        "نفع الفكرة يظهر في تغيير القرار أو الفعل."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "Paul Graham writes from his own path through a philosophy degree: he arrived expecting the deepest questions and gradually concluded that much of the classical debate feeds on ambiguity in ordinary words. Unlike mathematics or history, philosophy in his account has no agreed core body of knowledge to master.",
+        "Everyday concepts, he argues, were built for practical life and have fuzzy edges. Press them hard enough with abstract questions and they break apart, producing puzzles that look profound while perhaps containing no real problem. On this reading, many famous philosophical riddles come from taking ordinary language more literally than it can bear.",
+        "His proposal is to change the target: instead of hunting the most general truths at any cost, ask which of the useful things we can say are the most general. The test of usefulness is practical, namely whether a piece of writing changes what a reader does afterward.",
+        "Editorial take: the same test is handy in working debates. Before arguing at length about strategy or culture, define each term by the decision it points to and ask what would be done differently once the question is settled. Some disagreements dissolve under that light, and what remains is the real problem.",
+        "Clarity alone is not the whole job, though. A good question must escape verbal confusion and also lead to better understanding or action, which makes useful philosophy less about grand systems and more about keeping the tools of thought in working order."
+      ],
+      "takeaways": [
+        "Many endless debates come from ambiguous words rather than real disagreement.",
+        "Everyday concepts have fuzzy edges and break under abstract pressure.",
+        "Graham's target is the most general useful claim, not generality for its own sake.",
+        "An idea proves its usefulness by changing a decision or an action."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "پل گراهام جستار را با تجربه خودش از تحصیل در رشته فلسفه آغاز می‌کند: با انتظار فهم عمیق‌ترین پرسش‌ها وارد دانشگاه شد، اما به‌تدریج دید بخش بزرگی از بحث‌های کلاسیک بیش از آنکه به کشف جهان مربوط باشند، از ابهام واژه‌ها تغذیه می‌کنند. از نگاه او فلسفه، برخلاف ریاضی یا تاریخ، هسته دانشی مشخصی ندارد که همه بر سر آن توافق داشته باشند.",
+        "نکته محوری او این است که مفاهیم روزمره ما برای زندگی عملی ساخته شده‌اند و مرزهای دقیقی ندارند. وقتی این مفاهیم را زیر فشار پرسش‌های انتزاعی می‌گذاریم، از هم می‌پاشند و بحثی پدید می‌آید که ظاهر عمیق دارد اما شاید مسئله واقعی در کار نباشد. بسیاری از معماهای مشهور فلسفی، در این خوانش، نتیجه جدی گرفتن بیش از حد زبان عادی‌اند.",
+        "گراهام تاریخ فلسفه را هم با همین عینک می‌خواند. جاه‌طلبی قدیمی فیلسوفان یافتن کلی‌ترین اصول بود، اما هر جا دانشی دقیق و قابل اتکا شکل گرفت، به‌تدریج از فلسفه جدا شد و رشته مستقلی ساخت. آنچه برای فلسفه ماند، اغلب پرسش‌هایی بود که هنوز صورت‌بندی روشنی پیدا نکرده بودند.",
+        "پیشنهاد او تغییر معیار است: به‌جای جست‌وجوی کلی‌ترین حقیقت‌ها به هر قیمت، بپرسیم از میان چیزهای مفیدی که می‌توان گفت، کدام‌ها کلی‌ترند. آزمون سودمندی هم عملی است؛ اگر خواندن یک متن رفتار یا تصمیم کسی را تغییر ندهد، ارزش آن دست‌کم زیر سؤال می‌رود. کلیت مطلوب است، اما نه وقتی از زندگی و عمل جدا شود.",
+        "برداشت تحریریه: این معیار برای بحث‌های کاری هم کاربرد دارد. پیش از ورود به جدل‌های بزرگ درباره راهبرد، فرهنگ یا نوآوری، می‌توان پرسید هر واژه دقیقاً به چه تصمیمی اشاره می‌کند و اگر پاسخ روشن شود، چه کاری متفاوت انجام خواهد شد. بخشی از اختلاف‌ها با همین تعریف دقیق حل می‌شوند و بخش باقی‌مانده تازه به مسئله واقعی تبدیل می‌شود.",
+        "در عین حال، خود جستار یادآوری می‌کند که وضوح به‌تنهایی کافی نیست. پرسش خوب باید هم از دام ابهام زبانی بگذرد و هم به فهم یا عملی بهتر برسد. فلسفه‌ورزی مفید، در این تصویر، کمتر شبیه ساختن نظام‌های باشکوه و بیشتر شبیه مرتب کردن ابزار فکر برای دیدن روشن‌تر است."
+      ],
+      "takeaways": [
+        "بسیاری از بحث‌های بی‌پایان از ابهام واژه‌ها می‌آیند، نه از اختلاف واقعی.",
+        "مفاهیم روزمره مرز دقیقی ندارند و زیر فشار انتزاع از هم می‌پاشند.",
+        "معیار گراهام کلی‌ترین گزاره مفید است، نه کلی‌ترین گزاره ممکن.",
+        "آزمون سودمندی یک ایده، تغییری است که در تصمیم یا رفتار ایجاد می‌کند.",
+        "برداشت تحریریه: در هر جدل کاری، نخست واژه‌ها و تصمیم مرتبط را دقیق تعریف کنید."
+      ]
+    }
+  },
+  "The Power Law": {
+    "ar": {
+      "paragraphs": [
+        "هذا النص تركيب مبني على تقديم الناشر والمؤلف للكتاب، لا على قراءة كاملة له، فهو يعرض الإطار والموضوعات الرئيسة ولا يغني عن الكتاب نفسه.",
+        "الفكرة المركزية في العنوان: عوائد رأس المال المغامر لا تتوزع بالتساوي، فمعظم محاولات اكتشاف المستقبل تفشل، لكن نجاحات قليلة ضخمة تغطي الخسائر وتصنع ربح المحفظة. ويتتبع مالابي هذا المنطق عبر تاريخ شركات معروفة في وادي السيليكون وشراكات صينية تعلمت من النموذج نفسه.",
+        "لا يحتفي الكتاب بالانتصارات فقط، فمطاردة النجاحات العملاقة تعزز أسطورة المؤسس العبقري المنفرد وتمنح الشركات المأمولة سلطة واسعة قد تضر، كما قد ترسخ الرهانات الكبيرة على مواهب غير مثبتة التحيز وتحد من حضور النساء والأقليات.",
+        "قراءة تحريرية: الحكم على استثمار منفرد دون المحفظة كلها مضلل، وقد يكون الفشل المتكرر جزءا من استراتيجية سليمة إذا كانت النجاحات النادرة كبيرة حقا، لكن ذلك لا يبرر ضعف الفحص أو الحوكمة."
+      ],
+      "takeaways": [
+        "نجاحات قليلة ضخمة تصنع عوائد رأس المال المغامر.",
+        "الفشل المتكرر جزء من آلية اكتشاف المستقبل في هذه الصناعة.",
+        "مطاردة النجاح العملاق قد تغذي الغرور والتحيز.",
+        "قراءة تحريرية: قيّم الرهانات على مستوى المحفظة دون إهمال الفحص الدقيق."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a synthesis based on the publisher's and author's presentation of the book, not a full reading of it, so it reports the frame and main themes rather than replacing the book itself.",
+        "The central idea is in the title: venture returns are not evenly distributed. Most attempts to discover the future fail, but a few successes are so large that they cover the losses and produce the portfolio's profit. That extreme ratio between failure and success shapes the economics of the whole industry.",
+        "Mallaby follows this logic through the history of well-known venture firms, from established Silicon Valley names to Chinese partnerships that later learned from the same model. The publisher stresses his access to key figures and a blend of storytelling and analysis, running from the messy birth of iconic companies to periods when abundant capital fed hubris and costly decisions.",
+        "The book is not only a celebration. The hunt for grand slams reinforces the myth of the lone genius founder and hands enormous power to hoped-for unicorns, sometimes with damaging results, while big bets on unproven talent can entrench bias and keep women and minorities underrepresented.",
+        "Editorial take: under a power law, judging a single investment without the portfolio misleads, and repeated failure can belong to a sound strategy if the rare wins are truly large enough. That logic is still no excuse for shallow diligence or weak governance, since a skewed distribution guarantees nothing about decision quality."
+      ],
+      "takeaways": [
+        "A few very large wins, not the average bet, create venture returns.",
+        "Frequent failure is part of how this industry discovers the future.",
+        "The grand-slam hunt can feed founder myths, hubris, and bias.",
+        "Editorial take: judge bets at portfolio level, but never let the power law replace diligence."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی بر اساس معرفی ناشر و نویسنده از کتاب است، نه حاصل خوانش کامل آن؛ بنابراین چارچوب و مضامین اصلی را گزارش می‌کند و جای مطالعه خود کتاب را نمی‌گیرد.",
+        "ایده مرکزی کتاب از نامش پیداست: در سرمایه‌گذاری خطرپذیر بازده‌ها توزیع یکنواختی ندارند. بیشتر تلاش‌ها برای کشف آینده شکست می‌خورند، اما چند موفقیت استثنایی آن‌قدر بزرگ‌اند که زیان بقیه را پوشش می‌دهند و سود کل سبد را می‌سازند. همین نسبت افراطی میان شکست و موفقیت، منطق اقتصادی این صنعت را شکل می‌دهد.",
+        "مالابی این منطق را از مسیر تاریخ شرکت‌های مشهور سرمایه‌گذاری خطرپذیر دنبال می‌کند؛ از نام‌های قدیمی سیلیکون‌ولی تا مشارکت‌های چینی که بعدها از همان الگو آموختند. معرفی ناشر بر دسترسی گسترده او به چهره‌های کلیدی این صنعت و ترکیب روایت و تحلیل تأکید دارد؛ از تولد پرحاشیه برخی شرکت‌های نمادین تا دوره‌هایی که وفور سرمایه، غرور و تصمیم‌های پرهزینه ساخت.",
+        "کتاب فقط جشن پیروزی نیست. طبق معرفی ناشر، وسواس یافتن موفقیت‌های عظیم، اسطوره کارآفرین نابغه تنها را تقویت می‌کند و به شرکت‌های امیدوار قدرت فراوان می‌دهد، گاهی با پیامدهای زیان‌بار. شرط‌بندی‌های بزرگ روی استعدادهای اثبات‌نشده همچنین می‌تواند سوگیری را تشدید کند و حضور زنان و اقلیت‌ها را در این صنعت محدود نگه دارد.",
+        "برداشت تحریریه: قانون توان یعنی قضاوت درباره یک سرمایه‌گذاری منفرد بدون دیدن کل سبد گمراه‌کننده است؛ شکست‌های متعدد می‌توانند بخشی از راهبردی درست باشند، به شرط آنکه موفقیت‌های نادر واقعاً مقیاس لازم را داشته باشند. اما همین منطق نباید بهانه‌ای برای بررسی سطحی یا حاکمیت ضعیف شود، چون توزیع بازده، کیفیت تصمیم‌گیری را تضمین نمی‌کند.",
+        "برای خواننده‌ای که می‌خواهد بفهمد چرا سرمایه خطرپذیر با منطق بانک یا سرمایه‌گذاری سنتی فرق دارد، کتاب نقشه‌ای تاریخی و تحلیلی پیشنهاد می‌کند: آینده در این صنعت پیش‌بینی نمی‌شود، بلکه با شرط‌های متعدد و پذیرش شکست کشف می‌شود."
+      ],
+      "takeaways": [
+        "بازده سرمایه خطرپذیر را چند موفقیت بسیار بزرگ می‌سازد، نه میانگین عملکرد همه شرط‌ها.",
+        "شکست فراوان در این صنعت استثنا نیست؛ بخشی از سازوکار کشف آینده است.",
+        "وسواس موفقیت عظیم می‌تواند اسطوره نابغه تنها، غرور و سوگیری را تقویت کند.",
+        "برداشت تحریریه: هر شرط را در چارچوب کل سبد بسنجید، اما قانون توان را جایگزین بررسی دقیق نکنید.",
+        "این خلاصه بر معرفی ناشر و نویسنده تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "Build": {
+    "ar": {
+      "paragraphs": [
+        "هذا النص تركيب مبني على تقديم الناشر والمؤلف للكتاب، لا على قراءة كاملة له، فهو يعرض الإطار والموضوعات المعلنة ولا يغني عن النص الأصلي.",
+        "يحوّل توني فادل، الذي يقدمه الناشر قائدا لفرق صنعت آيبود وآيفون وثرموستات نست، خبرة أكثر من ثلاثة عقود في وادي السيليكون إلى دليل عملي للبناء، موجه من الخريجين الجدد إلى الرؤساء التنفيذيين، ويتناول القيادة والتصميم والشركات الناشئة واتخاذ القرار والإرشاد والفشل والنجاح.",
+        "يؤكد العنوان الفرعي صنع أشياء تستحق الصنع، ويقدم الناشر الكتاب مرشدا يرجع إليه القارئ في مراحل مهنية مختلفة، فقيمته في الحكم المتراكم من تجربة حقيقية أكثر منها في نظرية واحدة.",
+        "قراءة تحريرية: يفيد كتاب كهذا أكثر حين يعامل دفتر قرارات لا مجموعة أوامر، إذ ينبغي وزن دروس الشركات الكبيرة بظروف فريق القارئ وموارده وسوقه بدل تقليد النتائج دون شروطها."
+      ],
+      "takeaways": [
+        "يحوّل فادل خبرته في المنتجات والقيادة إلى إرشاد عملي.",
+        "المخاطبون من الخريجين الجدد إلى كبار المديرين.",
+        "القيادة والتصميم والقرار والإرشاد حرفة واحدة مترابطة.",
+        "قراءة تحريرية: كيّف دروس الشركات الكبيرة مع ظروفك ولا تقلدها حرفيا."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a synthesis based on the publisher's and author's presentation of the book, not a full reading of it, so it reports the stated frame and themes rather than replacing the original text.",
+        "Tony Fadell, presented by the publisher as the leader of the teams behind the iPod, iPhone, and Nest Learning Thermostat, turns more than three decades in Silicon Valley into a guide to building. It is framed less as memoir and more as practical lessons for people growing at work.",
+        "The intended audience is deliberately wide, from new graduates in first jobs to chief executives deciding whether to sell a company. The announced subjects span leadership, design, startups, decision-making, mentorship, and both devastating failure and unusual success, carried largely through personal stories.",
+        "The subtitle stresses making things worth making, and the publisher casts the book as a mentor readers can consult at different career stages. Its value lies less in a single theory than in accumulated judgment drawn from real building experience.",
+        "Editorial take: a book like this helps most when treated as a decision notebook rather than a set of commands. Lessons from large technology companies need weighing against a reader's own team size, resources, and market, since copying outcomes without their conditions usually misleads."
+      ],
+      "takeaways": [
+        "Fadell turns product and leadership experience into practical guidance.",
+        "The audience runs from new graduates to chief executives.",
+        "Leadership, design, decisions, and mentorship are treated as one craft.",
+        "Editorial take: adapt big-company lessons to your own conditions instead of copying them."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی بر اساس معرفی ناشر و نویسنده از کتاب است، نه حاصل خوانش کامل آن؛ پس مضامین و چارچوب اعلام‌شده کتاب را گزارش می‌کند و جای مطالعه متن اصلی را نمی‌گیرد.",
+        "تونی فادل، که ناشر او را رهبر تیم‌های سازنده آی‌پاد، آیفون و ترموستات نست معرفی می‌کند، تجربه بیش از سه دهه کار در سیلیکون‌ولی را به شکل راهنمایی برای ساختن گرد آورده است. کتاب خود را نه خاطره‌نگاری صرف، بلکه مجموعه‌ای از درس‌های عملی برای کسانی می‌داند که در مسیر رشد حرفه‌ای‌اند.",
+        "دامنه مخاطب عمداً گسترده است: از تازه‌کارهایی که نخستین شغلشان را می‌فهمند تا مدیرانی که درباره سرنوشت شرکتشان تصمیم می‌گیرند. موضوع‌های اعلام‌شده رهبری، طراحی، استارتاپ، تصمیم‌گیری، منتورینگ و رویارویی با شکست و موفقیت‌های بزرگ را در بر می‌گیرد و روایت‌های شخصی ستون انتقال این درس‌هاست.",
+        "عنوان فرعی کتاب بر ساختن چیزهایی تأکید دارد که ارزش ساخته شدن دارند. در معرفی ناشر، کتاب نقش منتوری را بازی می‌کند که خواننده در مراحل مختلف کار به آن رجوع می‌کند؛ یعنی ارزش آن کمتر در یک نظریه واحد و بیشتر در قضاوت انباشته‌ای است که از تجربه‌های واقعی بیرون آمده است.",
+        "برداشت تحریریه: چنین کتابی وقتی بیشترین سود را دارد که خواننده آن را دفترچه تصمیم بداند، نه مجموعه فرمان. درس‌های برگرفته از شرکت‌های بزرگ فناوری باید با اندازه تیم، منابع و بازار هر خواننده سنجیده شوند؛ تقلید از نتیجه بدون فهم شرایطی که آن نتیجه را ساخت، معمولاً به خطا می‌رود.",
+        "برای سازندگان محصول و رهبران تیم، پیام کلی روشن است: ساختن خوب فقط مسئله ایده نیست؛ انتخاب مسئله درست، هدایت آدم‌ها، تصمیم در ابهام و یادگیری از شکست، همه بخشی از همان کارند."
+      ],
+      "takeaways": [
+        "کتاب تجربه فادل در ساختن محصول و رهبری را به راهنمای عملی تبدیل می‌کند.",
+        "مخاطب آن از تازه‌کار تا مدیر ارشد گسترده است و درس‌ها مرحله‌به‌مرحله معنا پیدا می‌کنند.",
+        "رهبری، طراحی، تصمیم‌گیری و منتورینگ در کنار هم دیده می‌شوند، نه جدا از هم.",
+        "برداشت تحریریه: درس‌های شرکت‌های بزرگ را با شرایط تیم و بازار خودتان بسنجید، نه اینکه عیناً تقلید کنید.",
+        "این خلاصه بر معرفی ناشر و نویسنده تکیه دارد، نه خوانش کامل کتاب."
       ]
     }
   },

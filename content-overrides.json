@@ -4156,6 +4156,62 @@
         "articleSlug": "thinking-in-systems",
         "publishAt": "2026-12-30T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2026-12-31-site-the-hard-thing-about-hard-things",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-hard-thing-about-hard-things",
+        "publishAt": "2026-12-31T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-01-site-shape-up",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "shape-up",
+        "publishAt": "2027-01-01T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-02-site-the-cold-start-problem",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-cold-start-problem",
+        "publishAt": "2027-01-02T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-03-site-an-elegant-puzzle",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "an-elegant-puzzle",
+        "publishAt": "2027-01-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-04-site-how-to-do-philosophy",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "how-to-do-philosophy",
+        "publishAt": "2027-01-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-05-site-the-power-law",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-power-law",
+        "publishAt": "2027-01-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-06-site-build",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "build",
+        "publishAt": "2027-01-06T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
