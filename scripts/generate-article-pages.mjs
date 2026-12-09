@@ -417,6 +417,7 @@ function getPageHtml(data, article, language) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e7068" />
     <meta name="description" content="${escapeHtml(description)}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${canonicalUrl}" />
@@ -428,6 +429,9 @@ function getPageHtml(data, article, language) {
     <meta property="og:url" content="${canonicalUrl}" />
     <meta property="og:site_name" content="Ali Sodeyfi" />
     <meta property="og:image" content="${siteUrl}/assets/ali-sodeyfi.jpg" />
+    <meta property="og:image:width" content="900" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="Ali Sodeyfi" />
     <meta property="og:locale" content="${language === "fa" ? "fa_IR" : language === "ar" ? "ar" : "en_US"}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escapeHtml(title)}" />
