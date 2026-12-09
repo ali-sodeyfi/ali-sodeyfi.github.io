@@ -9,7 +9,7 @@ const root = new URL("../", import.meta.url);
 
 test("shared helpers are not self-recursive and dead calendar code stays removed", async () => {
   const script = await readRuntimeSource(fileURLToPath(root));
-  const generator = await readFile(new URL("scripts/generate-article-pages.mjs", root), "utf8");
+  const generator = await readFile(new URL("scripts/generator/helpers.mjs", root), "utf8");
   const styles = await readStyleSource(fileURLToPath(root));
 
   assert.match(script, /function getDictionary\(language\) \{\s+return translations\[language\] \?\? translations\.fa;/);
@@ -35,4 +35,14 @@ test("styles.css imports style modules in manifest cascade order", async () => {
   const entry = await readFile(new URL("styles.css", root), "utf8");
   const imported = [...entry.matchAll(/@import url\("\.\/(css\/[^"?]+)(?:\?[^"]*)?"\);/g)].map((m) => m[1]);
   assert.deepEqual(imported, styleModulePaths);
+});
+
+test("generator entry point stays a thin wiring layer over modules", async () => {
+  const entry = await readFile(new URL("scripts/generate-article-pages.mjs", root), "utf8");
+  assert.ok(entry.split("\n").length < 120, "entry point must stay small");
+  for (const mod of ["helpers", "homepage", "site-data", "article-page", "indexes"]) {
+    assert.match(entry, new RegExp(`from "\\./generator/${mod}\\.mjs"`), mod);
+    const source = await readFile(new URL(`scripts/generator/${mod}.mjs`, root), "utf8");
+    assert.ok(source.length > 0, mod);
+  }
 });
