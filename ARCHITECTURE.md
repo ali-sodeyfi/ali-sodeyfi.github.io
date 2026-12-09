@@ -33,7 +33,7 @@ promotes due queue items in content-overrides.json (see CONTENT_AUTOMATION.md).
 | --- | --- |
 | `data/article-catalog.json`, `data/article-essays.json` | `articles/<slug>/<lang>/index.html` |
 | `content-overrides.json` (queue/translations) | `topics/<category>/<lang>/index.html` |
-| `js/*.js`, `css/*.css`, `styles.css`, `article-page.css` | `en/index.html`, `ar/index.html` |
+| `js/*.js`, `css/*.css`, `article-page.css` | `styles.css` (bundle), `en/index.html`, `ar/index.html` |
 | `index.html` (Persian homepage template) | static archive cards inside all homepages |
 | `scripts/**` | `sitemap.xml`, `feed.xml`, `en/feed.xml`, `ar/feed.xml` |
 
@@ -76,10 +76,14 @@ content out of the runtime modules; a test guards the gzip size budget.
 
 ## Styles (`styles.css`, `css/`, `article-page.css`)
 
-`styles.css` is only an entry point: it `@import`s nine modules in `css/`
-in their original cascade order. Later modules intentionally override
-earlier ones (dated visual passes), so the import order is load-bearing —
-`scripts/style-modules.mjs` is the manifest and a guard test locks it.
+`styles.css` is a generated bundle: the generator concatenates the nine
+modules in `css/` in their original cascade order, so the browser makes
+one stylesheet request instead of following an `@import` chain. Edit
+`css/*.css`, never `styles.css`. Later modules intentionally override
+earlier ones (dated visual passes), so the module order is load-bearing —
+`scripts/style-modules.mjs` is the manifest and a guard test locks the
+bundle to it. The only rewrite in the bundle is the Vazirmatn path
+(`../assets/` in `css/00-foundation.css` becomes `./assets/` at root).
 Duplicate selectors across modules are deliberate; do not merge them
 without checking the cascade.
 

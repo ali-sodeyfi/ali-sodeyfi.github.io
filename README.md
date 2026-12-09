@@ -25,7 +25,7 @@ and Node scripts that generate the static output committed to this repo.
   startup
 - `data/article-essays.json` — trilingual essay bodies keyed by article
   title, lazy-loaded by the reader
-- `styles.css` — stylesheet entry point; rules live in `css/` modules
+- `styles.css` — generated bundle of the `css/` modules (do not edit)
   imported in cascade order (manifest in `scripts/style-modules.mjs`)
 - `article-page.css` — article-page styling
 - `feed.xml`, `en/feed.xml`, `ar/feed.xml` — generated RSS feeds

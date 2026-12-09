@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { runtimeModulePaths } from "./runtime-modules.mjs";
-import { styleModulePaths } from "./style-modules.mjs";
-import { readSiteFile, runtimeSource, styleSource } from "./test-helpers.mjs";
+import { buildStyleBundle } from "./style-modules.mjs";
+import { readSiteFile, runtimeSource, siteRootPath, styleSource } from "./test-helpers.mjs";
 
 test("shared helpers are not self-recursive and dead calendar code stays removed", async () => {
   const script = await runtimeSource();
@@ -28,10 +28,10 @@ test("homepages load runtime modules deferred and in manifest order", async () =
   }
 });
 
-test("styles.css imports style modules in manifest cascade order", async () => {
-  const entry = await readSiteFile("styles.css");
-  const imported = [...entry.matchAll(/@import url\("\.\/(css\/[^"?]+)(?:\?[^"]*)?"\);/g)].map((m) => m[1]);
-  assert.deepEqual(imported, styleModulePaths);
+test("styles.css is the generated bundle of style modules in cascade order", async () => {
+  const bundle = await readSiteFile("styles.css");
+  assert.ok(!bundle.includes("@import"), "bundle must not reintroduce an @import chain");
+  assert.equal(bundle, await buildStyleBundle(siteRootPath));
 });
 
 test("generator entry point stays a thin wiring layer over modules", async () => {

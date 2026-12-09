@@ -8,6 +8,7 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { getSitemapDates, validateSitemapDate } from "./sitemap-dates.mjs";
 import { readRuntimeSource } from "./runtime-modules.mjs";
+import { buildStyleBundle } from "./style-modules.mjs";
 import { cleanTrailingWhitespace } from "./generator/helpers.mjs";
 import { injectStaticArticleLinks, renderLocalizedHomepage } from "./generator/homepage.mjs";
 import { getSiteData } from "./generator/site-data.mjs";
@@ -40,6 +41,7 @@ async function main() {
     .map((item) => [item.articleSlug, item.publishAt.slice(0, 10)]));
   const buildDate = validateSitemapDate(process.env.SITEMAP_LASTMOD ?? new Date().toISOString().slice(0, 10));
 
+  await writeFile(join(siteRoot, "styles.css"), await buildStyleBundle(siteRoot), "utf8");
   await mkdir(articleRoot, { recursive: true });
   await writeFile(homepagePath, injectStaticArticleLinks(homepageSource, data, "fa"), "utf8");
   for (const language of ["en", "ar"]) {
