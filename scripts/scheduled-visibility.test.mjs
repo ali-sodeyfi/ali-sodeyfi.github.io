@@ -24,5 +24,5 @@ test("article schema credits Ali as author with localized headline", async () =>
   assert.match(page, /"author":\{"@type":"Person","name":"Ali Sodeyfi"/);
   assert.match(page, /"headline":"خلاصه کتاب بلیتس‌اسکیلینگ/);
   assert.match(page, /"datePublished":"2026-12-09"/);
-  assert.match(page, /"image":"https:\/\/alisodeyfi\.ir\/assets\/ali-sodeyfi\.jpg"/);
+  assert.match(page, /"image":\{"@type":"ImageObject","url":"https:\/\/alisodeyfi\.ir\/assets\/ali-sodeyfi\.jpg"/);
 });

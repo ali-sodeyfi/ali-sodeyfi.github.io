@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
   <title>علی سدیفی | یادداشت‌هایی درباره ساخت کسب‌وکار</title>
   <link>https://alisodeyfi.ir/</link>
+  <description>یادداشت‌ها و تجربه‌هایی درباره ساخت کسب‌وکار، محصول و تیم؛ از فهم مسئله و شناخت کاربر تا تصمیم‌های سخت رشد.</description>
   <atom:link href="https://alisodeyfi.ir/feed.xml" rel="self" type="application/rss+xml" />
   <language>fa</language>
   <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
@@ -10,652 +11,832 @@
     <title>خلاصه کتاب بلیتس‌اسکیلینگ؛ وقتی سرعت استراتژی است</title>
     <link>https://alisodeyfi.ir/articles/blitzscaling-book-summary/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/blitzscaling-book-summary/fa/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>خلاصه‌ای اصیل از کتاب بلیتس‌اسکیلینگ: چه وقت سرعت بر کارآمدی مقدم است، چهار عامل رشد، پنج مرحله مقیاس و حدود این رویکرد.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>Killing Your Startup By Listening to Customers</title>
     <link>https://alisodeyfi.ir/articles/killing-your-startup-by-listening-to-customers/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/killing-your-startup-by-listening-to-customers/fa/</guid>
+    <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>شنیدن درخواست مشتری کافی نیست؛ باید بفهمیم کدام بخش مشتری، با چه مدل درآمدی و با چه قیمت‌گذاری‌ای می‌تواند یک کسب‌وکار تکرارپذیر بسازد.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>Making Startups Powerful</title>
     <link>https://alisodeyfi.ir/articles/making-startups-powerful/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/making-startups-powerful/fa/</guid>
+    <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>به‌جای پرسیدن «چطور بیشتر بفروشیم؟» بپرسید چه تغییری شرکت را برای مشتری و در بلندمدت قدرتمندتر می‌کند؛ از رابطه با مشتری تا داده، شبکه و ابزارهای قابل توسعه.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Lesson to Unlearn</title>
     <link>https://alisodeyfi.ir/articles/the-lesson-to-unlearn/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-lesson-to-unlearn/fa/</guid>
+    <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>از جلب تأیید تا سنجش نتیجه: تمرینی برای پیدا کردن شاخص‌های قابل‌بازی، تعریف دقیق داده و تبدیل گزارش هفتگی به تصمیم عملی.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Write Simply</title>
     <link>https://alisodeyfi.ir/articles/write-simply/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/write-simply/fa/</guid>
+    <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>ساده بنویسید: تمرینی برای تبدیل پیام مبهم به درخواست مشخص، تعیین مسئول و موعد، و بررسی برداشتی که مشتری از وعده شما دارد.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Be Good</title>
     <link>https://alisodeyfi.ir/articles/be-good/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/be-good/fa/</guid>
+    <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>از نیت خوب تا نتیجه قابل مشاهده: تمرینی برای تعریف منفعت کاربر، آزمودن یک وعده محدود و تعیین مرز هزینه و اعتماد در تصمیم‌های محصول.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>How Not to Die</title>
     <link>https://alisodeyfi.ir/articles/how-not-to-die/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-not-to-die/fa/</guid>
+    <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک چارچوب اجرایی برای هفته‌های سخت: گزارش چهارخانه‌ای، مشاهده کار واقعی مشتری و معیار روشن برای ادامه، تغییر مسیر یا توقف؛ بدون تبدیل پایداری به فرسودگی.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Fatal Pinch</title>
     <link>https://alisodeyfi.ir/articles/the-fatal-pinch/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-fatal-pinch/fa/</guid>
+    <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>وقتی هزینه‌ها سریع‌تر از درآمد رشد می‌کنند، امید بستن به دور بعدی سرمایه‌گذاری می‌تواند زمان اصلاح مسیر را از شرکت بگیرد؛ راه خروج را با پول قطعی و تصمیم‌های مشخص بسنجید.</description>
-    <category>funding</category>
+    <category>سرمایه و سهام</category>
   </item>
   <item>
     <title>How to Make Wealth</title>
     <link>https://alisodeyfi.ir/articles/how-to-make-wealth/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-make-wealth/fa/</guid>
+    <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>ثروت در کسب‌وکار از پول شروع نمی‌شود؛ از ساختن چیزی شروع می‌شود که مردم واقعاً می‌خواهند، با تیمی کوچک و اهرمی که اثر تصمیم‌های خوب را چند برابر کند.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>Advice for First Time Founders</title>
     <link>https://alisodeyfi.ir/articles/advice-for-first-time-founders/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/advice-for-first-time-founders/fa/</guid>
+    <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>چند درس عملی از تجربه بنیان‌گذارهای تازه‌کار: به‌جای تکیه بر قیاس‌های آماده، از مشتری یاد بگیرید، هزینه تصمیم‌ها را بسنجید و هر هفته یک چیز را بهتر کنید.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>A Fundraising Survival Guide</title>
     <link>https://alisodeyfi.ir/articles/a-fundraising-survival-guide/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-fundraising-survival-guide/fa/</guid>
+    <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>جذب سرمایه فقط مسئله ارائه و مذاکره نیست؛ فرایندی است که اگر مرز نداشته باشد می‌تواند تمرکز، روحیه و بقای شرکت را فرسوده کند.</description>
-    <category>funding</category>
+    <category>سرمایه و سهام</category>
   </item>
   <item>
     <title>The Top Idea in Your Mind</title>
     <link>https://alisodeyfi.ir/articles/the-top-idea-in-your-mind/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-top-idea-in-your-mind/fa/</guid>
+    <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>موضوعی که ذهن بنیان‌گذار بی‌اختیار به آن برمی‌گردد، ظرفیت حل مسئله تیم را مصرف می‌کند؛ پس باید آگاهانه مراقب باشیم پول، اختلاف یا حاشیه جای مسئله اصلی شرکت را نگیرد.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Startups in 13 Sentences</title>
     <link>https://alisodeyfi.ir/articles/startups-in-13-sentences/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/startups-in-13-sentences/fa/</guid>
+    <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>استارتاپ در سیزده جمله: از انتخاب هم‌بنیان‌گذار و عرضه زودهنگام تا شناخت کاربر، سنجش پیشرفت و حفظ نقدینگی؛ چند اصل برای تبدیل توصیه‌های کلی به تصمیم هفتگی.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Equity Equation</title>
     <link>https://alisodeyfi.ir/articles/the-equity-equation/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-equity-equation/fa/</guid>
+    <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معادله سهام: واگذاری بخشی از مالکیت وقتی منطقی است که ارزش سهم باقی‌مانده افزایش یابد؛ چارچوبی برای سنجش سرمایه‌گذار و همکار کلیدی، فراتر از درصدها.</description>
-    <category>funding</category>
+    <category>سرمایه و سهام</category>
   </item>
   <item>
     <title>Don&#039;t Talk to Corp Dev</title>
     <link>https://alisodeyfi.ir/articles/dont-talk-to-corp-dev/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/dont-talk-to-corp-dev/fa/</guid>
+    <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>اگر قصد فروش شرکت را ندارید، گفت‌وگوی اکتشافی با خریدار احتمالی بی‌هزینه نیست؛ راهنمایی برای حفظ تمرکز و جدا کردن علاقه اولیه از یک فرایند جدی تملک.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Your Startup Is Probably Dead On Arrival</title>
     <link>https://alisodeyfi.ir/articles/your-startup-is-probably-dead-on-arrival/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/your-startup-is-probably-dead-on-arrival/fa/</guid>
+    <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یادآوری تند اما کاربردی برای شرکت‌هایی که چند سال با فرض‌های قدیمی جلو رفته‌اند: بازار، فناوری، قیمت‌گذاری و تیم را دوباره بررسی کن، چون پافشاری روی برنامه‌ای کهنه می‌تواند از خود تغییر پرهزینه‌تر باشد.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>نظریه بلیت اتوبوس و نبوغ | برداشتی از پل گراهام</title>
     <link>https://alisodeyfi.ir/articles/the-bus-ticket-theory-of-genius/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-bus-ticket-theory-of-genius/fa/</guid>
+    <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>پل گراهام در نظریه بلیت اتوبوس می‌گوید کنجکاوی عمیق و بی‌چشمداشت درباره موضوعی مهم، در کنار توانایی و تلاش، می‌تواند به کشف‌های ارزشمند راه ببرد؛ هرچند نتیجه از پیش معلوم نیست.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>How to Do Great Work</title>
     <link>https://alisodeyfi.ir/articles/how-to-do-great-work/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-do-great-work/fa/</guid>
+    <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>راهنمایی برای پیدا کردن محل تلاقی توانایی و علاقه، انتخاب پروژه‌های بلندپروازانه و ساختن ریتمی که کنجکاوی، کار جدی و بازخورد را به خروجی ماندگار تبدیل کند.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Organic Startup Ideas</title>
     <link>https://alisodeyfi.ir/articles/organic-startup-ideas/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/organic-startup-ideas/fa/</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>راهنمایی برای پیدا کردن ایده از دل تجربه روزمره: چیزی را بساز که خودت کمبودش را حس می‌کنی، حتی اگر نسخه اول بیش از حد کوچک یا شبیه اسباب‌بازی به نظر برسد.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>How to Hire Your First Engineer</title>
     <link>https://alisodeyfi.ir/articles/how-to-hire-your-first-engineer/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-hire-your-first-engineer/fa/</guid>
+    <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>راهنمایی عملی برای سخت‌ترین استخدام‌های آغاز شرکت: معیارها را پیشاپیش روشن کن، شبکه شخصی را واقعاً بکاو، پیام جذب را مثل فروش دقیق بساز و فرایند را خود بنیان‌گذار جلو ببرد.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>How to Raise Money</title>
     <link>https://alisodeyfi.ir/articles/how-to-raise-money/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-raise-money/fa/</guid>
+    <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>راهنمایی عملی برای جذب سرمایه به‌عنوان یک فرایند فشرده و محدود: وقتی شواهد کافی داری شروع کن، مذاکره‌ها را موازی پیش ببر و هدف اصلی شرکت یعنی ساختن چیزی که کاربران می‌خواهند را فراموش نکن.</description>
-    <category>funding</category>
+    <category>سرمایه و سهام</category>
   </item>
   <item>
     <title>How Universities Should Prepare Founders</title>
     <link>https://alisodeyfi.ir/articles/how-universities-should-prepare-founders/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-universities-should-prepare-founders/fa/</guid>
+    <pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>به‌جای تبدیل دانشگاه به کارخانه کلاس کارآفرینی، روی دو چیز ساده تأکید می‌کند: یادگیری عمیق برای ساختن و زمان آزاد برای پروژه‌های واقعی.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>How to Get Your First Customers</title>
     <link>https://alisodeyfi.ir/articles/how-to-get-your-first-customers/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-get-your-first-customers/fa/</guid>
+    <pubDate>Mon, 07 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک راهنمای تاکتیکی برای اینکه بنیان‌گذار منتظر جذب خودکار نماند و خودش با مشتری‌های اولیه حرف بزند، بفروشد و از مقاومت واقعی بازار یاد بگیرد.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>How to Start a Startup</title>
     <link>https://alisodeyfi.ir/articles/how-to-start-a-startup/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-start-a-startup/fa/</guid>
+    <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک نقشه عملی برای شروع شرکت: آدم‌های درست، ساختن چیزی که مشتری واقعاً بخواهد، و کم نگه داشتن هزینه تا وقتی شواهد بازار روشن‌تر شود.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>What Startups Are Really Like</title>
     <link>https://alisodeyfi.ir/articles/what-startups-are-really-like/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-startups-are-really-like/fa/</guid>
+    <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>روایتی فشرده از چیزهایی که بنیان‌گذارها بعد از شروع می‌فهمند: شدت رابطه هم‌بنیان‌گذارها، نوسان احساسی، طولانی بودن مسیر، سختی جذب کاربر و ارزش جامعه.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>Before the Startup</title>
     <link>https://alisodeyfi.ir/articles/before-the-startup/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/before-the-startup/fa/</guid>
+    <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>راهنمایی برای قبل از شروع شرکت: به جای بازی کردن نقش استارتاپ، باید مسئله، کاربر، هم‌بنیان‌گذار و توان تحمل مسیر را جدی‌تر ساخت.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Hardest Lessons for Startups to Learn</title>
     <link>https://alisodeyfi.ir/articles/the-hardest-lessons-for-startups-to-learn/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-hardest-lessons-for-startups-to-learn/fa/</guid>
+    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>چک‌لیستی از درس‌های خلاف شهود برای تیم‌های نوپا: زود لانچ کردن، سریع بهتر شدن، جدی گرفتن کاربر، ترسیدن از خطرهای درست و ساختن تعهدی که با انعطاف همراه است.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Lighthouse Playbook</title>
     <link>https://alisodeyfi.ir/articles/the-lighthouse-playbook/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-lighthouse-playbook/fa/</guid>
+    <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برای رشد اولیه، سیگنال را با تبلیغ بیشتر نمی‌سازی؛ با جابه‌جا کردن اعتبار و ساختن حلقه‌های اعتماد می‌سازی.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>10 Questions to Discuss with a Potential Co-founder</title>
     <link>https://alisodeyfi.ir/articles/10-questions-to-discuss-with-a-potential-co-founder/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/10-questions-to-discuss-with-a-potential-co-founder/fa/</guid>
+    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>پرسش‌نامه‌ای عملی برای روشن کردن هدف، نقش، equity، محل کار، ریتم همکاری و نحوه حل اختلاف پیش از تعهد جدی به یک هم‌بنیان‌گذار.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>The 18 Mistakes That Kill Startups</title>
     <link>https://alisodeyfi.ir/articles/the-18-mistakes-that-kill-startups/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-18-mistakes-that-kill-startups/fa/</guid>
+    <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک چک‌لیست سخت‌گیرانه برای خطاهایی که تیم را از ساختن چیزی که کاربران واقعاً می‌خواهند دور می‌کند: از ایده مشتق و کاربر مبهم تا لانچ دیرهنگام، استخدام بد و مدیریت نادرست پول.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>Nail the Customer Development Manifesto to the Wall</title>
     <link>https://alisodeyfi.ir/articles/nail-the-customer-development-manifesto-to-the-wall/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/nail-the-customer-development-manifesto-to-the-wall/fa/</guid>
+    <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک متن کلاسیک درباره اینکه استارتاپ نباید از داخل اتاق مدیریت ساخته شود؛ حقیقت مدل کسب‌وکار بیرون از ساختمان و نزد مشتری پیدا می‌شود.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>Product-User Fit Comes Before Product-Market Fit</title>
     <link>https://alisodeyfi.ir/articles/product-user-fit-comes-before-product-market-fit/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/product-user-fit-comes-before-product-market-fit/fa/</guid>
+    <pubDate>Sat, 22 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>قبل از حرف زدن درباره بازار بزرگ، روی گروهی از کاربران که واقعا محصول را می‌خواهند زوم می‌کند؛ دید خوبی برای تمرکز اولیه می‌دهد.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>The 30 Best Pieces of Advice for Entrepreneurs in 2023</title>
     <link>https://alisodeyfi.ir/articles/the-30-best-pieces-of-advice-for-entrepreneurs-in-2023/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-30-best-pieces-of-advice-for-entrepreneurs-in-2023/fa/</guid>
+    <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک مجموعه فشرده از توصیه‌های عملی برای ساخت شرکت؛ بیشتر برای بنیان‌گذارهایی مفید است که از ایده عبور کرده‌اند و با اجرا درگیرند.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Default Alive or Default Dead?</title>
     <link>https://alisodeyfi.ir/articles/default-alive-or-default-dead/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/default-alive-or-default-dead/fa/</guid>
+    <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک چارچوب عملی برای اینکه تیم بداند با همین مسیر و منابع فعلی زنده می‌ماند یا برای ادامه حتما به سرمایه تازه وابسته است.</description>
-    <category>funding</category>
+    <category>سرمایه و سهام</category>
   </item>
   <item>
     <title>How to Talk to Users</title>
     <link>https://alisodeyfi.ir/articles/how-to-talk-to-users/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-talk-to-users/fa/</guid>
+    <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برای بنیان‌گذارها یک یادآوری عملی است: اگر سوال خوب نپرسی، کاربر هم حقیقت مفید را به تو نمی‌گوید.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>Ramen Profitable</title>
     <link>https://alisodeyfi.ir/articles/ramen-profitable/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/ramen-profitable/fa/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک متن کاربردی درباره اینکه درآمد کوچک اما واقعی چگونه به تیم زمان، تمرکز و قدرت تصمیم‌گیری بیشتری می‌دهد.</description>
-    <category>funding</category>
+    <category>سرمایه و سهام</category>
   </item>
   <item>
     <title>The Minimum Viable Testing Process for Evaluating Startup Ideas</title>
     <link>https://alisodeyfi.ir/articles/the-minimum-viable-testing-process-for-evaluating-startup-ideas/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-minimum-viable-testing-process-for-evaluating-startup-ideas/fa/</guid>
+    <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برای ایده‌های اولیه، چارچوبی عملی می‌دهد تا قبل از ساخت سنگین، فرضیه‌ها با آزمون‌های کوچک و واقعی سنجیده شوند.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>How Superhuman Built an Engine to Find Product Market Fit</title>
     <link>https://alisodeyfi.ir/articles/how-superhuman-built-an-engine-to-find-product-market-fit/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-superhuman-built-an-engine-to-find-product-market-fit/fa/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>روایت عملی از تبدیل product-market fit به یک سیستم قابل اندازه‌گیری؛ برای تیم‌هایی که می‌خواهند سیگنال بازار را دقیق‌تر بخوانند.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>Good Product Manager/Bad Product Manager</title>
     <link>https://alisodeyfi.ir/articles/good-product-manager-bad-product-manager/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/good-product-manager-bad-product-manager/fa/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک متن آموزشی تیز درباره مالکیت محصول: مدیر محصول خوب مسئله، بازار، تیم و نتیجه را یکجا می‌بیند و مسئولیت را پخش نمی‌کند.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>The Only Thing that Matters</title>
     <link>https://alisodeyfi.ir/articles/the-only-thing-that-matters/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-only-thing-that-matters/fa/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>متن کلاسیک product-market fit: اگر بازار واقعی و کشش جدی وجود نداشته باشد، تیم و محصول خوب هم کافی نیستند.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>1,000 True Fans</title>
     <link>https://alisodeyfi.ir/articles/1-000-true-fans/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/1-000-true-fans/fa/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برای کسب‌وکارهای جامعه‌محور و creator-led، یادآوری می‌کند که گاهی عمق رابطه با مشتری از اندازه خام بازار مهم‌تر است.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>The Refragmentation</title>
     <link>https://alisodeyfi.ir/articles/the-refragmentation/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-refragmentation/fa/</guid>
+    <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>چرا تیم‌های کوچک و متمرکز دوباره مزیت پیدا می‌کنند و چگونه بنیان‌گذار می‌تواند دامنه کار را برای یادگیری سریع محدود کند.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>Maker&#039;s Schedule, Manager&#039;s Schedule</title>
     <link>https://alisodeyfi.ir/articles/makers-schedule-managers-schedule/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/makers-schedule-managers-schedule/fa/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برای بنیان‌گذارهایی که بین ساختن و مدیریت گیر می‌کنند، تفاوت ریتم maker و manager را توضیح می‌دهد و نشان می‌دهد چرا جلسه‌ها می‌توانند هزینه پنهان داشته باشند.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>How to Build an MVP</title>
     <link>https://alisodeyfi.ir/articles/how-to-build-an-mvp/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-build-an-mvp/fa/</guid>
+    <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک راهنمای عملی برای اینکه MVP را به کوچک‌ترین نسخه قابل یادگیری تبدیل کنی؛ نه محصول ناقص، نه پروژه بزرگ، بلکه آزمایشی که کاربر واقعی را به واکنش وادار کند.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>Schlep Blindness</title>
     <link>https://alisodeyfi.ir/articles/schlep-blindness/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/schlep-blindness/fa/</guid>
+    <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>درباره ایده‌هایی که جلوی چشم‌اند اما چون پر از کار خسته‌کننده، مذاکره، قانون یا عملیات‌اند نادیده گرفته می‌شوند؛ همان جایی که گاهی فرصت واقعی پنهان است.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>How to Get Startup Ideas</title>
     <link>https://alisodeyfi.ir/articles/how-to-get-startup-ideas/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-get-startup-ideas/fa/</guid>
+    <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>به‌جای فشار آوردن برای ایده‌پردازی، پیشنهاد می‌کند در آینده زندگی کنی و کمبودها را ببینی؛ مخصوصا مسائلی که خودت عمیقا لمس می‌کنی.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>Relentlessly Resourceful</title>
     <link>https://alisodeyfi.ir/articles/relentlessly-resourceful/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/relentlessly-resourceful/fa/</guid>
+    <pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یک تعریف کوتاه و ماندگار از کیفیت اصلی بنیان‌گذار خوب: کسی که منفعل نمی‌ماند، با مانع تازه روبه‌رو می‌شود و مدام راه تازه پیدا می‌کند.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>Founder Mode</title>
     <link>https://alisodeyfi.ir/articles/founder-mode/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/founder-mode/fa/</guid>
+    <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>درباره خطای رایجِ تبدیل بنیان‌گذار به مدیر حرفه‌ای هنگام رشد شرکت؛ یادآوری می‌کند که نزدیک ماندن به جزئیات همیشه micromanagement نیست.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Startup = Growth</title>
     <link>https://alisodeyfi.ir/articles/startup-growth/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/startup-growth/fa/</guid>
+    <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>استارتاپ را نه با کوچک بودن یا تکنولوژی، بلکه با ظرفیت رشد سریع تعریف می‌کند؛ چارچوبی ساده برای فهمیدن اینکه چه چیزی واقعا venture-scale است.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>Do Things that Don&#039;t Scale</title>
     <link>https://alisodeyfi.ir/articles/do-things-that-dont-scale/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/do-things-that-dont-scale/fa/</guid>
+    <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>یکی از روشن‌ترین یادآوری‌ها برای بنیان‌گذارها: در شروع، کارهایی که مقیاس‌پذیر نیستند اغلب همان چیزهایی‌اند که یادگیری، اعتماد و رشد واقعی را می‌سازند.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>How to Disagree</title>
     <link>https://alisodeyfi.ir/articles/how-to-disagree/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-disagree/fa/</guid>
+    <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>چطور اختلاف فروش و محصول را به یک تصمیم قابل بازبینی تبدیل کنیم؟ اقتباس آزاد همراه با تمرینی مستقل برای ثبت فرض، طراحی آزمون محدود و تعیین مسئول تصمیم.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>How to Be an Expert in a Changing World</title>
     <link>https://alisodeyfi.ir/articles/how-to-be-an-expert-in-a-changing-world/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-be-an-expert-in-a-changing-world/fa/</guid>
+    <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تمرینی برای بازبینی یک تصمیم قدیمی: مرز شواهد قبلی را مشخص کنید، یک گروه مشتری را دوباره بسنجید و شرط ادامه یا توقف آزمون را از قبل بنویسید.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Good and Bad Procrastination</title>
     <link>https://alisodeyfi.ir/articles/good-and-bad-procrastination/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/good-and-bad-procrastination/fa/</guid>
+    <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تمرینی برای پیدا کردن تصمیمی که زیر کارهای روزمره پنهان شده است: یک پرونده مشتری را بررسی کنید، مسئول تصمیم را مشخص کنید و نتیجه را با تغییر واقعی بسنجید.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Black Swan Farming</title>
     <link>https://alisodeyfi.ir/articles/black-swan-farming/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/black-swan-farming/fa/</guid>
+    <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>ایده نامتعارف را چگونه بررسی کنیم؟ اقتباس کوتاه همراه با تمرینی مستقل برای آزمودن یک خدمت هماهنگی تعمیرات: فرض روشن، تعهد واقعی مشتری و سقف مشخص برای آزمایش.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>How to Convince Investors</title>
     <link>https://alisodeyfi.ir/articles/how-to-convince-investors/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-convince-investors/fa/</guid>
+    <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>چگونه برای گفت‌وگوی جذب سرمایه آماده شویم؟ اقتباسی کوتاه همراه با تمرین مستقل ساخت پرونده شواهد: تعریف استفاده واقعی، ثبت کمک تیم و بررسی دوباره یک ادعا پیش از ارائه.</description>
-    <category>funding</category>
+    <category>سرمایه و سهام</category>
   </item>
   <item>
     <title>How to Work Hard</title>
     <link>https://alisodeyfi.ir/articles/how-to-work-hard/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-work-hard/fa/</guid>
+    <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>اقتباسی کوتاه درباره تلاش و کیفیت، همراه با تمرین مستقل برای تیم محصول: یک خطای ورود اطلاعات را تا رفع واقعی دنبال کنید و زمان بازکاری را کنار خروجی بسنجید.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>No Business Plan Survives First Contact With A Customer</title>
     <link>https://alisodeyfi.ir/articles/no-business-plan-survives-first-contact-with-a-customer/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/no-business-plan-survives-first-contact-with-a-customer/fa/</guid>
+    <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>آیا شواهد برنامه هنوز معتبرند؟ اقتباسی کوتاه و تمرینی مستقل برای خدمت رزرو اتاق جلسه: تاریخ‌گذاری شواهد، تفکیک دلایل انصراف و تعیین شرط بازبینی پیش از توسعه.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>Early Work</title>
     <link>https://alisodeyfi.ir/articles/early-work/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/early-work/fa/</guid>
+    <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>نسخه اول را چگونه ارزیابی کنیم؟ اقتباسی کوتاه و تمرین مستقل تابلوی سفارش چاپخانه: تفکیک ظاهر از خطای تحویل، ثبت کمک پنهان و تعیین شرط ادامه آزمایش.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>A Word to the Resourceful</title>
     <link>https://alisodeyfi.ir/articles/a-word-to-the-resourceful/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-word-to-the-resourceful/fa/</guid>
+    <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>از شنیدن نقد تا تصمیم قابل بررسی: اقتباسی کوتاه و تمرین مستقل برای یک نرم‌افزار خرید سازمانی؛ تفکیک گفته مشتری از برداشت تیم، تعیین آزمون و بستن حلقه پیگیری.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Key Startup Metrics</title>
     <link>https://alisodeyfi.ir/articles/key-startup-metrics/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/key-startup-metrics/fa/</guid>
+    <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشت آزاد از راهنمای تام بلامفیلد درباره انتخاب چند معیار روشن برای دیدن سلامت واقعی استارتاپ؛ درآمد، سوخت نقدی، runway و ماندگاری را به تصمیم‌های هفتگی وصل کنید.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>How To Pick A Startup Idea</title>
     <link>https://alisodeyfi.ir/articles/how-to-pick-a-startup-idea/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-pick-a-startup-idea/fa/</guid>
+    <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>انتخاب ایده را به یک تصمیم قابل بررسی تبدیل کنید: اقتباسی کوتاه و تمرین مستقل درباره مرجوعی سفارش، با ثبت علت توقف، تعیین مسئول و تصمیم ادامه یا تغییر آزمایش.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>Holding a Program in One&#039;s Head</title>
     <link>https://alisodeyfi.ir/articles/holding-a-program-in-ones-head/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/holding-a-program-in-ones-head/fa/</guid>
+    <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>فهم مشترک پیش از تغییر محصول: اقتباسی کوتاه و تمرین مستقل برای تیم نرم‌افزار نوبت‌دهی؛ ثبت قواعد، سنجش اختلاف برداشت و تصمیم درباره دوباره‌کاری.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Trouble with the Segway</title>
     <link>https://alisodeyfi.ir/articles/the-trouble-with-the-segway/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-trouble-with-the-segway/fa/</guid>
+    <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره پذیرش اجتماعی محصول، همراه با تمرین مستقل برای آزمایش گزارش صوتی تعمیرکاران: مشاهده موقعیت استفاده، سنجش کیفیت گزارش و تعیین شرط ادامه آزمایش.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>How to Present to Investors</title>
     <link>https://alisodeyfi.ir/articles/how-to-present-to-investors/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-present-to-investors/fa/</guid>
+    <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره روشن‌بودن ارائه، همراه با تمرین مستقل برای آزمودن برداشت مخاطب، ردیابی ادعاها و تبدیل ابهام‌های جلسه به کار مشخص.</description>
-    <category>funding</category>
+    <category>سرمایه و سهام</category>
   </item>
   <item>
     <title>The Anatomy of Determination</title>
     <link>https://alisodeyfi.ir/articles/the-anatomy-of-determination/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-anatomy-of-determination/fa/</guid>
+    <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره عزم و انضباط، همراه با تمرین مستقل برای ثبت تعهدهای تیم، آشکارکردن وابستگی‌ها و تصمیم درباره کارهای عقب‌افتاده.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Why to Not Not Start a Startup</title>
     <link>https://alisodeyfi.ir/articles/why-to-not-not-start-a-startup/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-to-not-not-start-a-startup/fa/</guid>
+    <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره تفکیک تردیدهای شروع، همراه با تمرین مستقل برای ساخت برگه شواهد، تعیین مرز آزمایش و تصمیم روشن درباره قدم بعدی.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Other Half of &quot;Artists Ship&quot;</title>
     <link>https://alisodeyfi.ir/articles/the-other-half-of-artists-ship/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-other-half-of-artists-ship/fa/</guid>
+    <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره هزینه کنترل‌های سازمانی، همراه با راهنمای عملی مستقل برای ثبت صف انتشار، تعیین مسئول تصمیم و آزمایش یک مسیر محدود برای تغییرات برگشت‌پذیر.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Airbnbs</title>
     <link>https://alisodeyfi.ir/articles/the-airbnbs/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-airbnbs/fa/</guid>
+    <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه از تجربه بنیان‌گذاران Airbnb، همراه با راهنمای مستقل برای مشاهده کار مشتری، جداکردن واقعیت از تفسیر و سنجش یک تغییر محدود در محصول.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>Why to Start a Startup in a Bad Economy</title>
     <link>https://alisodeyfi.ir/articles/why-to-start-a-startup-in-a-bad-economy/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-to-start-a-startup-in-a-bad-economy/fa/</guid>
+    <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه از مقاله‌ای درباره شروع شرکت در رکود، همراه با تمرین مستقل برای تفکیک نیاز مشتری از توان خرید و تعیین شرایط ادامه یک پایلوت.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>How to Lose Time and Money</title>
     <link>https://alisodeyfi.ir/articles/how-to-lose-time-and-money/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-lose-time-and-money/fa/</guid>
+    <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره کارهایی که ظاهر مفید دارند، همراه با تمرین مستقل برای بررسی خروجی جلسه‌ها، گزارش‌ها و درخواست‌های داخلی تیم.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>What We Look for in Founders</title>
     <link>https://alisodeyfi.ir/articles/what-we-look-for-in-founders/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-we-look-for-in-founders/fa/</guid>
+    <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره ویژگی‌های بنیان‌گذاران، همراه با تمرین مستقل برای سنجیدن همکاری، پیگیری و تصمیم‌گیری مشترک پیش از شروع شرکت.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Novelty and Heresy</title>
     <link>https://alisodeyfi.ir/articles/novelty-and-heresy/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/novelty-and-heresy/fa/</guid>
+    <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه از نوآوری و مخالفت با باورهای جاافتاده، همراه با تمرین مستقل برای سنجیدن یک فرض محصول پیش از سرمایه‌گذاری روی آن.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>Six Principles for Making New Things</title>
     <link>https://alisodeyfi.ir/articles/six-principles-for-making-new-things/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/six-principles-for-making-new-things/fa/</guid>
+    <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه از شش اصل ساختن چیزهای تازه، همراه با تمرین مستقل برای طراحی و ارزیابی یک نسخه اولیه محدود.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>Why Smart People Have Bad Ideas</title>
     <link>https://alisodeyfi.ir/articles/why-smart-people-have-bad-ideas/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-smart-people-have-bad-ideas/fa/</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره فاصله توان ساختن و انتخاب مسئله، همراه با تمرین مستقل برای مقایسه سه فرصت پیش از تعهد تیم.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>Mean People Fail</title>
     <link>https://alisodeyfi.ir/articles/mean-people-fail/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/mean-people-fail/fa/</guid>
+    <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره هزینه بدرفتاری در شرکت، همراه با تمرین مستقل برای رسیدگی به اختلاف و تصمیم انتشار محصول.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Disconnecting Distraction</title>
     <link>https://alisodeyfi.ir/articles/disconnecting-distraction/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/disconnecting-distraction/fa/</guid>
+    <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه از مقاله درباره حواس‌پرتی، با حفظ یادداشت اصلاحی نویسنده و تمرین مستقل برای آزمایش زمان تمرکز در یک تیم کوچک.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Why Startup Hubs Work</title>
     <link>https://alisodeyfi.ir/articles/why-startup-hubs-work/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-startup-hubs-work/fa/</guid>
+    <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره نقش جامعه کارآفرینی، همراه با تمرین مستقل برای ارزیابی یک جلسه حل مسئله و پیگیری نتیجه آن.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Python Paradox</title>
     <link>https://alisodeyfi.ir/articles/the-python-paradox/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-python-paradox/fa/</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه از یک ایده تاریخی درباره انتخاب ابزار، همراه با تمرین مستقل برای طراحی مصاحبه فنی و ثبت شواهد مهارت.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Frighteningly Ambitious Startup Ideas</title>
     <link>https://alisodeyfi.ir/articles/frighteningly-ambitious-startup-ideas/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/frighteningly-ambitious-startup-ideas/fa/</guid>
+    <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشت کوتاه از ایده مقاله، همراه با تمرین مستقل برای ارزیابی یک پایلوت خدماتی، هزینه اجرای آن و تصمیم ادامه یا توقف.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>Hiring is Obsolete</title>
     <link>https://alisodeyfi.ir/articles/hiring-is-obsolete/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/hiring-is-obsolete/fa/</guid>
+    <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشت کوتاه از مقاله، همراه با تمرین مستقل برای ثبت شواهد توان یک تیم تازه‌کار در تحویل و نگهداری محصول.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>What I&#039;ve Learned from Users</title>
     <link>https://alisodeyfi.ir/articles/what-ive-learned-from-users/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-ive-learned-from-users/fa/</guid>
+    <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه از یادگیری از کاربران، همراه با تمرین مستقل برای تشخیص علت رهاکردن محصول و طراحی یک آزمون قابل بررسی.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>How to Write Usefully</title>
     <link>https://alisodeyfi.ir/articles/how-to-write-usefully/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-write-usefully/fa/</guid>
+    <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشت کوتاه از نوشتن مفید، همراه با تمرین مستقل برای تبدیل اختلاف فروش و محصول به یادداشت تصمیم، مسئول اجرا و زمان بازبینی.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Submarine</title>
     <link>https://alisodeyfi.ir/articles/the-submarine/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-submarine/fa/</guid>
+    <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشت کوتاه از نقش روابط عمومی در خبر، همراه با راهنمای مستقل برای طراحی یک آزمایش رسانه‌ای و پیگیری مسیر مخاطب تا استفاده از محصول.</description>
-    <category>growth</category>
+    <category>رشد و مشتری</category>
   </item>
   <item>
     <title>A Student&#039;s Guide to Startups</title>
     <link>https://alisodeyfi.ir/articles/a-students-guide-to-startups/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-students-guide-to-startups/fa/</guid>
+    <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشت کوتاه از مقاله‌ای درباره شروع کارآفرینی در دوران دانشجویی، همراه با راهنمای مستقل برای آزمایش یک ابزار امانت تجهیزات و تصمیم درباره ادامه آن.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The Power of the Marginal</title>
     <link>https://alisodeyfi.ir/articles/the-power-of-the-marginal/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-power-of-the-marginal/fa/</guid>
+    <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره فرصت تیم‌های بیرون از جریان اصلی، همراه با تمرین مستقل برای آزمودن ابزار سفارش چاپ و تشخیص مانع اعتماد از نقص محصول.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>The High-Res Society</title>
     <link>https://alisodeyfi.ir/articles/the-high-res-society/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-high-res-society/fa/</guid>
+    <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره سرعت تیم‌های کوچک، همراه با تمرین مستقل برای تعیین اختیار تصمیم، اندازه‌گیری زمان انتظار و بهبود راه‌اندازی حساب مشتری.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>Why There Aren&#039;t More Googles</title>
     <link>https://alisodeyfi.ir/articles/why-there-arent-more-googles/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-there-arent-more-googles/fa/</guid>
+    <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره دشواری ارزیابی ایده‌های ناآشنا، همراه با تمرین مستقل برای تبدیل مخالفت به آزمون محصول در یک کارگاه تعمیرات.</description>
-    <category>ideas</category>
+    <category>ایده و اعتبارسنجی</category>
   </item>
   <item>
     <title>You Weren&#039;t Meant to Have a Boss</title>
     <link>https://alisodeyfi.ir/articles/you-werent-meant-to-have-a-boss/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/you-werent-meant-to-have-a-boss/fa/</guid>
+    <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره اختیار عمل در محیط کار، همراه با تمرین مستقل برای واگذاری یک آزمایش محصول با مرز تصمیم، مسئول و معیار روشن.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
   <item>
     <title>Design and Research</title>
     <link>https://alisodeyfi.ir/articles/design-and-research/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/design-and-research/fa/</guid>
+    <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره طراحی برای نیاز کاربر، همراه با تمرین مستقل برای بررسی درخواست گزارش در نرم‌افزار مدیریت موجودی.</description>
-    <category>product</category>
+    <category>محصول و شناخت کاربر</category>
   </item>
   <item>
     <title>Great Hackers</title>
     <link>https://alisodeyfi.ir/articles/great-hackers/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/great-hackers/fa/</guid>
+    <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه از شناخت توانایی برنامه‌نویسان، همراه با تمرین مستقل برای طراحی یک جلسه همکاری فنی و تصمیم استخدام مبتنی بر شواهد.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>Keep Your Identity Small</title>
     <link>https://alisodeyfi.ir/articles/keep-your-identity-small/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/keep-your-identity-small/fa/</guid>
+    <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره اثر هویت بر گفت‌وگو، همراه با تمرینی مستقل برای تبدیل اختلاف بر سر مسیر محصول به یک تصمیم قابل‌آزمون.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>پروژه‌ای از آن خود؛ از ابزار شخصی تا تصمیم محصول</title>
     <link>https://alisodeyfi.ir/articles/a-project-of-ones-own/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-project-of-ones-own/fa/</guid>
+    <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره حس مالکیت بر کار، همراه با تمرین مستقل برای بررسی اینکه یک ابزار شخصی چه زمانی ارزش تبدیل‌شدن به محصول را دارد.</description>
-    <category>building</category>
+    <category>ساخت شرکت</category>
   </item>
   <item>
     <title>نوشتن برای کشف؛ گزارش آزمایش را به تصمیم تبدیل کنیم</title>
     <link>https://alisodeyfi.ir/articles/persuade-xor-discover/fa/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/persuade-xor-discover/fa/</guid>
+    <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>برداشتی کوتاه درباره نوشتن برای کشف، همراه با مثال مستقل برای تبدیل گزارش آزمایش محصول به یک تصمیم قابل پیگیری.</description>
-    <category>leadership</category>
+    <category>رهبری و تمرکز</category>
   </item>
 </channel>
 </rss>

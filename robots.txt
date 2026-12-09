@@ -5,6 +5,9 @@ Disallow: /worker/
 Disallow: /scripts/
 Disallow: /CONTENT_AUTOMATION.md
 Disallow: /ADMIN_SETUP.md
-Disallow: /SEO_SETUP.md
+Disallow: /reports/
+Disallow: /README.md
+Disallow: /ARCHITECTURE.md
+Disallow: /article-requests.json
 
 Sitemap: https://alisodeyfi.ir/sitemap.xml

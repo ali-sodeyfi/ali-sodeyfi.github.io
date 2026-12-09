@@ -10,6 +10,8 @@ import {
   getDirection,
   getFeedUrl,
   getHomepagePath,
+  getHomepageUrl,
+  getTopicUrl,
   isFutureScheduled,
 } from "./helpers.mjs";
 
@@ -204,29 +206,67 @@ export function getPageHtml(data, article, language) {
   const shareSuccess = dictionary.articleShareSuccess ?? "Article link copied.";
   const relatedArticles = renderRelatedArticles(data, article, language);
   const publishDate = data.publishDates?.get(slug);
+  const category = data.articleCategories.find((item) => item.id === article.category);
+  const categoryLabel = category?.label[language] ?? article.category ?? "";
+  const tags = article.tags[language] ?? article.tags.en ?? [];
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: title,
     description,
-    image: `${siteUrl}/assets/ali-sodeyfi.jpg`,
+    image: {
+      "@type": "ImageObject",
+      url: `${siteUrl}/assets/ali-sodeyfi.jpg`,
+      width: 900,
+      height: 900,
+    },
     ...(publishDate ? { datePublished: publishDate, dateModified: publishDate } : {}),
     author: {
       "@type": "Person",
       name: "Ali Sodeyfi",
       alternateName: "علی سدیفی",
-      url: siteUrl,
+      url: `${siteUrl}/`,
     },
     publisher: {
       "@type": "Person",
       name: "Ali Sodeyfi",
-      url: siteUrl,
+      url: `${siteUrl}/`,
     },
     isBasedOn: article.url,
     mainEntityOfPage: canonicalUrl,
     inLanguage: language,
-    about: article.tags[language] ?? article.tags.en,
+    ...(categoryLabel ? { articleSection: categoryLabel } : {}),
+    ...(tags.length ? { keywords: tags.join(", "), about: tags } : {}),
   };
+  const breadcrumbData = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Ali Sodeyfi", item: getHomepageUrl(language) },
+      ...(category
+        ? [{ "@type": "ListItem", position: 2, name: categoryLabel, item: getTopicUrl(category.id, language) }]
+        : []),
+      {
+        "@type": "ListItem",
+        position: category ? 3 : 2,
+        name: title,
+        item: canonicalUrl,
+      },
+    ],
+  };
+  const articleMetaTags = [
+    ...(publishDate
+      ? [
+          `<meta property="article:published_time" content="${publishDate}" />`,
+          `<meta property="article:modified_time" content="${publishDate}" />`,
+        ]
+      : []),
+    `<meta property="article:author" content="Ali Sodeyfi" />`,
+    ...(categoryLabel
+      ? [`<meta property="article:section" content="${escapeHtml(categoryLabel)}" />`]
+      : []),
+    ...tags.map((tag) => `<meta property="article:tag" content="${escapeHtml(tag)}" />`),
+  ].join("\n    ");
   const alternateLinks = ["fa", "en", "ar", "x-default"]
     .map(
       (alternateLanguage) => {
@@ -253,12 +293,13 @@ export function getPageHtml(data, article, language) {
     <meta property="og:title" content="${escapeHtml(title)}" />
     <meta property="og:description" content="${escapeHtml(metaDescription)}" />
     <meta property="og:type" content="article" />
+    ${articleMetaTags}
     <meta property="og:url" content="${canonicalUrl}" />
     <meta property="og:site_name" content="Ali Sodeyfi" />
     <meta property="og:image" content="${siteUrl}/assets/og-cover.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Ali Sodeyfi" />
+    <meta property="og:image:alt" content="${escapeHtml(title)}" />
     <meta property="og:locale" content="${language === "fa" ? "fa_IR" : language === "ar" ? "ar_EG" : "en_US"}" />
 ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" : language === "ar" ? "ar_EG" : "en_US")).map((l) => `    <meta property="og:locale:alternate" content="${l}" />`).join("\n")}
     <meta name="twitter:card" content="summary_large_image" />
@@ -270,6 +311,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
     <link rel="stylesheet" href="/styles.css?v=${stylesheetVersion}" />
     <link rel="stylesheet" href="/article-page.css?v=${relatedArticles ? "20260926-related" : stylesheetVersion}" />
     <script type="application/ld+json">${escapeJsonLd(structuredData)}</script>
+    <script type="application/ld+json">${escapeJsonLd(breadcrumbData)}</script>
   </head>
   <body class="article-page">
     <a class="skip-link" href="#top">${{ fa: "رد شدن از ناوبری", en: "Skip to content", ar: "تخطَّ إلى المحتوى" }[language]}</a>

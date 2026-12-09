@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
   <title>علي صديفي | ملاحظات حول بناء الشركات</title>
   <link>https://alisodeyfi.ir/ar/</link>
+  <description>ملاحظات وتجارب ميدانية عن بناء الأعمال والمنتجات والفرق: من تعريف المشكلة والتعلم من المستخدم إلى قرارات النمو الصعبة.</description>
   <atom:link href="https://alisodeyfi.ir/ar/feed.xml" rel="self" type="application/rss+xml" />
   <language>ar</language>
   <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
@@ -10,652 +11,832 @@
     <title>ملخص كتاب بليتزسكيلينغ؛ عندما تكون السرعة هي الاستراتيجية</title>
     <link>https://alisodeyfi.ir/articles/blitzscaling-book-summary/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/blitzscaling-book-summary/ar/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>ملخص أصيل لكتاب بليتزسكيلينغ: متى تتقدم السرعة على الكفاءة، وعوامل النمو الأربعة، ومراحل التوسع الخمس وحدود هذا النهج.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>Killing Your Startup By Listening to Customers</title>
     <link>https://alisodeyfi.ir/articles/killing-your-startup-by-listening-to-customers/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/killing-your-startup-by-listening-to-customers/ar/</guid>
+    <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>لا تكفي محادثات العملاء وحدها؛ يجب أن توضح الشريحة ونموذج الإيرادات وافتراضات التسعير التي تبني عملا قابلا للتكرار.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>Making Startups Powerful</title>
     <link>https://alisodeyfi.ir/articles/making-startups-powerful/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/making-startups-powerful/ar/</guid>
+    <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>بدلا من سؤال كيف نبيع أكثر فقط، اسأل ما الذي يجعل الشركة أقوى للعميل مع الوقت: من امتلاك العلاقة إلى البيانات والشبكات وقابلية التوسع.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Lesson to Unlearn</title>
     <link>https://alisodeyfi.ir/articles/the-lesson-to-unlearn/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-lesson-to-unlearn/ar/</guid>
+    <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>من طلب الاستحسان إلى فحص النتائج: تمرين لاكتشاف المؤشرات القابلة للتلاعب وتعريف البيانات وتحويل التقرير الأسبوعي إلى قرار عملي.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Write Simply</title>
     <link>https://alisodeyfi.ir/articles/write-simply/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/write-simply/ar/</guid>
+    <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تمرين عملي للاتصال: حول التحديث الغامض إلى طلب محدد، وعين المسؤول وموعد المراجعة، وافحص كيف يفهم العميل التزاماتك.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Be Good</title>
     <link>https://alisodeyfi.ir/articles/be-good/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/be-good/ar/</guid>
+    <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>من النية الحسنة إلى نتيجة قابلة للملاحظة: تمرين لتحديد منفعة المستخدم واختبار وعد محدود ووضع حدود التكلفة والثقة في قرارات المنتج.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>How Not to Die</title>
     <link>https://alisodeyfi.ir/articles/how-not-to-die/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-not-to-die/ar/</guid>
+    <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>إطار عملي للأسابيع الصعبة: تقرير بأربع خانات وملاحظة مهام العملاء وقرار واضح بالاستمرار أو التغيير أو التوقف، من دون الخلط بين الالتزام والإرهاق.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Fatal Pinch</title>
     <link>https://alisodeyfi.ir/articles/the-fatal-pinch/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-fatal-pinch/ar/</guid>
+    <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>حين تتجاوز المصروفات نمو الإيرادات، قد يضيع انتظار جولة تمويل جديدة الوقت اللازم لتصحيح المسار؛ خطط للبقاء انطلاقا من النقد المؤكد وقرارات واضحة.</description>
-    <category>funding</category>
+    <category>التمويل والأسهم</category>
   </item>
   <item>
     <title>How to Make Wealth</title>
     <link>https://alisodeyfi.ir/articles/how-to-make-wealth/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-make-wealth/ar/</guid>
+    <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تبدأ الثروة في الأعمال بخلق شيء يريده الناس فعلا، ثم جمع فريق صغير مع رافعة تضاعف أثر القرارات الجيدة.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>Advice for First Time Founders</title>
     <link>https://alisodeyfi.ir/articles/advice-for-first-time-founders/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/advice-for-first-time-founders/ar/</guid>
+    <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>دروس عملية من مؤسسين لأول مرة: تعلم من العملاء بدلا من القياسات الجاهزة، واحسب التكلفة الحقيقية للقرارات، وحسن شيئا واحدا كل أسبوع.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>A Fundraising Survival Guide</title>
     <link>https://alisodeyfi.ir/articles/a-fundraising-survival-guide/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-fundraising-survival-guide/ar/</guid>
+    <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>جمع التمويل ليس مشكلة عرض وتفاوض فقط؛ فمن دون حدود قد يستهلك تركيز الشركة الناشئة ومعنوياتها وقدرتها على البقاء.</description>
-    <category>funding</category>
+    <category>التمويل والأسهم</category>
   </item>
   <item>
     <title>The Top Idea in Your Mind</title>
     <link>https://alisodeyfi.ir/articles/the-top-idea-in-your-mind/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-top-idea-in-your-mind/ar/</guid>
+    <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>المشكلة التي يعود إليها ذهن المؤسس تلقائيا تؤثر في تقدم الشركة؛ لذلك احم الانتباه من جمع التمويل والنزاعات والمشتتات المكلفة.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Startups in 13 Sentences</title>
     <link>https://alisodeyfi.ir/articles/startups-in-13-sentences/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/startups-in-13-sentences/ar/</guid>
+    <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>من اختيار شركاء التأسيس والإطلاق المبكر إلى فهم المستخدم وقياس التقدم والبقاء: إطار مختصر لقرارات الشركة الناشئة الأسبوعية.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Equity Equation</title>
     <link>https://alisodeyfi.ir/articles/the-equity-equation/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-equity-equation/ar/</guid>
+    <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>إطار لقرارات الملكية: يصبح التنازل عن حصة منطقيا عندما تجعل القيمة المضافة حصتك المتبقية أكثر قيمة، سواء عند جمع التمويل أو توظيف زميل أساسي.</description>
-    <category>funding</category>
+    <category>التمويل والأسهم</category>
   </item>
   <item>
     <title>Don&#039;t Talk to Corp Dev</title>
     <link>https://alisodeyfi.ir/articles/dont-talk-to-corp-dev/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/dont-talk-to-corp-dev/ar/</guid>
+    <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>محادثات الاستحواذ الاستكشافية ليست بلا تكلفة عندما لا تنوي البيع؛ دليل لحماية التركيز والتمييز بين الاهتمام الأولي ومسار بيع جدي.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Your Startup Is Probably Dead On Arrival</title>
     <link>https://alisodeyfi.ir/articles/your-startup-is-probably-dead-on-arrival/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/your-startup-is-probably-dead-on-arrival/ar/</guid>
+    <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تذكير حاد لكنه عملي للشركات التي تعمل بافتراضات قديمة: أعد فحص السوق والتقنية والتسعير والفريق قبل الدفاع عن خطة ربما أصبحت متقادمة.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>نظرية تذكرة الحافلة والعبقرية | قراءة في مقال بول غراهام</title>
     <link>https://alisodeyfi.ir/articles/the-bus-ticket-theory-of-genius/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-bus-ticket-theory-of-genius/ar/</guid>
+    <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تستكشف نظرية تذكرة الحافلة لبول غراهام كيف يمكن لفضول عميق بلا منفعة مباشرة تجاه موضوع مهم أن يقود إلى اكتشافات، إلى جانب القدرة والجهد، من دون ضمان النتيجة.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>How to Do Great Work</title>
     <link>https://alisodeyfi.ir/articles/how-to-do-great-work/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-do-great-work/ar/</guid>
+    <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>دليل للعثور على تقاطع القدرة والاهتمام، واختيار مشاريع طموحة، وبناء إيقاع يحول الفضول والعمل الجاد والتغذية الراجعة إلى عمل مستدام.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Organic Startup Ideas</title>
     <link>https://alisodeyfi.ir/articles/organic-startup-ideas/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/organic-startup-ideas/ar/</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>دليل لاكتشاف الأفكار داخل التجربة اليومية: ابن ما تفتقده بنفسك، حتى لو بدت النسخة الأولى صغيرة جدا أو شبيهة بلعبة كي تصبح شركة.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>How to Hire Your First Engineer</title>
     <link>https://alisodeyfi.ir/articles/how-to-hire-your-first-engineer/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-hire-your-first-engineer/ar/</guid>
+    <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>دليل عملي لأصعب التعيينات المبكرة: حدد المعايير، واستنفد الشبكة الشخصية، وصقل رسالة الاستقطاب، وأبق المؤسس مشاركا مباشرة.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>How to Raise Money</title>
     <link>https://alisodeyfi.ir/articles/how-to-raise-money/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-raise-money/ar/</guid>
+    <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>دليل عملي للتعامل مع جمع التمويل كعملية مركزة ومحدودة: ابدأ عندما يكون الدليل مقنعا، وأدر المحادثات بالتوازي، ثم عد سريعا إلى بناء ما يريده المستخدمون.</description>
-    <category>funding</category>
+    <category>التمويل والأسهم</category>
   </item>
   <item>
     <title>How Universities Should Prepare Founders</title>
     <link>https://alisodeyfi.ir/articles/how-universities-should-prepare-founders/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-universities-should-prepare-founders/ar/</guid>
+    <pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>بدلا من تحويل الجامعة إلى مصنع لدروس ريادة الأعمال، يركز على تعليم عميق للبناء ووقت حر كاف لمشاريع حقيقية.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>How to Get Your First Customers</title>
     <link>https://alisodeyfi.ir/articles/how-to-get-your-first-customers/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-get-your-first-customers/ar/</guid>
+    <pubDate>Mon, 07 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>دليل تكتيكي للمؤسسين كي لا ينتظروا الاكتساب التلقائي، بل يتعلموا مباشرة من العملاء الأوائل والمبيعات الأولى ومقاومة السوق الحقيقية.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>How to Start a Startup</title>
     <link>https://alisodeyfi.ir/articles/how-to-start-a-startup/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-start-a-startup/ar/</guid>
+    <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>خريطة عملية لبداية الشركة: الأشخاص المناسبون، وبناء شيء يريده العملاء فعلا، وخفض الإنفاق حتى يصبح دليل السوق أوضح.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>What Startups Are Really Like</title>
     <link>https://alisodeyfi.ir/articles/what-startups-are-really-like/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-startups-are-really-like/ar/</guid>
+    <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>خريطة مكثفة لما يكتشفه المؤسسون بعد البداية: شدة علاقة الشركاء، التقلب العاطفي، طول الطريق، صعوبة جذب المستخدمين، وقيمة المجتمع.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>Before the Startup</title>
     <link>https://alisodeyfi.ir/articles/before-the-startup/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/before-the-startup/ar/</guid>
+    <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>دليل لما قبل بدء الشركة: لا تمارس مسرح الشركات الناشئة؛ ابن فهم المستخدم وثقة الشركاء والقدرة على طريق طويل وصعب.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Hardest Lessons for Startups to Learn</title>
     <link>https://alisodeyfi.ir/articles/the-hardest-lessons-for-startups-to-learn/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-hardest-lessons-for-startups-to-learn/ar/</guid>
+    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>مجموعة مركزة من دروس الشركات الناشئة غير البديهية: أطلق مبكرا، حسّن بسرعة، أسعد المستخدمين، خف من المخاطر الصحيحة، واجمع الالتزام بالمرونة.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Lighthouse Playbook</title>
     <link>https://alisodeyfi.ir/articles/the-lighthouse-playbook/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-lighthouse-playbook/ar/</guid>
+    <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>النمو المبكر لا يعني شراء ضجيج أكثر؛ بل نقل الثقة عبر أشخاص موثوقين وغرف مترابطة.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>10 Questions to Discuss with a Potential Co-founder</title>
     <link>https://alisodeyfi.ir/articles/10-questions-to-discuss-with-a-potential-co-founder/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/10-questions-to-discuss-with-a-potential-co-founder/ar/</guid>
+    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>استبيان عملي لتوضيح الأهداف والأدوار والأسهم ومكان العمل وإيقاع التعاون وطريقة حل الخلاف قبل الالتزام بشريك مؤسس.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>The 18 Mistakes That Kill Startups</title>
     <link>https://alisodeyfi.ir/articles/the-18-mistakes-that-kill-startups/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-18-mistakes-that-kill-startups/ar/</guid>
+    <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>قائمة فحص صارمة للأخطاء التي تبعد الفريق عن صنع شيء يريده المستخدمون فعلا: مستخدم غامض، فكرة مشتقة، إطلاق بطيء، توظيف سيئ، وانضباط مالي ضعيف.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>Nail the Customer Development Manifesto to the Wall</title>
     <link>https://alisodeyfi.ir/articles/nail-the-customer-development-manifesto-to-the-wall/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/nail-the-customer-development-manifesto-to-the-wall/ar/</guid>
+    <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تذكير كلاسيكي بأن الشركة الناشئة لا تبنى من داخل غرفة الاجتماعات؛ حقيقة نموذج العمل توجد خارج المبنى، عند العملاء.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>Product-User Fit Comes Before Product-Market Fit</title>
     <link>https://alisodeyfi.ir/articles/product-user-fit-comes-before-product-market-fit/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/product-user-fit-comes-before-product-market-fit/ar/</guid>
+    <pubDate>Sat, 22 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>قبل الحديث عن السوق الكبير، يركز على المستخدمين الذين يريدون المنتج فعلا، وهذا مفيد للتركيز في البداية.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>The 30 Best Pieces of Advice for Entrepreneurs in 2023</title>
     <link>https://alisodeyfi.ir/articles/the-30-best-pieces-of-advice-for-entrepreneurs-in-2023/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-30-best-pieces-of-advice-for-entrepreneurs-in-2023/ar/</guid>
+    <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>مجموعة مكثفة من نصائح بناء الشركات، مفيدة خصوصا عندما يتجاوز المؤسس مرحلة الفكرة ويدخل مرحلة التشغيل.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Default Alive or Default Dead?</title>
     <link>https://alisodeyfi.ir/articles/default-alive-or-default-dead/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/default-alive-or-default-dead/ar/</guid>
+    <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>إطار عملي لمعرفة هل تستطيع الشركة الناشئة البقاء بمسارها ومواردها الحالية أم أنها تعتمد على تمويل جديد.</description>
-    <category>funding</category>
+    <category>التمويل والأسهم</category>
   </item>
   <item>
     <title>How to Talk to Users</title>
     <link>https://alisodeyfi.ir/articles/how-to-talk-to-users/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-talk-to-users/ar/</guid>
+    <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تذكير عملي للمؤسسين: من دون أسئلة أفضل، نادرا ما يعطيك المستخدمون الحقيقة التي تحتاجها.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>Ramen Profitable</title>
     <link>https://alisodeyfi.ir/articles/ramen-profitable/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/ramen-profitable/ar/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>مقال عملي عن كيف يمكن للإيراد الصغير لكنه الحقيقي أن يمنح الشركة الناشئة وقتا وتركيزا وقوة قرار أفضل.</description>
-    <category>funding</category>
+    <category>التمويل والأسهم</category>
   </item>
   <item>
     <title>The Minimum Viable Testing Process for Evaluating Startup Ideas</title>
     <link>https://alisodeyfi.ir/articles/the-minimum-viable-testing-process-for-evaluating-startup-ideas/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-minimum-viable-testing-process-for-evaluating-startup-ideas/ar/</guid>
+    <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>إطار عملي لاختبار الأفكار الأولى بتجارب صغيرة واقعية قبل الالتزام ببناء منتج كبير.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>How Superhuman Built an Engine to Find Product Market Fit</title>
     <link>https://alisodeyfi.ir/articles/how-superhuman-built-an-engine-to-find-product-market-fit/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-superhuman-built-an-engine-to-find-product-market-fit/ar/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>قصة عملية عن تحويل ملاءمة المنتج للسوق إلى نظام قابل للقياس للفرق التي تريد قراءة جذب السوق بدقة أكبر.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>Good Product Manager/Bad Product Manager</title>
     <link>https://alisodeyfi.ir/articles/good-product-manager-bad-product-manager/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/good-product-manager-bad-product-manager/ar/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>وثيقة تدريبية حادة عن ملكية المنتج: مدير المنتج الجيد يفهم المشكلة والسوق والفريق والنتيجة ولا يوزع المسؤولية.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>The Only Thing that Matters</title>
     <link>https://alisodeyfi.ir/articles/the-only-thing-that-matters/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-only-thing-that-matters/ar/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>النص الكلاسيكي عن ملاءمة المنتج للسوق: من دون سوق حقيقي وجذب قوي، قد لا يكفي الفريق الجيد ولا المنتج الجيد.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>1,000 True Fans</title>
     <link>https://alisodeyfi.ir/articles/1-000-true-fans/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/1-000-true-fans/ar/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>للأعمال المبنية حول المجتمع أو صناع المحتوى، يوضح لماذا قد يكون عمق علاقة العميل أهم من حجم الجمهور الخام.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>The Refragmentation</title>
     <link>https://alisodeyfi.ir/articles/the-refragmentation/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-refragmentation/ar/</guid>
+    <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>لماذا تستعيد الفرق الصغيرة المركزة ميزتها، وكيف يضيق المؤسسون النطاق للتعلم أسرع.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>Maker&#039;s Schedule, Manager&#039;s Schedule</title>
     <link>https://alisodeyfi.ir/articles/makers-schedule-managers-schedule/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/makers-schedule-managers-schedule/ar/</guid>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>للمؤسسين العالقين بين البناء والإدارة، يشرح إيقاع الصانع والمدير ولماذا قد تحمل الاجتماعات كلفة خفية.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>How to Build an MVP</title>
     <link>https://alisodeyfi.ir/articles/how-to-build-an-mvp/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-build-an-mvp/ar/</guid>
+    <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>دليل عملي للتعامل مع النموذج الأولي كأصغر وسيلة مفيدة للتعلم، لا كمنتج ناقص ولا كإطلاق أول مبالغ فيه.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>Schlep Blindness</title>
     <link>https://alisodeyfi.ir/articles/schlep-blindness/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/schlep-blindness/ar/</guid>
+    <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تذكير بأن أفكارا ناشئة كثيرة وقيمة تُهمل لأنها تتطلب عملا مملا ومعقدا؛ وقد تكون الفرصة الحقيقية مخفية في هذا التجنب.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>How to Get Startup Ideas</title>
     <link>https://alisodeyfi.ir/articles/how-to-get-startup-ideas/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-get-startup-ideas/ar/</guid>
+    <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>بدلا من افتعال الأفكار، يدعو إلى العيش في المستقبل وملاحظة ما ينقص، خصوصا المشكلات التي تختبرها بنفسك بعمق.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>Relentlessly Resourceful</title>
     <link>https://alisodeyfi.ir/articles/relentlessly-resourceful/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/relentlessly-resourceful/ar/</guid>
+    <pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تعريف موجز لصفة المؤسس القوي: شخص لا يبقى سلبيا، يواجه العوائق الجديدة مباشرة، ويواصل إيجاد الطريق.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>Founder Mode</title>
     <link>https://alisodeyfi.ir/articles/founder-mode/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/founder-mode/ar/</guid>
+    <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>طرح حاد ضد دفع المؤسسين إلى عادات المدير المحترف عند توسع الشركة؛ البقاء قريبا من التفاصيل ليس دائما إدارة تفصيلية سيئة.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Startup = Growth</title>
     <link>https://alisodeyfi.ir/articles/startup-growth/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/startup-growth/ar/</guid>
+    <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>يعرّف الشركة الناشئة بقدرتها على النمو السريع، لا بحجمها أو تقنيتها؛ إطار واضح لفهم الطموح القابل للاستثمار الجريء.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>Do Things that Don&#039;t Scale</title>
     <link>https://alisodeyfi.ir/articles/do-things-that-dont-scale/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/do-things-that-dont-scale/ar/</guid>
+    <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تذكير كلاسيكي للمؤسسين: في المرحلة الأولى، الأعمال غير القابلة للتوسع غالبا هي ما يصنع التعلم والثقة والنمو الحقيقي.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>How to Disagree</title>
     <link>https://alisodeyfi.ir/articles/how-to-disagree/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-disagree/ar/</guid>
+    <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>كيف نحول خلاف المبيعات والمنتج إلى قرار قابل للمراجعة؟ معالجة حرة مع تمرين مستقل لتسجيل الافتراضات وتصميم اختبار محدود وتحديد مسؤول القرار.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>How to Be an Expert in a Changing World</title>
     <link>https://alisodeyfi.ir/articles/how-to-be-an-expert-in-a-changing-world/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-be-an-expert-in-a-changing-world/ar/</guid>
+    <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تمرين لمراجعة قرار قديم: حدد نطاق الأدلة السابقة، واختبر شريحة واحدة مجددا، واكتب شروط الاستمرار أو التوقف قبل بدء التجربة.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Good and Bad Procrastination</title>
     <link>https://alisodeyfi.ir/articles/good-and-bad-procrastination/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/good-and-bad-procrastination/ar/</guid>
+    <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>تمرين لاكتشاف قرار تخفيه المهام اليومية: افحص حالة عميل واحدة، وحدد مسؤول القرار، وقس النتيجة بتغير فعلي لا بقائمة مهام مكتملة أخرى.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Black Swan Farming</title>
     <link>https://alisodeyfi.ir/articles/black-swan-farming/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/black-swan-farming/ar/</guid>
+    <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>كيف يفحص الفريق فكرة غير مألوفة؟ معالجة موجزة مع تمرين مستقل لخدمة تنسيق الإصلاحات: فرضية واضحة، والتزام فعلي من العميل، وتجربة محدودة.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>How to Convince Investors</title>
     <link>https://alisodeyfi.ir/articles/how-to-convince-investors/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-convince-investors/ar/</guid>
+    <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>استعد لحوار التمويل بمعالجة موجزة وتمرين مستقل لبناء ملف أدلة: حدد الاستخدام الفعلي، وسجل مساعدة الفريق، وراجع ادعاء واحدا قبل عرضه.</description>
-    <category>funding</category>
+    <category>التمويل والأسهم</category>
   </item>
   <item>
     <title>How to Work Hard</title>
     <link>https://alisodeyfi.ir/articles/how-to-work-hard/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-work-hard/ar/</guid>
+    <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة عن الجهد والجودة، مع تمرين مستقل لفريق منتج: تابع خطأ استيراد بيانات حتى التحقق من إصلاحه، وسجل إعادة العمل بجانب المخرجات.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>No Business Plan Survives First Contact With A Customer</title>
     <link>https://alisodeyfi.ir/articles/no-business-plan-survives-first-contact-with-a-customer/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/no-business-plan-survives-first-contact-with-a-customer/ar/</guid>
+    <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>هل ما زالت أدلة الخطة صالحة؟ معالجة موجزة وتمرين مستقل لخدمة حجز غرف الاجتماعات: تأريخ الأدلة، وفصل أسباب الإلغاء، وتحديد موعد مراجعة قبل التوسع.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>Early Work</title>
     <link>https://alisodeyfi.ir/articles/early-work/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/early-work/ar/</guid>
+    <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>كيف نقيم النسخة الأولى؟ معالجة موجزة وتمرين مستقل للوحة طلبات مطبعة: فصل المظهر عن أخطاء التسليم، وتسجيل المساعدة الخفية، وتحديد قرار التجربة التالية.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>A Word to the Resourceful</title>
     <link>https://alisodeyfi.ir/articles/a-word-to-the-resourceful/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-word-to-the-resourceful/ar/</guid>
+    <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>من سماع الملاحظات إلى قرار قابل للمراجعة: معالجة موجزة وتمرين مستقل لبرنامج مشتريات، يفصل كلام العميل عن تفسير الفريق والاختبار والمتابعة.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Key Startup Metrics</title>
     <link>https://alisodeyfi.ir/articles/key-startup-metrics/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/key-startup-metrics/ar/</guid>
+    <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة حرة لدليل توم بلومفيلد حول اختيار مجموعة صغيرة من المقاييس التي تكشف صحة الشركة الناشئة وربط الإيراد والحرق والمدى المالي والاحتفاظ بقرارات أسبوعية.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>How To Pick A Startup Idea</title>
     <link>https://alisodeyfi.ir/articles/how-to-pick-a-startup-idea/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-pick-a-startup-idea/ar/</guid>
+    <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>حول اختيار الفكرة إلى قرار قابل للمراجعة: معالجة موجزة وتمرين مستقل حول مرتجعات الطلبات، يسجل أسباب التعطل والمسؤوليات وقرار استمرار التجربة أو تعديلها.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>Holding a Program in One&#039;s Head</title>
     <link>https://alisodeyfi.ir/articles/holding-a-program-in-ones-head/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/holding-a-program-in-ones-head/ar/</guid>
+    <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>الفهم قبل تعديل المنتج: معالجة موجزة وتمرين مستقل لفريق برنامج حجز المواعيد، لتسجيل القواعد وقياس اختلاف الفهم واتخاذ قرار بشأن إعادة العمل.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Trouble with the Segway</title>
     <link>https://alisodeyfi.ir/articles/the-trouble-with-the-segway/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-trouble-with-the-segway/ar/</guid>
+    <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة حول القبول الاجتماعي، يتبعها تمرين مستقل لاختبار التقارير الصوتية للفنيين: مراقبة سياق الاستخدام وفحص جودة التقرير وتحديد شرط استمرار التجربة.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>How to Present to Investors</title>
     <link>https://alisodeyfi.ir/articles/how-to-present-to-investors/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-present-to-investors/ar/</guid>
+    <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة حول وضوح العرض، مع تمرين مستقل لاختبار فهم الجمهور وتتبع الادعاءات وتحويل غموض الاجتماع إلى مهام محددة.</description>
-    <category>funding</category>
+    <category>التمويل والأسهم</category>
   </item>
   <item>
     <title>The Anatomy of Determination</title>
     <link>https://alisodeyfi.ir/articles/the-anatomy-of-determination/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-anatomy-of-determination/ar/</guid>
+    <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة حول العزم والانضباط، مع تمرين مستقل لتسجيل التزامات الفريق وكشف الاعتماد بين المهام واتخاذ قرار بشأن العمل المتأخر.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Why to Not Not Start a Startup</title>
     <link>https://alisodeyfi.ir/articles/why-to-not-not-start-a-startup/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-to-not-not-start-a-startup/ar/</guid>
+    <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة حول تفكيك التردد قبل البدء، مع تمرين مستقل لإعداد ورقة أدلة وتحديد حدود التجربة واتخاذ قرار بشأن الخطوة التالية.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Other Half of &quot;Artists Ship&quot;</title>
     <link>https://alisodeyfi.ir/articles/the-other-half-of-artists-ship/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-other-half-of-artists-ship/ar/</guid>
+    <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لتكلفة الضوابط التنظيمية، تتبعها خطوات مستقلة لرسم طابور الإطلاق وتحديد صاحب القرار وتجربة مسار محدود للتغييرات القابلة للتراجع.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Airbnbs</title>
     <link>https://alisodeyfi.ir/articles/the-airbnbs/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-airbnbs/ar/</guid>
+    <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لتجربة مؤسسي Airbnb، تتبعها خطوات مستقلة لملاحظة عمل العميل وفصل الوقائع عن التفسير وتقييم تغيير محدود في المنتج.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>Why to Start a Startup in a Bad Economy</title>
     <link>https://alisodeyfi.ir/articles/why-to-start-a-startup-in-a-bad-economy/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-to-start-a-startup-in-a-bad-economy/ar/</guid>
+    <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لمقال عن تأسيس شركة أثناء الركود، تتبعها تجربة مستقلة لفصل حاجة العميل عن قدرته على الشراء وتحديد شروط استمرار مشروع تجريبي.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>How to Lose Time and Money</title>
     <link>https://alisodeyfi.ir/articles/how-to-lose-time-and-money/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-lose-time-and-money/ar/</guid>
+    <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة للعمل الذي يبدو مفيدا، مع تمرين مستقل لمراجعة نتائج اجتماعات الفريق وتقاريره وطلباته الداخلية.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>What We Look for in Founders</title>
     <link>https://alisodeyfi.ir/articles/what-we-look-for-in-founders/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-we-look-for-in-founders/ar/</guid>
+    <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لصفات المؤسسين، مع تمرين مستقل لتقييم التعاون والمتابعة واتخاذ القرارات المشتركة قبل تأسيس الشركة.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Novelty and Heresy</title>
     <link>https://alisodeyfi.ir/articles/novelty-and-heresy/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/novelty-and-heresy/ar/</guid>
+    <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة للجديد والمعتقدات الراسخة، مع تمرين مستقل لاختبار افتراض عن المنتج قبل الاستثمار فيه.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>Six Principles for Making New Things</title>
     <link>https://alisodeyfi.ir/articles/six-principles-for-making-new-things/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/six-principles-for-making-new-things/ar/</guid>
+    <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لستة مبادئ لصنع أشياء جديدة، مع تمرين مستقل لتقييم إصدار أول محدود.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>Why Smart People Have Bad Ideas</title>
     <link>https://alisodeyfi.ir/articles/why-smart-people-have-bad-ideas/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-smart-people-have-bad-ideas/ar/</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة للفارق بين القدرة على البناء واختيار المشكلة، يتبعها تمرين مستقل لمقارنة ثلاث فرص قبل التزام الفريق.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>Mean People Fail</title>
     <link>https://alisodeyfi.ir/articles/mean-people-fail/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/mean-people-fail/ar/</guid>
+    <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لتكلفة سوء المعاملة في الشركة، مع تمرين مستقل لإدارة الخلاف واتخاذ قرار إطلاق المنتج.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Disconnecting Distraction</title>
     <link>https://alisodeyfi.ir/articles/disconnecting-distraction/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/disconnecting-distraction/ar/</guid>
+    <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لمقالة عن التشتت، مع توضيح تصحيح الكاتب وتمرين مستقل لاختبار وقت التركيز في فريق صغير.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Why Startup Hubs Work</title>
     <link>https://alisodeyfi.ir/articles/why-startup-hubs-work/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-startup-hubs-work/ar/</guid>
+    <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لدور مجتمع الشركات الناشئة، مع تمرين مستقل لتقييم جلسة حل مشكلة ومتابعة نتيجتها.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Python Paradox</title>
     <link>https://alisodeyfi.ir/articles/the-python-paradox/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-python-paradox/ar/</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لفكرة تاريخية عن اختيار الأدوات، مع تمرين مستقل لتصميم المقابلات التقنية وتسجيل أدلة المهارة.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Frighteningly Ambitious Startup Ideas</title>
     <link>https://alisodeyfi.ir/articles/frighteningly-ambitious-startup-ideas/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/frighteningly-ambitious-startup-ideas/ar/</guid>
+    <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة مع تمرين مستقل لتقييم تجربة خدمية وتكلفة تنفيذها واتخاذ قرار الاستمرار أو التوقف.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>Hiring is Obsolete</title>
     <link>https://alisodeyfi.ir/articles/hiring-is-obsolete/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/hiring-is-obsolete/ar/</guid>
+    <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة مع تمرين مستقل لتوثيق قدرة فريق جديد على تسليم منتج وصيانته.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>What I&#039;ve Learned from Users</title>
     <link>https://alisodeyfi.ir/articles/what-ive-learned-from-users/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-ive-learned-from-users/ar/</guid>
+    <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة عن التعلم من المستخدمين، يتبعها تمرين مستقل لتشخيص ترك المنتج وتصميم تجربة قابلة للمراجعة.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>How to Write Usefully</title>
     <link>https://alisodeyfi.ir/articles/how-to-write-usefully/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-write-usefully/ar/</guid>
+    <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة عن الكتابة المفيدة، مع تمرين مستقل لتحويل خلاف المبيعات والمنتج إلى مذكرة قرار لها مسؤول وموعد مراجعة.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Submarine</title>
     <link>https://alisodeyfi.ir/articles/the-submarine/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-submarine/ar/</guid>
+    <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لدور العلاقات العامة في الأخبار، يتبعها دليل مستقل لاختبار حملة إعلامية وتتبع المسار إلى استخدام المنتج.</description>
-    <category>growth</category>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>A Student&#039;s Guide to Startups</title>
     <link>https://alisodeyfi.ir/articles/a-students-guide-to-startups/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-students-guide-to-startups/ar/</guid>
+    <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لمقالة عن ريادة الأعمال أثناء الدراسة، يتبعها دليل مستقل لاختبار أداة لإعارة المعدات واتخاذ قرار بشأن استمرارها.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The Power of the Marginal</title>
     <link>https://alisodeyfi.ir/articles/the-power-of-the-marginal/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-power-of-the-marginal/ar/</guid>
+    <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لفرص الفرق خارج التيار السائد، مع تمرين مستقل لاختبار أداة لطلبات الطباعة والتمييز بين عوائق الثقة وعيوب المنتج.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>The High-Res Society</title>
     <link>https://alisodeyfi.ir/articles/the-high-res-society/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-high-res-society/ar/</guid>
+    <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لسرعة الفرق الصغيرة، مع تمرين مستقل لتحديد صلاحية القرار وقياس الانتظار وتحسين إعداد حساب العميل.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>Why There Aren&#039;t More Googles</title>
     <link>https://alisodeyfi.ir/articles/why-there-arent-more-googles/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-there-arent-more-googles/ar/</guid>
+    <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لصعوبة تقييم الأفكار غير المألوفة، مع تمرين مستقل في ورشة إصلاح لتحويل الاعتراضات إلى اختبارات للمنتج.</description>
-    <category>ideas</category>
+    <category>الأفكار والتحقق</category>
   </item>
   <item>
     <title>You Weren&#039;t Meant to Have a Boss</title>
     <link>https://alisodeyfi.ir/articles/you-werent-meant-to-have-a-boss/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/you-werent-meant-to-have-a-boss/ar/</guid>
+    <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة للمبادرة في العمل، يتبعها تمرين مستقل لتفويض تجربة منتج بحدود واضحة ومسؤول ومعيار قابل للفحص.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>Design and Research</title>
     <link>https://alisodeyfi.ir/articles/design-and-research/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/design-and-research/ar/</guid>
+    <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة للتصميم وفق حاجة المستخدم، مع تمرين مستقل لفحص طلب تقرير في برنامج لإدارة المخزون.</description>
-    <category>product</category>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>Great Hackers</title>
     <link>https://alisodeyfi.ir/articles/great-hackers/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/great-hackers/ar/</guid>
+    <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة للتعرف على قدرة المبرمجين، يتبعها تمرين مستقل لتصميم جلسة تعاون تقني وقرار توظيف يستند إلى الأدلة.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>Keep Your Identity Small</title>
     <link>https://alisodeyfi.ir/articles/keep-your-identity-small/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/keep-your-identity-small/ar/</guid>
+    <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة لأثر الهوية في النقاش، يتبعها تمرين مستقل لتحويل خلاف حول مسار المنتج إلى قرار قابل للاختبار.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>مشروع خاص بك؛ من أداة شخصية إلى قرار منتج</title>
     <link>https://alisodeyfi.ir/articles/a-project-of-ones-own/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-project-of-ones-own/ar/</guid>
+    <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة للشعور بملكية العمل، مع تمرين مستقل لتحديد متى تستحق أداة شخصية أن تتحول إلى منتج.</description>
-    <category>building</category>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>الكتابة للاكتشاف؛ تحويل تقرير التجربة إلى قرار</title>
     <link>https://alisodeyfi.ir/articles/persuade-xor-discover/ar/</link>
     <guid isPermaLink="true">https://alisodeyfi.ir/articles/persuade-xor-discover/ar/</guid>
+    <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
     <description>معالجة موجزة للكتابة بهدف الاكتشاف، مع مثال مستقل لتحويل تقرير تجربة منتج إلى قرار يمكن للفريق متابعته.</description>
-    <category>leadership</category>
+    <category>القيادة والتركيز</category>
   </item>
 </channel>
 </rss>
