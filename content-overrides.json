@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T08:15:00+03:30",
+  "updatedAt": "2026-12-09T04:50:03.046Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساخت کسب‌وکار",
@@ -3986,7 +3986,8 @@
         "target": "site",
         "articleSlug": "blitzscaling-book-summary",
         "publishAt": "2026-12-09T08:15:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-09T08:15:00+03:30"
       }
     ],
     "history": []
