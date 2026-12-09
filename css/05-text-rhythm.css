@@ -72,14 +72,14 @@
   .hero-copy h1,
   .lead,
   .hero-thesis {
-    text-align: right;
+    text-align: start;
   }
 
   .article-card {
     gap: 0.9rem;
   }
 
-  .article-card-links {
+  [dir="rtl"] .article-card-links {
     direction: rtl;
   }
 }

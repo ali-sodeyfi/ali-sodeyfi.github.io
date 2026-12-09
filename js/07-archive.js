@@ -46,7 +46,7 @@ function renderArticleFilters(language) {
     const count = articleCatalog.filter((article) => category.id === "all" || article.category === category.id).length;
     return `<button class="article-topic-filter" type="button" data-article-category="${category.id}" aria-controls="article-archive-list" aria-pressed="${category.id === selectedArticleCategory}">
       <span>${escapeHtml(category.label[language])}</span>
-      <span class="article-topic-count">${count.toLocaleString(language)}</span>
+      <span class="article-topic-count">${count.toLocaleString(numberLocale(language))}</span>
     </button>`;
   }).join("");
 }
@@ -72,7 +72,7 @@ function filterArticleArchive(categoryId, language) {
     const dictionary = getDictionary(language);
     const label = articleCategories.find((category) => category.id === categoryId)?.label[language]
       ?? dictionary.articleAllTopicsLabel;
-    const countLabel = dictionary.articleCountLabel.replace("{count}", count.toLocaleString(language));
+    const countLabel = dictionary.articleCountLabel.replace("{count}", count.toLocaleString(numberLocale(language)));
     articleResultsStatus.innerHTML = `<span class="sr-only">${escapeHtml(label)}: </span>${escapeHtml(countLabel)}`;
   }
 }

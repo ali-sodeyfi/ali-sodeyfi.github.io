@@ -52,8 +52,12 @@ function getLatestScheduledSiteArticleIndex() {
   return index >= 0 ? index : null;
 }
 
+function numberLocale(language) {
+  return language === "en" ? "en-US" : language === "ar" ? "ar-EG" : "fa-IR";
+}
+
 function getTehranDate(language) {
-  const locale = language === "en" ? "en-US" : language === "ar" ? "ar" : "fa-IR";
+  const locale = numberLocale(language);
 
   return new Intl.DateTimeFormat(locale, {
     timeZone: "Asia/Tehran",

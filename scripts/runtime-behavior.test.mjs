@@ -56,6 +56,7 @@ async function loadArchive() {
     `,
     slices: [
       ["const articleCategories =", "const currentScriptUrl ="],
+      ["function numberLocale", "function getTehranDate"],
       ["function getArticleCategory", "function renderArticles"],
     ],
     exports: [
