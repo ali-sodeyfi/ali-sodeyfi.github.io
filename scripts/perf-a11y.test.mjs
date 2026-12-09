@@ -8,7 +8,7 @@ test("homepages preload the font, defer the main script and offer a skip link", 
   for (const page of pages) {
     const html = await readFile(new URL(`../${page}`, import.meta.url), "utf8");
     assert.match(html, /rel="preload"[^>]*Vazirmatn-variable\.woff2[^>]*as="font"/, page);
-    assert.match(html, /<script defer src="[^"]*script\.js/, page);
+    assert.match(html, /<script defer src="[^"]*js\/00-core\.js/, page);
     assert.match(html, /class="skip-link" href="#top"/, page);
   }
 });

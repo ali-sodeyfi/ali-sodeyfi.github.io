@@ -1,12 +1,14 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import { readRuntimeSource } from "./runtime-modules.mjs";
 import { test } from "node:test";
 import vm from "node:vm";
 
 const root = new URL("../", import.meta.url);
-const source = await readFile(new URL("script.js", root), "utf8");
+const source = await readRuntimeSource(fileURLToPath(root));
 const dataStart = source.indexOf("const articleCategories =");
-const dataEnd = source.indexOf("const siteScriptUrl =");
+const dataEnd = source.indexOf("const currentScriptUrl =");
 const matchStart = source.indexOf("const advisorCategoryCues =");
 const matchEnd = source.indexOf("function appendAdvisorMessage");
 assert(dataStart > 0 && dataEnd > dataStart && matchStart > dataEnd && matchEnd > matchStart);

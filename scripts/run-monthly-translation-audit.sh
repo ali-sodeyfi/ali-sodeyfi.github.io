@@ -60,13 +60,13 @@ Perform the complete semantic and technical translation audit for this site repo
 Rules:
 - Work only in the current repository. Do not touch /opt/sadsalam or unrelated files.
 - First run `node scripts/audit-article-translations.mjs` and use that structured result as the baseline for technical translation integrity.
-- Review every article in script.js, content-overrides.json, the generator, and all generated fa/en/ar article pages.
+- Review every article in data/, content-overrides.json, the generator, and all generated fa/en/ar article pages.
 - Compare the three languages semantically using the source metadata and source URLs. Do not copy source articles.
 - Make edits only when a real content or technical issue exists. Preserve article-translation-note, article-body, article-takeaways, source links, share, and RTL/LTR structure. Never add an iframe or original-article-frame.
 - Keep Persian at least 5 paragraphs and 5 takeaways; keep English and Arabic at least 3 paragraphs and 3 takeaways. Keep the site owner's name out of article body copy.
 - Update source data first, then run the generator. Run node --check, JSON validation, page-count checks, and git diff --check.
 - Do not commit, push, deploy, print credentials, print config.toml, or write secrets to logs. The wrapper performs commit, push, and deploy after validation.
-- Do not print full file contents, script.js, JSON, generated HTML, or full diffs. Keep your final response to 12 lines or fewer.
+- Do not print full file contents, runtime modules, JSON, generated HTML, or full diffs. Keep your final response to 12 lines or fewer.
 - If the structured audit passes and your semantic review finds no real issue, leave all files unchanged and reply with `AUDIT_OK` plus one short line of scope.
 - If no real issue exists, leave all files unchanged and report that no change was needed.
 PROMPT
@@ -99,7 +99,7 @@ fi
 while IFS= read -r file; do
   [[ -z "$file" ]] && continue
   case "$file" in
-    script.js|content-overrides.json|scripts/generate-article-pages.mjs|sitemap.xml|index.html|en/index.html|ar/index.html|reports/*|articles/*/fa/index.html|articles/*/en/index.html|articles/*/ar/index.html)
+    js/*.js|data/*.json|content-overrides.json|scripts/generate-article-pages.mjs|sitemap.xml|index.html|en/index.html|ar/index.html|reports/*|articles/*/fa/index.html|articles/*/en/index.html|articles/*/ar/index.html)
       ;;
     *)
       fail "unexpected changed path: $file"
@@ -111,7 +111,7 @@ if git -C "$REPO" diff --name-only | rg -q '^(script\.js|content-overrides\.json
   node "$REPO/scripts/generate-article-pages.mjs" | redact | tee -a "$LOG_FILE"
 fi
 
-node --check "$REPO/script.js" >/dev/null
+for f in "$REPO"/js/*.js; do node --check "$f" >/dev/null; done
 node --check "$REPO/scripts/generate-article-pages.mjs" >/dev/null
 node -e "JSON.parse(require('fs').readFileSync('$REPO/content-overrides.json', 'utf8'))" >/dev/null
 git -C "$REPO" diff --check
@@ -121,7 +121,7 @@ page_count="$(find "$REPO/articles" -mindepth 3 -maxdepth 3 -type f -name index.
 [[ "$article_count" == 39 ]] || fail "expected 39 article directories, found $article_count"
 [[ "$page_count" == 117 ]] || fail "expected 117 article pages, found $page_count"
 
-git -C "$REPO" add script.js content-overrides.json scripts/generate-article-pages.mjs sitemap.xml index.html en/index.html ar/index.html reports articles
+git -C "$REPO" add js data content-overrides.json scripts/generate-article-pages.mjs sitemap.xml index.html en/index.html ar/index.html reports articles
 git -C "$REPO" diff --cached --check
 git -C "$REPO" commit -m "Audit and refine article translations - $TODAY" | redact | tee -a "$LOG_FILE"
 git -C "$REPO" push origin main | redact | tee -a "$LOG_FILE"

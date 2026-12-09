@@ -7,7 +7,8 @@ building companies, product, growth, leadership, ideas, and funding.
 
 - `index.html`, `en/index.html`, `ar/index.html` — homepages with the article archive
 - `articles/<slug>/<lang>/index.html` — generated article pages
-- `script.js` — article catalog, essays, and runtime behaviour
+- `js/` — homepage runtime modules (load order in `scripts/runtime-modules.mjs`)
+- `data/` — article catalog and essays, lazy-loaded by the runtime
 - `styles.css`, `article-page.css` — styling
 - `feed.xml`, `en/feed.xml`, `ar/feed.xml` — generated RSS feeds
 - `sitemap.xml` — generated sitemap
@@ -17,7 +18,7 @@ building companies, product, growth, leadership, ideas, and funding.
 ## Development
 
 Regenerate article pages, homepages, sitemap, and feeds after changing the
-catalog or essays in `script.js` (run from a checkout with full Git history so
+catalog or essays in `data/` (run from a checkout with full Git history so
 sitemap `lastmod` dates stay accurate):
 
 ```bash
@@ -25,5 +26,5 @@ node scripts/generate-article-pages.mjs
 node --test scripts/*.test.mjs
 ```
 
-Do not hand-edit generated article pages; change `script.js` or
+Do not hand-edit generated article pages; change `js/`, `data/`, or
 `scripts/generate-article-pages.mjs` and regenerate.

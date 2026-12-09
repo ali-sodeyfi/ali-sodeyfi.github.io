@@ -4,9 +4,10 @@ import { readFile, readdir } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { readRuntimeSource } from "./runtime-modules.mjs";
 
 const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
-const scriptPath = join(siteRoot, "script.js");
+const scriptPath = join(siteRoot, "js");
 const articleRoot = join(siteRoot, "articles");
 const languages = ["fa", "en", "ar"];
 const ownerNamePattern = /علی\s*سدیفی|علي\s*السديفي|ali\s*sodeyfi/i;
@@ -16,7 +17,7 @@ function fail(message) {
 }
 
 async function loadData() {
-  const source = await readFile(scriptPath, "utf8");
+  const source = await readRuntimeSource(siteRoot);
   const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + `
 globalThis.__articleAuditData = { getArticleSlug };
 `;

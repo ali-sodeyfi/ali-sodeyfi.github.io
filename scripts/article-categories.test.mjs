@@ -1,12 +1,14 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import { readRuntimeSource } from "./runtime-modules.mjs";
 import { test } from "node:test";
 import vm from "node:vm";
 
 const root = new URL("../", import.meta.url);
-const source = await readFile(new URL("script.js", root), "utf8");
+const source = await readRuntimeSource(fileURLToPath(root));
 const start = source.indexOf("const articleCategories =");
-const end = source.indexOf("const siteScriptUrl =");
+const end = source.indexOf("const currentScriptUrl =");
 assert(start > 0 && end > start, "Article data declarations must exist");
 const data = vm.runInNewContext(
   source.slice(start, end) + ";({ articleCategories })",

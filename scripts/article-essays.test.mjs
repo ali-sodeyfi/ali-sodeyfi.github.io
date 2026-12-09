@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import { readRuntimeSource } from "./runtime-modules.mjs";
 import { test } from "node:test";
 
 const root = new URL("../", import.meta.url);
-const source = await readFile(new URL("script.js", root), "utf8");
+const source = await readRuntimeSource(fileURLToPath(root));
 const articleCatalog = JSON.parse(
   await readFile(new URL("data/article-catalog.json", root), "utf8"),
 );
@@ -22,7 +24,7 @@ test("every catalog article has its own essay in all three languages", () => {
   }
 });
 
-test("essays are lazy-loaded from data file, not embedded in script.js", () => {
+test("essays are lazy-loaded from data file, not embedded in runtime modules", () => {
   assert(!source.includes("const articleEssays = {"), "essays must not be embedded");
   assert(source.includes('new URL("data/article-essays.json"'), "lazy fetch URL");
   assert(source.includes("loadArticleEssays()"), "lazy loader is wired into the reader");

@@ -6,10 +6,11 @@ import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import { relatedArticleGroups } from "./related-articles.mjs";
 import { getSitemapDates, validateSitemapDate } from "./sitemap-dates.mjs";
+import { readRuntimeSource } from "./runtime-modules.mjs";
 
 const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const siteUrl = "https://alisodeyfi.ir";
-const scriptPath = join(siteRoot, "script.js");
+const scriptPath = join(siteRoot, "js");
 const essaysPath = join(siteRoot, "data", "article-essays.json");
 const catalogPath = join(siteRoot, "data", "article-catalog.json");
 const articleRoot = join(siteRoot, "articles");
@@ -166,7 +167,7 @@ function renderLocalizedHomepage(source, data, language) {
   return cleanTrailingWhitespace(html);
 }
 
-// --- Loading site data by evaluating script.js in a VM sandbox ---
+// --- Loading site data by evaluating the js/ runtime modules in a VM sandbox ---
 function getSiteData(source, articleEssays, articleCatalog) {
   const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + `
 articleCatalog = globalThis.__injectedCatalog;` + `
@@ -774,7 +775,7 @@ ${items}
 
 // --- Entry point ---
 async function main() {
-  const source = await readFile(scriptPath, "utf8");
+  const source = await readRuntimeSource(siteRoot);
   const homepageSource = await readFile(homepagePath, "utf8");
   const articleEssays = JSON.parse(await readFile(essaysPath, "utf8"));
   const articleCatalog = JSON.parse(await readFile(catalogPath, "utf8"));
