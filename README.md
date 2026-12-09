@@ -2,31 +2,85 @@
 
 Trilingual (Persian, English, Arabic) static site for Ali Sodeyfi: notes on
 building companies, product, growth, leadership, ideas, and funding.
+No framework and no package manager — plain HTML/CSS/JavaScript, JSON data,
+and Node scripts that generate the static output committed to this repo.
+
+## Documentation
+
+- `ARCHITECTURE.md` — system overview, module map, data model, tests
+- `CONTENT_AUTOMATION.md` — scheduled publishing, article requests,
+  book summaries, and the step-by-step workflow for adding an article
+- `ADMIN_SETUP.md` — optional admin panel and its Cloudflare Worker
 
 ## Structure
 
-- `index.html`, `en/index.html`, `ar/index.html` — homepages with the article archive
+- `index.html`, `en/index.html`, `ar/index.html` — homepages with the
+  article archive (Persian is the template; en/ar are generated)
 - `articles/<slug>/<lang>/index.html` — generated article pages
-- `js/` — homepage runtime modules (load order in `scripts/runtime-modules.mjs`)
-- `data/` — article catalog and essays, lazy-loaded by the runtime
+- `topics/<category>/<lang>/index.html` — generated topic pages
+- `js/` — homepage runtime: ten ordered classic modules (`00-core.js` …
+  `09-app.js`) sharing one global scope; load order is locked by the
+  manifest in `scripts/runtime-modules.mjs`
+- `data/article-catalog.json` — article card/search metadata, fetched at
+  startup
+- `data/article-essays.json` — trilingual essay bodies keyed by article
+  title, lazy-loaded by the reader
 - `styles.css` — stylesheet entry point; rules live in `css/` modules
   imported in cascade order (manifest in `scripts/style-modules.mjs`)
 - `article-page.css` — article-page styling
 - `feed.xml`, `en/feed.xml`, `ar/feed.xml` — generated RSS feeds
 - `sitemap.xml` — generated sitemap
-- `content-overrides.json` — scheduled publishing queue (see `CONTENT_AUTOMATION.md`)
+- `content-overrides.json` — site copy overrides and the scheduled
+  publishing queue (see `CONTENT_AUTOMATION.md`)
+- `article-requests.json` — requested articles/books awaiting preparation
+- `scripts/generate-article-pages.mjs` — static-site generator (thin entry
+  point; rendering in `scripts/generator/`)
+- `scripts/*.test.mjs` — test suite (Node's built-in runner)
 - `admin/` and `worker/` — optional admin panel and its Cloudflare Worker
 
 ## Development
 
-Regenerate article pages, homepages, sitemap, and feeds after changing the
-catalog or essays in `data/` (run from a checkout with full Git history so
-sitemap `lastmod` dates stay accurate):
+Requirements: Node.js (for the generator and tests) and a checkout with
+full Git history, so sitemap `lastmod` dates stay accurate.
+
+Regenerate article pages, homepages, topic pages, sitemap, and feeds after
+changing the catalog, essays, runtime, or queue:
 
 ```bash
 node scripts/generate-article-pages.mjs
 node --test scripts/*.test.mjs
 ```
 
-Do not hand-edit generated article pages; change `js/`, `data/`, or
-`scripts/generate-article-pages.mjs` and regenerate.
+Do not hand-edit generated pages; change `js/`, `css/`, `data/`, or
+`scripts/` and regenerate. Only commit when every test passes.
+
+## Adding an article (summary)
+
+1. Add the catalog entry to `data/article-catalog.json` (unique English
+   `title`, one valid `category`, localized `tags`/`summary`, source
+   attribution). Book summaries add `contentType: "book-summary"` and
+   `bookTitle`.
+2. Add the essay to `data/article-essays.json` under the exact same
+   `title`, with `fa`/`en`/`ar` bodies.
+3. Add a `publishing.queue` item in `content-overrides.json` with the
+   derived `articleSlug` and a `publishAt` in `Asia/Tehran` time.
+4. Regenerate and run all tests (commands above), then commit.
+
+The full worked example, including JSON snippets and the scheduled-
+visibility rules, is in `CONTENT_AUTOMATION.md`.
+
+## Rules that keep the site intact
+
+- **Font:** Vazirmatn is the Persian/Arabic font. Keep its files, the
+  `@font-face` in `css/00-foundation.css`, the homepage preload,
+  `font-display: swap`, and the fallback stack. A test guards this.
+- **Order matters:** `js/` modules load in filename order and `css/`
+  modules cascade in import order. Never reorder either without checking
+  the manifests in `scripts/runtime-modules.mjs` and
+  `scripts/style-modules.mjs`.
+- **Scheduled articles stay hidden** (excluded from homepage, topics,
+  sitemap, feeds; `noindex` on their pages) until their `publishAt` is
+  due and the site is regenerated.
+- **Original summaries only:** no direct quotations or close reproduction
+  of source articles/books; attribute author, source, and year, and
+  distinguish editorial interpretation from the author's claims.

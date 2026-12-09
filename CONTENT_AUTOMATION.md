@@ -1,6 +1,8 @@
 # Content Automation
 
 `content-overrides.json` is the source of truth for scheduled publishing.
+For the overall system map (runtime/style modules, generator, tests), see
+`ARCHITECTURE.md`.
 
 ## Data model
 
@@ -86,3 +88,106 @@ and is fetched at startup; the trilingual essay bodies live in
 the homepage reader. When adding an article, add the catalog entry to
 `data/article-catalog.json` and the essay to `data/article-essays.json`,
 then regenerate pages and run all tests.
+
+## Adding an article: worked example
+
+Say the new piece is an original summary titled `Example Article Title`.
+The slug is derived from the title (`example-article-title`): lowercased,
+apostrophes dropped, `&` becomes `and`, other non-alphanumerics collapse
+to `-`.
+
+**1. Catalog entry** — append to the array in `data/article-catalog.json`:
+
+```json
+{
+  "title": "Example Article Title",
+  "category": "growth",
+  "author": "Author Name",
+  "source": "Publisher or Site",
+  "year": "2026",
+  "url": "https://example.com/source",
+  "tags": {
+    "fa": ["برچسب"],
+    "en": ["tag"],
+    "ar": ["وسم"]
+  },
+  "summary": {
+    "fa": "خلاصهٔ فارسی…",
+    "en": "English summary…",
+    "ar": "الملخص العربي…"
+  },
+  "seoTitle": {
+    "fa": "عنوان جستجو",
+    "en": "Example Article Title | Search Title",
+    "ar": "عنوان البحث"
+  }
+}
+```
+
+For a book summary, also set `"contentType": "book-summary"` and
+`"bookTitle": "Full Book Title"` (see "Book summaries" above).
+
+**2. Essay body** — add to `data/article-essays.json` under the exact same
+title. Persian is the fullest version; English and Arabic are concise.
+Original prose only — no direct quotations or close reproduction.
+
+```json
+"Example Article Title": {
+  "fa": {
+    "paragraphs": ["بند اول…", "بند دوم…"],
+    "takeaways": ["نکتهٔ کلیدی…"],
+    "advice": ["پیشنهاد عملی…"]
+  },
+  "en": {
+    "paragraphs": ["First paragraph…"],
+    "takeaways": ["Key takeaway…"],
+    "advice": ["Practical advice…"]
+  },
+  "ar": {
+    "paragraphs": ["الفقرة الأولى…"],
+    "takeaways": ["الخلاصة…"],
+    "advice": ["نصيحة عملية…"]
+  }
+}
+```
+
+**3. Publishing queue item** — append to `publishing.queue` in
+`content-overrides.json`. Keep `publishAt` in `Asia/Tehran` time with its
+offset; daily articles use `06:00` Tehran time.
+
+```json
+{
+  "id": "2027-01-01-site-example-article-title",
+  "channel": "site",
+  "target": "site",
+  "articleSlug": "example-article-title",
+  "publishAt": "2027-01-01T06:00:00+03:30",
+  "status": "scheduled"
+}
+```
+
+**4. Regenerate, test, commit:**
+
+```bash
+node scripts/generate-article-pages.mjs
+node --test scripts/*.test.mjs
+git add -A && git commit   # only when every test passes
+```
+
+While `publishAt` is in the future, the generated article pages exist but
+carry `noindex, nofollow` and the article is excluded from the homepage
+archive, topic pages, sitemap, and feeds. The five-minute cron promotes
+the queue item to `published` when due; the site must then be regenerated
+and pushed for the article to become listed (see "Scheduled visibility").
+
+## Daily publishing checklist
+
+1. Process the oldest pending item in `article-requests.json` first, if
+   any (see "Requested articles").
+2. Add catalog entry + essay + queue item as above; never duplicate an
+   existing title or slug.
+3. Regenerate from a full-history checkout and run all tests.
+4. Commit and push only on a full test pass; do not hand-edit generated
+   pages to fix a failure — fix the source and regenerate.
+5. If a previously scheduled article became due today, regenerate and
+   push even when no new article was added.
