@@ -9,15 +9,28 @@ function getArticleCategory(article) {
   return category;
 }
 
+function normalizeSearchText(value) {
+  return String(value ?? "")
+    .normalize("NFKD")
+    .replace(/[\u064b-\u0652\u0640\u200c]/g, "")
+    .replace(/ي/g, "ی")
+    .replace(/ك/g, "ک")
+    .replace(/ى/g, "ی")
+    .replace(/ة/g, "ه")
+    .replace(/[۰-۹]/g, (digit) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(digit)))
+    .replace(/[٠-٩]/g, (digit) => String("٠١٢٣٤٥٦٧٨٩".indexOf(digit)))
+    .toLowerCase();
+}
+
 function renderArticleArchiveCards(language) {
   const dictionary = getDictionary(language);
   return articleCatalog.map((article) => {
     const category = getArticleCategory(article);
     const summary = article.summary[language] ?? article.summary.en;
     const pageUrl = getArticlePageUrl(article, language);
-    const searchText = [article.title, article.author, article.source,
+    const searchText = normalizeSearchText([article.title, article.author, article.source,
       ...Object.values(article.tags ?? {}).flat(),
-      ...Object.values(article.summary ?? {})].join(" ").toLowerCase();
+      ...Object.values(article.summary ?? {})].join(" "));
     return `
           <article class="article-card" data-article-topic="${category.id}" data-search-text="${escapeHtml(searchText)}">
             <div>
@@ -58,10 +71,11 @@ function filterArticleArchive(categoryId, language) {
   selectedArticleCategory = categoryId;
   window.history.replaceState({ ...window.history.state, articleCategory: categoryId }, "");
   let count = 0;
-  const query = articleSearchQuery.trim().toLowerCase();
+  const queryTokens = normalizeSearchText(articleSearchQuery).trim().split(/\s+/).filter(Boolean);
   articleListContainer?.querySelectorAll("[data-article-topic]").forEach((card) => {
     const matchesCategory = categoryId === "all" || card.dataset.articleTopic === categoryId;
-    const matchesQuery = !query || (card.dataset.searchText ?? "").includes(query);
+    const searchText = normalizeSearchText(card.dataset.searchText ?? "");
+    const matchesQuery = queryTokens.every((token) => searchText.includes(token));
     card.hidden = !(matchesCategory && matchesQuery);
     if (!card.hidden) count += 1;
   });
@@ -73,7 +87,8 @@ function filterArticleArchive(categoryId, language) {
     const label = articleCategories.find((category) => category.id === categoryId)?.label[language]
       ?? dictionary.articleAllTopicsLabel;
     const countLabel = dictionary.articleCountLabel.replace("{count}", count.toLocaleString(numberLocale(language)));
-    articleResultsStatus.innerHTML = `<span class="sr-only">${escapeHtml(label)}: </span>${escapeHtml(countLabel)}`;
+    const noResults = count === 0 ? ` ${dictionary.articleNoResultsLabel}` : "";
+    articleResultsStatus.innerHTML = `<span class="sr-only">${escapeHtml(label)}: </span>${escapeHtml(countLabel + noResults)}`;
   }
 }
 

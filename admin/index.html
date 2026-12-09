@@ -41,6 +41,8 @@
             شماره موبایل
             <input
               autocomplete="tel"
+              name="phone"
+              aria-describedby="auth-status"
               data-phone-input
               inputmode="tel"
               placeholder="09*********"
@@ -50,10 +52,10 @@
           <button class="button primary" type="button" data-request-code>ارسال کد ورود</button>
           <label>
             کد پیامکی
-            <input autocomplete="one-time-code" data-code-input inputmode="numeric" maxlength="6" placeholder="123456" />
+            <input autocomplete="one-time-code" name="code" aria-describedby="auth-status" data-code-input inputmode="numeric" maxlength="6" placeholder="123456" />
           </label>
           <button class="button" type="submit">ورود به داشبورد</button>
-          <p class="status" data-auth-status aria-live="polite"></p>
+          <p class="status" id="auth-status" data-auth-status aria-live="polite"></p>
         </form>
       </section>
 
@@ -80,7 +82,7 @@
 
         <details class="raw-panel">
           <summary>ویرایش JSON خام</summary>
-          <textarea data-raw-json spellcheck="false"></textarea>
+          <textarea data-raw-json spellcheck="false" aria-label="JSON خام محتوا"></textarea>
           <button class="button" type="button" data-apply-raw>اعمال JSON روی فرم</button>
         </details>
 

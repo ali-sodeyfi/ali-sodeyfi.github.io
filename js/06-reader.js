@@ -135,13 +135,13 @@ function renderArticleFeedback(article, language) {
       <form class="article-feedback-form" data-article-feedback-form action="mailto:${email}" method="post">
         <label class="article-feedback-field">
           <span>${escapeHtml(dictionary.articleFeedbackPlaceholder)}</span>
-          <textarea name="message" data-feedback-message rows="4" placeholder="${escapeHtml(dictionary.articleFeedbackPlaceholder)}"></textarea>
+          <textarea name="message" data-feedback-message rows="4" maxlength="2000" autocomplete="off" aria-describedby="article-feedback-status" placeholder="${escapeHtml(dictionary.articleFeedbackPlaceholder)}"></textarea>
         </label>
         <div class="article-feedback-form-footer">
           <span class="article-feedback-email-hint">${escapeHtml(dictionary.articleFeedbackEmailHint)}</span>
           <button class="button primary" type="submit">${escapeHtml(dictionary.articleFeedbackSubmit)}</button>
         </div>
-        <p class="article-feedback-status" data-feedback-status aria-live="polite"></p>
+        <p class="article-feedback-status" id="article-feedback-status" data-feedback-status aria-live="polite"></p>
       </form>
     </section>
   `;

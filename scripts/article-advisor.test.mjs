@@ -47,6 +47,6 @@ for (const language of languages) {
     assert.match(html, /data-advisor-form/);
     assert.match(html, /data-advisor-input/);
     assert.match(html, /data-advisor-log/);
-    assert.match(html, /<button[^>]+type="button"[^>]+data-advisor-submit/);
+    assert.match(html, /<button[^>]+type="submit"[^>]+data-advisor-submit/);
   });
 }

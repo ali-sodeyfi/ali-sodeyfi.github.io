@@ -127,10 +127,12 @@ function submitArticleFeedback(form) {
     if (status) {
       status.textContent = dictionary.articleFeedbackEmpty;
     }
+    messageField?.setAttribute("aria-invalid", "true");
     messageField?.focus();
     return;
   }
 
+  messageField?.removeAttribute("aria-invalid");
   const subject = `${root.dataset.feedbackTitle} | ${dictionary.articleFeedbackSubject}`;
   const body = `${message}\n\n${root.dataset.feedbackUrl}`;
   const mailto = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -171,11 +173,13 @@ function submitAdvisorQuery(event) {
   const query = advisorInput.value.trim();
   if (!query) {
     if (advisorError) advisorError.textContent = translations[language].advisorEmpty;
+    advisorInput.setAttribute("aria-invalid", "true");
     advisorInput.focus();
     return;
   }
 
   if (advisorError) advisorError.textContent = "";
+  advisorInput.removeAttribute("aria-invalid");
   const userMessage = appendAdvisorMessage(query, "article-advisor-message-user");
   renderAdvisorReply(rankAdvisorArticles(query), language);
   while (advisorLog.children.length > 7) {
@@ -187,7 +191,10 @@ function submitAdvisorQuery(event) {
 }
 
 articleAdvisor?.addEventListener("submit", submitAdvisorQuery);
-articleAdvisor?.querySelector("[data-advisor-submit]")?.addEventListener("click", submitAdvisorQuery);
+advisorInput?.addEventListener("input", () => {
+  advisorInput.removeAttribute("aria-invalid");
+  if (advisorError) advisorError.textContent = "";
+});
 
 dailyArticleContainer?.addEventListener("click", (event) => {
   const target = event.target instanceof Element ? event.target : null;

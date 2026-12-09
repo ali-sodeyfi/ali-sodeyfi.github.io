@@ -117,6 +117,13 @@ function createEmptyContent() {
   };
 }
 
+function normalizeDigits(value) {
+  return value
+    .replace(/[۰-۹]/g, (digit) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(digit)))
+    .replace(/[٠-٩]/g, (digit) => String("٠١٢٣٤٥٦٧٨٩".indexOf(digit)))
+    .replace(/[\s-]/g, "");
+}
+
 function setStatus(node, message, isError = false) {
   if (!node) {
     return;
@@ -281,12 +288,15 @@ async function loadContent() {
 }
 
 async function requestLoginCode() {
-  const phone = phoneInput.value.trim();
+  const phone = normalizeDigits(phoneInput.value.trim());
 
   if (!phone) {
     setStatus(authStatus, "شماره موبایل را وارد کن.", true);
+    phoneInput.setAttribute("aria-invalid", "true");
+    phoneInput.focus();
     return;
   }
+  phoneInput.removeAttribute("aria-invalid");
 
   requestCodeButton.disabled = true;
   setStatus(authStatus, "در حال ارسال کد...");
@@ -307,13 +317,18 @@ async function requestLoginCode() {
 async function verifyLogin(event) {
   event.preventDefault();
 
-  const phone = phoneInput.value.trim();
-  const code = codeInput.value.trim();
+  const phone = normalizeDigits(phoneInput.value.trim());
+  const code = normalizeDigits(codeInput.value.trim());
 
   if (!phone || !code) {
     setStatus(authStatus, "شماره و کد پیامکی را وارد کن.", true);
+    const missing = !phone ? phoneInput : codeInput;
+    missing.setAttribute("aria-invalid", "true");
+    missing.focus();
     return;
   }
+  phoneInput.removeAttribute("aria-invalid");
+  codeInput.removeAttribute("aria-invalid");
 
   setStatus(authStatus, "در حال بررسی کد...");
 

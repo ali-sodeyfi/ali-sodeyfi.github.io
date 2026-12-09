@@ -400,12 +400,12 @@
           </div>
           <form class="article-advisor-form" data-advisor-form>
             <label for="article-advisor-input" data-i18n="advisorInputLabel">مسئله یا سؤال تو</label>
-            <textarea id="article-advisor-input" name="problem" data-advisor-input rows="2" maxlength="500"></textarea>
+            <textarea id="article-advisor-input" name="problem" data-advisor-input rows="2" maxlength="500" autocomplete="off" aria-describedby="article-advisor-error"></textarea>
             <div class="article-advisor-footer">
               <p data-i18n="advisorPrivacy">این سایت متن را ارسال یا ذخیره نمی‌کند؛ تطبیق در مرورگر انجام می‌شود.</p>
-              <button class="button primary" type="button" data-advisor-submit data-i18n="advisorSubmit">پیشنهاد مقاله</button>
+              <button class="button primary" type="submit" data-advisor-submit data-i18n="advisorSubmit">پیشنهاد مقاله</button>
             </div>
-            <p class="article-advisor-error" data-advisor-error role="status"></p>
+            <p class="article-advisor-error" id="article-advisor-error" data-advisor-error role="status"></p>
           </form>
         </section>
 
@@ -417,9 +417,9 @@
             <p class="eyebrow" data-i18n="articleArchiveLabel">آرشیو مقاله‌ها</p>
             <p class="article-results-status" data-article-results role="status" aria-live="polite" aria-atomic="true"></p>
           </div>
-          <label class="article-search">
+          <label class="article-search" for="article-search">
             <span class="sr-only" data-i18n="articleSearchLabel">جستجو در مقاله‌ها</span>
-            <input type="search" data-article-search aria-label="جستجو در مقاله‌ها" placeholder="عنوان، نویسنده یا موضوع…" autocomplete="off" />
+            <input type="search" id="article-search" name="q" data-article-search aria-controls="article-archive-list" enterkeyhint="search" spellcheck="false" aria-label="جستجو در مقاله‌ها" placeholder="عنوان، نویسنده یا موضوع…" autocomplete="off" />
           </label>
           <div class="article-topic-filters" data-article-filters role="group" hidden></div>
           <!-- STATIC_TOPIC_LINKS_START -->
@@ -435,7 +435,7 @@
         </div>
         <div class="article-list" id="article-archive-list" data-article-list>
           <!-- STATIC_ARTICLE_LINKS_START -->
-          <article class="article-card" data-article-topic="leadership" data-search-text="persuade xor discover paul graham paul graham یادداشت تصمیم گزارش آزمایش یادگیری تیم decision memos experiment reports team learning مذكرات القرار تقارير التجارب تعلم الفريق برداشتی کوتاه درباره نوشتن برای کشف، همراه با مثال مستقل برای تبدیل گزارش آزمایش محصول به یک تصمیم قابل پیگیری. a brief adaptation on writing to discover, with an independent example of turning a product experiment report into a decision the team can follow up. معالجة موجزة للكتابة بهدف الاكتشاف، مع مثال مستقل لتحويل تقرير تجربة منتج إلى قرار يمكن للفريق متابعته.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="persuade xor discover paul graham paul graham یادداشت تصمیم گزارش آزمایش یادگیری تیم decision memos experiment reports team learning مذکرات القرار تقاریر التجارب تعلم الفریق برداشتی کوتاه درباره نوشتن برای کشف، همراه با مثال مستقل برای تبدیل گزارش آزمایش محصول به یک تصمیم قابل پیگیری. a brief adaptation on writing to discover, with an independent example of turning a product experiment report into a decision the team can follow up. معالجه موجزه للکتابه بهدف الاکتشاف، مع مثال مستقل لتحویل تقریر تجربه منتج إلی قرار یمکن للفریق متابعته.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/persuade-xor-discover/fa/">Persuade xor Discover</a></h3>
@@ -449,7 +449,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="a project of one&#039;s own paul graham paul graham پروژه شخصی نمونه اولیه اعتبارسنجی تقاضا personal projects prototypes demand validation مشاريع شخصية نماذج أولية اختبار الطلب برداشتی کوتاه درباره حس مالکیت بر کار، همراه با تمرین مستقل برای بررسی اینکه یک ابزار شخصی چه زمانی ارزش تبدیل‌شدن به محصول را دارد. a brief adaptation on ownership of work, with an independent exercise for deciding when a personal tool deserves to become a product. معالجة موجزة للشعور بملكية العمل، مع تمرين مستقل لتحديد متى تستحق أداة شخصية أن تتحول إلى منتج.">
+          <article class="article-card" data-article-topic="building" data-search-text="a project of one&#039;s own paul graham paul graham پروژه شخصی نمونه اولیه اعتبارسنجی تقاضا personal projects prototypes demand validation مشاریع شخصیه نماذج أولیه اختبار الطلب برداشتی کوتاه درباره حس مالکیت بر کار، همراه با تمرین مستقل برای بررسی اینکه یک ابزار شخصی چه زمانی ارزش تبدیلشدن به محصول را دارد. a brief adaptation on ownership of work, with an independent exercise for deciding when a personal tool deserves to become a product. معالجه موجزه للشعور بملکیه العمل، مع تمرین مستقل لتحدید متی تستحق أداه شخصیه أن تتحول إلی منتج.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/a-project-of-ones-own/fa/">A Project of One&#039;s Own</a></h3>
@@ -463,7 +463,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="keep your identity small paul graham paul graham تصمیم‌گیری تیمی فرضیه محصول بازنگری تصمیم team decisions product hypotheses decision review قرارات الفريق فرضيات المنتج مراجعة القرار برداشتی کوتاه درباره اثر هویت بر گفت‌وگو، همراه با تمرینی مستقل برای تبدیل اختلاف بر سر مسیر محصول به یک تصمیم قابل‌آزمون. a brief adaptation on identity and discussion, followed by an independent exercise for turning a product disagreement into a testable decision. معالجة موجزة لأثر الهوية في النقاش، يتبعها تمرين مستقل لتحويل خلاف حول مسار المنتج إلى قرار قابل للاختبار.">
+          <article class="article-card" data-article-topic="building" data-search-text="keep your identity small paul graham paul graham تصمیمگیری تیمی فرضیه محصول بازنگری تصمیم team decisions product hypotheses decision review قرارات الفریق فرضیات المنتج مراجعه القرار برداشتی کوتاه درباره اثر هویت بر گفتوگو، همراه با تمرینی مستقل برای تبدیل اختلاف بر سر مسیر محصول به یک تصمیم قابلآزمون. a brief adaptation on identity and discussion, followed by an independent exercise for turning a product disagreement into a testable decision. معالجه موجزه لأثر الهویه فی النقاش، یتبعها تمرین مستقل لتحویل خلاف حول مسار المنتج إلی قرار قابل للاختبار.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/keep-your-identity-small/fa/">Keep Your Identity Small</a></h3>
@@ -477,7 +477,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="great hackers paul graham paul graham استخدام فنی همکاری تیمی ارزیابی مهارت technical hiring team collaboration skill assessment التوظيف التقني تعاون الفريق تقييم المهارات برداشتی کوتاه از شناخت توانایی برنامه‌نویسان، همراه با تمرین مستقل برای طراحی یک جلسه همکاری فنی و تصمیم استخدام مبتنی بر شواهد. a brief adaptation on recognizing programming ability, followed by an independent exercise for a technical collaboration session and an evidence-based hiring decision. معالجة موجزة للتعرف على قدرة المبرمجين، يتبعها تمرين مستقل لتصميم جلسة تعاون تقني وقرار توظيف يستند إلى الأدلة.">
+          <article class="article-card" data-article-topic="building" data-search-text="great hackers paul graham paul graham استخدام فنی همکاری تیمی ارزیابی مهارت technical hiring team collaboration skill assessment التوظیف التقنی تعاون الفریق تقییم المهارات برداشتی کوتاه از شناخت توانایی برنامهنویسان، همراه با تمرین مستقل برای طراحی یک جلسه همکاری فنی و تصمیم استخدام مبتنی بر شواهد. a brief adaptation on recognizing programming ability, followed by an independent exercise for a technical collaboration session and an evidence-based hiring decision. معالجه موجزه للتعرف علی قدره المبرمجین، یتبعها تمرین مستقل لتصمیم جلسه تعاون تقنی وقرار توظیف یستند إلی الأدله.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/great-hackers/fa/">Great Hackers</a></h3>
@@ -491,7 +491,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="design and research paul graham paul graham طراحی محصول درخواست مشتری آزمون کاربردپذیری product design customer requests usability testing تصميم المنتج طلبات العملاء اختبار الاستخدام برداشتی کوتاه درباره طراحی برای نیاز کاربر، همراه با تمرین مستقل برای بررسی درخواست گزارش در نرم‌افزار مدیریت موجودی. a brief adaptation on designing for user needs, with an independent exercise for assessing a reporting request in inventory software. معالجة موجزة للتصميم وفق حاجة المستخدم، مع تمرين مستقل لفحص طلب تقرير في برنامج لإدارة المخزون.">
+          <article class="article-card" data-article-topic="product" data-search-text="design and research paul graham paul graham طراحی محصول درخواست مشتری آزمون کاربردپذیری product design customer requests usability testing تصمیم المنتج طلبات العملاء اختبار الاستخدام برداشتی کوتاه درباره طراحی برای نیاز کاربر، همراه با تمرین مستقل برای بررسی درخواست گزارش در نرمافزار مدیریت موجودی. a brief adaptation on designing for user needs, with an independent exercise for assessing a reporting request in inventory software. معالجه موجزه للتصمیم وفق حاجه المستخدم، مع تمرین مستقل لفحص طلب تقریر فی برنامج لإداره المخزون.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/design-and-research/fa/">Design and Research</a></h3>
@@ -505,7 +505,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="you weren&#039;t meant to have a boss paul graham paul graham اختیار عمل آزمایش محصول مسئولیت تیم initiative product experiments team ownership المبادرة تجارب المنتج مسؤولية الفريق برداشتی کوتاه درباره اختیار عمل در محیط کار، همراه با تمرین مستقل برای واگذاری یک آزمایش محصول با مرز تصمیم، مسئول و معیار روشن. a brief adaptation on initiative at work, followed by an independent exercise in delegating a product experiment with clear boundaries, ownership, and evidence. معالجة موجزة للمبادرة في العمل، يتبعها تمرين مستقل لتفويض تجربة منتج بحدود واضحة ومسؤول ومعيار قابل للفحص.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="you weren&#039;t meant to have a boss paul graham paul graham اختیار عمل آزمایش محصول مسیٔولیت تیم initiative product experiments team ownership المبادره تجارب المنتج مسؤولیه الفریق برداشتی کوتاه درباره اختیار عمل در محیط کار، همراه با تمرین مستقل برای واگذاری یک آزمایش محصول با مرز تصمیم، مسیٔول و معیار روشن. a brief adaptation on initiative at work, followed by an independent exercise in delegating a product experiment with clear boundaries, ownership, and evidence. معالجه موجزه للمبادره فی العمل، یتبعها تمرین مستقل لتفویض تجربه منتج بحدود واضحه ومسؤول ومعیار قابل للفحص.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/you-werent-meant-to-have-a-boss/fa/">You Weren&#039;t Meant to Have a Boss</a></h3>
@@ -519,7 +519,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="why there aren&#039;t more googles paul graham paul graham ارزیابی ایده شواهد محصول آزمون فرضیه idea evaluation product evidence hypothesis testing تقييم الأفكار أدلة المنتج اختبار الفرضيات برداشتی کوتاه درباره دشواری ارزیابی ایده‌های ناآشنا، همراه با تمرین مستقل برای تبدیل مخالفت به آزمون محصول در یک کارگاه تعمیرات. a brief adaptation on evaluating unfamiliar ideas, with an independent repair-workshop exercise for turning objections into product tests. معالجة موجزة لصعوبة تقييم الأفكار غير المألوفة، مع تمرين مستقل في ورشة إصلاح لتحويل الاعتراضات إلى اختبارات للمنتج.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="why there aren&#039;t more googles paul graham paul graham ارزیابی ایده شواهد محصول آزمون فرضیه idea evaluation product evidence hypothesis testing تقییم الأفکار أدله المنتج اختبار الفرضیات برداشتی کوتاه درباره دشواری ارزیابی ایدههای ناآشنا، همراه با تمرین مستقل برای تبدیل مخالفت به آزمون محصول در یک کارگاه تعمیرات. a brief adaptation on evaluating unfamiliar ideas, with an independent repair-workshop exercise for turning objections into product tests. معالجه موجزه لصعوبه تقییم الأفکار غیر المألوفه، مع تمرین مستقل فی ورشه إصلاح لتحویل الاعتراضات إلی اختبارات للمنتج.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/why-there-arent-more-googles/fa/">Why There Aren&#039;t More Googles</a></h3>
@@ -533,7 +533,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="the high-res society paul graham paul graham اختیار تصمیم زمان انتظار هماهنگی تیم decision authority waiting time team coordination صلاحية القرار وقت الانتظار تنسيق الفريق برداشتی کوتاه درباره سرعت تیم‌های کوچک، همراه با تمرین مستقل برای تعیین اختیار تصمیم، اندازه‌گیری زمان انتظار و بهبود راه‌اندازی حساب مشتری. a brief adaptation about small-team speed, with an independent exercise on decision authority, waiting time, and customer account setup. معالجة موجزة لسرعة الفرق الصغيرة، مع تمرين مستقل لتحديد صلاحية القرار وقياس الانتظار وتحسين إعداد حساب العميل.">
+          <article class="article-card" data-article-topic="building" data-search-text="the high-res society paul graham paul graham اختیار تصمیم زمان انتظار هماهنگی تیم decision authority waiting time team coordination صلاحیه القرار وقت الانتظار تنسیق الفریق برداشتی کوتاه درباره سرعت تیمهای کوچک، همراه با تمرین مستقل برای تعیین اختیار تصمیم، اندازهگیری زمان انتظار و بهبود راهاندازی حساب مشتری. a brief adaptation about small-team speed, with an independent exercise on decision authority, waiting time, and customer account setup. معالجه موجزه لسرعه الفرق الصغیره، مع تمرین مستقل لتحدید صلاحیه القرار وقیاس الانتظار وتحسین إعداد حساب العمیل.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-high-res-society/fa/">The High-Res Society</a></h3>
@@ -547,7 +547,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="the power of the marginal paul graham paul graham تیم کوچک آزمایش محصول اعتماد مشتری small teams product experiments customer trust فرق صغيرة تجارب المنتج ثقة العملاء برداشتی کوتاه درباره فرصت تیم‌های بیرون از جریان اصلی، همراه با تمرین مستقل برای آزمودن ابزار سفارش چاپ و تشخیص مانع اعتماد از نقص محصول. a brief adaptation about opportunities for outsiders, with an independent exercise for testing a print-order tool and separating trust barriers from product defects. معالجة موجزة لفرص الفرق خارج التيار السائد، مع تمرين مستقل لاختبار أداة لطلبات الطباعة والتمييز بين عوائق الثقة وعيوب المنتج.">
+          <article class="article-card" data-article-topic="building" data-search-text="the power of the marginal paul graham paul graham تیم کوچک آزمایش محصول اعتماد مشتری small teams product experiments customer trust فرق صغیره تجارب المنتج ثقه العملاء برداشتی کوتاه درباره فرصت تیمهای بیرون از جریان اصلی، همراه با تمرین مستقل برای آزمودن ابزار سفارش چاپ و تشخیص مانع اعتماد از نقص محصول. a brief adaptation about opportunities for outsiders, with an independent exercise for testing a print-order tool and separating trust barriers from product defects. معالجه موجزه لفرص الفرق خارج التیار السایٔد، مع تمرین مستقل لاختبار أداه لطلبات الطباعه والتمییز بین عوایٔق الثقه وعیوب المنتج.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-power-of-the-marginal/fa/">The Power of the Marginal</a></h3>
@@ -561,7 +561,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="a student&#039;s guide to startups paul graham paul graham پروژه دانشجویی آزمایش کاربرد همکاری تیمی student projects usage experiments team collaboration مشاريع طلابية تجارب الاستخدام التعاون داخل الفريق برداشت کوتاه از مقاله‌ای درباره شروع کارآفرینی در دوران دانشجویی، همراه با راهنمای مستقل برای آزمایش یک ابزار امانت تجهیزات و تصمیم درباره ادامه آن. a brief adaptation about student entrepreneurship, followed by an independent guide to testing an equipment-loan tool and deciding whether to continue. معالجة موجزة لمقالة عن ريادة الأعمال أثناء الدراسة، يتبعها دليل مستقل لاختبار أداة لإعارة المعدات واتخاذ قرار بشأن استمرارها.">
+          <article class="article-card" data-article-topic="building" data-search-text="a student&#039;s guide to startups paul graham paul graham پروژه دانشجویی آزمایش کاربرد همکاری تیمی student projects usage experiments team collaboration مشاریع طلابیه تجارب الاستخدام التعاون داخل الفریق برداشت کوتاه از مقالهای درباره شروع کارآفرینی در دوران دانشجویی، همراه با راهنمای مستقل برای آزمایش یک ابزار امانت تجهیزات و تصمیم درباره ادامه آن. a brief adaptation about student entrepreneurship, followed by an independent guide to testing an equipment-loan tool and deciding whether to continue. معالجه موجزه لمقاله عن ریاده الأعمال أثناء الدراسه، یتبعها دلیل مستقل لاختبار أداه لإعاره المعدات واتخاذ قرار بشأن استمرارها.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/a-students-guide-to-startups/fa/">A Student&#039;s Guide to Startups</a></h3>
@@ -575,7 +575,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="the submarine paul graham paul graham روابط عمومی سنجش جذب آزمایش کمپین public relations acquisition measurement campaign experiments العلاقات العامة قياس الاستقطاب تجارب الحملات برداشت کوتاه از نقش روابط عمومی در خبر، همراه با راهنمای مستقل برای طراحی یک آزمایش رسانه‌ای و پیگیری مسیر مخاطب تا استفاده از محصول. a brief adaptation on public relations and news, followed by an independent guide to testing a media campaign and tracking the path to product use. معالجة موجزة لدور العلاقات العامة في الأخبار، يتبعها دليل مستقل لاختبار حملة إعلامية وتتبع المسار إلى استخدام المنتج.">
+          <article class="article-card" data-article-topic="growth" data-search-text="the submarine paul graham paul graham روابط عمومی سنجش جذب آزمایش کمپین public relations acquisition measurement campaign experiments العلاقات العامه قیاس الاستقطاب تجارب الحملات برداشت کوتاه از نقش روابط عمومی در خبر، همراه با راهنمای مستقل برای طراحی یک آزمایش رسانهای و پیگیری مسیر مخاطب تا استفاده از محصول. a brief adaptation on public relations and news, followed by an independent guide to testing a media campaign and tracking the path to product use. معالجه موجزه لدور العلاقات العامه فی الأخبار، یتبعها دلیل مستقل لاختبار حمله إعلامیه وتتبع المسار إلی استخدام المنتج.">
             <div>
               <span class="article-category-label">رشد و مشتری</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-submarine/fa/">The Submarine</a></h3>
@@ -589,7 +589,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="how to write usefully paul graham paul graham یادداشت تصمیم هماهنگی تیم ثبت فرضیه decision memos team coordination assumption tracking مذكرات القرار تنسيق الفريق تسجيل الافتراضات برداشت کوتاه از نوشتن مفید، همراه با تمرین مستقل برای تبدیل اختلاف فروش و محصول به یادداشت تصمیم، مسئول اجرا و زمان بازبینی. a brief adaptation on useful writing, with an independent exercise for turning a sales–product disagreement into a decision memo with an owner and review date. معالجة موجزة عن الكتابة المفيدة، مع تمرين مستقل لتحويل خلاف المبيعات والمنتج إلى مذكرة قرار لها مسؤول وموعد مراجعة.">
+          <article class="article-card" data-article-topic="building" data-search-text="how to write usefully paul graham paul graham یادداشت تصمیم هماهنگی تیم ثبت فرضیه decision memos team coordination assumption tracking مذکرات القرار تنسیق الفریق تسجیل الافتراضات برداشت کوتاه از نوشتن مفید، همراه با تمرین مستقل برای تبدیل اختلاف فروش و محصول به یادداشت تصمیم، مسیٔول اجرا و زمان بازبینی. a brief adaptation on useful writing, with an independent exercise for turning a sales–product disagreement into a decision memo with an owner and review date. معالجه موجزه عن الکتابه المفیده، مع تمرین مستقل لتحویل خلاف المبیعات والمنتج إلی مذکره قرار لها مسؤول وموعد مراجعه.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-write-usefully/fa/">How to Write Usefully</a></h3>
@@ -603,7 +603,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="what i&#039;ve learned from users paul graham paul graham تشخیص مسئله ریزش کاربر آزمون محصول problem diagnosis user abandonment product experiments تشخيص المشكلة تسرب المستخدمين تجارب المنتج برداشتی کوتاه از یادگیری از کاربران، همراه با تمرین مستقل برای تشخیص علت رهاکردن محصول و طراحی یک آزمون قابل بررسی. a brief adaptation on learning from users, followed by an independent exercise in diagnosing abandonment and designing a reviewable experiment. معالجة موجزة عن التعلم من المستخدمين، يتبعها تمرين مستقل لتشخيص ترك المنتج وتصميم تجربة قابلة للمراجعة.">
+          <article class="article-card" data-article-topic="product" data-search-text="what i&#039;ve learned from users paul graham paul graham تشخیص مسیٔله ریزش کاربر آزمون محصول problem diagnosis user abandonment product experiments تشخیص المشکله تسرب المستخدمین تجارب المنتج برداشتی کوتاه از یادگیری از کاربران، همراه با تمرین مستقل برای تشخیص علت رهاکردن محصول و طراحی یک آزمون قابل بررسی. a brief adaptation on learning from users, followed by an independent exercise in diagnosing abandonment and designing a reviewable experiment. معالجه موجزه عن التعلم من المستخدمین، یتبعها تمرین مستقل لتشخیص ترک المنتج وتصمیم تجربه قابله للمراجعه.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/what-ive-learned-from-users/fa/">What I&#039;ve Learned from Users</a></h3>
@@ -617,7 +617,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="hiring is obsolete paul graham paul graham شواهد توان تیم تحویل محصول تیم تازه‌کار team capability product delivery new teams قدرة الفريق تسليم المنتج فرق جديدة برداشت کوتاه از مقاله، همراه با تمرین مستقل برای ثبت شواهد توان یک تیم تازه‌کار در تحویل و نگهداری محصول. a brief adaptation with an independent exercise for documenting how a new team delivers and maintains a product. معالجة موجزة مع تمرين مستقل لتوثيق قدرة فريق جديد على تسليم منتج وصيانته.">
+          <article class="article-card" data-article-topic="building" data-search-text="hiring is obsolete paul graham paul graham شواهد توان تیم تحویل محصول تیم تازهکار team capability product delivery new teams قدره الفریق تسلیم المنتج فرق جدیده برداشت کوتاه از مقاله، همراه با تمرین مستقل برای ثبت شواهد توان یک تیم تازهکار در تحویل و نگهداری محصول. a brief adaptation with an independent exercise for documenting how a new team delivers and maintains a product. معالجه موجزه مع تمرین مستقل لتوثیق قدره فریق جدید علی تسلیم منتج وصیانته.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/hiring-is-obsolete/fa/">Hiring is Obsolete</a></h3>
@@ -631,7 +631,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="frighteningly ambitious startup ideas paul graham paul graham انتخاب مسئله آزمون تقاضا دامنه محصول problem selection demand testing product scope اختيار المشكلة اختبار الطلب نطاق المنتج برداشت کوتاه از ایده مقاله، همراه با تمرین مستقل برای ارزیابی یک پایلوت خدماتی، هزینه اجرای آن و تصمیم ادامه یا توقف. a brief adaptation with an independent exercise for evaluating a service pilot, its delivery costs, and a decision to continue or stop. معالجة موجزة مع تمرين مستقل لتقييم تجربة خدمية وتكلفة تنفيذها واتخاذ قرار الاستمرار أو التوقف.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="frighteningly ambitious startup ideas paul graham paul graham انتخاب مسیٔله آزمون تقاضا دامنه محصول problem selection demand testing product scope اختیار المشکله اختبار الطلب نطاق المنتج برداشت کوتاه از ایده مقاله، همراه با تمرین مستقل برای ارزیابی یک پایلوت خدماتی، هزینه اجرای آن و تصمیم ادامه یا توقف. a brief adaptation with an independent exercise for evaluating a service pilot, its delivery costs, and a decision to continue or stop. معالجه موجزه مع تمرین مستقل لتقییم تجربه خدمیه وتکلفه تنفیذها واتخاذ قرار الاستمرار أو التوقف.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/frighteningly-ambitious-startup-ideas/fa/">Frighteningly Ambitious Startup Ideas</a></h3>
@@ -645,7 +645,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="the python paradox paul graham paul graham استخدام فنی شواهد مهارت طراحی مصاحبه technical hiring skill evidence interview design التوظيف التقني أدلة المهارة تصميم المقابلات برداشتی کوتاه از یک ایده تاریخی درباره انتخاب ابزار، همراه با تمرین مستقل برای طراحی مصاحبه فنی و ثبت شواهد مهارت. a brief adaptation of a historical idea about tool choice, with an independent exercise for designing technical interviews and recording evidence of skill. معالجة موجزة لفكرة تاريخية عن اختيار الأدوات، مع تمرين مستقل لتصميم المقابلات التقنية وتسجيل أدلة المهارة.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="the python paradox paul graham paul graham استخدام فنی شواهد مهارت طراحی مصاحبه technical hiring skill evidence interview design التوظیف التقنی أدله المهاره تصمیم المقابلات برداشتی کوتاه از یک ایده تاریخی درباره انتخاب ابزار، همراه با تمرین مستقل برای طراحی مصاحبه فنی و ثبت شواهد مهارت. a brief adaptation of a historical idea about tool choice, with an independent exercise for designing technical interviews and recording evidence of skill. معالجه موجزه لفکره تاریخیه عن اختیار الأدوات، مع تمرین مستقل لتصمیم المقابلات التقنیه وتسجیل أدله المهاره.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-python-paradox/fa/">The Python Paradox</a></h3>
@@ -659,7 +659,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="why startup hubs work paul graham paul graham شبکه حرفه‌ای حل مسئله ارزیابی همکاری professional networks problem solving evaluating collaboration الشبكات المهنية حل المشكلات تقييم التعاون برداشتی کوتاه درباره نقش جامعه کارآفرینی، همراه با تمرین مستقل برای ارزیابی یک جلسه حل مسئله و پیگیری نتیجه آن. a brief adaptation on startup communities, with an independent exercise for evaluating a problem-solving session and following through. معالجة موجزة لدور مجتمع الشركات الناشئة، مع تمرين مستقل لتقييم جلسة حل مشكلة ومتابعة نتيجتها.">
+          <article class="article-card" data-article-topic="building" data-search-text="why startup hubs work paul graham paul graham شبکه حرفهای حل مسیٔله ارزیابی همکاری professional networks problem solving evaluating collaboration الشبکات المهنیه حل المشکلات تقییم التعاون برداشتی کوتاه درباره نقش جامعه کارآفرینی، همراه با تمرین مستقل برای ارزیابی یک جلسه حل مسیٔله و پیگیری نتیجه آن. a brief adaptation on startup communities, with an independent exercise for evaluating a problem-solving session and following through. معالجه موجزه لدور مجتمع الشرکات الناشیٔه، مع تمرین مستقل لتقییم جلسه حل مشکله ومتابعه نتیجتها.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/why-startup-hubs-work/fa/">Why Startup Hubs Work</a></h3>
@@ -673,7 +673,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="disconnecting distraction paul graham paul graham تمرکز تیم پوشش پشتیبانی آزمایش فرایند team focus support coverage process experiments تركيز الفريق تغطية الدعم تجارب العمل برداشتی کوتاه از مقاله درباره حواس‌پرتی، با حفظ یادداشت اصلاحی نویسنده و تمرین مستقل برای آزمایش زمان تمرکز در یک تیم کوچک. a brief adaptation on distraction, preserving the author’s correction, with an independent exercise for testing focus time in a small team. معالجة موجزة لمقالة عن التشتت، مع توضيح تصحيح الكاتب وتمرين مستقل لاختبار وقت التركيز في فريق صغير.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="disconnecting distraction paul graham paul graham تمرکز تیم پوشش پشتیبانی آزمایش فرایند team focus support coverage process experiments ترکیز الفریق تغطیه الدعم تجارب العمل برداشتی کوتاه از مقاله درباره حواسپرتی، با حفظ یادداشت اصلاحی نویسنده و تمرین مستقل برای آزمایش زمان تمرکز در یک تیم کوچک. a brief adaptation on distraction, preserving the author’s correction, with an independent exercise for testing focus time in a small team. معالجه موجزه لمقاله عن التشتت، مع توضیح تصحیح الکاتب وتمرین مستقل لاختبار وقت الترکیز فی فریق صغیر.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/disconnecting-distraction/fa/">Disconnecting Distraction</a></h3>
@@ -687,7 +687,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="mean people fail paul graham paul graham مدیریت اختلاف بازخورد تصمیم انتشار disagreement feedback release decisions إدارة الخلاف الملاحظات قرار الإطلاق برداشتی کوتاه درباره هزینه بدرفتاری در شرکت، همراه با تمرین مستقل برای رسیدگی به اختلاف و تصمیم انتشار محصول. a brief adaptation on the cost of meanness in a company, with an independent exercise for handling disagreement and release decisions. معالجة موجزة لتكلفة سوء المعاملة في الشركة، مع تمرين مستقل لإدارة الخلاف واتخاذ قرار إطلاق المنتج.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="mean people fail paul graham paul graham مدیریت اختلاف بازخورد تصمیم انتشار disagreement feedback release decisions إداره الخلاف الملاحظات قرار الإطلاق برداشتی کوتاه درباره هزینه بدرفتاری در شرکت، همراه با تمرین مستقل برای رسیدگی به اختلاف و تصمیم انتشار محصول. a brief adaptation on the cost of meanness in a company, with an independent exercise for handling disagreement and release decisions. معالجه موجزه لتکلفه سوء المعامله فی الشرکه، مع تمرین مستقل لإداره الخلاف واتخاذ قرار إطلاق المنتج.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/mean-people-fail/fa/">Mean People Fail</a></h3>
@@ -701,7 +701,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="why smart people have bad ideas paul graham paul graham انتخاب مسئله مقایسه فرصت‌ها شواهد خرید problem selection opportunity comparison buying evidence اختيار المشكلة مقارنة الفرص أدلة الشراء برداشتی کوتاه درباره فاصله توان ساختن و انتخاب مسئله، همراه با تمرین مستقل برای مقایسه سه فرصت پیش از تعهد تیم. a brief adaptation on building ability and problem selection, followed by an independent exercise for comparing three opportunities before committing a team. معالجة موجزة للفارق بين القدرة على البناء واختيار المشكلة، يتبعها تمرين مستقل لمقارنة ثلاث فرص قبل التزام الفريق.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="why smart people have bad ideas paul graham paul graham انتخاب مسیٔله مقایسه فرصتها شواهد خرید problem selection opportunity comparison buying evidence اختیار المشکله مقارنه الفرص أدله الشراء برداشتی کوتاه درباره فاصله توان ساختن و انتخاب مسیٔله، همراه با تمرین مستقل برای مقایسه سه فرصت پیش از تعهد تیم. a brief adaptation on building ability and problem selection, followed by an independent exercise for comparing three opportunities before committing a team. معالجه موجزه للفارق بین القدره علی البناء واختیار المشکله، یتبعها تمرین مستقل لمقارنه ثلاث فرص قبل التزام الفریق.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/why-smart-people-have-bad-ideas/fa/">Why Smart People Have Bad Ideas</a></h3>
@@ -715,7 +715,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="six principles for making new things paul graham paul graham نسخه اولیه دامنه محصول یادگیری از استفاده first release product scope learning from use الإصدار الأول نطاق المنتج التعلم من الاستخدام برداشتی کوتاه از شش اصل ساختن چیزهای تازه، همراه با تمرین مستقل برای طراحی و ارزیابی یک نسخه اولیه محدود. a brief adaptation of six principles for making new things, with an independent exercise for evaluating a limited first release. معالجة موجزة لستة مبادئ لصنع أشياء جديدة، مع تمرين مستقل لتقييم إصدار أول محدود.">
+          <article class="article-card" data-article-topic="product" data-search-text="six principles for making new things paul graham paul graham نسخه اولیه دامنه محصول یادگیری از استفاده first release product scope learning from use الإصدار الأول نطاق المنتج التعلم من الاستخدام برداشتی کوتاه از شش اصل ساختن چیزهای تازه، همراه با تمرین مستقل برای طراحی و ارزیابی یک نسخه اولیه محدود. a brief adaptation of six principles for making new things, with an independent exercise for evaluating a limited first release. معالجه موجزه لسته مبادیٔ لصنع أشیاء جدیده، مع تمرین مستقل لتقییم إصدار أول محدود.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/six-principles-for-making-new-things/fa/">Six Principles for Making New Things</a></h3>
@@ -729,7 +729,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="novelty and heresy paul graham paul graham فرض محصول آزمایش محدود شواهد مشتری product assumptions bounded experiments customer evidence افتراضات المنتج تجارب محدودة أدلة العملاء برداشتی کوتاه از نوآوری و مخالفت با باورهای جاافتاده، همراه با تمرین مستقل برای سنجیدن یک فرض محصول پیش از سرمایه‌گذاری روی آن. a brief adaptation on novelty and established beliefs, with an independent exercise for testing a product assumption before investing in it. معالجة موجزة للجديد والمعتقدات الراسخة، مع تمرين مستقل لاختبار افتراض عن المنتج قبل الاستثمار فيه.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="novelty and heresy paul graham paul graham فرض محصول آزمایش محدود شواهد مشتری product assumptions bounded experiments customer evidence افتراضات المنتج تجارب محدوده أدله العملاء برداشتی کوتاه از نوآوری و مخالفت با باورهای جاافتاده، همراه با تمرین مستقل برای سنجیدن یک فرض محصول پیش از سرمایهگذاری روی آن. a brief adaptation on novelty and established beliefs, with an independent exercise for testing a product assumption before investing in it. معالجه موجزه للجدید والمعتقدات الراسخه، مع تمرین مستقل لاختبار افتراض عن المنتج قبل الاستثمار فیه.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/novelty-and-heresy/fa/">Novelty and Heresy</a></h3>
@@ -743,7 +743,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="what we look for in founders paul graham paul graham هم‌بنیان‌گذار همکاری آزمایشی تصمیم مشترک cofounders trial collaboration shared decisions الشركاء المؤسسون تعاون تجريبي قرارات مشتركة برداشتی کوتاه درباره ویژگی‌های بنیان‌گذاران، همراه با تمرین مستقل برای سنجیدن همکاری، پیگیری و تصمیم‌گیری مشترک پیش از شروع شرکت. a brief adaptation on founder qualities, with an independent exercise for evaluating collaboration, follow-through, and shared decisions before starting a company. معالجة موجزة لصفات المؤسسين، مع تمرين مستقل لتقييم التعاون والمتابعة واتخاذ القرارات المشتركة قبل تأسيس الشركة.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="what we look for in founders paul graham paul graham همبنیانگذار همکاری آزمایشی تصمیم مشترک cofounders trial collaboration shared decisions الشرکاء المؤسسون تعاون تجریبی قرارات مشترکه برداشتی کوتاه درباره ویژگیهای بنیانگذاران، همراه با تمرین مستقل برای سنجیدن همکاری، پیگیری و تصمیمگیری مشترک پیش از شروع شرکت. a brief adaptation on founder qualities, with an independent exercise for evaluating collaboration, follow-through, and shared decisions before starting a company. معالجه موجزه لصفات المؤسسین، مع تمرین مستقل لتقییم التعاون والمتابعه واتخاذ القرارات المشترکه قبل تأسیس الشرکه.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/what-we-look-for-in-founders/fa/">What We Look for in Founders</a></h3>
@@ -757,7 +757,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="how to lose time and money paul graham paul graham اولویت تیم خروجی قابل بررسی بازبینی کار team priorities reviewable outcomes work reviews أولويات الفريق نتائج قابلة للمراجعة مراجعة العمل برداشتی کوتاه درباره کارهایی که ظاهر مفید دارند، همراه با تمرین مستقل برای بررسی خروجی جلسه‌ها، گزارش‌ها و درخواست‌های داخلی تیم. a brief adaptation about apparently useful work, followed by an independent exercise for reviewing team meetings, reports, and internal requests. معالجة موجزة للعمل الذي يبدو مفيدا، مع تمرين مستقل لمراجعة نتائج اجتماعات الفريق وتقاريره وطلباته الداخلية.">
+          <article class="article-card" data-article-topic="building" data-search-text="how to lose time and money paul graham paul graham اولویت تیم خروجی قابل بررسی بازبینی کار team priorities reviewable outcomes work reviews أولویات الفریق نتایٔج قابله للمراجعه مراجعه العمل برداشتی کوتاه درباره کارهایی که ظاهر مفید دارند، همراه با تمرین مستقل برای بررسی خروجی جلسهها، گزارشها و درخواستهای داخلی تیم. a brief adaptation about apparently useful work, followed by an independent exercise for reviewing team meetings, reports, and internal requests. معالجه موجزه للعمل الذی یبدو مفیدا، مع تمرین مستقل لمراجعه نتایٔج اجتماعات الفریق وتقاریره وطلباته الداخلیه.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-lose-time-and-money/fa/">How to Lose Time and Money</a></h3>
@@ -771,7 +771,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="why to start a startup in a bad economy paul graham paul graham آزمایش تقاضا بودجه مشتری تصمیم پایلوت demand tests customer budgets pilot decisions اختبار الطلب ميزانية العميل قرارات التجربة برداشتی کوتاه از مقاله‌ای درباره شروع شرکت در رکود، همراه با تمرین مستقل برای تفکیک نیاز مشتری از توان خرید و تعیین شرایط ادامه یک پایلوت. a brief adaptation of an essay on starting during a downturn, followed by an independent exercise on separating customer need from buying capacity and setting pilot decision criteria. معالجة موجزة لمقال عن تأسيس شركة أثناء الركود، تتبعها تجربة مستقلة لفصل حاجة العميل عن قدرته على الشراء وتحديد شروط استمرار مشروع تجريبي.">
+          <article class="article-card" data-article-topic="building" data-search-text="why to start a startup in a bad economy paul graham paul graham آزمایش تقاضا بودجه مشتری تصمیم پایلوت demand tests customer budgets pilot decisions اختبار الطلب میزانیه العمیل قرارات التجربه برداشتی کوتاه از مقالهای درباره شروع شرکت در رکود، همراه با تمرین مستقل برای تفکیک نیاز مشتری از توان خرید و تعیین شرایط ادامه یک پایلوت. a brief adaptation of an essay on starting during a downturn, followed by an independent exercise on separating customer need from buying capacity and setting pilot decision criteria. معالجه موجزه لمقال عن تأسیس شرکه أثناء الرکود، تتبعها تجربه مستقله لفصل حاجه العمیل عن قدرته علی الشراء وتحدید شروط استمرار مشروع تجریبی.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/why-to-start-a-startup-in-a-bad-economy/fa/">Why to Start a Startup in a Bad Economy</a></h3>
@@ -785,7 +785,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="the airbnbs paul graham paul graham مشاهده مشتری آزمایش محصول ثبت شواهد customer observation product experiments evidence logs ملاحظة العملاء تجارب المنتج تسجيل الأدلة برداشتی کوتاه از تجربه بنیان‌گذاران airbnb، همراه با راهنمای مستقل برای مشاهده کار مشتری، جداکردن واقعیت از تفسیر و سنجش یک تغییر محدود در محصول. a brief adaptation of the airbnb founders’ experience, followed by an independent guide to observing customer work, separating facts from interpretations, and evaluating a bounded product change. معالجة موجزة لتجربة مؤسسي airbnb، تتبعها خطوات مستقلة لملاحظة عمل العميل وفصل الوقائع عن التفسير وتقييم تغيير محدود في المنتج.">
+          <article class="article-card" data-article-topic="product" data-search-text="the airbnbs paul graham paul graham مشاهده مشتری آزمایش محصول ثبت شواهد customer observation product experiments evidence logs ملاحظه العملاء تجارب المنتج تسجیل الأدله برداشتی کوتاه از تجربه بنیانگذاران airbnb، همراه با راهنمای مستقل برای مشاهده کار مشتری، جداکردن واقعیت از تفسیر و سنجش یک تغییر محدود در محصول. a brief adaptation of the airbnb founders’ experience, followed by an independent guide to observing customer work, separating facts from interpretations, and evaluating a bounded product change. معالجه موجزه لتجربه مؤسسی airbnb، تتبعها خطوات مستقله لملاحظه عمل العمیل وفصل الوقایٔع عن التفسیر وتقییم تغییر محدود فی المنتج.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-airbnbs/fa/">The Airbnbs</a></h3>
@@ -799,7 +799,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="the other half of &quot;artists ship&quot; paul graham paul graham فرایند انتشار اختیار تصمیم بازبینی کنترل‌ها release process decision ownership reviewing controls عملية الإطلاق صلاحية القرار مراجعة الضوابط برداشتی کوتاه درباره هزینه کنترل‌های سازمانی، همراه با راهنمای عملی مستقل برای ثبت صف انتشار، تعیین مسئول تصمیم و آزمایش یک مسیر محدود برای تغییرات برگشت‌پذیر. a brief adaptation on the cost of organizational checks, followed by an independent guide to mapping a release queue, assigning decision ownership, and testing a bounded path for reversible changes. معالجة موجزة لتكلفة الضوابط التنظيمية، تتبعها خطوات مستقلة لرسم طابور الإطلاق وتحديد صاحب القرار وتجربة مسار محدود للتغييرات القابلة للتراجع.">
+          <article class="article-card" data-article-topic="building" data-search-text="the other half of &quot;artists ship&quot; paul graham paul graham فرایند انتشار اختیار تصمیم بازبینی کنترلها release process decision ownership reviewing controls عملیه الإطلاق صلاحیه القرار مراجعه الضوابط برداشتی کوتاه درباره هزینه کنترلهای سازمانی، همراه با راهنمای عملی مستقل برای ثبت صف انتشار، تعیین مسیٔول تصمیم و آزمایش یک مسیر محدود برای تغییرات برگشتپذیر. a brief adaptation on the cost of organizational checks, followed by an independent guide to mapping a release queue, assigning decision ownership, and testing a bounded path for reversible changes. معالجه موجزه لتکلفه الضوابط التنظیمیه، تتبعها خطوات مستقله لرسم طابور الإطلاق وتحدید صاحب القرار وتجربه مسار محدود للتغییرات القابله للتراجع.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-other-half-of-artists-ship/fa/">The Other Half of &quot;Artists Ship&quot;</a></h3>
@@ -813,7 +813,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="why to not not start a startup paul graham paul graham آمادگی بنیان‌گذار آزمایش محدود تصمیم شروع founder readiness bounded experiments starting decisions استعداد المؤسس تجارب محدودة قرار البدء برداشتی کوتاه درباره تفکیک تردیدهای شروع، همراه با تمرین مستقل برای ساخت برگه شواهد، تعیین مرز آزمایش و تصمیم روشن درباره قدم بعدی. a brief adaptation on separating doubts about starting, with an independent exercise for building an evidence sheet, bounding an experiment, and deciding the next step. معالجة موجزة حول تفكيك التردد قبل البدء، مع تمرين مستقل لإعداد ورقة أدلة وتحديد حدود التجربة واتخاذ قرار بشأن الخطوة التالية.">
+          <article class="article-card" data-article-topic="building" data-search-text="why to not not start a startup paul graham paul graham آمادگی بنیانگذار آزمایش محدود تصمیم شروع founder readiness bounded experiments starting decisions استعداد المؤسس تجارب محدوده قرار البدء برداشتی کوتاه درباره تفکیک تردیدهای شروع، همراه با تمرین مستقل برای ساخت برگه شواهد، تعیین مرز آزمایش و تصمیم روشن درباره قدم بعدی. a brief adaptation on separating doubts about starting, with an independent exercise for building an evidence sheet, bounding an experiment, and deciding the next step. معالجه موجزه حول تفکیک التردد قبل البدء، مع تمرین مستقل لإعداد ورقه أدله وتحدید حدود التجربه واتخاذ قرار بشأن الخطوه التالیه.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/why-to-not-not-start-a-startup/fa/">Why to Not Not Start a Startup</a></h3>
@@ -827,7 +827,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="the anatomy of determination paul graham paul graham انضباط اجرایی تعهدهای تیم بازبینی تصمیم execution discipline team commitments decision review انضباط التنفيذ التزامات الفريق مراجعة القرار برداشتی کوتاه درباره عزم و انضباط، همراه با تمرین مستقل برای ثبت تعهدهای تیم، آشکارکردن وابستگی‌ها و تصمیم درباره کارهای عقب‌افتاده. a brief adaptation on determination and discipline, with an independent exercise for recording team commitments, exposing dependencies, and deciding what to do with overdue work. معالجة موجزة حول العزم والانضباط، مع تمرين مستقل لتسجيل التزامات الفريق وكشف الاعتماد بين المهام واتخاذ قرار بشأن العمل المتأخر.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="the anatomy of determination paul graham paul graham انضباط اجرایی تعهدهای تیم بازبینی تصمیم execution discipline team commitments decision review انضباط التنفیذ التزامات الفریق مراجعه القرار برداشتی کوتاه درباره عزم و انضباط، همراه با تمرین مستقل برای ثبت تعهدهای تیم، آشکارکردن وابستگیها و تصمیم درباره کارهای عقبافتاده. a brief adaptation on determination and discipline, with an independent exercise for recording team commitments, exposing dependencies, and deciding what to do with overdue work. معالجه موجزه حول العزم والانضباط، مع تمرین مستقل لتسجیل التزامات الفریق وکشف الاعتماد بین المهام واتخاذ قرار بشأن العمل المتأخر.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-anatomy-of-determination/fa/">The Anatomy of Determination</a></h3>
@@ -841,7 +841,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="funding" data-search-text="how to present to investors paul graham paul graham ارائه به سرمایه‌گذار وضوح پیام آزمون فهم investor presentation message clarity comprehension testing عرض للمستثمرين وضوح الرسالة اختبار الفهم برداشتی کوتاه درباره روشن‌بودن ارائه، همراه با تمرین مستقل برای آزمودن برداشت مخاطب، ردیابی ادعاها و تبدیل ابهام‌های جلسه به کار مشخص. a brief adaptation on presentation clarity, with an independent exercise for testing audience understanding, tracing claims, and turning meeting ambiguities into assigned work. معالجة موجزة حول وضوح العرض، مع تمرين مستقل لاختبار فهم الجمهور وتتبع الادعاءات وتحويل غموض الاجتماع إلى مهام محددة.">
+          <article class="article-card" data-article-topic="funding" data-search-text="how to present to investors paul graham paul graham ارایٔه به سرمایهگذار وضوح پیام آزمون فهم investor presentation message clarity comprehension testing عرض للمستثمرین وضوح الرساله اختبار الفهم برداشتی کوتاه درباره روشنبودن ارایٔه، همراه با تمرین مستقل برای آزمودن برداشت مخاطب، ردیابی ادعاها و تبدیل ابهامهای جلسه به کار مشخص. a brief adaptation on presentation clarity, with an independent exercise for testing audience understanding, tracing claims, and turning meeting ambiguities into assigned work. معالجه موجزه حول وضوح العرض، مع تمرین مستقل لاختبار فهم الجمهور وتتبع الادعاءات وتحویل غموض الاجتماع إلی مهام محدده.">
             <div>
               <span class="article-category-label">سرمایه و سهام</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-present-to-investors/fa/">How to Present to Investors</a></h3>
@@ -855,7 +855,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="the trouble with the segway paul graham paul graham پذیرش محصول محیط استفاده آزمون میدانی product adoption usage context field testing تبني المنتج سياق الاستخدام اختبار ميداني برداشتی کوتاه درباره پذیرش اجتماعی محصول، همراه با تمرین مستقل برای آزمایش گزارش صوتی تعمیرکاران: مشاهده موقعیت استفاده، سنجش کیفیت گزارش و تعیین شرط ادامه آزمایش. a short adaptation on social acceptance, followed by an independent field exercise for technician voice reports: observe usage context, check report quality, and set a continuation rule. معالجة موجزة حول القبول الاجتماعي، يتبعها تمرين مستقل لاختبار التقارير الصوتية للفنيين: مراقبة سياق الاستخدام وفحص جودة التقرير وتحديد شرط استمرار التجربة.">
+          <article class="article-card" data-article-topic="product" data-search-text="the trouble with the segway paul graham paul graham پذیرش محصول محیط استفاده آزمون میدانی product adoption usage context field testing تبنی المنتج سیاق الاستخدام اختبار میدانی برداشتی کوتاه درباره پذیرش اجتماعی محصول، همراه با تمرین مستقل برای آزمایش گزارش صوتی تعمیرکاران: مشاهده موقعیت استفاده، سنجش کیفیت گزارش و تعیین شرط ادامه آزمایش. a short adaptation on social acceptance, followed by an independent field exercise for technician voice reports: observe usage context, check report quality, and set a continuation rule. معالجه موجزه حول القبول الاجتماعی، یتبعها تمرین مستقل لاختبار التقاریر الصوتیه للفنیین: مراقبه سیاق الاستخدام وفحص جوده التقریر وتحدید شرط استمرار التجربه.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-trouble-with-the-segway/fa/">The Trouble with the Segway</a></h3>
@@ -869,7 +869,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="holding a program in one&#039;s head paul graham paul graham فهم محصول دوباره‌کاری مالکیت تصمیم product understanding rework decision ownership فهم المنتج إعادة العمل مسؤولية القرار فهم مشترک پیش از تغییر محصول: اقتباسی کوتاه و تمرین مستقل برای تیم نرم‌افزار نوبت‌دهی؛ ثبت قواعد، سنجش اختلاف برداشت و تصمیم درباره دوباره‌کاری. understanding before changing a product: a short adaptation and an independent booking-software exercise covering rules, interpretation gaps, and rework decisions. الفهم قبل تعديل المنتج: معالجة موجزة وتمرين مستقل لفريق برنامج حجز المواعيد، لتسجيل القواعد وقياس اختلاف الفهم واتخاذ قرار بشأن إعادة العمل.">
+          <article class="article-card" data-article-topic="building" data-search-text="holding a program in one&#039;s head paul graham paul graham فهم محصول دوبارهکاری مالکیت تصمیم product understanding rework decision ownership فهم المنتج إعاده العمل مسؤولیه القرار فهم مشترک پیش از تغییر محصول: اقتباسی کوتاه و تمرین مستقل برای تیم نرمافزار نوبتدهی؛ ثبت قواعد، سنجش اختلاف برداشت و تصمیم درباره دوبارهکاری. understanding before changing a product: a short adaptation and an independent booking-software exercise covering rules, interpretation gaps, and rework decisions. الفهم قبل تعدیل المنتج: معالجه موجزه وتمرین مستقل لفریق برنامج حجز المواعید، لتسجیل القواعد وقیاس اختلاف الفهم واتخاذ قرار بشأن إعاده العمل.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/holding-a-program-in-ones-head/fa/">Holding a Program in One&#039;s Head</a></h3>
@@ -883,7 +883,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="how to pick a startup idea jon xu y combinator startup library انتخاب ایده مرجوعی سفارش تصمیم آزمایش idea selection order returns trial decisions اختيار الفكرة مرتجعات الطلبات قرارات التجربة انتخاب ایده را به یک تصمیم قابل بررسی تبدیل کنید: اقتباسی کوتاه و تمرین مستقل درباره مرجوعی سفارش، با ثبت علت توقف، تعیین مسئول و تصمیم ادامه یا تغییر آزمایش. make an idea choice reviewable: a short adaptation and an independent order-returns exercise with stalled-case records, ownership, and a decision to continue or change the trial. حول اختيار الفكرة إلى قرار قابل للمراجعة: معالجة موجزة وتمرين مستقل حول مرتجعات الطلبات، يسجل أسباب التعطل والمسؤوليات وقرار استمرار التجربة أو تعديلها.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="how to pick a startup idea jon xu y combinator startup library انتخاب ایده مرجوعی سفارش تصمیم آزمایش idea selection order returns trial decisions اختیار الفکره مرتجعات الطلبات قرارات التجربه انتخاب ایده را به یک تصمیم قابل بررسی تبدیل کنید: اقتباسی کوتاه و تمرین مستقل درباره مرجوعی سفارش، با ثبت علت توقف، تعیین مسیٔول و تصمیم ادامه یا تغییر آزمایش. make an idea choice reviewable: a short adaptation and an independent order-returns exercise with stalled-case records, ownership, and a decision to continue or change the trial. حول اختیار الفکره إلی قرار قابل للمراجعه: معالجه موجزه وتمرین مستقل حول مرتجعات الطلبات، یسجل أسباب التعطل والمسؤولیات وقرار استمرار التجربه أو تعدیلها.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-pick-a-startup-idea/fa/">How To Pick A Startup Idea</a></h3>
@@ -897,7 +897,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="key startup metrics tom blomfield y combinator startup library معیارهای استارتاپ ماندگاری باند مالی startup metrics retention runway مقاييس الشركات الناشئة الاحتفاظ المدى المالي برداشت آزاد از راهنمای تام بلامفیلد درباره انتخاب چند معیار روشن برای دیدن سلامت واقعی استارتاپ؛ درآمد، سوخت نقدی، runway و ماندگاری را به تصمیم‌های هفتگی وصل کنید. a free adaptation of tom blomfield&#039;s guide to choosing a small set of metrics that reveal startup health, then connecting revenue, burn, runway, and retention to weekly decisions. معالجة حرة لدليل توم بلومفيلد حول اختيار مجموعة صغيرة من المقاييس التي تكشف صحة الشركة الناشئة وربط الإيراد والحرق والمدى المالي والاحتفاظ بقرارات أسبوعية.">
+          <article class="article-card" data-article-topic="growth" data-search-text="key startup metrics tom blomfield y combinator startup library معیارهای استارتاپ ماندگاری باند مالی startup metrics retention runway مقاییس الشرکات الناشیٔه الاحتفاظ المدی المالی برداشت آزاد از راهنمای تام بلامفیلد درباره انتخاب چند معیار روشن برای دیدن سلامت واقعی استارتاپ؛ درآمد، سوخت نقدی، runway و ماندگاری را به تصمیمهای هفتگی وصل کنید. a free adaptation of tom blomfield&#039;s guide to choosing a small set of metrics that reveal startup health, then connecting revenue, burn, runway, and retention to weekly decisions. معالجه حره لدلیل توم بلومفیلد حول اختیار مجموعه صغیره من المقاییس التی تکشف صحه الشرکه الناشیٔه وربط الإیراد والحرق والمدی المالی والاحتفاظ بقرارات أسبوعیه.">
             <div>
               <span class="article-category-label">رشد و مشتری</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/key-startup-metrics/fa/">Key Startup Metrics</a></h3>
@@ -911,7 +911,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="a word to the resourceful paul graham paul graham بررسی بازخورد تصمیم محصول پیگیری مشتری feedback review product decisions customer follow-up مراجعة الملاحظات قرارات المنتج متابعة العملاء از شنیدن نقد تا تصمیم قابل بررسی: اقتباسی کوتاه و تمرین مستقل برای یک نرم‌افزار خرید سازمانی؛ تفکیک گفته مشتری از برداشت تیم، تعیین آزمون و بستن حلقه پیگیری. from hearing feedback to a reviewable decision: a short adaptation and an independent procurement-software exercise separating customer statements, team interpretations, tests, and follow-up. من سماع الملاحظات إلى قرار قابل للمراجعة: معالجة موجزة وتمرين مستقل لبرنامج مشتريات، يفصل كلام العميل عن تفسير الفريق والاختبار والمتابعة.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="a word to the resourceful paul graham paul graham بررسی بازخورد تصمیم محصول پیگیری مشتری feedback review product decisions customer follow-up مراجعه الملاحظات قرارات المنتج متابعه العملاء از شنیدن نقد تا تصمیم قابل بررسی: اقتباسی کوتاه و تمرین مستقل برای یک نرمافزار خرید سازمانی؛ تفکیک گفته مشتری از برداشت تیم، تعیین آزمون و بستن حلقه پیگیری. from hearing feedback to a reviewable decision: a short adaptation and an independent procurement-software exercise separating customer statements, team interpretations, tests, and follow-up. من سماع الملاحظات إلی قرار قابل للمراجعه: معالجه موجزه وتمرین مستقل لبرنامج مشتریات، یفصل کلام العمیل عن تفسیر الفریق والاختبار والمتابعه.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/a-word-to-the-resourceful/fa/">A Word to the Resourceful</a></h3>
@@ -925,7 +925,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="early work paul graham paul graham نمونه اولیه ارزیابی محصول تحویل سفارش prototypes product evaluation order handoffs النماذج الأولية تقييم المنتج تسليم الطلبات نسخه اول را چگونه ارزیابی کنیم؟ اقتباسی کوتاه و تمرین مستقل تابلوی سفارش چاپخانه: تفکیک ظاهر از خطای تحویل، ثبت کمک پنهان و تعیین شرط ادامه آزمایش. how should a first version be evaluated? a short adaptation and an independent print-shop order-board exercise: separate appearance from handoff errors, log hidden assistance, and define the next trial decision. كيف نقيم النسخة الأولى؟ معالجة موجزة وتمرين مستقل للوحة طلبات مطبعة: فصل المظهر عن أخطاء التسليم، وتسجيل المساعدة الخفية، وتحديد قرار التجربة التالية.">
+          <article class="article-card" data-article-topic="building" data-search-text="early work paul graham paul graham نمونه اولیه ارزیابی محصول تحویل سفارش prototypes product evaluation order handoffs النماذج الأولیه تقییم المنتج تسلیم الطلبات نسخه اول را چگونه ارزیابی کنیم؟ اقتباسی کوتاه و تمرین مستقل تابلوی سفارش چاپخانه: تفکیک ظاهر از خطای تحویل، ثبت کمک پنهان و تعیین شرط ادامه آزمایش. how should a first version be evaluated? a short adaptation and an independent print-shop order-board exercise: separate appearance from handoff errors, log hidden assistance, and define the next trial decision. کیف نقیم النسخه الأولی؟ معالجه موجزه وتمرین مستقل للوحه طلبات مطبعه: فصل المظهر عن أخطاء التسلیم، وتسجیل المساعده الخفیه، وتحدید قرار التجربه التالیه.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/early-work/fa/">Early Work</a></h3>
@@ -939,7 +939,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="no business plan survives first contact with a customer steve blank steve blank اعتبار فرض‌ها بازبینی بازار تصمیم اجرایی assumption freshness market review operating decisions صلاحية الافتراضات مراجعة السوق قرارات التنفيذ آیا شواهد برنامه هنوز معتبرند؟ اقتباسی کوتاه و تمرینی مستقل برای خدمت رزرو اتاق جلسه: تاریخ‌گذاری شواهد، تفکیک دلایل انصراف و تعیین شرط بازبینی پیش از توسعه. is the evidence behind your plan still current? a short adaptation and an independent meeting-room booking exercise: date evidence, distinguish cancellation reasons, and set a review trigger before expanding. هل ما زالت أدلة الخطة صالحة؟ معالجة موجزة وتمرين مستقل لخدمة حجز غرف الاجتماعات: تأريخ الأدلة، وفصل أسباب الإلغاء، وتحديد موعد مراجعة قبل التوسع.">
+          <article class="article-card" data-article-topic="building" data-search-text="no business plan survives first contact with a customer steve blank steve blank اعتبار فرضها بازبینی بازار تصمیم اجرایی assumption freshness market review operating decisions صلاحیه الافتراضات مراجعه السوق قرارات التنفیذ آیا شواهد برنامه هنوز معتبرند؟ اقتباسی کوتاه و تمرینی مستقل برای خدمت رزرو اتاق جلسه: تاریخگذاری شواهد، تفکیک دلایل انصراف و تعیین شرط بازبینی پیش از توسعه. is the evidence behind your plan still current? a short adaptation and an independent meeting-room booking exercise: date evidence, distinguish cancellation reasons, and set a review trigger before expanding. هل ما زالت أدله الخطه صالحه؟ معالجه موجزه وتمرین مستقل لخدمه حجز غرف الاجتماعات: تأریخ الأدله، وفصل أسباب الإلغاء، وتحدید موعد مراجعه قبل التوسع.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/no-business-plan-survives-first-contact-with-a-customer/fa/">No Business Plan Survives First Contact With A Customer</a></h3>
@@ -953,7 +953,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="how to work hard paul graham paul graham کیفیت کار ظرفیت تیم بازکاری work quality team capacity rework جودة العمل قدرة الفريق إعادة العمل اقتباسی کوتاه درباره تلاش و کیفیت، همراه با تمرین مستقل برای تیم محصول: یک خطای ورود اطلاعات را تا رفع واقعی دنبال کنید و زمان بازکاری را کنار خروجی بسنجید. a short adaptation about effort and quality, with an independent product-team exercise: follow one data-import failure through to a verified fix and track rework alongside output. معالجة موجزة عن الجهد والجودة، مع تمرين مستقل لفريق منتج: تابع خطأ استيراد بيانات حتى التحقق من إصلاحه، وسجل إعادة العمل بجانب المخرجات.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="how to work hard paul graham paul graham کیفیت کار ظرفیت تیم بازکاری work quality team capacity rework جوده العمل قدره الفریق إعاده العمل اقتباسی کوتاه درباره تلاش و کیفیت، همراه با تمرین مستقل برای تیم محصول: یک خطای ورود اطلاعات را تا رفع واقعی دنبال کنید و زمان بازکاری را کنار خروجی بسنجید. a short adaptation about effort and quality, with an independent product-team exercise: follow one data-import failure through to a verified fix and track rework alongside output. معالجه موجزه عن الجهد والجوده، مع تمرین مستقل لفریق منتج: تابع خطأ استیراد بیانات حتی التحقق من إصلاحه، وسجل إعاده العمل بجانب المخرجات.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-work-hard/fa/">How to Work Hard</a></h3>
@@ -967,7 +967,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="funding" data-search-text="how to convince investors paul graham paul graham آمادگی جذب سرمایه شواهد محصول کیفیت داده fundraising readiness product evidence data quality الاستعداد للتمويل أدلة المنتج جودة البيانات چگونه برای گفت‌وگوی جذب سرمایه آماده شویم؟ اقتباسی کوتاه همراه با تمرین مستقل ساخت پرونده شواهد: تعریف استفاده واقعی، ثبت کمک تیم و بررسی دوباره یک ادعا پیش از ارائه. prepare for a fundraising conversation with a short adaptation and an independent evidence-file exercise: define real usage, log staff assistance, and recheck one claim before presenting it. استعد لحوار التمويل بمعالجة موجزة وتمرين مستقل لبناء ملف أدلة: حدد الاستخدام الفعلي، وسجل مساعدة الفريق، وراجع ادعاء واحدا قبل عرضه.">
+          <article class="article-card" data-article-topic="funding" data-search-text="how to convince investors paul graham paul graham آمادگی جذب سرمایه شواهد محصول کیفیت داده fundraising readiness product evidence data quality الاستعداد للتمویل أدله المنتج جوده البیانات چگونه برای گفتوگوی جذب سرمایه آماده شویم؟ اقتباسی کوتاه همراه با تمرین مستقل ساخت پرونده شواهد: تعریف استفاده واقعی، ثبت کمک تیم و بررسی دوباره یک ادعا پیش از ارایٔه. prepare for a fundraising conversation with a short adaptation and an independent evidence-file exercise: define real usage, log staff assistance, and recheck one claim before presenting it. استعد لحوار التمویل بمعالجه موجزه وتمرین مستقل لبناء ملف أدله: حدد الاستخدام الفعلی، وسجل مساعده الفریق، وراجع ادعاء واحدا قبل عرضه.">
             <div>
               <span class="article-category-label">سرمایه و سهام</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-convince-investors/fa/">How to Convince Investors</a></h3>
@@ -981,7 +981,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="black swan farming paul graham paul graham ایده نامتعارف شواهد مشتری آزمایش محصول unconventional ideas customer evidence product experiments أفكار غير مألوفة أدلة العملاء تجارب المنتج ایده نامتعارف را چگونه بررسی کنیم؟ اقتباس کوتاه همراه با تمرینی مستقل برای آزمودن یک خدمت هماهنگی تعمیرات: فرض روشن، تعهد واقعی مشتری و سقف مشخص برای آزمایش. how should a team investigate an unconventional idea? a short adaptation with an independent repair-coordination exercise: a clear hypothesis, real customer commitment, and a bounded trial. كيف يفحص الفريق فكرة غير مألوفة؟ معالجة موجزة مع تمرين مستقل لخدمة تنسيق الإصلاحات: فرضية واضحة، والتزام فعلي من العميل، وتجربة محدودة.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="black swan farming paul graham paul graham ایده نامتعارف شواهد مشتری آزمایش محصول unconventional ideas customer evidence product experiments أفکار غیر مألوفه أدله العملاء تجارب المنتج ایده نامتعارف را چگونه بررسی کنیم؟ اقتباس کوتاه همراه با تمرینی مستقل برای آزمودن یک خدمت هماهنگی تعمیرات: فرض روشن، تعهد واقعی مشتری و سقف مشخص برای آزمایش. how should a team investigate an unconventional idea? a short adaptation with an independent repair-coordination exercise: a clear hypothesis, real customer commitment, and a bounded trial. کیف یفحص الفریق فکره غیر مألوفه؟ معالجه موجزه مع تمرین مستقل لخدمه تنسیق الإصلاحات: فرضیه واضحه، والتزام فعلی من العمیل، وتجربه محدوده.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/black-swan-farming/fa/">Black Swan Farming</a></h3>
@@ -995,7 +995,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="good and bad procrastination paul graham paul graham اولویت‌گذاری تصمیم‌های معوق اجرای تیمی prioritization pending decisions team execution ترتيب الأولويات القرارات المؤجلة تنفيذ الفريق تمرینی برای پیدا کردن تصمیمی که زیر کارهای روزمره پنهان شده است: یک پرونده مشتری را بررسی کنید، مسئول تصمیم را مشخص کنید و نتیجه را با تغییر واقعی بسنجید. an exercise in finding a decision buried under routine tasks: inspect one customer case, assign a decision owner, and check for an actual change rather than another completed checklist. تمرين لاكتشاف قرار تخفيه المهام اليومية: افحص حالة عميل واحدة، وحدد مسؤول القرار، وقس النتيجة بتغير فعلي لا بقائمة مهام مكتملة أخرى.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="good and bad procrastination paul graham paul graham اولویتگذاری تصمیمهای معوق اجرای تیمی prioritization pending decisions team execution ترتیب الأولویات القرارات المؤجله تنفیذ الفریق تمرینی برای پیدا کردن تصمیمی که زیر کارهای روزمره پنهان شده است: یک پرونده مشتری را بررسی کنید، مسیٔول تصمیم را مشخص کنید و نتیجه را با تغییر واقعی بسنجید. an exercise in finding a decision buried under routine tasks: inspect one customer case, assign a decision owner, and check for an actual change rather than another completed checklist. تمرین لاکتشاف قرار تخفیه المهام الیومیه: افحص حاله عمیل واحده، وحدد مسؤول القرار، وقس النتیجه بتغیر فعلی لا بقایٔمه مهام مکتمله أخری.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/good-and-bad-procrastination/fa/">Good and Bad Procrastination</a></h3>
@@ -1009,7 +1009,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="how to be an expert in a changing world paul graham paul graham بازبینی فرض‌ها یادگیری تیمی تصمیم محصول assumption reviews team learning product decisions مراجعة الافتراضات تعلم الفريق قرارات المنتج تمرینی برای بازبینی یک تصمیم قدیمی: مرز شواهد قبلی را مشخص کنید، یک گروه مشتری را دوباره بسنجید و شرط ادامه یا توقف آزمون را از قبل بنویسید. an exercise in revisiting an old decision: scope the earlier evidence, test one customer segment again, and define when to continue or stop before running the trial. تمرين لمراجعة قرار قديم: حدد نطاق الأدلة السابقة، واختبر شريحة واحدة مجددا، واكتب شروط الاستمرار أو التوقف قبل بدء التجربة.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="how to be an expert in a changing world paul graham paul graham بازبینی فرضها یادگیری تیمی تصمیم محصول assumption reviews team learning product decisions مراجعه الافتراضات تعلم الفریق قرارات المنتج تمرینی برای بازبینی یک تصمیم قدیمی: مرز شواهد قبلی را مشخص کنید، یک گروه مشتری را دوباره بسنجید و شرط ادامه یا توقف آزمون را از قبل بنویسید. an exercise in revisiting an old decision: scope the earlier evidence, test one customer segment again, and define when to continue or stop before running the trial. تمرین لمراجعه قرار قدیم: حدد نطاق الأدله السابقه، واختبر شریحه واحده مجددا، واکتب شروط الاستمرار أو التوقف قبل بدء التجربه.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-be-an-expert-in-a-changing-world/fa/">How to Be an Expert in a Changing World</a></h3>
@@ -1023,7 +1023,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="how to disagree paul graham paul graham اختلاف‌نظر تیمی تصمیم محصول آزمایش team disagreement product decisions experiments اختلاف الفريق قرارات المنتج التجارب چطور اختلاف فروش و محصول را به یک تصمیم قابل بازبینی تبدیل کنیم؟ اقتباس آزاد همراه با تمرینی مستقل برای ثبت فرض، طراحی آزمون محدود و تعیین مسئول تصمیم. turn a sales–product disagreement into a reviewable decision: a free adaptation with an independent exercise in recording assumptions, designing a bounded test, and assigning a decision owner. كيف نحول خلاف المبيعات والمنتج إلى قرار قابل للمراجعة؟ معالجة حرة مع تمرين مستقل لتسجيل الافتراضات وتصميم اختبار محدود وتحديد مسؤول القرار.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="how to disagree paul graham paul graham اختلافنظر تیمی تصمیم محصول آزمایش team disagreement product decisions experiments اختلاف الفریق قرارات المنتج التجارب چطور اختلاف فروش و محصول را به یک تصمیم قابل بازبینی تبدیل کنیم؟ اقتباس آزاد همراه با تمرینی مستقل برای ثبت فرض، طراحی آزمون محدود و تعیین مسیٔول تصمیم. turn a sales–product disagreement into a reviewable decision: a free adaptation with an independent exercise in recording assumptions, designing a bounded test, and assigning a decision owner. کیف نحول خلاف المبیعات والمنتج إلی قرار قابل للمراجعه؟ معالجه حره مع تمرین مستقل لتسجیل الافتراضات وتصمیم اختبار محدود وتحدید مسؤول القرار.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-disagree/fa/">How to Disagree</a></h3>
@@ -1037,7 +1037,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="do things that don&#039;t scale paul graham paul graham رشد اولیه کاربر اجرا early growth users execution النمو المبكر المستخدمون التنفيذ یکی از روشن‌ترین یادآوری‌ها برای بنیان‌گذارها: در شروع، کارهایی که مقیاس‌پذیر نیستند اغلب همان چیزهایی‌اند که یادگیری، اعتماد و رشد واقعی را می‌سازند. a classic reminder for founders: in the earliest stage, the unscalable work is often what creates learning, trust, and real growth. تذكير كلاسيكي للمؤسسين: في المرحلة الأولى، الأعمال غير القابلة للتوسع غالبا هي ما يصنع التعلم والثقة والنمو الحقيقي.">
+          <article class="article-card" data-article-topic="growth" data-search-text="do things that don&#039;t scale paul graham paul graham رشد اولیه کاربر اجرا early growth users execution النمو المبکر المستخدمون التنفیذ یکی از روشنترین یادآوریها برای بنیانگذارها: در شروع، کارهایی که مقیاسپذیر نیستند اغلب همان چیزهاییاند که یادگیری، اعتماد و رشد واقعی را میسازند. a classic reminder for founders: in the earliest stage, the unscalable work is often what creates learning, trust, and real growth. تذکیر کلاسیکی للمؤسسین: فی المرحله الأولی، الأعمال غیر القابله للتوسع غالبا هی ما یصنع التعلم والثقه والنمو الحقیقی.">
             <div>
               <span class="article-category-label">رشد و مشتری</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/do-things-that-dont-scale/fa/">Do Things that Don&#039;t Scale</a></h3>
@@ -1051,7 +1051,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="startup = growth paul graham paul graham رشد تعریف استارتاپ growth startup definition النمو تعريف الشركة الناشئة استارتاپ را نه با کوچک بودن یا تکنولوژی، بلکه با ظرفیت رشد سریع تعریف می‌کند؛ چارچوبی ساده برای فهمیدن اینکه چه چیزی واقعا venture-scale است. defines a startup by its capacity for rapid growth, not by size or technology; a clean frame for thinking about venture-scale ambition. يعرّف الشركة الناشئة بقدرتها على النمو السريع، لا بحجمها أو تقنيتها؛ إطار واضح لفهم الطموح القابل للاستثمار الجريء.">
+          <article class="article-card" data-article-topic="growth" data-search-text="startup = growth paul graham paul graham رشد تعریف استارتاپ growth startup definition النمو تعریف الشرکه الناشیٔه استارتاپ را نه با کوچک بودن یا تکنولوژی، بلکه با ظرفیت رشد سریع تعریف میکند؛ چارچوبی ساده برای فهمیدن اینکه چه چیزی واقعا venture-scale است. defines a startup by its capacity for rapid growth, not by size or technology; a clean frame for thinking about venture-scale ambition. یعرف الشرکه الناشیٔه بقدرتها علی النمو السریع، لا بحجمها أو تقنیتها؛ إطار واضح لفهم الطموح القابل للاستثمار الجریء.">
             <div>
               <span class="article-category-label">رشد و مشتری</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/startup-growth/fa/">Startup = Growth</a></h3>
@@ -1065,7 +1065,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="founder mode paul graham paul graham رهبری مقیاس سازمان leadership scaling organization القيادة التوسع المنظمة درباره خطای رایجِ تبدیل بنیان‌گذار به مدیر حرفه‌ای هنگام رشد شرکت؛ یادآوری می‌کند که نزدیک ماندن به جزئیات همیشه micromanagement نیست. a sharp argument against forcing founders into professional-manager habits as a company scales; staying close to detail is not always micromanagement. طرح حاد ضد دفع المؤسسين إلى عادات المدير المحترف عند توسع الشركة؛ البقاء قريبا من التفاصيل ليس دائما إدارة تفصيلية سيئة.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="founder mode paul graham paul graham رهبری مقیاس سازمان leadership scaling organization القیاده التوسع المنظمه درباره خطای رایج تبدیل بنیانگذار به مدیر حرفهای هنگام رشد شرکت؛ یادآوری میکند که نزدیک ماندن به جزیٔیات همیشه micromanagement نیست. a sharp argument against forcing founders into professional-manager habits as a company scales; staying close to detail is not always micromanagement. طرح حاد ضد دفع المؤسسین إلی عادات المدیر المحترف عند توسع الشرکه؛ البقاء قریبا من التفاصیل لیس دایٔما إداره تفصیلیه سییٔه.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/founder-mode/fa/">Founder Mode</a></h3>
@@ -1079,7 +1079,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="relentlessly resourceful paul graham paul graham بنیان‌گذار منابع محدود حل مسئله founders resourcefulness problem solving المؤسسون الحيلة العملية حل المشكلات یک تعریف کوتاه و ماندگار از کیفیت اصلی بنیان‌گذار خوب: کسی که منفعل نمی‌ماند، با مانع تازه روبه‌رو می‌شود و مدام راه تازه پیدا می‌کند. a compact definition of a strong founder: someone who refuses passivity, meets new obstacles directly, and keeps finding a way forward. تعريف موجز لصفة المؤسس القوي: شخص لا يبقى سلبيا، يواجه العوائق الجديدة مباشرة، ويواصل إيجاد الطريق.">
+          <article class="article-card" data-article-topic="building" data-search-text="relentlessly resourceful paul graham paul graham بنیانگذار منابع محدود حل مسیٔله founders resourcefulness problem solving المؤسسون الحیله العملیه حل المشکلات یک تعریف کوتاه و ماندگار از کیفیت اصلی بنیانگذار خوب: کسی که منفعل نمیماند، با مانع تازه روبهرو میشود و مدام راه تازه پیدا میکند. a compact definition of a strong founder: someone who refuses passivity, meets new obstacles directly, and keeps finding a way forward. تعریف موجز لصفه المؤسس القوی: شخص لا یبقی سلبیا، یواجه العوایٔق الجدیده مباشره، ویواصل إیجاد الطریق.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/relentlessly-resourceful/fa/">Relentlessly Resourceful</a></h3>
@@ -1093,7 +1093,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="how to get startup ideas paul graham paul graham ایده مسئله بازار ideas problems market الأفكار المشكلات السوق به‌جای فشار آوردن برای ایده‌پردازی، پیشنهاد می‌کند در آینده زندگی کنی و کمبودها را ببینی؛ مخصوصا مسائلی که خودت عمیقا لمس می‌کنی. instead of forcing ideas, it argues for living in the future and noticing what is missing, especially problems you personally feel deeply. بدلا من افتعال الأفكار، يدعو إلى العيش في المستقبل وملاحظة ما ينقص، خصوصا المشكلات التي تختبرها بنفسك بعمق.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="how to get startup ideas paul graham paul graham ایده مسیٔله بازار ideas problems market الأفکار المشکلات السوق بهجای فشار آوردن برای ایدهپردازی، پیشنهاد میکند در آینده زندگی کنی و کمبودها را ببینی؛ مخصوصا مسایٔلی که خودت عمیقا لمس میکنی. instead of forcing ideas, it argues for living in the future and noticing what is missing, especially problems you personally feel deeply. بدلا من افتعال الأفکار، یدعو إلی العیش فی المستقبل وملاحظه ما ینقص، خصوصا المشکلات التی تختبرها بنفسک بعمق.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-get-startup-ideas/fa/">How to Get Startup Ideas</a></h3>
@@ -1107,7 +1107,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="schlep blindness paul graham paul graham انتخاب مسئله کار سخت مزیت پنهان problem selection hard work hidden advantage اختيار المشكلة العمل الصعب ميزة خفية درباره ایده‌هایی که جلوی چشم‌اند اما چون پر از کار خسته‌کننده، مذاکره، قانون یا عملیات‌اند نادیده گرفته می‌شوند؛ همان جایی که گاهی فرصت واقعی پنهان است. a reminder that many valuable startup ideas are ignored because they require tedious, messy work; that avoidance can hide the real opportunity. تذكير بأن أفكارا ناشئة كثيرة وقيمة تُهمل لأنها تتطلب عملا مملا ومعقدا؛ وقد تكون الفرصة الحقيقية مخفية في هذا التجنب.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="schlep blindness paul graham paul graham انتخاب مسیٔله کار سخت مزیت پنهان problem selection hard work hidden advantage اختیار المشکله العمل الصعب میزه خفیه درباره ایدههایی که جلوی چشماند اما چون پر از کار خستهکننده، مذاکره، قانون یا عملیاتاند نادیده گرفته میشوند؛ همان جایی که گاهی فرصت واقعی پنهان است. a reminder that many valuable startup ideas are ignored because they require tedious, messy work; that avoidance can hide the real opportunity. تذکیر بأن أفکارا ناشیٔه کثیره وقیمه تهمل لأنها تتطلب عملا مملا ومعقدا؛ وقد تکون الفرصه الحقیقیه مخفیه فی هذا التجنب.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/schlep-blindness/fa/">Schlep Blindness</a></h3>
@@ -1121,7 +1121,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="how to build an mvp michael seibel y combinator mvp ساخت محصول یادگیری mvp product building learning النموذج الأولي بناء المنتج التعلم یک راهنمای عملی برای اینکه mvp را به کوچک‌ترین نسخه قابل یادگیری تبدیل کنی؛ نه محصول ناقص، نه پروژه بزرگ، بلکه آزمایشی که کاربر واقعی را به واکنش وادار کند. a practical guide to treating an mvp as the smallest useful learning vehicle, not a half-finished product or an overbuilt first release. دليل عملي للتعامل مع النموذج الأولي كأصغر وسيلة مفيدة للتعلم، لا كمنتج ناقص ولا كإطلاق أول مبالغ فيه.">
+          <article class="article-card" data-article-topic="product" data-search-text="how to build an mvp michael seibel y combinator mvp ساخت محصول یادگیری mvp product building learning النموذج الأولی بناء المنتج التعلم یک راهنمای عملی برای اینکه mvp را به کوچکترین نسخه قابل یادگیری تبدیل کنی؛ نه محصول ناقص، نه پروژه بزرگ، بلکه آزمایشی که کاربر واقعی را به واکنش وادار کند. a practical guide to treating an mvp as the smallest useful learning vehicle, not a half-finished product or an overbuilt first release. دلیل عملی للتعامل مع النموذج الأولی کأصغر وسیله مفیده للتعلم، لا کمنتج ناقص ولا کإطلاق أول مبالغ فیه.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-build-an-mvp/fa/">How to Build an MVP</a></h3>
@@ -1135,7 +1135,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="maker&#039;s schedule, manager&#039;s schedule paul graham paul graham تمرکز مدیریت زمان focus time management التركيز إدارة الوقت برای بنیان‌گذارهایی که بین ساختن و مدیریت گیر می‌کنند، تفاوت ریتم maker و manager را توضیح می‌دهد و نشان می‌دهد چرا جلسه‌ها می‌توانند هزینه پنهان داشته باشند. for founders pulled between building and managing, it explains the maker/manager rhythm and why meetings can carry hidden costs. للمؤسسين العالقين بين البناء والإدارة، يشرح إيقاع الصانع والمدير ولماذا قد تحمل الاجتماعات كلفة خفية.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="maker&#039;s schedule, manager&#039;s schedule paul graham paul graham تمرکز مدیریت زمان focus time management الترکیز إداره الوقت برای بنیانگذارهایی که بین ساختن و مدیریت گیر میکنند، تفاوت ریتم maker و manager را توضیح میدهد و نشان میدهد چرا جلسهها میتوانند هزینه پنهان داشته باشند. for founders pulled between building and managing, it explains the maker/manager rhythm and why meetings can carry hidden costs. للمؤسسین العالقین بین البناء والإداره، یشرح إیقاع الصانع والمدیر ولماذا قد تحمل الاجتماعات کلفه خفیه.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/makers-schedule-managers-schedule/fa/">Maker&#039;s Schedule, Manager&#039;s Schedule</a></h3>
@@ -1149,7 +1149,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="the refragmentation paul graham paul graham تمرکز ساخت شرکت بازار focus company building markets التركيز بناء الشركة الأسواق چرا تیم‌های کوچک و متمرکز دوباره مزیت پیدا می‌کنند و چگونه بنیان‌گذار می‌تواند دامنه کار را برای یادگیری سریع محدود کند. why small, focused teams are regaining an edge, and how founders can narrow scope to learn faster. لماذا تستعيد الفرق الصغيرة المركزة ميزتها، وكيف يضيق المؤسسون النطاق للتعلم أسرع.">
+          <article class="article-card" data-article-topic="building" data-search-text="the refragmentation paul graham paul graham تمرکز ساخت شرکت بازار focus company building markets الترکیز بناء الشرکه الأسواق چرا تیمهای کوچک و متمرکز دوباره مزیت پیدا میکنند و چگونه بنیانگذار میتواند دامنه کار را برای یادگیری سریع محدود کند. why small, focused teams are regaining an edge, and how founders can narrow scope to learn faster. لماذا تستعید الفرق الصغیره المرکزه میزتها، وکیف یضیق المؤسسون النطاق للتعلم أسرع.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-refragmentation/fa/">The Refragmentation</a></h3>
@@ -1163,7 +1163,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="1,000 true fans kevin kelly the technium جامعه درآمد خلق ارزش community revenue value creation المجتمع الإيراد خلق القيمة برای کسب‌وکارهای جامعه‌محور و creator-led، یادآوری می‌کند که گاهی عمق رابطه با مشتری از اندازه خام بازار مهم‌تر است. for community-led and creator-led businesses, it shows why depth of customer relationship can matter more than raw audience size. للأعمال المبنية حول المجتمع أو صناع المحتوى، يوضح لماذا قد يكون عمق علاقة العميل أهم من حجم الجمهور الخام.">
+          <article class="article-card" data-article-topic="growth" data-search-text="1,000 true fans kevin kelly the technium جامعه درآمد خلق ارزش community revenue value creation المجتمع الإیراد خلق القیمه برای کسبوکارهای جامعهمحور و creator-led، یادآوری میکند که گاهی عمق رابطه با مشتری از اندازه خام بازار مهمتر است. for community-led and creator-led businesses, it shows why depth of customer relationship can matter more than raw audience size. للأعمال المبنیه حول المجتمع أو صناع المحتوی، یوضح لماذا قد یکون عمق علاقه العمیل أهم من حجم الجمهور الخام.">
             <div>
               <span class="article-category-label">رشد و مشتری</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/1-000-true-fans/fa/">1,000 True Fans</a></h3>
@@ -1177,7 +1177,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="the only thing that matters marc andreessen pmarchive pmf بازار محصول pmf market product ملاءمة المنتج للسوق السوق المنتج متن کلاسیک product-market fit: اگر بازار واقعی و کشش جدی وجود نداشته باشد، تیم و محصول خوب هم کافی نیستند. the classic product-market fit essay: without a real market and strong pull, even a good team and product may not be enough. النص الكلاسيكي عن ملاءمة المنتج للسوق: من دون سوق حقيقي وجذب قوي، قد لا يكفي الفريق الجيد ولا المنتج الجيد.">
+          <article class="article-card" data-article-topic="product" data-search-text="the only thing that matters marc andreessen pmarchive pmf بازار محصول pmf market product ملاءمه المنتج للسوق السوق المنتج متن کلاسیک product-market fit: اگر بازار واقعی و کشش جدی وجود نداشته باشد، تیم و محصول خوب هم کافی نیستند. the classic product-market fit essay: without a real market and strong pull, even a good team and product may not be enough. النص الکلاسیکی عن ملاءمه المنتج للسوق: من دون سوق حقیقی وجذب قوی، قد لا یکفی الفریق الجید ولا المنتج الجید.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-only-thing-that-matters/fa/">The Only Thing that Matters</a></h3>
@@ -1191,7 +1191,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="good product manager/bad product manager ben horowitz a16z محصول مالکیت استاندارد product ownership standards المنتج الملكية المعايير یک متن آموزشی تیز درباره مالکیت محصول: مدیر محصول خوب مسئله، بازار، تیم و نتیجه را یکجا می‌بیند و مسئولیت را پخش نمی‌کند. a sharp training document on product ownership: good pms understand the problem, market, team, and outcome without diffusing responsibility. وثيقة تدريبية حادة عن ملكية المنتج: مدير المنتج الجيد يفهم المشكلة والسوق والفريق والنتيجة ولا يوزع المسؤولية.">
+          <article class="article-card" data-article-topic="product" data-search-text="good product manager/bad product manager ben horowitz a16z محصول مالکیت استاندارد product ownership standards المنتج الملکیه المعاییر یک متن آموزشی تیز درباره مالکیت محصول: مدیر محصول خوب مسیٔله، بازار، تیم و نتیجه را یکجا میبیند و مسیٔولیت را پخش نمیکند. a sharp training document on product ownership: good pms understand the problem, market, team, and outcome without diffusing responsibility. وثیقه تدریبیه حاده عن ملکیه المنتج: مدیر المنتج الجید یفهم المشکله والسوق والفریق والنتیجه ولا یوزع المسؤولیه.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/good-product-manager-bad-product-manager/fa/">Good Product Manager/Bad Product Manager</a></h3>
@@ -1205,7 +1205,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="how superhuman built an engine to find product market fit rahul vohra first round review pmf تحقیق کاربر اندازه‌گیری pmf user research measurement ملاءمة المنتج للسوق بحث المستخدم القياس روایت عملی از تبدیل product-market fit به یک سیستم قابل اندازه‌گیری؛ برای تیم‌هایی که می‌خواهند سیگنال بازار را دقیق‌تر بخوانند. a practical story of turning product-market fit into a measurable system for teams that want to read market pull more precisely. قصة عملية عن تحويل ملاءمة المنتج للسوق إلى نظام قابل للقياس للفرق التي تريد قراءة جذب السوق بدقة أكبر.">
+          <article class="article-card" data-article-topic="product" data-search-text="how superhuman built an engine to find product market fit rahul vohra first round review pmf تحقیق کاربر اندازهگیری pmf user research measurement ملاءمه المنتج للسوق بحث المستخدم القیاس روایت عملی از تبدیل product-market fit به یک سیستم قابل اندازهگیری؛ برای تیمهایی که میخواهند سیگنال بازار را دقیقتر بخوانند. a practical story of turning product-market fit into a measurable system for teams that want to read market pull more precisely. قصه عملیه عن تحویل ملاءمه المنتج للسوق إلی نظام قابل للقیاس للفرق التی ترید قراءه جذب السوق بدقه أکبر.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-superhuman-built-an-engine-to-find-product-market-fit/fa/">How Superhuman Built an Engine to Find Product Market Fit</a></h3>
@@ -1219,7 +1219,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="the minimum viable testing process for evaluating startup ideas first round review first round review اعتبارسنجی mvp آزمایش validation mvp testing التحقق الاختبار النموذج الأولي برای ایده‌های اولیه، چارچوبی عملی می‌دهد تا قبل از ساخت سنگین، فرضیه‌ها با آزمون‌های کوچک و واقعی سنجیده شوند. a practical frame for testing early ideas with small real-world experiments before committing to heavy product buildout. إطار عملي لاختبار الأفكار الأولى بتجارب صغيرة واقعية قبل الالتزام ببناء منتج كبير.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="the minimum viable testing process for evaluating startup ideas first round review first round review اعتبارسنجی mvp آزمایش validation mvp testing التحقق الاختبار النموذج الأولی برای ایدههای اولیه، چارچوبی عملی میدهد تا قبل از ساخت سنگین، فرضیهها با آزمونهای کوچک و واقعی سنجیده شوند. a practical frame for testing early ideas with small real-world experiments before committing to heavy product buildout. إطار عملی لاختبار الأفکار الأولی بتجارب صغیره واقعیه قبل الالتزام ببناء منتج کبیر.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-minimum-viable-testing-process-for-evaluating-startup-ideas/fa/">The Minimum Viable Testing Process for Evaluating Startup Ideas</a></h3>
@@ -1233,7 +1233,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="funding" data-search-text="ramen profitable paul graham paul graham بقا درآمد اولیه فاندریزینگ survival early revenue fundraising البقاء الإيراد المبكر جمع التمويل یک متن کاربردی درباره اینکه درآمد کوچک اما واقعی چگونه به تیم زمان، تمرکز و قدرت تصمیم‌گیری بیشتری می‌دهد. a practical essay on how small but real revenue can buy a startup time, focus, and better decision-making power. مقال عملي عن كيف يمكن للإيراد الصغير لكنه الحقيقي أن يمنح الشركة الناشئة وقتا وتركيزا وقوة قرار أفضل.">
+          <article class="article-card" data-article-topic="funding" data-search-text="ramen profitable paul graham paul graham بقا درآمد اولیه فاندریزینگ survival early revenue fundraising البقاء الإیراد المبکر جمع التمویل یک متن کاربردی درباره اینکه درآمد کوچک اما واقعی چگونه به تیم زمان، تمرکز و قدرت تصمیمگیری بیشتری میدهد. a practical essay on how small but real revenue can buy a startup time, focus, and better decision-making power. مقال عملی عن کیف یمکن للإیراد الصغیر لکنه الحقیقی أن یمنح الشرکه الناشیٔه وقتا وترکیزا وقوه قرار أفضل.">
             <div>
               <span class="article-category-label">سرمایه و سهام</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/ramen-profitable/fa/">Ramen Profitable</a></h3>
@@ -1247,7 +1247,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="how to talk to users gustaf alstromer y combinator مصاحبه کاربر کشف مسئله user interviews discovery مقابلات المستخدمين الاكتشاف برای بنیان‌گذارها یک یادآوری عملی است: اگر سوال خوب نپرسی، کاربر هم حقیقت مفید را به تو نمی‌گوید. a practical reminder for founders: without better questions, users rarely give you the truth you need. تذكير عملي للمؤسسين: من دون أسئلة أفضل، نادرا ما يعطيك المستخدمون الحقيقة التي تحتاجها.">
+          <article class="article-card" data-article-topic="product" data-search-text="how to talk to users gustaf alstromer y combinator مصاحبه کاربر کشف مسیٔله user interviews discovery مقابلات المستخدمین الاکتشاف برای بنیانگذارها یک یادآوری عملی است: اگر سوال خوب نپرسی، کاربر هم حقیقت مفید را به تو نمیگوید. a practical reminder for founders: without better questions, users rarely give you the truth you need. تذکیر عملی للمؤسسین: من دون أسیٔله أفضل، نادرا ما یعطیک المستخدمون الحقیقه التی تحتاجها.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-talk-to-users/fa/">How to Talk to Users</a></h3>
@@ -1261,7 +1261,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="funding" data-search-text="default alive or default dead? paul graham paul graham بقا runway فاندریزینگ survival runway fundraising البقاء المدى المالي جمع التمويل یک چارچوب عملی برای اینکه تیم بداند با همین مسیر و منابع فعلی زنده می‌ماند یا برای ادامه حتما به سرمایه تازه وابسته است. a practical frame for knowing whether a startup can survive on its current path or is dependent on raising more money. إطار عملي لمعرفة هل تستطيع الشركة الناشئة البقاء بمسارها ومواردها الحالية أم أنها تعتمد على تمويل جديد.">
+          <article class="article-card" data-article-topic="funding" data-search-text="default alive or default dead? paul graham paul graham بقا runway فاندریزینگ survival runway fundraising البقاء المدی المالی جمع التمویل یک چارچوب عملی برای اینکه تیم بداند با همین مسیر و منابع فعلی زنده میماند یا برای ادامه حتما به سرمایه تازه وابسته است. a practical frame for knowing whether a startup can survive on its current path or is dependent on raising more money. إطار عملی لمعرفه هل تستطیع الشرکه الناشیٔه البقاء بمسارها ومواردها الحالیه أم أنها تعتمد علی تمویل جدید.">
             <div>
               <span class="article-category-label">سرمایه و سهام</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/default-alive-or-default-dead/fa/">Default Alive or Default Dead?</a></h3>
@@ -1275,7 +1275,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="the 30 best pieces of advice for entrepreneurs in 2023 first round review first round review اپراتوری رهبری تاکتیک operating leadership tactics التشغيل القيادة التكتيكات یک مجموعه فشرده از توصیه‌های عملی برای ساخت شرکت؛ بیشتر برای بنیان‌گذارهایی مفید است که از ایده عبور کرده‌اند و با اجرا درگیرند. a dense collection of company-building advice, especially useful once a founder has moved past the idea and into operating. مجموعة مكثفة من نصائح بناء الشركات، مفيدة خصوصا عندما يتجاوز المؤسس مرحلة الفكرة ويدخل مرحلة التشغيل.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="the 30 best pieces of advice for entrepreneurs in 2023 first round review first round review اپراتوری رهبری تاکتیک operating leadership tactics التشغیل القیاده التکتیکات یک مجموعه فشرده از توصیههای عملی برای ساخت شرکت؛ بیشتر برای بنیانگذارهایی مفید است که از ایده عبور کردهاند و با اجرا درگیرند. a dense collection of company-building advice, especially useful once a founder has moved past the idea and into operating. مجموعه مکثفه من نصایٔح بناء الشرکات، مفیده خصوصا عندما یتجاوز المؤسس مرحله الفکره ویدخل مرحله التشغیل.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-30-best-pieces-of-advice-for-entrepreneurs-in-2023/fa/">The 30 Best Pieces of Advice for Entrepreneurs in 2023</a></h3>
@@ -1289,7 +1289,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="product-user fit comes before product-market fit andrew chen a16z کاربر pmf رشد users pmf growth المستخدمون ملاءمة المنتج للسوق النمو قبل از حرف زدن درباره بازار بزرگ، روی گروهی از کاربران که واقعا محصول را می‌خواهند زوم می‌کند؛ دید خوبی برای تمرکز اولیه می‌دهد. before talking about the big market, it zooms in on the users who truly want the product, which is useful for early focus. قبل الحديث عن السوق الكبير، يركز على المستخدمين الذين يريدون المنتج فعلا، وهذا مفيد للتركيز في البداية.">
+          <article class="article-card" data-article-topic="product" data-search-text="product-user fit comes before product-market fit andrew chen a16z کاربر pmf رشد users pmf growth المستخدمون ملاءمه المنتج للسوق النمو قبل از حرف زدن درباره بازار بزرگ، روی گروهی از کاربران که واقعا محصول را میخواهند زوم میکند؛ دید خوبی برای تمرکز اولیه میدهد. before talking about the big market, it zooms in on the users who truly want the product, which is useful for early focus. قبل الحدیث عن السوق الکبیر، یرکز علی المستخدمین الذین یریدون المنتج فعلا، وهذا مفید للترکیز فی البدایه.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/product-user-fit-comes-before-product-market-fit/fa/">Product-User Fit Comes Before Product-Market Fit</a></h3>
@@ -1303,7 +1303,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="nail the customer development manifesto to the wall steve blank steve blank کشف مشتری اعتبارسنجی مدل کسب‌وکار customer development validation business model تطوير العملاء التحقق نموذج العمل یک متن کلاسیک درباره اینکه استارتاپ نباید از داخل اتاق مدیریت ساخته شود؛ حقیقت مدل کسب‌وکار بیرون از ساختمان و نزد مشتری پیدا می‌شود. a classic reminder that startups are not built from inside the conference room; the truth about the business model lives outside the building. تذكير كلاسيكي بأن الشركة الناشئة لا تبنى من داخل غرفة الاجتماعات؛ حقيقة نموذج العمل توجد خارج المبنى، عند العملاء.">
+          <article class="article-card" data-article-topic="product" data-search-text="nail the customer development manifesto to the wall steve blank steve blank کشف مشتری اعتبارسنجی مدل کسبوکار customer development validation business model تطویر العملاء التحقق نموذج العمل یک متن کلاسیک درباره اینکه استارتاپ نباید از داخل اتاق مدیریت ساخته شود؛ حقیقت مدل کسبوکار بیرون از ساختمان و نزد مشتری پیدا میشود. a classic reminder that startups are not built from inside the conference room; the truth about the business model lives outside the building. تذکیر کلاسیکی بأن الشرکه الناشیٔه لا تبنی من داخل غرفه الاجتماعات؛ حقیقه نموذج العمل توجد خارج المبنی، عند العملاء.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/nail-the-customer-development-manifesto-to-the-wall/fa/">Nail the Customer Development Manifesto to the Wall</a></h3>
@@ -1317,7 +1317,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="the 18 mistakes that kill startups paul graham paul graham شکست استارتاپ کاربر اجرا startup failure users execution فشل الشركات الناشئة المستخدمون التنفيذ یک چک‌لیست سخت‌گیرانه برای خطاهایی که تیم را از ساختن چیزی که کاربران واقعاً می‌خواهند دور می‌کند: از ایده مشتق و کاربر مبهم تا لانچ دیرهنگام، استخدام بد و مدیریت نادرست پول. a rigorous checklist of mistakes that pull a team away from making something users truly want: vague users, derivative ideas, slow launch, bad hiring, and poor money discipline. قائمة فحص صارمة للأخطاء التي تبعد الفريق عن صنع شيء يريده المستخدمون فعلا: مستخدم غامض، فكرة مشتقة، إطلاق بطيء، توظيف سيئ، وانضباط مالي ضعيف.">
+          <article class="article-card" data-article-topic="building" data-search-text="the 18 mistakes that kill startups paul graham paul graham شکست استارتاپ کاربر اجرا startup failure users execution فشل الشرکات الناشیٔه المستخدمون التنفیذ یک چکلیست سختگیرانه برای خطاهایی که تیم را از ساختن چیزی که کاربران واقعا میخواهند دور میکند: از ایده مشتق و کاربر مبهم تا لانچ دیرهنگام، استخدام بد و مدیریت نادرست پول. a rigorous checklist of mistakes that pull a team away from making something users truly want: vague users, derivative ideas, slow launch, bad hiring, and poor money discipline. قایٔمه فحص صارمه للأخطاء التی تبعد الفریق عن صنع شیء یریده المستخدمون فعلا: مستخدم غامض، فکره مشتقه، إطلاق بطیء، توظیف سییٔ، وانضباط مالی ضعیف.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-18-mistakes-that-kill-startups/fa/">The 18 Mistakes That Kill Startups</a></h3>
@@ -1331,7 +1331,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="10 questions to discuss with a potential co-founder y combinator y combinator هم‌بنیان‌گذار هم‌راستایی تیم co-founder alignment team شريك مؤسس التوافق الفريق پرسش‌نامه‌ای عملی برای روشن کردن هدف، نقش، equity، محل کار، ریتم همکاری و نحوه حل اختلاف پیش از تعهد جدی به یک هم‌بنیان‌گذار. a practical questionnaire for clarifying goals, roles, equity, work location, collaboration rhythm, and conflict handling before committing to a co-founder. استبيان عملي لتوضيح الأهداف والأدوار والأسهم ومكان العمل وإيقاع التعاون وطريقة حل الخلاف قبل الالتزام بشريك مؤسس.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="10 questions to discuss with a potential co-founder y combinator y combinator همبنیانگذار همراستایی تیم co-founder alignment team شریک مؤسس التوافق الفریق پرسشنامهای عملی برای روشن کردن هدف، نقش، equity، محل کار، ریتم همکاری و نحوه حل اختلاف پیش از تعهد جدی به یک همبنیانگذار. a practical questionnaire for clarifying goals, roles, equity, work location, collaboration rhythm, and conflict handling before committing to a co-founder. استبیان عملی لتوضیح الأهداف والأدوار والأسهم ومکان العمل وإیقاع التعاون وطریقه حل الخلاف قبل الالتزام بشریک مؤسس.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/10-questions-to-discuss-with-a-potential-co-founder/fa/">10 Questions to Discuss with a Potential Co-founder</a></h3>
@@ -1345,7 +1345,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="the lighthouse playbook david booth andreessen horowitz رشد اعتماد شبکه growth trust network النمو الثقة الشبكة برای رشد اولیه، سیگنال را با تبلیغ بیشتر نمی‌سازی؛ با جابه‌جا کردن اعتبار و ساختن حلقه‌های اعتماد می‌سازی. early growth is not about buying more noise; it is about moving trust through credible people and networked rooms. النمو المبكر لا يعني شراء ضجيج أكثر؛ بل نقل الثقة عبر أشخاص موثوقين وغرف مترابطة.">
+          <article class="article-card" data-article-topic="growth" data-search-text="the lighthouse playbook david booth andreessen horowitz رشد اعتماد شبکه growth trust network النمو الثقه الشبکه برای رشد اولیه، سیگنال را با تبلیغ بیشتر نمیسازی؛ با جابهجا کردن اعتبار و ساختن حلقههای اعتماد میسازی. early growth is not about buying more noise; it is about moving trust through credible people and networked rooms. النمو المبکر لا یعنی شراء ضجیج أکثر؛ بل نقل الثقه عبر أشخاص موثوقین وغرف مترابطه.">
             <div>
               <span class="article-category-label">رشد و مشتری</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-lighthouse-playbook/fa/">The Lighthouse Playbook</a></h3>
@@ -1359,7 +1359,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="the hardest lessons for startups to learn paul graham paul graham لانچ کاربر ریتم ساخت launch users building rhythm الإطلاق المستخدمون إيقاع البناء چک‌لیستی از درس‌های خلاف شهود برای تیم‌های نوپا: زود لانچ کردن، سریع بهتر شدن، جدی گرفتن کاربر، ترسیدن از خطرهای درست و ساختن تعهدی که با انعطاف همراه است. a compact set of counterintuitive startup lessons: launch early, improve quickly, make users happy, fear the right risks, and pair commitment with flexibility. مجموعة مركزة من دروس الشركات الناشئة غير البديهية: أطلق مبكرا، حسّن بسرعة، أسعد المستخدمين، خف من المخاطر الصحيحة، واجمع الالتزام بالمرونة.">
+          <article class="article-card" data-article-topic="building" data-search-text="the hardest lessons for startups to learn paul graham paul graham لانچ کاربر ریتم ساخت launch users building rhythm الإطلاق المستخدمون إیقاع البناء چکلیستی از درسهای خلاف شهود برای تیمهای نوپا: زود لانچ کردن، سریع بهتر شدن، جدی گرفتن کاربر، ترسیدن از خطرهای درست و ساختن تعهدی که با انعطاف همراه است. a compact set of counterintuitive startup lessons: launch early, improve quickly, make users happy, fear the right risks, and pair commitment with flexibility. مجموعه مرکزه من دروس الشرکات الناشیٔه غیر البدیهیه: أطلق مبکرا، حسن بسرعه، أسعد المستخدمین، خف من المخاطر الصحیحه، واجمع الالتزام بالمرونه.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-hardest-lessons-for-startups-to-learn/fa/">The Hardest Lessons for Startups to Learn</a></h3>
@@ -1373,7 +1373,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="before the startup paul graham paul graham آمادگی بنیان‌گذار کاربر ایده founder preparation users ideas استعداد المؤسس المستخدمون الأفكار راهنمایی برای قبل از شروع شرکت: به جای بازی کردن نقش استارتاپ، باید مسئله، کاربر، هم‌بنیان‌گذار و توان تحمل مسیر را جدی‌تر ساخت. a guide for the period before starting up: do not rehearse startup theater; build user understanding, cofounder trust, and the capacity for a long hard path. دليل لما قبل بدء الشركة: لا تمارس مسرح الشركات الناشئة؛ ابن فهم المستخدم وثقة الشركاء والقدرة على طريق طويل وصعب.">
+          <article class="article-card" data-article-topic="building" data-search-text="before the startup paul graham paul graham آمادگی بنیانگذار کاربر ایده founder preparation users ideas استعداد المؤسس المستخدمون الأفکار راهنمایی برای قبل از شروع شرکت: به جای بازی کردن نقش استارتاپ، باید مسیٔله، کاربر، همبنیانگذار و توان تحمل مسیر را جدیتر ساخت. a guide for the period before starting up: do not rehearse startup theater; build user understanding, cofounder trust, and the capacity for a long hard path. دلیل لما قبل بدء الشرکه: لا تمارس مسرح الشرکات الناشیٔه؛ ابن فهم المستخدم وثقه الشرکاء والقدره علی طریق طویل وصعب.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/before-the-startup/fa/">Before the Startup</a></h3>
@@ -1387,7 +1387,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="what startups are really like paul graham paul graham واقعیت استارتاپ تاب‌آوری هم‌بنیان‌گذار startup reality resilience cofounders واقع الشركات الناشئة المرونة الشركاء المؤسسون روایتی فشرده از چیزهایی که بنیان‌گذارها بعد از شروع می‌فهمند: شدت رابطه هم‌بنیان‌گذارها، نوسان احساسی، طولانی بودن مسیر، سختی جذب کاربر و ارزش جامعه. a compact map of what founders discover after starting: cofounder intensity, emotional swings, long timelines, user acquisition difficulty, and the value of community. خريطة مكثفة لما يكتشفه المؤسسون بعد البداية: شدة علاقة الشركاء، التقلب العاطفي، طول الطريق، صعوبة جذب المستخدمين، وقيمة المجتمع.">
+          <article class="article-card" data-article-topic="building" data-search-text="what startups are really like paul graham paul graham واقعیت استارتاپ تابآوری همبنیانگذار startup reality resilience cofounders واقع الشرکات الناشیٔه المرونه الشرکاء المؤسسون روایتی فشرده از چیزهایی که بنیانگذارها بعد از شروع میفهمند: شدت رابطه همبنیانگذارها، نوسان احساسی، طولانی بودن مسیر، سختی جذب کاربر و ارزش جامعه. a compact map of what founders discover after starting: cofounder intensity, emotional swings, long timelines, user acquisition difficulty, and the value of community. خریطه مکثفه لما یکتشفه المؤسسون بعد البدایه: شده علاقه الشرکاء، التقلب العاطفی، طول الطریق، صعوبه جذب المستخدمین، وقیمه المجتمع.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/what-startups-are-really-like/fa/">What Startups Are Really Like</a></h3>
@@ -1401,7 +1401,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="how to start a startup paul graham paul graham شروع استارتاپ مشتری تیم starting up customers team بدء الشركة الناشئة العملاء الفريق یک نقشه عملی برای شروع شرکت: آدم‌های درست، ساختن چیزی که مشتری واقعاً بخواهد، و کم نگه داشتن هزینه تا وقتی شواهد بازار روشن‌تر شود. a practical map for starting up: get the right people, build something customers truly want, and keep spending low while market evidence gets clearer. خريطة عملية لبداية الشركة: الأشخاص المناسبون، وبناء شيء يريده العملاء فعلا، وخفض الإنفاق حتى يصبح دليل السوق أوضح.">
+          <article class="article-card" data-article-topic="building" data-search-text="how to start a startup paul graham paul graham شروع استارتاپ مشتری تیم starting up customers team بدء الشرکه الناشیٔه العملاء الفریق یک نقشه عملی برای شروع شرکت: آدمهای درست، ساختن چیزی که مشتری واقعا بخواهد، و کم نگه داشتن هزینه تا وقتی شواهد بازار روشنتر شود. a practical map for starting up: get the right people, build something customers truly want, and keep spending low while market evidence gets clearer. خریطه عملیه لبدایه الشرکه: الأشخاص المناسبون، وبناء شیء یریده العملاء فعلا، وخفض الإنفاق حتی یصبح دلیل السوق أوضح.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-start-a-startup/fa/">How to Start a Startup</a></h3>
@@ -1415,7 +1415,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="how to get your first customers gustaf alstromer y combinator فروش اولیه مشتری اول یادگیری بازار early sales first customers market learning المبيعات الأولى العملاء الأوائل تعلم السوق یک راهنمای تاکتیکی برای اینکه بنیان‌گذار منتظر جذب خودکار نماند و خودش با مشتری‌های اولیه حرف بزند، بفروشد و از مقاومت واقعی بازار یاد بگیرد. a tactical guide for founders to stop waiting for automatic acquisition and personally learn from early customers, early sales, and real market resistance. دليل تكتيكي للمؤسسين كي لا ينتظروا الاكتساب التلقائي، بل يتعلموا مباشرة من العملاء الأوائل والمبيعات الأولى ومقاومة السوق الحقيقية.">
+          <article class="article-card" data-article-topic="growth" data-search-text="how to get your first customers gustaf alstromer y combinator فروش اولیه مشتری اول یادگیری بازار early sales first customers market learning المبیعات الأولی العملاء الأوایٔل تعلم السوق یک راهنمای تاکتیکی برای اینکه بنیانگذار منتظر جذب خودکار نماند و خودش با مشتریهای اولیه حرف بزند، بفروشد و از مقاومت واقعی بازار یاد بگیرد. a tactical guide for founders to stop waiting for automatic acquisition and personally learn from early customers, early sales, and real market resistance. دلیل تکتیکی للمؤسسین کی لا ینتظروا الاکتساب التلقایٔی، بل یتعلموا مباشره من العملاء الأوایٔل والمبیعات الأولی ومقاومه السوق الحقیقیه.">
             <div>
               <span class="article-category-label">رشد و مشتری</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-get-your-first-customers/fa/">How to Get Your First Customers</a></h3>
@@ -1429,7 +1429,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="how universities should prepare founders paul graham paul graham آموزش بنیان‌گذار ساختن پروژه شخصی founder education building personal projects تعليم المؤسسين البناء المشاريع الشخصية به‌جای تبدیل دانشگاه به کارخانه کلاس کارآفرینی، روی دو چیز ساده تأکید می‌کند: یادگیری عمیق برای ساختن و زمان آزاد برای پروژه‌های واقعی. instead of turning universities into entrepreneurship-class factories, it argues for deep builder education and enough free time for real projects. بدلا من تحويل الجامعة إلى مصنع لدروس ريادة الأعمال، يركز على تعليم عميق للبناء ووقت حر كاف لمشاريع حقيقية.">
+          <article class="article-card" data-article-topic="building" data-search-text="how universities should prepare founders paul graham paul graham آموزش بنیانگذار ساختن پروژه شخصی founder education building personal projects تعلیم المؤسسین البناء المشاریع الشخصیه بهجای تبدیل دانشگاه به کارخانه کلاس کارآفرینی، روی دو چیز ساده تأکید میکند: یادگیری عمیق برای ساختن و زمان آزاد برای پروژههای واقعی. instead of turning universities into entrepreneurship-class factories, it argues for deep builder education and enough free time for real projects. بدلا من تحویل الجامعه إلی مصنع لدروس ریاده الأعمال، یرکز علی تعلیم عمیق للبناء ووقت حر کاف لمشاریع حقیقیه.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-universities-should-prepare-founders/fa/">How Universities Should Prepare Founders</a></h3>
@@ -1443,7 +1443,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="funding" data-search-text="how to raise money paul graham paul graham جذب سرمایه مذاکره تمرکز بنیان‌گذار fundraising negotiation founder focus جمع التمويل التفاوض تركيز المؤسس راهنمایی عملی برای جذب سرمایه به‌عنوان یک فرایند فشرده و محدود: وقتی شواهد کافی داری شروع کن، مذاکره‌ها را موازی پیش ببر و هدف اصلی شرکت یعنی ساختن چیزی که کاربران می‌خواهند را فراموش نکن. a practical guide to treating fundraising as a focused, time-bounded process: start when the evidence is credible, run conversations in parallel, and return quickly to building what users want. دليل عملي للتعامل مع جمع التمويل كعملية مركزة ومحدودة: ابدأ عندما يكون الدليل مقنعا، وأدر المحادثات بالتوازي، ثم عد سريعا إلى بناء ما يريده المستخدمون.">
+          <article class="article-card" data-article-topic="funding" data-search-text="how to raise money paul graham paul graham جذب سرمایه مذاکره تمرکز بنیانگذار fundraising negotiation founder focus جمع التمویل التفاوض ترکیز المؤسس راهنمایی عملی برای جذب سرمایه بهعنوان یک فرایند فشرده و محدود: وقتی شواهد کافی داری شروع کن، مذاکرهها را موازی پیش ببر و هدف اصلی شرکت یعنی ساختن چیزی که کاربران میخواهند را فراموش نکن. a practical guide to treating fundraising as a focused, time-bounded process: start when the evidence is credible, run conversations in parallel, and return quickly to building what users want. دلیل عملی للتعامل مع جمع التمویل کعملیه مرکزه ومحدوده: ابدأ عندما یکون الدلیل مقنعا، وأدر المحادثات بالتوازی، ثم عد سریعا إلی بناء ما یریده المستخدمون.">
             <div>
               <span class="article-category-label">سرمایه و سهام</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-raise-money/fa/">How to Raise Money</a></h3>
@@ -1457,7 +1457,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="how to hire your first engineer harj taggar y combinator استخدام اولیه تیم فنی نقش بنیان‌گذار early hiring engineering team founder role التوظيف المبكر الفريق الهندسي دور المؤسس راهنمایی عملی برای سخت‌ترین استخدام‌های آغاز شرکت: معیارها را پیشاپیش روشن کن، شبکه شخصی را واقعاً بکاو، پیام جذب را مثل فروش دقیق بساز و فرایند را خود بنیان‌گذار جلو ببرد. a practical guide to the hardest early hires: define the bar, work the personal network deeply, sharpen the recruiting pitch, and keep the founder directly involved. دليل عملي لأصعب التعيينات المبكرة: حدد المعايير، واستنفد الشبكة الشخصية، وصقل رسالة الاستقطاب، وأبق المؤسس مشاركا مباشرة.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="how to hire your first engineer harj taggar y combinator استخدام اولیه تیم فنی نقش بنیانگذار early hiring engineering team founder role التوظیف المبکر الفریق الهندسی دور المؤسس راهنمایی عملی برای سختترین استخدامهای آغاز شرکت: معیارها را پیشاپیش روشن کن، شبکه شخصی را واقعا بکاو، پیام جذب را مثل فروش دقیق بساز و فرایند را خود بنیانگذار جلو ببرد. a practical guide to the hardest early hires: define the bar, work the personal network deeply, sharpen the recruiting pitch, and keep the founder directly involved. دلیل عملی لأصعب التعیینات المبکره: حدد المعاییر، واستنفد الشبکه الشخصیه، وصقل رساله الاستقطاب، وأبق المؤسس مشارکا مباشره.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-hire-your-first-engineer/fa/">How to Hire Your First Engineer</a></h3>
@@ -1471,7 +1471,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="ideas" data-search-text="organic startup ideas paul graham paul graham ایده استارتاپ مسئله واقعی ساخت محصول startup ideas real problems product building أفكار الشركات الناشئة المشكلات الحقيقية بناء المنتج راهنمایی برای پیدا کردن ایده از دل تجربه روزمره: چیزی را بساز که خودت کمبودش را حس می‌کنی، حتی اگر نسخه اول بیش از حد کوچک یا شبیه اسباب‌بازی به نظر برسد. a guide to finding ideas inside lived experience: build what you personally miss, even when the first version looks too small or toy-like to become a company. دليل لاكتشاف الأفكار داخل التجربة اليومية: ابن ما تفتقده بنفسك، حتى لو بدت النسخة الأولى صغيرة جدا أو شبيهة بلعبة كي تصبح شركة.">
+          <article class="article-card" data-article-topic="ideas" data-search-text="organic startup ideas paul graham paul graham ایده استارتاپ مسیٔله واقعی ساخت محصول startup ideas real problems product building أفکار الشرکات الناشیٔه المشکلات الحقیقیه بناء المنتج راهنمایی برای پیدا کردن ایده از دل تجربه روزمره: چیزی را بساز که خودت کمبودش را حس میکنی، حتی اگر نسخه اول بیش از حد کوچک یا شبیه اسباببازی به نظر برسد. a guide to finding ideas inside lived experience: build what you personally miss, even when the first version looks too small or toy-like to become a company. دلیل لاکتشاف الأفکار داخل التجربه الیومیه: ابن ما تفتقده بنفسک، حتی لو بدت النسخه الأولی صغیره جدا أو شبیهه بلعبه کی تصبح شرکه.">
             <div>
               <span class="article-category-label">ایده و اعتبارسنجی</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/organic-startup-ideas/fa/">Organic Startup Ideas</a></h3>
@@ -1485,7 +1485,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="how to do great work paul graham paul graham انتخاب مسئله کار عمیق یادگیری problem selection deep work learning اختيار المشكلة العمل العميق التعلم راهنمایی برای پیدا کردن محل تلاقی توانایی و علاقه، انتخاب پروژه‌های بلندپروازانه و ساختن ریتمی که کنجکاوی، کار جدی و بازخورد را به خروجی ماندگار تبدیل کند. a guide to finding the intersection of aptitude and interest, choosing ambitious projects, and building a rhythm that turns curiosity, serious effort, and feedback into durable work. دليل للعثور على تقاطع القدرة والاهتمام، واختيار مشاريع طموحة، وبناء إيقاع يحول الفضول والعمل الجاد والتغذية الراجعة إلى عمل مستدام.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="how to do great work paul graham paul graham انتخاب مسیٔله کار عمیق یادگیری problem selection deep work learning اختیار المشکله العمل العمیق التعلم راهنمایی برای پیدا کردن محل تلاقی توانایی و علاقه، انتخاب پروژههای بلندپروازانه و ساختن ریتمی که کنجکاوی، کار جدی و بازخورد را به خروجی ماندگار تبدیل کند. a guide to finding the intersection of aptitude and interest, choosing ambitious projects, and building a rhythm that turns curiosity, serious effort, and feedback into durable work. دلیل للعثور علی تقاطع القدره والاهتمام، واختیار مشاریع طموحه، وبناء إیقاع یحول الفضول والعمل الجاد والتغذیه الراجعه إلی عمل مستدام.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-do-great-work/fa/">How to Do Great Work</a></h3>
@@ -1499,7 +1499,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="the bus ticket theory of genius paul graham paul graham کنجکاوی خلاقیت کشف curiosity creativity discovery الفضول الإبداع الاكتشاف پل گراهام در نظریه بلیت اتوبوس می‌گوید کنجکاوی عمیق و بی‌چشمداشت درباره موضوعی مهم، در کنار توانایی و تلاش، می‌تواند به کشف‌های ارزشمند راه ببرد؛ هرچند نتیجه از پیش معلوم نیست. paul graham&#039;s bus ticket theory explores how deep, disinterested curiosity about something that matters can drive discovery alongside ability and effort, without guaranteeing success. تستكشف نظرية تذكرة الحافلة لبول غراهام كيف يمكن لفضول عميق بلا منفعة مباشرة تجاه موضوع مهم أن يقود إلى اكتشافات، إلى جانب القدرة والجهد، من دون ضمان النتيجة.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="the bus ticket theory of genius paul graham paul graham کنجکاوی خلاقیت کشف curiosity creativity discovery الفضول الإبداع الاکتشاف پل گراهام در نظریه بلیت اتوبوس میگوید کنجکاوی عمیق و بیچشمداشت درباره موضوعی مهم، در کنار توانایی و تلاش، میتواند به کشفهای ارزشمند راه ببرد؛ هرچند نتیجه از پیش معلوم نیست. paul graham&#039;s bus ticket theory explores how deep, disinterested curiosity about something that matters can drive discovery alongside ability and effort, without guaranteeing success. تستکشف نظریه تذکره الحافله لبول غراهام کیف یمکن لفضول عمیق بلا منفعه مباشره تجاه موضوع مهم أن یقود إلی اکتشافات، إلی جانب القدره والجهد، من دون ضمان النتیجه.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-bus-ticket-theory-of-genius/fa/">The Bus Ticket Theory of Genius</a></h3>
@@ -1513,7 +1513,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="your startup is probably dead on arrival steve blank steve blank بازنگری استراتژیک هوش مصنوعی مدل کسب‌وکار strategic review ai business model المراجعة الاستراتيجية الذكاء الاصطناعي نموذج العمل یادآوری تند اما کاربردی برای شرکت‌هایی که چند سال با فرض‌های قدیمی جلو رفته‌اند: بازار، فناوری، قیمت‌گذاری و تیم را دوباره بررسی کن، چون پافشاری روی برنامه‌ای کهنه می‌تواند از خود تغییر پرهزینه‌تر باشد. a sharp but useful reminder for companies running on old assumptions: revisit the market, technology, pricing, and team before defending a plan that may already be obsolete. تذكير حاد لكنه عملي للشركات التي تعمل بافتراضات قديمة: أعد فحص السوق والتقنية والتسعير والفريق قبل الدفاع عن خطة ربما أصبحت متقادمة.">
+          <article class="article-card" data-article-topic="building" data-search-text="your startup is probably dead on arrival steve blank steve blank بازنگری استراتژیک هوش مصنوعی مدل کسبوکار strategic review ai business model المراجعه الاستراتیجیه الذکاء الاصطناعی نموذج العمل یادآوری تند اما کاربردی برای شرکتهایی که چند سال با فرضهای قدیمی جلو رفتهاند: بازار، فناوری، قیمتگذاری و تیم را دوباره بررسی کن، چون پافشاری روی برنامهای کهنه میتواند از خود تغییر پرهزینهتر باشد. a sharp but useful reminder for companies running on old assumptions: revisit the market, technology, pricing, and team before defending a plan that may already be obsolete. تذکیر حاد لکنه عملی للشرکات التی تعمل بافتراضات قدیمه: أعد فحص السوق والتقنیه والتسعیر والفریق قبل الدفاع عن خطه ربما أصبحت متقادمه.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/your-startup-is-probably-dead-on-arrival/fa/">Your Startup Is Probably Dead On Arrival</a></h3>
@@ -1527,7 +1527,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="don&#039;t talk to corp dev paul graham paul graham تمرکز بنیان‌گذار تملک مذاکره founder focus acquisitions negotiation تركيز المؤسس الاستحواذ التفاوض اگر قصد فروش شرکت را ندارید، گفت‌وگوی اکتشافی با خریدار احتمالی بی‌هزینه نیست؛ راهنمایی برای حفظ تمرکز و جدا کردن علاقه اولیه از یک فرایند جدی تملک. exploratory acquisition talks are not free when you are not planning to sell: a guide to protecting focus and separating initial interest from a serious sale process. محادثات الاستحواذ الاستكشافية ليست بلا تكلفة عندما لا تنوي البيع؛ دليل لحماية التركيز والتمييز بين الاهتمام الأولي ومسار بيع جدي.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="don&#039;t talk to corp dev paul graham paul graham تمرکز بنیانگذار تملک مذاکره founder focus acquisitions negotiation ترکیز المؤسس الاستحواذ التفاوض اگر قصد فروش شرکت را ندارید، گفتوگوی اکتشافی با خریدار احتمالی بیهزینه نیست؛ راهنمایی برای حفظ تمرکز و جدا کردن علاقه اولیه از یک فرایند جدی تملک. exploratory acquisition talks are not free when you are not planning to sell: a guide to protecting focus and separating initial interest from a serious sale process. محادثات الاستحواذ الاستکشافیه لیست بلا تکلفه عندما لا تنوی البیع؛ دلیل لحمایه الترکیز والتمییز بین الاهتمام الأولی ومسار بیع جدی.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/dont-talk-to-corp-dev/fa/">Don&#039;t Talk to Corp Dev</a></h3>
@@ -1541,7 +1541,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="funding" data-search-text="the equity equation paul graham paul graham سهام جذب سرمایه استخدام equity fundraising hiring الملكية جمع التمويل التوظيف معادله سهام: واگذاری بخشی از مالکیت وقتی منطقی است که ارزش سهم باقی‌مانده افزایش یابد؛ چارچوبی برای سنجش سرمایه‌گذار و همکار کلیدی، فراتر از درصدها. a framework for equity decisions: dilution makes economic sense when the added value makes your remaining stake worth more, whether you are raising capital or hiring a key colleague. إطار لقرارات الملكية: يصبح التنازل عن حصة منطقيا عندما تجعل القيمة المضافة حصتك المتبقية أكثر قيمة، سواء عند جمع التمويل أو توظيف زميل أساسي.">
+          <article class="article-card" data-article-topic="funding" data-search-text="the equity equation paul graham paul graham سهام جذب سرمایه استخدام equity fundraising hiring الملکیه جمع التمویل التوظیف معادله سهام: واگذاری بخشی از مالکیت وقتی منطقی است که ارزش سهم باقیمانده افزایش یابد؛ چارچوبی برای سنجش سرمایهگذار و همکار کلیدی، فراتر از درصدها. a framework for equity decisions: dilution makes economic sense when the added value makes your remaining stake worth more, whether you are raising capital or hiring a key colleague. إطار لقرارات الملکیه: یصبح التنازل عن حصه منطقیا عندما تجعل القیمه المضافه حصتک المتبقیه أکثر قیمه، سواء عند جمع التمویل أو توظیف زمیل أساسی.">
             <div>
               <span class="article-category-label">سرمایه و سهام</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-equity-equation/fa/">The Equity Equation</a></h3>
@@ -1555,7 +1555,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="startups in 13 sentences paul graham paul graham اجرای استارتاپ یادگیری از کاربر بقا startup execution user learning survival تنفيذ الشركة الناشئة التعلم من المستخدم البقاء استارتاپ در سیزده جمله: از انتخاب هم‌بنیان‌گذار و عرضه زودهنگام تا شناخت کاربر، سنجش پیشرفت و حفظ نقدینگی؛ چند اصل برای تبدیل توصیه‌های کلی به تصمیم هفتگی. from choosing cofounders and launching early to understanding users, measuring progress, and surviving: a compact operating framework for weekly startup decisions. من اختيار شركاء التأسيس والإطلاق المبكر إلى فهم المستخدم وقياس التقدم والبقاء: إطار مختصر لقرارات الشركة الناشئة الأسبوعية.">
+          <article class="article-card" data-article-topic="building" data-search-text="startups in 13 sentences paul graham paul graham اجرای استارتاپ یادگیری از کاربر بقا startup execution user learning survival تنفیذ الشرکه الناشیٔه التعلم من المستخدم البقاء استارتاپ در سیزده جمله: از انتخاب همبنیانگذار و عرضه زودهنگام تا شناخت کاربر، سنجش پیشرفت و حفظ نقدینگی؛ چند اصل برای تبدیل توصیههای کلی به تصمیم هفتگی. from choosing cofounders and launching early to understanding users, measuring progress, and surviving: a compact operating framework for weekly startup decisions. من اختیار شرکاء التأسیس والإطلاق المبکر إلی فهم المستخدم وقیاس التقدم والبقاء: إطار مختصر لقرارات الشرکه الناشیٔه الأسبوعیه.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/startups-in-13-sentences/fa/">Startups in 13 Sentences</a></h3>
@@ -1569,7 +1569,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="the top idea in your mind paul graham paul graham تمرکز بنیان‌گذار تصمیم‌گیری focus founders decision making التركيز المؤسسون اتخاذ القرار موضوعی که ذهن بنیان‌گذار بی‌اختیار به آن برمی‌گردد، ظرفیت حل مسئله تیم را مصرف می‌کند؛ پس باید آگاهانه مراقب باشیم پول، اختلاف یا حاشیه جای مسئله اصلی شرکت را نگیرد. the problem that occupies a founder&#039;s unprompted attention shapes the company&#039;s progress; protect that attention from fundraising, disputes, and other costly distractions. المشكلة التي يعود إليها ذهن المؤسس تلقائيا تؤثر في تقدم الشركة؛ لذلك احم الانتباه من جمع التمويل والنزاعات والمشتتات المكلفة.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="the top idea in your mind paul graham paul graham تمرکز بنیانگذار تصمیمگیری focus founders decision making الترکیز المؤسسون اتخاذ القرار موضوعی که ذهن بنیانگذار بیاختیار به آن برمیگردد، ظرفیت حل مسیٔله تیم را مصرف میکند؛ پس باید آگاهانه مراقب باشیم پول، اختلاف یا حاشیه جای مسیٔله اصلی شرکت را نگیرد. the problem that occupies a founder&#039;s unprompted attention shapes the company&#039;s progress; protect that attention from fundraising, disputes, and other costly distractions. المشکله التی یعود إلیها ذهن المؤسس تلقایٔیا تؤثر فی تقدم الشرکه؛ لذلک احم الانتباه من جمع التمویل والنزاعات والمشتتات المکلفه.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-top-idea-in-your-mind/fa/">The Top Idea in Your Mind</a></h3>
@@ -1583,7 +1583,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="funding" data-search-text="a fundraising survival guide paul graham paul graham جذب سرمایه بقا نقدینگی fundraising survival runway جمع التمويل البقاء السيولة جذب سرمایه فقط مسئله ارائه و مذاکره نیست؛ فرایندی است که اگر مرز نداشته باشد می‌تواند تمرکز، روحیه و بقای شرکت را فرسوده کند. fundraising is not only a pitching problem; without boundaries, it can consume a startup&#039;s focus, morale, and ability to survive. جمع التمويل ليس مشكلة عرض وتفاوض فقط؛ فمن دون حدود قد يستهلك تركيز الشركة الناشئة ومعنوياتها وقدرتها على البقاء.">
+          <article class="article-card" data-article-topic="funding" data-search-text="a fundraising survival guide paul graham paul graham جذب سرمایه بقا نقدینگی fundraising survival runway جمع التمویل البقاء السیوله جذب سرمایه فقط مسیٔله ارایٔه و مذاکره نیست؛ فرایندی است که اگر مرز نداشته باشد میتواند تمرکز، روحیه و بقای شرکت را فرسوده کند. fundraising is not only a pitching problem; without boundaries, it can consume a startup&#039;s focus, morale, and ability to survive. جمع التمویل لیس مشکله عرض وتفاوض فقط؛ فمن دون حدود قد یستهلک ترکیز الشرکه الناشیٔه ومعنویاتها وقدرتها علی البقاء.">
             <div>
               <span class="article-category-label">سرمایه و سهام</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/a-fundraising-survival-guide/fa/">A Fundraising Survival Guide</a></h3>
@@ -1597,7 +1597,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="advice for first time founders y combinator y combinator بنیان‌گذار یادگیری استخدام founders learning hiring المؤسسون التعلم التوظيف چند درس عملی از تجربه بنیان‌گذارهای تازه‌کار: به‌جای تکیه بر قیاس‌های آماده، از مشتری یاد بگیرید، هزینه تصمیم‌ها را بسنجید و هر هفته یک چیز را بهتر کنید. practical lessons from first-time founders: learn from customers instead of borrowed analogies, price decisions by their real cost, and improve one thing every week. دروس عملية من مؤسسين لأول مرة: تعلم من العملاء بدلا من القياسات الجاهزة، واحسب التكلفة الحقيقية للقرارات، وحسن شيئا واحدا كل أسبوع.">
+          <article class="article-card" data-article-topic="building" data-search-text="advice for first time founders y combinator y combinator بنیانگذار یادگیری استخدام founders learning hiring المؤسسون التعلم التوظیف چند درس عملی از تجربه بنیانگذارهای تازهکار: بهجای تکیه بر قیاسهای آماده، از مشتری یاد بگیرید، هزینه تصمیمها را بسنجید و هر هفته یک چیز را بهتر کنید. practical lessons from first-time founders: learn from customers instead of borrowed analogies, price decisions by their real cost, and improve one thing every week. دروس عملیه من مؤسسین لأول مره: تعلم من العملاء بدلا من القیاسات الجاهزه، واحسب التکلفه الحقیقیه للقرارات، وحسن شییٔا واحدا کل أسبوع.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/advice-for-first-time-founders/fa/">Advice for First Time Founders</a></h3>
@@ -1611,7 +1611,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="how to make wealth paul graham paul graham ارزش‌آفرینی اهرم بنیان‌گذار value creation leverage founders خلق القيمة الرافعة المؤسسون ثروت در کسب‌وکار از پول شروع نمی‌شود؛ از ساختن چیزی شروع می‌شود که مردم واقعاً می‌خواهند، با تیمی کوچک و اهرمی که اثر تصمیم‌های خوب را چند برابر کند. business wealth starts with creating something people genuinely want, then combining a small team with leverage that multiplies good decisions. تبدأ الثروة في الأعمال بخلق شيء يريده الناس فعلا، ثم جمع فريق صغير مع رافعة تضاعف أثر القرارات الجيدة.">
+          <article class="article-card" data-article-topic="building" data-search-text="how to make wealth paul graham paul graham ارزشآفرینی اهرم بنیانگذار value creation leverage founders خلق القیمه الرافعه المؤسسون ثروت در کسبوکار از پول شروع نمیشود؛ از ساختن چیزی شروع میشود که مردم واقعا میخواهند، با تیمی کوچک و اهرمی که اثر تصمیمهای خوب را چند برابر کند. business wealth starts with creating something people genuinely want, then combining a small team with leverage that multiplies good decisions. تبدأ الثروه فی الأعمال بخلق شیء یریده الناس فعلا، ثم جمع فریق صغیر مع رافعه تضاعف أثر القرارات الجیده.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-to-make-wealth/fa/">How to Make Wealth</a></h3>
@@ -1625,7 +1625,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="funding" data-search-text="the fatal pinch paul graham paul graham بقای استارتاپ نقدینگی درآمد startup survival runway revenue بقاء الشركات الناشئة السيولة الإيرادات وقتی هزینه‌ها سریع‌تر از درآمد رشد می‌کنند، امید بستن به دور بعدی سرمایه‌گذاری می‌تواند زمان اصلاح مسیر را از شرکت بگیرد؛ راه خروج را با پول قطعی و تصمیم‌های مشخص بسنجید. when spending outruns revenue, hoping for another funding round can consume the time needed to change course; plan survival around committed cash and concrete choices. حين تتجاوز المصروفات نمو الإيرادات، قد يضيع انتظار جولة تمويل جديدة الوقت اللازم لتصحيح المسار؛ خطط للبقاء انطلاقا من النقد المؤكد وقرارات واضحة.">
+          <article class="article-card" data-article-topic="funding" data-search-text="the fatal pinch paul graham paul graham بقای استارتاپ نقدینگی درآمد startup survival runway revenue بقاء الشرکات الناشیٔه السیوله الإیرادات وقتی هزینهها سریعتر از درآمد رشد میکنند، امید بستن به دور بعدی سرمایهگذاری میتواند زمان اصلاح مسیر را از شرکت بگیرد؛ راه خروج را با پول قطعی و تصمیمهای مشخص بسنجید. when spending outruns revenue, hoping for another funding round can consume the time needed to change course; plan survival around committed cash and concrete choices. حین تتجاوز المصروفات نمو الإیرادات، قد یضیع انتظار جوله تمویل جدیده الوقت اللازم لتصحیح المسار؛ خطط للبقاء انطلاقا من النقد المؤکد وقرارات واضحه.">
             <div>
               <span class="article-category-label">سرمایه و سهام</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-fatal-pinch/fa/">The Fatal Pinch</a></h3>
@@ -1639,7 +1639,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="how not to die paul graham paul graham بقای استارتاپ پاسخ‌گویی آزمایش محصول startup survival accountability product experiments بقاء الشركات الناشئة المساءلة تجارب المنتج یک چارچوب اجرایی برای هفته‌های سخت: گزارش چهارخانه‌ای، مشاهده کار واقعی مشتری و معیار روشن برای ادامه، تغییر مسیر یا توقف؛ بدون تبدیل پایداری به فرسودگی. an operating framework for difficult weeks: a four-field update, observation of real customer tasks, and explicit continue, change, or stop decisions without treating exhaustion as commitment. إطار عملي للأسابيع الصعبة: تقرير بأربع خانات وملاحظة مهام العملاء وقرار واضح بالاستمرار أو التغيير أو التوقف، من دون الخلط بين الالتزام والإرهاق.">
+          <article class="article-card" data-article-topic="building" data-search-text="how not to die paul graham paul graham بقای استارتاپ پاسخگویی آزمایش محصول startup survival accountability product experiments بقاء الشرکات الناشیٔه المساءله تجارب المنتج یک چارچوب اجرایی برای هفتههای سخت: گزارش چهارخانهای، مشاهده کار واقعی مشتری و معیار روشن برای ادامه، تغییر مسیر یا توقف؛ بدون تبدیل پایداری به فرسودگی. an operating framework for difficult weeks: a four-field update, observation of real customer tasks, and explicit continue, change, or stop decisions without treating exhaustion as commitment. إطار عملی للأسابیع الصعبه: تقریر بأربع خانات وملاحظه مهام العملاء وقرار واضح بالاستمرار أو التغییر أو التوقف، من دون الخلط بین الالتزام والإرهاق.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/how-not-to-die/fa/">How Not to Die</a></h3>
@@ -1653,7 +1653,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="product" data-search-text="be good paul graham paul graham ارزش برای کاربر تصمیم محصول اعتماد user value product decisions trust قيمة المستخدم قرارات المنتج الثقة از نیت خوب تا نتیجه قابل مشاهده: تمرینی برای تعریف منفعت کاربر، آزمودن یک وعده محدود و تعیین مرز هزینه و اعتماد در تصمیم‌های محصول. from good intentions to observable outcomes: a practical exercise in defining user benefit, testing a narrow promise, and setting cost and trust boundaries for product decisions. من النية الحسنة إلى نتيجة قابلة للملاحظة: تمرين لتحديد منفعة المستخدم واختبار وعد محدود ووضع حدود التكلفة والثقة في قرارات المنتج.">
+          <article class="article-card" data-article-topic="product" data-search-text="be good paul graham paul graham ارزش برای کاربر تصمیم محصول اعتماد user value product decisions trust قیمه المستخدم قرارات المنتج الثقه از نیت خوب تا نتیجه قابل مشاهده: تمرینی برای تعریف منفعت کاربر، آزمودن یک وعده محدود و تعیین مرز هزینه و اعتماد در تصمیمهای محصول. from good intentions to observable outcomes: a practical exercise in defining user benefit, testing a narrow promise, and setting cost and trust boundaries for product decisions. من النیه الحسنه إلی نتیجه قابله للملاحظه: تمرین لتحدید منفعه المستخدم واختبار وعد محدود ووضع حدود التکلفه والثقه فی قرارات المنتج.">
             <div>
               <span class="article-category-label">محصول و شناخت کاربر</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/be-good/fa/">Be Good</a></h3>
@@ -1667,7 +1667,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="write simply paul graham paul graham ارتباطات تیمی تحویل کار تعهد به مشتری team communication handoffs customer commitments اتصالات الفريق تسليم العمل التزامات العملاء ساده بنویسید: تمرینی برای تبدیل پیام مبهم به درخواست مشخص، تعیین مسئول و موعد، و بررسی برداشتی که مشتری از وعده شما دارد. a practical communication exercise: turn a vague update into an explicit request, assign ownership and a review date, and check how customers understand your commitments. تمرين عملي للاتصال: حول التحديث الغامض إلى طلب محدد، وعين المسؤول وموعد المراجعة، وافحص كيف يفهم العميل التزاماتك.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="write simply paul graham paul graham ارتباطات تیمی تحویل کار تعهد به مشتری team communication handoffs customer commitments اتصالات الفریق تسلیم العمل التزامات العملاء ساده بنویسید: تمرینی برای تبدیل پیام مبهم به درخواست مشخص، تعیین مسیٔول و موعد، و بررسی برداشتی که مشتری از وعده شما دارد. a practical communication exercise: turn a vague update into an explicit request, assign ownership and a review date, and check how customers understand your commitments. تمرین عملی للاتصال: حول التحدیث الغامض إلی طلب محدد، وعین المسؤول وموعد المراجعه، وافحص کیف یفهم العمیل التزاماتک.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/write-simply/fa/">Write Simply</a></h3>
@@ -1681,7 +1681,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="leadership" data-search-text="the lesson to unlearn paul graham paul graham سنجش پیشرفت تصمیم‌گیری بنیان‌گذار measuring progress decision making founders قياس التقدم اتخاذ القرار المؤسسون از جلب تأیید تا سنجش نتیجه: تمرینی برای پیدا کردن شاخص‌های قابل‌بازی، تعریف دقیق داده و تبدیل گزارش هفتگی به تصمیم عملی. from seeking approval to checking results: an operating exercise in spotting gameable metrics, defining data, and turning a weekly report into a decision. من طلب الاستحسان إلى فحص النتائج: تمرين لاكتشاف المؤشرات القابلة للتلاعب وتعريف البيانات وتحويل التقرير الأسبوعي إلى قرار عملي.">
+          <article class="article-card" data-article-topic="leadership" data-search-text="the lesson to unlearn paul graham paul graham سنجش پیشرفت تصمیمگیری بنیانگذار measuring progress decision making founders قیاس التقدم اتخاذ القرار المؤسسون از جلب تأیید تا سنجش نتیجه: تمرینی برای پیدا کردن شاخصهای قابلبازی، تعریف دقیق داده و تبدیل گزارش هفتگی به تصمیم عملی. from seeking approval to checking results: an operating exercise in spotting gameable metrics, defining data, and turning a weekly report into a decision. من طلب الاستحسان إلی فحص النتایٔج: تمرین لاکتشاف المؤشرات القابله للتلاعب وتعریف البیانات وتحویل التقریر الأسبوعی إلی قرار عملی.">
             <div>
               <span class="article-category-label">رهبری و تمرکز</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/the-lesson-to-unlearn/fa/">The Lesson to Unlearn</a></h3>
@@ -1695,7 +1695,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="building" data-search-text="making startups powerful paul graham paul graham مزیت ساختاری رشد پایدار تصمیم محصول structural advantage durable growth product decisions الميزة الهيكلية النمو المستدام قرارات المنتج به‌جای پرسیدن «چطور بیشتر بفروشیم؟» بپرسید چه تغییری شرکت را برای مشتری و در بلندمدت قدرتمندتر می‌کند؛ از رابطه با مشتری تا داده، شبکه و ابزارهای قابل توسعه. instead of asking only how to sell more, ask what would make the company more powerful for customers over time—from ownership of the relationship to data, networks, and extensibility. بدلا من سؤال كيف نبيع أكثر فقط، اسأل ما الذي يجعل الشركة أقوى للعميل مع الوقت: من امتلاك العلاقة إلى البيانات والشبكات وقابلية التوسع.">
+          <article class="article-card" data-article-topic="building" data-search-text="making startups powerful paul graham paul graham مزیت ساختاری رشد پایدار تصمیم محصول structural advantage durable growth product decisions المیزه الهیکلیه النمو المستدام قرارات المنتج بهجای پرسیدن «چطور بیشتر بفروشیم؟» بپرسید چه تغییری شرکت را برای مشتری و در بلندمدت قدرتمندتر میکند؛ از رابطه با مشتری تا داده، شبکه و ابزارهای قابل توسعه. instead of asking only how to sell more, ask what would make the company more powerful for customers over time—from ownership of the relationship to data, networks, and extensibility. بدلا من سؤال کیف نبیع أکثر فقط، اسأل ما الذی یجعل الشرکه أقوی للعمیل مع الوقت: من امتلاک العلاقه إلی البیانات والشبکات وقابلیه التوسع.">
             <div>
               <span class="article-category-label">ساخت شرکت</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/making-startups-powerful/fa/">Making Startups Powerful</a></h3>
@@ -1709,7 +1709,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="killing your startup by listening to customers steve blank steve blank شناخت مشتری مدل درآمد قیمت‌گذاری customer understanding revenue model pricing فهم العملاء نموذج الإيرادات التسعير شنیدن درخواست مشتری کافی نیست؛ باید بفهمیم کدام بخش مشتری، با چه مدل درآمدی و با چه قیمت‌گذاری‌ای می‌تواند یک کسب‌وکار تکرارپذیر بسازد. customer conversations are only useful when they sharpen the segment, revenue model, and pricing assumptions behind a repeatable business. لا تكفي محادثات العملاء وحدها؛ يجب أن توضح الشريحة ونموذج الإيرادات وافتراضات التسعير التي تبني عملا قابلا للتكرار.">
+          <article class="article-card" data-article-topic="growth" data-search-text="killing your startup by listening to customers steve blank steve blank شناخت مشتری مدل درآمد قیمتگذاری customer understanding revenue model pricing فهم العملاء نموذج الإیرادات التسعیر شنیدن درخواست مشتری کافی نیست؛ باید بفهمیم کدام بخش مشتری، با چه مدل درآمدی و با چه قیمتگذاریای میتواند یک کسبوکار تکرارپذیر بسازد. customer conversations are only useful when they sharpen the segment, revenue model, and pricing assumptions behind a repeatable business. لا تکفی محادثات العملاء وحدها؛ یجب أن توضح الشریحه ونموذج الإیرادات وافتراضات التسعیر التی تبنی عملا قابلا للتکرار.">
             <div>
               <span class="article-category-label">رشد و مشتری</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/killing-your-startup-by-listening-to-customers/fa/">Killing Your Startup By Listening to Customers</a></h3>
@@ -1723,7 +1723,7 @@
               </div>
             </div>
           </article>
-          <article class="article-card" data-article-topic="growth" data-search-text="blitzscaling — book summary reid hoffman and chris yeh currency خلاصه کتاب رشد سریع مقیاس‌پذیری book summary rapid growth scaling ملخص كتاب نمو سريع قابلية التوسع خلاصه‌ای اصیل از کتاب بلیتس‌اسکیلینگ: چه وقت سرعت بر کارآمدی مقدم است، چهار عامل رشد، پنج مرحله مقیاس و حدود این رویکرد. an original summary of blitzscaling: when speed beats efficiency, the four growth factors, five stages of scale, and the limits of the approach. ملخص أصيل لكتاب بليتزسكيلينغ: متى تتقدم السرعة على الكفاءة، وعوامل النمو الأربعة، ومراحل التوسع الخمس وحدود هذا النهج.">
+          <article class="article-card" data-article-topic="growth" data-search-text="blitzscaling — book summary reid hoffman and chris yeh currency خلاصه کتاب رشد سریع مقیاسپذیری book summary rapid growth scaling ملخص کتاب نمو سریع قابلیه التوسع خلاصهای اصیل از کتاب بلیتساسکیلینگ: چه وقت سرعت بر کارآمدی مقدم است، چهار عامل رشد، پنج مرحله مقیاس و حدود این رویکرد. an original summary of blitzscaling: when speed beats efficiency, the four growth factors, five stages of scale, and the limits of the approach. ملخص أصیل لکتاب بلیتزسکیلینغ: متی تتقدم السرعه علی الکفاءه، وعوامل النمو الأربعه، ومراحل التوسع الخمس وحدود هذا النهج.">
             <div>
               <span class="article-category-label">رشد و مشتری</span> <span class="article-content-type-label">خلاصهٔ کتاب</span>
               <h3 dir="ltr"><a href="https://alisodeyfi.ir/articles/blitzscaling-book-summary/fa/">Blitzscaling — Book Summary</a></h3>
