@@ -5948,6 +5948,286 @@
         "articleSlug": "co-intelligence",
         "publishAt": "2027-08-11T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2027-08-12-site-competitive-strategy",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "competitive-strategy",
+        "publishAt": "2027-08-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-13-site-lean-thinking",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "lean-thinking",
+        "publishAt": "2027-08-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-14-site-the-toyota-way",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-toyota-way",
+        "publishAt": "2027-08-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-15-site-the-fifth-discipline",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-fifth-discipline",
+        "publishAt": "2027-08-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-16-site-managing-oneself",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "managing-oneself",
+        "publishAt": "2027-08-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-17-site-the-balanced-scorecard",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-balanced-scorecard",
+        "publishAt": "2027-08-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-18-site-the-design-of-business",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-design-of-business",
+        "publishAt": "2027-08-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-19-site-the-opposable-mind",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-opposable-mind",
+        "publishAt": "2027-08-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-20-site-the-innovators-method",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-innovators-method",
+        "publishAt": "2027-08-20T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-21-site-the-corporate-startup",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-corporate-startup",
+        "publishAt": "2027-08-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-22-site-the-lean-enterprise",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-lean-enterprise",
+        "publishAt": "2027-08-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-23-site-the-devops-handbook",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-devops-handbook",
+        "publishAt": "2027-08-23T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-24-site-the-staff-engineers-path",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-staff-engineers-path",
+        "publishAt": "2027-08-24T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-25-site-a-philosophy-of-software-design",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "a-philosophy-of-software-design",
+        "publishAt": "2027-08-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-26-site-the-mythical-man-month",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-mythical-man-month",
+        "publishAt": "2027-08-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-27-site-peopleware",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "peopleware",
+        "publishAt": "2027-08-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-28-site-rocket-surgery-made-easy",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "rocket-surgery-made-easy",
+        "publishAt": "2027-08-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-29-site-content-strategy-for-the-web",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "content-strategy-for-the-web",
+        "publishAt": "2027-08-29T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-30-site-writing-is-designing",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "writing-is-designing",
+        "publishAt": "2027-08-30T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-31-site-the-little-book-of-valuation",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-little-book-of-valuation",
+        "publishAt": "2027-08-31T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-01-site-financial-intelligence",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "financial-intelligence",
+        "publishAt": "2027-09-01T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-02-site-the-art-of-startup-fundraising",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-art-of-startup-fundraising",
+        "publishAt": "2027-09-02T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-03-site-everybody-writes",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "everybody-writes",
+        "publishAt": "2027-09-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-04-site-content-inc",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "content-inc",
+        "publishAt": "2027-09-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-05-site-spin-selling",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "spin-selling",
+        "publishAt": "2027-09-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-06-site-to-sell-is-human",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "to-sell-is-human",
+        "publishAt": "2027-09-06T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-07-site-customer-success",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "customer-success",
+        "publishAt": "2027-09-07T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-08-site-the-ideal-team-player",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-ideal-team-player",
+        "publishAt": "2027-09-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-09-site-primal-leadership",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "primal-leadership",
+        "publishAt": "2027-09-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-10-site-the-speed-of-trust",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-speed-of-trust",
+        "publishAt": "2027-09-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-11-site-the-7-habits-of-highly-effective-people",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-7-habits-of-highly-effective-people",
+        "publishAt": "2027-09-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-12-site-how-to-win-friends-and-influence-people",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "how-to-win-friends-and-influence-people",
+        "publishAt": "2027-09-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-13-site-the-structure-of-scientific-revolutions",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-structure-of-scientific-revolutions",
+        "publishAt": "2027-09-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-14-site-the-righteous-mind",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-righteous-mind",
+        "publishAt": "2027-09-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-15-site-fooled-by-randomness",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "fooled-by-randomness",
+        "publishAt": "2027-09-15T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
