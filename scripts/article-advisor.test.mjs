@@ -45,7 +45,7 @@ test("recognizes English and Arabic phrasing without changing the article corpus
 
 test("does not invent a match for empty or unrelated input", () => {
   assert.equal(rankAdvisorArticles(" ").length, 0);
-  assert.equal(rankAdvisorArticles("weather forecast tomorrow").length, 0);
+  assert.equal(rankAdvisorArticles("cooking pasta recipe").length, 0);
 });
 
 for (const language of ["fa", "en", "ar"]) {

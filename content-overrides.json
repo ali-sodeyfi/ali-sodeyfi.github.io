@@ -4828,6 +4828,286 @@
         "articleSlug": "platform-revolution",
         "publishAt": "2027-03-24T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2027-03-25-site-the-messy-middle",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-messy-middle",
+        "publishAt": "2027-03-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-03-26-site-empowered",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "empowered",
+        "publishAt": "2027-03-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-03-27-site-contagious",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "contagious",
+        "publishAt": "2027-03-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-03-28-site-the-culture-code",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-culture-code",
+        "publishAt": "2027-03-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-03-29-site-range",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "range",
+        "publishAt": "2027-03-29T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-03-30-site-startup-boards",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "startup-boards",
+        "publishAt": "2027-03-30T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-03-31-site-creativity-inc",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "creativity-inc",
+        "publishAt": "2027-03-31T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-01-site-the-right-it",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-right-it",
+        "publishAt": "2027-04-01T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-02-site-diffusion-of-innovations",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "diffusion-of-innovations",
+        "publishAt": "2027-04-02T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-03-site-trillion-dollar-coach",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "trillion-dollar-coach",
+        "publishAt": "2027-04-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-04-site-thinking-in-bets",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "thinking-in-bets",
+        "publishAt": "2027-04-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-05-site-the-venture-mindset",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-venture-mindset",
+        "publishAt": "2027-04-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-06-site-what-you-do-is-who-you-are",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "what-you-do-is-who-you-are",
+        "publishAt": "2027-04-06T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-07-site-value-proposition-design",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "value-proposition-design",
+        "publishAt": "2027-04-07T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-08-site-building-a-storybrand",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "building-a-storybrand",
+        "publishAt": "2027-04-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-09-site-team-of-teams",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "team-of-teams",
+        "publishAt": "2027-04-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-10-site-superforecasting",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "superforecasting",
+        "publishAt": "2027-04-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-11-site-do-more-faster",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "do-more-faster",
+        "publishAt": "2027-04-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-12-site-shoe-dog",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "shoe-dog",
+        "publishAt": "2027-04-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-13-site-testing-business-ideas",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "testing-business-ideas",
+        "publishAt": "2027-04-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-14-site-purple-cow",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "purple-cow",
+        "publishAt": "2027-04-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-15-site-the-coaching-habit",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-coaching-habit",
+        "publishAt": "2027-04-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-16-site-antifragile",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "antifragile",
+        "publishAt": "2027-04-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-17-site-the-business-of-venture-capital",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-business-of-venture-capital",
+        "publishAt": "2027-04-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-18-site-the-ride-of-a-lifetime",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-ride-of-a-lifetime",
+        "publishAt": "2027-04-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-19-site-business-model-generation",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "business-model-generation",
+        "publishAt": "2027-04-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-20-site-the-challenger-sale",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-challenger-sale",
+        "publishAt": "2027-04-20T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-21-site-powerful",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "powerful",
+        "publishAt": "2027-04-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-22-site-the-almanack-of-naval-ravikant",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-almanack-of-naval-ravikant",
+        "publishAt": "2027-04-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-23-site-what-it-takes",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "what-it-takes",
+        "publishAt": "2027-04-23T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-24-site-delivering-happiness",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "delivering-happiness",
+        "publishAt": "2027-04-24T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-25-site-transformed",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "transformed",
+        "publishAt": "2027-04-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-26-site-this-is-marketing",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "this-is-marketing",
+        "publishAt": "2027-04-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-27-site-work-rules",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "work-rules",
+        "publishAt": "2027-04-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-28-site-principles",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "principles",
+        "publishAt": "2027-04-28T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
