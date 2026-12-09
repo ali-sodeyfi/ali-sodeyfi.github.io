@@ -4044,6 +4044,62 @@
         "articleSlug": "the-mom-test-questions-customers-cannot-politely-fake",
         "publishAt": "2026-12-16T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2026-12-17-site-the-lean-startup-learning-before-scaling",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-lean-startup-learning-before-scaling",
+        "publishAt": "2026-12-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-18-site-inspired-discovering-products-customers-love",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "inspired-discovering-products-customers-love",
+        "publishAt": "2026-12-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-19-site-traction",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "traction",
+        "publishAt": "2026-12-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-20-site-high-output-management",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "high-output-management",
+        "publishAt": "2026-12-20T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-21-site-cities-and-ambition",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "cities-and-ambition",
+        "publishAt": "2026-12-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-22-site-secrets-of-sand-hill-road",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "secrets-of-sand-hill-road",
+        "publishAt": "2026-12-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-23-site-good-strategy-bad-strategy",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "good-strategy-bad-strategy",
+        "publishAt": "2026-12-23T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []

@@ -2853,6 +2853,263 @@ const articleCatalog = [
     "url": "https://www.momtestbook.com/",
     "year": "2013"
   },
+  {
+    "author": "Eric Ries",
+    "bookTitle": "The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses",
+    "category": "building",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب الشركة الناشئة الرشيقة | إريك ريس",
+      "en": "The Lean Startup by Eric Ries: Book Summary",
+      "fa": "خلاصه کتاب استارتاپ ناب | اریک ریس"
+    },
+    "source": "Crown Currency / Penguin Random House (publisher)",
+    "summary": {
+      "ar": "خلاصة أصلية قصيرة لكتاب إريك ريس حول اختبار الفرضيات بتجارب صغيرة وقياس سلوك العملاء الفعلي واتخاذ قرار الاستمرار أو تغيير الاتجاه، استنادا إلى تعريف الناشر لا إلى قراءة كاملة.",
+      "en": "A short, original synthesis of Eric Ries's book on testing assumptions with small experiments, measuring real customer behaviour, and deciding whether to persevere or change direction, based on the publisher's introduction rather than a full reading.",
+      "fa": "خلاصه‌ای اصیل و کوتاه از کتاب اریک ریس درباره آزمودن فرضیه‌ها با آزمایش‌های کوچک، سنجش رفتار واقعی مشتری و تصمیم‌گیری میان ادامه مسیر و تغییر جهت؛ بر پایه معرفی ناشر، نه خوانش کامل کتاب."
+    },
+    "tags": {
+      "ar": [
+        "الشركات الناشئة الرشيقة",
+        "التحقق",
+        "بناء الأعمال"
+      ],
+      "en": [
+        "lean startup",
+        "validated learning",
+        "building"
+      ],
+      "fa": [
+        "استارتاپ ناب",
+        "اعتبارسنجی",
+        "ساختن کسب‌وکار"
+      ]
+    },
+    "title": "The Lean Startup: Learning Before Scaling",
+    "url": "https://www.penguinrandomhouse.com/books/210088/the-lean-startup-by-eric-ries/",
+    "year": "2011"
+  },
+  {
+    "author": "Marty Cagan",
+    "bookTitle": "Inspired: How to Create Tech Products Customers Love",
+    "category": "product",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Inspired | مارتي كاغان",
+      "en": "Inspired by Marty Cagan: Book Summary",
+      "fa": "خلاصه کتاب Inspired | مارتی کاگن"
+    },
+    "source": "Wiley; Silicon Valley Product Group (SVPG)",
+    "summary": {
+      "ar": "خلاصة أصلية قصيرة للطبعة الثانية من كتاب مارتي كاغان حول فرق المنتجات واكتشاف المنتج المناسب قبل التسليم واختبار القيمة وسهولة الاستخدام والجدوى التقنية والتجارية، استنادا إلى تعريف الناشر وSVPG لا إلى قراءة كاملة.",
+      "en": "A short, original synthesis of the second edition of Marty Cagan's book on product teams, discovering the right product before delivery, and testing value, usability, feasibility, and business viability, based on the publisher and SVPG introductions rather than a full reading.",
+      "fa": "خلاصه‌ای اصیل و کوتاه از ویرایش دوم کتاب مارتی کاگن درباره تیم‌های محصول، کشف محصول پیش از تحویل و سنجش ریسک‌های ارزش، کاربردپذیری، امکان‌پذیری و توجیه کسب‌وکاری؛ بر پایه معرفی ناشر و SVPG، نه خوانش کامل کتاب."
+    },
+    "tags": {
+      "ar": [
+        "إدارة المنتجات",
+        "اكتشاف المنتج",
+        "فرق المنتجات"
+      ],
+      "en": [
+        "product management",
+        "product discovery",
+        "product teams"
+      ],
+      "fa": [
+        "مدیریت محصول",
+        "کشف محصول",
+        "تیم محصول"
+      ]
+    },
+    "title": "Inspired: Discovering Products Customers Love",
+    "url": "https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/",
+    "year": "2017"
+  },
+  {
+    "author": "Gabriel Weinberg and Justin Mares",
+    "bookTitle": "Traction: How Any Startup Can Achieve Explosive Customer Growth",
+    "category": "growth",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Traction لغابرييل واينبرغ وجاستن مارس",
+      "en": "Traction by Gabriel Weinberg and Justin Mares: A Short Summary",
+      "fa": "خلاصه کتاب Traction از گابریل واینبرگ و جاستین مارس"
+    },
+    "source": "Penguin Random House / Portfolio (official publisher page)",
+    "summary": {
+      "ar": "توليف موجز يستند إلى تعريف الناشر بكتاب Traction لغابرييل واينبرغ وجاستن مارس (طبعة Portfolio عام 2015)، وليس قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، حول تسع عشرة قناة لاكتساب العملاء واختيار القناة المناسبة لكل مرحلة.",
+      "en": "A short synthesis based on the publisher introduction to Traction by Gabriel Weinberg and Justin Mares (Portfolio edition, 2015), not a full reading of the book and with no direct quotations, on nineteen customer-acquisition channels and choosing the right ones for each stage.",
+      "fa": "سنتزی کوتاه بر پایه معرفی رسمی ناشر از کتاب Traction اثر گابریل واینبرگ و جاستین مارس (نسخه Portfolio در سال ۲۰۱۵)، نه حاصل خوانش کامل کتاب و بدون نقل‌قول مستقیم؛ درباره نوزده کانال جذب مشتری و انتخاب آگاهانه کانال مناسب هر مرحله."
+    },
+    "tags": {
+      "ar": [
+        "نمو الشركات الناشئة",
+        "اكتساب العملاء",
+        "قنوات النمو"
+      ],
+      "en": [
+        "startup growth",
+        "customer acquisition",
+        "growth channels"
+      ],
+      "fa": [
+        "رشد استارتاپ",
+        "جذب مشتری",
+        "کانال‌های رشد"
+      ]
+    },
+    "title": "Traction",
+    "url": "https://www.penguinrandomhouse.com/books/319121/traction-by-gabriel-weinberg-and-justin-mares/9781591848363/",
+    "year": "2015"
+  },
+  {
+    "author": "Andrew S. Grove",
+    "bookTitle": "High Output Management",
+    "category": "leadership",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب High Output Management لأندرو س. غروف",
+      "en": "High Output Management by Andrew S. Grove: A Short Summary",
+      "fa": "خلاصه کتاب High Output Management از اندرو اس. گروو"
+    },
+    "source": "Penguin Random House / Vintage (official publisher page)",
+    "summary": {
+      "ar": "توليف موجز يستند إلى تعريف الناشر بكتاب High Output Management لأندرو س. غروف (نشر أول مرة عام 1983؛ وطبعة Vintage عام 1995)، وليس قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، حول بناء فرق عالية الإنتاجية ودور المدير في مخرجات المنظمة.",
+      "en": "A short synthesis based on the publisher introduction to High Output Management by Andrew S. Grove (first published in 1983; Vintage edition 1995), not a full reading of the book and with no direct quotations, on building productive teams and the manager role in organizational output.",
+      "fa": "سنتزی کوتاه بر پایه معرفی رسمی ناشر از کتاب High Output Management اثر اندرو اس. گروو (نخستین انتشار ۱۹۸۳؛ نسخه Vintage در ۱۹۹۵)، نه حاصل خوانش کامل کتاب و بدون نقل‌قول مستقیم؛ درباره ساختن تیم‌های پربازده و نقش مدیر در خروجی سازمان."
+    },
+    "tags": {
+      "ar": [
+        "الإدارة",
+        "قيادة الفرق",
+        "إنتاجية المنظمة"
+      ],
+      "en": [
+        "management",
+        "team leadership",
+        "organizational output"
+      ],
+      "fa": [
+        "مدیریت",
+        "رهبری تیم",
+        "بهره‌وری سازمانی"
+      ]
+    },
+    "title": "High Output Management",
+    "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove-former-chairman-and-ceo-of-intel/",
+    "year": "1983"
+  },
+  {
+    "author": "Paul Graham",
+    "category": "ideas",
+    "seoTitle": {
+      "ar": "المدن والطموح: ملخص مقال بول غراهام",
+      "en": "Cities and Ambition: A Summary of Paul Graham's Essay",
+      "fa": "شهرها و جاه‌طلبی؛ خلاصه جستار پل گراهام"
+    },
+    "source": "paulgraham.com",
+    "summary": {
+      "ar": "ملخص أصيل لمقال بول غراهام (مايو ٢٠٠٨) عن الرسائل المختلفة التي ترسلها المدن الكبرى حول النجاح، وأثر المكان والأقران في توجيه الطموح.",
+      "en": "An original summary of Paul Graham's May 2008 essay on the different messages great cities send about success, and how place and peers steer ambition.",
+      "fa": "خلاصه‌ای اصیل از جستار پل گراهام (مه ۲۰۰۸) درباره پیام‌های متفاوتی که شهرهای بزرگ درباره موفقیت می‌فرستند و اثری که محیط و همتایان بر جهت جاه‌طلبی می‌گذارند."
+    },
+    "tags": {
+      "ar": [
+        "المدن",
+        "الطموح",
+        "البيئة"
+      ],
+      "en": [
+        "cities",
+        "ambition",
+        "environment"
+      ],
+      "fa": [
+        "شهر",
+        "جاه‌طلبی",
+        "محیط"
+      ]
+    },
+    "title": "Cities and Ambition",
+    "url": "https://www.paulgraham.com/cities.html",
+    "year": "2008"
+  },
+  {
+    "author": "Scott Kupor",
+    "bookTitle": "Secrets of Sand Hill Road: Venture Capital and How to Get It",
+    "category": "funding",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Secrets of Sand Hill Road: رأس المال المغامر من الداخل",
+      "en": "Secrets of Sand Hill Road Book Summary: Venture Capital from Inside",
+      "fa": "خلاصه کتاب Secrets of Sand Hill Road؛ سرمایه خطرپذیر از درون"
+    },
+    "source": "Portfolio / Penguin Random House",
+    "summary": {
+      "ar": "تركيب يستند إلى تقديم الناشر والمؤلف لكتاب سكوت كوبر (٢٠١٩) حول منطق قرارات المستثمرين المغامرين وعلاقة المؤسسين بهم؛ وليس نتيجة قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة.",
+      "en": "A synthesis based on publisher and author introductions to Scott Kupor's 2019 book on how venture capitalists decide and how founders relate to them; it is not based on a full reading and contains no direct quotations.",
+      "fa": "سنتزی بر اساس معرفی ناشر و نویسنده از کتاب اسکات کوپر (۲۰۱۹) درباره منطق تصمیم‌گیری سرمایه‌گذاران خطرپذیر و رابطه بنیان‌گذار با آنان؛ این متن حاصل خوانش کامل کتاب نیست و نقل‌قول مستقیم ندارد."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "رأس المال المغامر",
+        "جمع التمويل"
+      ],
+      "en": [
+        "book summary",
+        "venture capital",
+        "fundraising"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "سرمایه خطرپذیر",
+        "جذب سرمایه"
+      ]
+    },
+    "title": "Secrets of Sand Hill Road",
+    "url": "https://www.penguinrandomhouse.com/books/607128/secrets-of-sand-hill-road-by-scott-kupor-foreword-by-eric-ries/",
+    "year": "2019"
+  },
+  {
+    "author": "Richard Rumelt",
+    "bookTitle": "Good Strategy Bad Strategy: The Difference and Why It Matters",
+    "category": "building",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Good Strategy Bad Strategy: ما الاستراتيجية الجيدة؟",
+      "en": "Good Strategy Bad Strategy Book Summary: What Makes Strategy Good?",
+      "fa": "خلاصه کتاب Good Strategy Bad Strategy؛ استراتژی خوب چیست؟"
+    },
+    "source": "Crown Currency / Penguin Random House",
+    "summary": {
+      "ar": "تركيب يستند إلى تقديم الناشر والمؤلف لكتاب ريتشارد روملت (٢٠١١) حول الفرق بين الاستراتيجية الحقيقية والأهداف والشعارات، والأجزاء الثلاثة لنواة الاستراتيجية؛ وليس نتيجة قراءة كاملة ولا يتضمن اقتباسات مباشرة.",
+      "en": "A synthesis based on publisher and author introductions to Richard Rumelt's 2011 book on real strategy versus goals and slogans, and the three parts of the strategy kernel; it is not based on a full reading and contains no direct quotations.",
+      "fa": "سنتزی بر اساس معرفی ناشر و نویسنده از کتاب ریچارد راملت (۲۰۱۱) درباره تفاوت استراتژی واقعی با هدف و شعار و سه بخش هسته استراتژی؛ این متن حاصل خوانش کامل کتاب نیست و نقل‌قول مستقیم ندارد."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "الاستراتيجية",
+        "صنع القرار"
+      ],
+      "en": [
+        "book summary",
+        "strategy",
+        "decision-making"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "استراتژی",
+        "تصمیم‌گیری"
+      ]
+    },
+    "title": "Good Strategy Bad Strategy",
+    "url": "https://www.penguinrandomhouse.com/books/208668/good-strategy-bad-strategy-by-richard-rumelt/",
+    "year": "2011"
+  },
 ];
 
 const articleEssays = {
@@ -8699,6 +8956,336 @@ const articleEssays = {
         "درباره مسئله و راه‌حل فعلی مشتری بپرسید، نه درباره نظر او نسبت به ایده شما.",
         "کمتر حرف بزنید و بیشتر بشنوید؛ تعریف و وعده کلی داده ضعیف است.",
         "برداشت تحریریه: این روش در هر بازخوردگیری، هزینه اشتباه پیش از ساختن را کم می‌کند."
+      ]
+    }
+  },
+  "The Lean Startup: Learning Before Scaling": {
+    "ar": {
+      "paragraphs": [
+        "هذا النص خلاصة أصلية قصيرة تستند إلى تعريف الناشر والوصف العام للكتاب، وليس إعادة نشر ولا نتيجة قراءة كاملة، ولذلك لا يحل محل تفاصيل الكتاب وأمثلته. صدر كتاب إريك ريس عام 2011 عن دار Crown Currency، ويتناول بناء المنتجات والشركات في ظل عدم اليقين، حيث قد يستهلك التخطيط الطويل القائم على التخمين الموارد قبل حدوث أي تعلم.",
+        "تقوم الفكرة المركزية على تحويل الفرضيات إلى تجارب. فبدلا من بناء منتج كامل ثم البحث عن العملاء، يعد الفريق أصغر نسخة قادرة على اختبار فرضية محددة، وتكون هذه النسخة أداة للتعلم تقاس قيمتها بالأدلة المستمدة من سلوك المستخدمين الفعلي. وتتكرر دورة البناء والقياس والتعلم لتقصير المسافة بين التخمين والدليل المؤيد أو الرافض له.",
+        "يميز الكتاب أيضا بين المقاييس التي تساعد على اتخاذ القرار والأرقام التي توحي بالتقدم فقط. فالنمو العام أو عدد الزيارات، دون معرفة أثر كل تغيير في سلوك العملاء، دليل ضعيف. وعندما تضعف الأدلة فرضية أساسية يصبح تغيير الاتجاه استخداما لما تم تعلمه، بينما يكون الاستمرار مبررا عندما تدعم الأدلة الفرضية وفق معايير محددة سلفا.",
+        "ملاحظة تحريرية: القيمة الدائمة لهذا الإطار هي انضباط التعلم، لا البناء الصغير بأي ثمن. فالنسخة الدنيا الرديئة أو غير المرتبطة بالفرضية الأساسية لا تثبت شيئا، ولا ينبغي أن تتحول التجربة إلى ذريعة لتأجيل القرار. ويستفيد الفريق أكثر عندما يحدد الفرضية والمقياس وحد القرار قبل أن يبدأ البناء."
+      ],
+      "takeaways": [
+        "صغ الفرضية الأساسية بوضوح قبل البناء.",
+        "ابن أصغر تجربة صالحة، لا أصغر منتج فحسب.",
+        "اختر مقاييس مرتبطة بقرار محدد.",
+        "حدد سلفا حد الاستمرار أو تغيير الاتجاه."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short, original synthesis based on the publisher's introduction and public description of the book, not a republication and not the product of a full reading, so it does not replace the book's own detail and examples. Eric Ries's The Lean Startup, published by Crown Currency in 2011, addresses building products and companies under uncertainty: when what customers want is still unknown, long planning based on guesses can spend resources before any learning happens.",
+        "The framework's central move is to turn assumptions into experiments. Instead of building a complete product and then searching for customers, a team prepares the smallest version that can test one specific assumption. That minimum viable product is a learning tool; its value lies in the evidence drawn from real user behaviour, not in the number of its features. The build, measure, learn loop then repeats, with each cycle shortening the distance between a guess and evidence for or against it.",
+        "The book also separates metrics that support decisions from numbers that merely look like progress. Overall growth or traffic, without knowing which change caused which customer behaviour, is a weak guide. A useful metric connects to a concrete action and helps justify continuing, adjusting, or abandoning a direction. When evidence undermines a core assumption, a pivot uses what was learned to choose a new path; when evidence supports it, persevering and investing more makes sense, provided the decision rests on criteria set in advance.",
+        "Editorial note: the lasting value of this framework is learning discipline, not building small at any cost. A minimal version that is careless or unrelated to the core assumption proves nothing, and experimentation should not become an excuse to postpone decisions. Teams gain most when they state the assumption, the metric, and the decision threshold before they build."
+      ],
+      "takeaways": [
+        "State the core assumption explicitly before building.",
+        "Build the smallest valid experiment, not merely the smallest product.",
+        "Choose metrics tied to a specific decision.",
+        "Set the threshold for persevering or pivoting in advance."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی کوتاه و اصیل بر اساس معرفی ناشر و توضیح عمومی کتاب است، نه بازنشر کتاب و نه حاصل خوانش کامل آن؛ بنابراین جزئیات و مثال‌های خود کتاب را جایگزین نمی‌کند. کتاب «استارتاپ ناب» نوشته اریک ریس در سال ۲۰۱۱ از سوی Crown Currency منتشر شد و مسئله اصلی‌اش ساختن محصول و شرکت در شرایط عدم‌قطعیت است: وقتی هنوز معلوم نیست مشتری چه می‌خواهد، برنامه‌ریزی طولانی بر پایه حدس می‌تواند منابع را پیش از یادگیری مصرف کند.",
+        "ایده محوری چارچوب ریس، تبدیل فرضیه‌ها به آزمایش است. تیم به‌جای آنکه نسخه کامل محصول را بسازد و بعد به دنبال مشتری بگردد، کوچک‌ترین نسخه‌ای را آماده می‌کند که بتواند یک فرض مشخص را بیازماید. این نسخه حداقلی لزوما محصول نهایی نیست؛ ابزار یادگیری است و ارزش آن در پاسخی است که از رفتار واقعی کاربران به دست می‌آید، نه در تعداد امکاناتش.",
+        "چرخه ساختن، سنجیدن و آموختن این منطق را به فرایندی تکرارشونده تبدیل می‌کند. تیم چیزی محدود می‌سازد، واکنش قابل مشاهده را اندازه می‌گیرد و بر اساس نتیجه، فرض بعدی را اصلاح می‌کند. در این نگاه، سرعت به معنای شتاب بی‌هدف نیست؛ سرعت یعنی کوتاه کردن فاصله میان یک حدس و شواهدی که آن را تأیید یا رد می‌کنند.",
+        "کتاب میان سنجه‌هایی که برای تصمیم‌گیری مفیدند و اعدادی که فقط ظاهر پیشرفت می‌سازند تفاوت می‌گذارد. رشد کلی یا بازدید زیاد، بدون دانستن اینکه کدام تغییر چه اثری بر رفتار مشتری گذاشته، راهنمای ضعیفی است. سنجه خوب باید به یک اقدام مشخص وصل باشد و نشان دهد ادامه دادن، اصلاح کردن یا کنار گذاشتن یک مسیر چرا موجه است.",
+        "وقتی شواهد نشان می‌دهد فرض بنیادی کار نمی‌کند، تغییر جهت یا «پیوت» شکست تلقی نمی‌شود، بلکه استفاده از آموخته‌ها برای انتخاب مسیر تازه است. در مقابل، اگر داده‌ها از فرض پشتیبانی کنند، پافشاری و سرمایه‌گذاری بیشتر معنا پیدا می‌کند. نکته مهم این است که این تصمیم با معیار از پیش روشن گرفته شود، نه با امید یا خستگی تیم.",
+        "برداشت تحریریه: ارزش ماندگار این چارچوب در انضباط یادگیری است، نه در کوچک ساختن به هر قیمت. نسخه حداقلی اگر بی‌کیفیت یا بی‌ربط به فرض اصلی باشد، چیزی را ثابت نمی‌کند؛ و آزمایش هم نباید بهانه‌ای برای تعویق تصمیم شود. تیمی که فرض، سنجه و آستانه تصمیم را پیش از ساختن روشن کند، از این روش بیشترین بهره را می‌برد."
+      ],
+      "takeaways": [
+        "فرض اصلی را پیش از ساختن، صریح و قابل آزمون بنویسید.",
+        "کوچک‌ترین آزمایش معتبر را بسازید، نه لزوما کوچک‌ترین محصول ممکن را.",
+        "سنجه‌ای انتخاب کنید که به تصمیم مشخصی وصل باشد.",
+        "برای ادامه مسیر یا تغییر جهت، آستانه تصمیم را از پیش تعیین کنید.",
+        "سرعت یعنی کوتاه کردن چرخه یادگیری، نه حذف کیفیت."
+      ]
+    }
+  },
+  "Inspired: Discovering Products Customers Love": {
+    "ar": {
+      "paragraphs": [
+        "هذا النص خلاصة أصلية قصيرة تستند إلى تعريف الناشر وصفحة Silicon Valley Product Group، وليس إعادة نشر ولا نتيجة قراءة كاملة، ولذلك لا يتضمن تفاصيل الكتاب وأمثلته. صدر كتاب مارتي كاغان أول مرة عام 2008، ونشرت طبعته الثانية المعاد كتابتها عن دار Wiley عام 2017، ويتناول كيفية تشكيل فرق المنتجات واكتشاف منتج يقدره العملاء ويناسب العمل التجاري.",
+        "يميز الكتاب بين اكتشاف المنتج وتسليمه. فالتسليم يعني البناء والإطلاق بجودة وسرعة مناسبتين، لكن ينبغي قبل ذلك تحديد ما يستحق البناء. فقد ينفذ الفريق قائمة مزايا محددة سلفا في موعدها دون حل مشكلة العميل، ولذلك لا تحل خارطة طريق المزايا محل فهم المشكلة والنتيجة المرجوة.",
+        "في مرحلة الاكتشاف تختبر الأفكار قبل الاستثمار الكبير في البناء الكامل، مع فحص أربعة مخاطر: قيمة المنتج لدى العميل، وقدرته على استخدامه، وقدرة المهندسين على بنائه، وملاءمته لقيود العمل ونموذجه التجاري. ويمكن للنماذج الأولية والمحادثات والاختبارات المحدودة الإجابة عن هذه الأسئلة بكلفة أقل من البناء الكامل ثم التصحيح المتأخر، ضمن فريق متعدد التخصصات يعمل على المشكلة معا منذ البداية.",
+        "ملاحظة تحريرية: الرسالة العملية ليست أن التسليم قليل الأهمية، بل أن تسليم المنتج الخاطئ بكفاءة ليس نجاحا. وفي المقابل لا ينبغي أن يتحول الاكتشاف إلى بحث لا ينتهي؛ فكل اختبار يجب أن يقود إلى قرار بالبناء أو التعديل أو التخلي عن الفكرة، والتوازن بين كفاية الأدلة وسرعة القرار مهارة أساسية لفريق المنتج."
+      ],
+      "takeaways": [
+        "اكتشف ما إذا كان المنتج يستحق البناء قبل الالتزام بالتسليم.",
+        "اختبر القيمة وسهولة الاستخدام والجدوى التقنية والتجارية كل على حدة.",
+        "لا تدع خارطة طريق المزايا تحل محل نتيجة العميل المرجوة.",
+        "اربط كل اختبار اكتشاف بقرار محدد."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short, original synthesis based on the publisher's and Silicon Valley Product Group's introductions, not a republication and not the product of a full reading, so the book's own detail and examples are not reproduced here. Marty Cagan's Inspired first appeared in 2008, and its rewritten second edition was published by Wiley in 2017. It concerns how product teams are formed and how they discover a product that customers value and that works for the business.",
+        "A central distinction is between product discovery and product delivery. Delivery means building and releasing reliably and at pace, but before that a team must establish what is worth building. Executing a predetermined list of features can meet a schedule without solving the customer's problem, so a feature roadmap is no substitute for understanding the problem and the desired outcome.",
+        "In discovery, ideas are tested before heavy investment in a full build. Four risks need attention: whether customers find the product valuable, whether they can use it, whether engineers can build it, and whether it fits business constraints and the business model. Prototypes, conversations, and limited tests can answer these questions more cheaply than building everything and correcting course late. The book also emphasises empowered, cross-functional teams in which product management, design, and engineering work on the problem together from the start, guided by a clear product vision and strategy.",
+        "Editorial note: the practical message is not that delivery matters little, but that efficiently delivering the wrong product is not success. Discovery, in turn, should not become endless research; each test should lead to a decision to build, revise, or drop an idea. Balancing sufficient evidence with decision speed is the product team's core skill."
+      ],
+      "takeaways": [
+        "Discover whether a product is worth building before committing to delivery.",
+        "Test value, usability, feasibility, and business viability separately.",
+        "Do not let a feature roadmap replace the desired customer outcome.",
+        "Tie every discovery test to a concrete decision."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی کوتاه و اصیل بر اساس معرفی ناشر و صفحه رسمی Silicon Valley Product Group است، نه بازنشر کتاب و نه حاصل خوانش کامل آن؛ جزئیات و نمونه‌های خود کتاب در آن نیامده است. «Inspired» نوشته مارتی کاگن نخست در سال ۲۰۰۸ منتشر شد و ویرایش دوم بازنویسی‌شده آن در سال ۲۰۱۷ از سوی Wiley انتشار یافت. موضوع کتاب چگونگی شکل‌گیری تیم‌های محصول و کشف محصولی است که هم برای مشتری ارزش داشته باشد و هم برای کسب‌وکار کار کند.",
+        "تمایز بنیادی کتاب میان کشف محصول و تحویل محصول است. تحویل یعنی ساختن و عرضه کردن با کیفیت و سرعت مناسب؛ اما پیش از آن باید روشن شود چه چیزی ارزش ساختن دارد. اگر تیم فقط فهرستی از امکانات از پیش تعیین‌شده را اجرا کند، ممکن است کار را به‌موقع تحویل دهد، بی‌آنکه مسئله مشتری حل شده باشد. از این رو نقشه راهِ صرفا مبتنی بر امکانات، جای شناخت مسئله و نتیجه مطلوب را نمی‌گیرد.",
+        "در کشف محصول، ایده پیش از سرمایه‌گذاری سنگین برای ساخت کامل آزموده می‌شود. چهار ریسک اصلی باید بررسی شوند: آیا مشتری آن را ارزشمند می‌داند، آیا می‌تواند از آن استفاده کند، آیا تیم فنی توان ساختش را دارد و آیا با محدودیت‌ها و مدل کسب‌وکار سازگار است. پاسخ به این پرسش‌ها با نمونه اولیه، گفت‌وگو و آزمون‌های محدود ارزان‌تر از ساخت کامل و اصلاح دیرهنگام به دست می‌آید.",
+        "کتاب بر تیم محصولِ توانمند و چندتخصصی تأکید دارد؛ تیمی که مدیر محصول، طراح و مهندسان در آن از ابتدا کنار هم روی مسئله کار می‌کنند، نه اینکه هر نقش خروجی نقش قبلی را تحویل بگیرد. چشم‌انداز محصول و راهبرد روشن به چنین تیمی جهت می‌دهد تا در انتخاب مسئله‌ها پراکنده نشود، و فرهنگ محصول تعیین می‌کند که شواهد مشتری بر سلیقه داخلی غلبه کند یا نه.",
+        "برداشت تحریریه: پیام عملی کتاب این نیست که تحویل کم‌اهمیت است، بلکه این است که تحویلِ کارآمدِ محصولِ اشتباه، موفقیت نیست. در عین حال کشف محصول نباید به پژوهش بی‌پایان تبدیل شود؛ هر آزمون باید به تصمیمی درباره ساختن، اصلاح کردن یا کنار گذاشتن ایده وصل باشد. تعادل میان شواهد کافی و سرعت تصمیم، مهارت اصلی تیم محصول است."
+      ],
+      "takeaways": [
+        "پیش از تحویل، ارزش ساختن محصول را کشف و بیازمایید.",
+        "چهار ریسک ارزش، کاربردپذیری، امکان‌پذیری و توجیه کسب‌وکاری را جدا بررسی کنید.",
+        "نقشه راه امکانات را با نتیجه مطلوب برای مشتری جایگزین نکنید.",
+        "مدیر محصول، طراح و مهندس را از ابتدا در یک تیم مسئله‌محور کنار هم بگذارید.",
+        "هر آزمون کشف محصول باید به یک تصمیم مشخص ختم شود."
+      ]
+    }
+  },
+  "Traction": {
+    "ar": {
+      "paragraphs": [
+        "هذا توليف موجز يستند إلى تعريف الناشر بكتاب Traction لغابرييل واينبرغ وجاستن مارس؛ صدرت طبعة Portfolio عام 2015 بعد طبعة أسبق عام 2014. وهو ليس نتيجة قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، بل خريطة مختصرة للفكرة المقدمة رسميا.",
+        "المشكلة المركزية أن بناء المنتج لا يكفي وحده؛ فالعمل الجديد يحتاج أيضا إلى دليل على أن العملاء يأتون فعلا أو يبقون أو يدفعون. ويعد المؤلفان هذا الدليل على الطلب الحقيقي ما يجعل التوظيف والتمويل والشراكات أيسر.",
+        "بحسب الناشر، يعرض الكتاب تسع عشرة قناة ممكنة للوصول إلى العملاء وإطارا من ثلاث خطوات يسمى Bullseye لاختيار المناسب منها: النظر في المجموعة كاملة، ثم اختبار الخيارات الواعدة بكلفة صغيرة، ثم تركيز الموارد على القناة الأقوى إشارة.",
+        "قراءة تحريرية: القيمة العملية في انضباط الاختبار. فقبل الإنفاق الكبير على قناة واحدة، يمكن للفريق أن يحدد مسبقا علامة النجاح، والنتيجة التي تبرر التوقف، والخطوة التالية إن نجح الاختبار."
+      ],
+      "takeaways": [
+        "المنتج الجيد يحتاج إلى دليل على طلب حقيقي.",
+        "توجد تسع عشرة قناة لاكتساب العملاء ولا تناسب كلها الجميع.",
+        "يعني إطار Bullseye المسح ثم الاختبار الصغير ثم التركيز.",
+        "يستند هذا الملخص إلى تعريف الناشر لا إلى قراءة كاملة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short synthesis based on the publisher introduction to Traction by Gabriel Weinberg and Justin Mares; the Portfolio edition appeared in 2015, following an earlier 2014 edition. It is not based on a full reading of the book and contains no direct quotations, so it should be read as a compact map of the presented idea rather than a substitute for the book.",
+        "The central problem is that building a product is not enough. A young business also needs evidence that customers actually arrive, stay, or pay. The authors treat that evidence of real demand as the thing that makes hiring, fundraising, and partnerships easier.",
+        "According to the publisher, the book lays out nineteen possible channels for reaching customers and offers a three-step framework, called Bullseye, for choosing among them: consider the full set, test the promising options cheaply, then focus resources on the channel that shows the strongest signs of working.",
+        "Growth, in this view, is not separate from the product. What a channel reveals can point back to the message, the audience, or the offer itself, and a channel that works early may later saturate, forcing a fresh search.",
+        "Editorial take: the practical value lies in testing discipline. Before spending heavily on one channel, a team can define in advance what sign would count as success, what result would justify stopping, and what the next step would be if the test works."
+      ],
+      "takeaways": [
+        "A good product still needs evidence of real demand.",
+        "Nineteen acquisition channels exist, and none fits everyone.",
+        "Bullseye means scanning options, testing small, then focusing.",
+        "This summary rests on the publisher introduction, not a full reading."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی کوتاه بر پایه معرفی رسمی ناشر از کتاب Traction اثر گابریل واینبرگ و جاستین مارس است؛ نسخه Portfolio آن در سال ۲۰۱۵ منتشر شد و ویرایشی زودتر از کتاب در سال ۲۰۱۴ نیز وجود داشت. این نوشته حاصل خوانش کامل کتاب نیست و هیچ نقل‌قول مستقیمی در آن نیامده است، پس باید آن را نقشه‌ای فشرده از ایده معرفی‌شده دانست، نه جایگزین خود کتاب.",
+        "مسئله مرکزی کتاب ساده است: ساختن محصول به‌تنهایی کافی نیست و کسب‌وکار تازه باید نشان دهد مشتری واقعاً می‌آید، می‌ماند یا پول می‌پردازد. نویسندگان این نشانه تقاضای واقعی را محور کار می‌دانند، زیرا بدون آن، جذب سرمایه، استخدام و شراکت هم دشوارتر می‌شود.",
+        "معرفی ناشر می‌گوید کتاب نوزده کانال ممکن برای رسیدن به مشتری را کنار هم می‌گذارد؛ از راه‌های محتوایی و اجتماع‌سازی تا فروش مستقیم و همکاری با دیگران. نکته مهم، خود فهرست نیست، بلکه این است که هیچ کانالی برای همه کسب‌وکارها و همه مراحل به یک اندازه مناسب نیست.",
+        "برای انتخاب، کتاب چارچوبی سه‌مرحله‌ای با نام Bullseye پیشنهاد می‌کند: نخست همه گزینه‌ها دیده شوند، بعد چند گزینه محتمل با آزمایش‌های کوچک سنجیده شوند و سرانجام منابع روی کانالی متمرکز شود که نشانه‌های بهتری نشان داده است. به این ترتیب، انتخاب کانال از سلیقه و تقلید به آزمونی قابل مشاهده تبدیل می‌شود.",
+        "در این نگاه، رشد کاری جدا از محصول نیست. بازخوردی که از کانال‌ها می‌آید می‌تواند نشان دهد پیام، مخاطب یا حتی خود پیشنهاد ارزش کجا نیاز به اصلاح دارد. کانالی که در مرحله آغازین جواب می‌دهد نیز ممکن است بعداً اشباع شود و تیم ناچار شود دوباره جست‌وجو کند.",
+        "برداشت تحریریه: ارزش عملی این ایده در انضباط آزمایش است. پیش از خرج سنگین روی یک کانال، تیم می‌تواند با هزینه و زمان محدود بپرسد چه نشانه‌ای موفقیت را نشان می‌دهد، چه عددی توقف را توجیه می‌کند و اگر پاسخ مثبت بود، گام بعدی برای گسترش چیست."
+      ],
+      "takeaways": [
+        "محصول خوب بدون نشانه تقاضای واقعی کافی نیست.",
+        "نوزده کانال جذب مشتری وجود دارد و هیچ‌کدام برای همه مناسب نیست.",
+        "چارچوب Bullseye بر دیدن گزینه‌ها، آزمایش کوچک و تمرکز استوار است.",
+        "کانال موفق امروز ممکن است فردا اشباع شود؛ جست‌وجو باید ادامه یابد.",
+        "این خلاصه بر معرفی رسمی ناشر تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "High Output Management": {
+    "ar": {
+      "paragraphs": [
+        "هذا توليف موجز يستند إلى تعريف الناشر بكتاب High Output Management لأندرو س. غروف، الذي نشر أول مرة عام 1983 وصدرت طبعة Vintage منه عام 1995. وهو ليس نتيجة قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، بل خريطة مختصرة للفكرة المقدمة رسميا.",
+        "يقدم الناشر الكتاب بوصفه ثمرة تجربة غروف في إنتل ودليلا عمليا لبناء شركة وإدارتها، موجها لا إلى الرؤساء التنفيذيين وحدهم بل أيضا إلى مديري المبيعات والمحاسبين والمستشارين والمعلمين ومؤسسي الشركات الناشئة. فالموضوع إذن هو إدارة العمل الجماعي لا صناعة بعينها.",
+        "الفكرة المركزية أن المدير لا يقاس بنشاطه الشخصي بل بمخرجات فريقه والفرق المجاورة الواقعة تحت تأثيره. لذلك ينبغي أن يصرف وقته حيث يتضاعف أثره: توضيح الأهداف، واتخاذ القرار في وقته، وتدريب الناس، وإزالة الاختناقات التي تبطئ عمل الآخرين.",
+        "قراءة تحريرية: قد تكون قيمة الكتاب الباقية في هذا التحول في المعيار؛ فالمدير الجيد ليس من يعمل أكثر بنفسه، بل من يبني نظاما يعمل فيه الآخرون على نحو أفضل. والسؤال العملي هو أي جزء من أسبوع المدير يرفع مخرجات الفريق فعلا وأي جزء مجرد انشغال."
+      ],
+      "takeaways": [
+        "يقاس المدير بمخرجات فريقه لا بنشاطه الشخصي.",
+        "وقت المدير ينبغي أن يصرف حيث يتضاعف أثره.",
+        "الاجتماعات واللقاءات الفردية تكشف المشكلات مبكرا.",
+        "يستند هذا الملخص إلى تعريف الناشر لا إلى قراءة كاملة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short synthesis based on the publisher introduction to High Output Management by Andrew S. Grove, first published in 1983, with the Vintage edition following in 1995. It is not based on a full reading of the book and contains no direct quotations, so it should be read as a compact map of the presented idea rather than a substitute for the book.",
+        "The publisher presents the book as growing out of Grove’s experience at Intel and as a practical handbook for building and running a company, addressed not only to chief executives but also to sales managers, accountants, consultants, teachers, and startup founders. The subject, in other words, is running collective work rather than one industry.",
+        "The central idea is that a manager should be judged not by personal activity but by the output of the team and of neighboring teams under that manager influence. Time therefore belongs where its effect multiplies: clarifying goals, deciding in time, coaching people, and removing bottlenecks that slow others down.",
+        "The publisher stresses techniques for building highly productive teams and motivating people toward peak performance, alongside orderly planning and measurement. Meetings and regular one-to-one conversations, in this view, are tools for spotting problems early and giving feedback while it can still change the outcome.",
+        "Editorial take: the lasting point may be this shift of measure. A good manager is not simply the person who works the most, but the one who builds a system in which others work better; the practical question is which part of a manager week truly raises team output and which part is only busyness."
+      ],
+      "takeaways": [
+        "A manager is measured by team output, not personal activity.",
+        "Manager time belongs where its effect multiplies.",
+        "Meetings and one-to-ones surface problems early.",
+        "This summary rests on the publisher introduction, not a full reading."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی کوتاه بر پایه معرفی رسمی ناشر از کتاب High Output Management اثر اندرو اس. گروو است که نخستین بار در سال ۱۹۸۳ منتشر شد و نسخه Vintage آن در سال ۱۹۹۵ آمد. این نوشته حاصل خوانش کامل کتاب نیست و هیچ نقل‌قول مستقیمی در آن نیامده است، پس باید آن را نقشه‌ای فشرده از ایده معرفی‌شده دانست، نه جایگزین خود کتاب.",
+        "معرفی ناشر کتاب را حاصل تجربه گروو در اینتل و راهنمایی عملی برای ساختن و اداره کردن یک شرکت می‌داند؛ مخاطب آن فقط مدیرعامل‌ها نیستند و مدیران فروش، حسابداران، مشاوران، معلمان و بنیان‌گذاران نیز در شمار خوانندگانش آمده‌اند. همین گستره نشان می‌دهد موضوع اصلی، اداره کار جمعی است، نه یک صنعت خاص.",
+        "ایده محوری این است که خروجی مدیر را نباید با فعالیت شخصی او سنجید، بلکه با خروجی تیمش و تیم‌هایی که بر آن‌ها اثر می‌گذارد. از این رو، وقت مدیر باید جایی صرف شود که اثرش چند برابر می‌شود: روشن کردن هدف، تصمیم‌گیری به‌موقع، آموزش و رفع گلوگاه‌هایی که کار دیگران را کند می‌کند.",
+        "ناشر بر روش‌های ساختن تیم‌های پربازده و انگیزه دادن برای رسیدن به عملکرد بالا تأکید می‌کند. در چنین نگاهی، جلسه و گفت‌وگوی منظم با افراد ابزار تشریفاتی نیست؛ راهی است برای دیدن مسئله پیش از بزرگ شدن، هماهنگ کردن اولویت‌ها و رساندن بازخورد در زمانی که هنوز قابل اصلاح است.",
+        "بخش دیگری از پیام کتاب، نظم در سنجش و برنامه‌ریزی است. مدیر باید بداند خروجی مطلوب چیست، با چه نشانه‌هایی دیده می‌شود و کجا انحراف از مسیر آغاز شده است؛ وگرنه مدیریت به واکنش‌های پراکنده و تصمیم‌های دیرهنگام تبدیل می‌شود.",
+        "برداشت تحریریه: ماندگاری این کتاب شاید در همین جابه‌جایی معیار باشد؛ مدیر موفق کسی نیست که خودش بیشتر کار می‌کند، بلکه کسی است که سامانه‌ای می‌سازد تا دیگران بهتر کار کنند. پرسش عملی برای هر مدیر این است که کدام بخش از وقتش واقعاً خروجی تیم را بالا می‌برد و کدام بخش فقط مشغولیت است."
+      ],
+      "takeaways": [
+        "خروجی مدیر با خروجی تیم و حوزه اثر او سنجیده می‌شود.",
+        "وقت مدیر باید صرف کارهای پُراثر شود، نه فقط فعالیت بیشتر.",
+        "جلسه و گفت‌وگوی منظم ابزار دیدن زودهنگام مسئله است.",
+        "هدف روشن و نشانه‌های سنجش، مدیریت را از واکنش پراکنده نجات می‌دهد.",
+        "این خلاصه بر معرفی رسمی ناشر تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "Cities and Ambition": {
+    "ar": {
+      "paragraphs": [
+        "يرى بول غراهام في مقاله «المدن والطموح» (مايو ٢٠٠٨) أن المدن الكبرى لا تكتفي بإيواء الناس، بل تروّج بهدوء لفكرة معينة عن النجاح. فقد تُبرز مدينة الثروة، وأخرى التعلم، وثالثة القوة أو الأسلوب. ولا تظهر هذه الرسالة عادة في شعار صريح، بل في الأشخاص الذين نقابلهم والأعمال التي تنال الإعجاب والمقارنات التي تبدو طبيعية.",
+        "الآلية الأساسية اجتماعية: فحين يحيط بنا أقران يحاولون إنجاز أمور صعبة وذات قيمة، يرتفع معيارنا لأنفسنا. أما إذا كان الإنجاز معرّفًا تعريفًا ضيقًا في محيطنا، فقد يبدو ذلك السقف الضيق طبيعيًا. وهكذا يكون اختيار مكان العيش، جزئيًا، اختيارًا لنوع الطموح الذي سيتعزز كل يوم.",
+        "ويقارن غراهام بين مراكز معروفة ليبيّن أثر التركّز؛ فالمكان الذي تدور حياته حول الجامعات والأفكار ينتج أولويات مختلفة عن مكان يتمحور حول المال أو الشركات الناشئة، حتى لو ضمّ كلاهما كثيرًا من الأكفاء. فما هو وفير ومرئي يشكّل ما يتخيله السكان لأنفسهم.",
+        "قراءة تحريرية: انتقل جزء من أثر المدينة اليوم إلى الشبكات والجماعات المتخصصة على الإنترنت، لكن الفكرة الأساسية ما تزال صالحة. فحتى دون انتقال جغرافي، يمكن تشكيل البيئة القريبة باختيار المتعاونين ومجموعات التعلم والمصادر التي ترفع المعيار. هذه إضافة تحريرية، لا ادعاء مباشر من المؤلف."
+      ],
+      "takeaways": [
+        "كل بيئة تعزز تعريفًا معينًا للنجاح.",
+        "الأقران يحرّكون سقف توقعاتنا من أنفسنا.",
+        "احكم على المكان بمدى ملاءمته لعملك، لا بشهرته فقط.",
+        "قراءة تحريرية: الجماعة المتخصصة على الإنترنت قد تؤدي جزءًا من دور المدينة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "In Cities and Ambition (May 2008), Paul Graham argues that great cities do more than house people: each one quietly promotes a particular idea of success. One place foregrounds wealth, another learning, another power or style. The signal is rarely stated outright; it is carried by the people one meets, the work that earns admiration, and the comparisons that feel normal.",
+        "The mechanism is largely social. Surrounded by peers attempting difficult and worthwhile things, a person tends to raise their own standard. In a setting where achievement is defined narrowly, that narrower ceiling can start to look natural. Choosing where to live, in this view, is partly choosing which form of ambition will be reinforced every day.",
+        "Graham contrasts well-known centers to show how concentration matters. A place organized around universities and ideas produces different priorities from one organized around finance or startups, even when both contain many capable people. What is abundant and visible shapes what residents imagine for themselves.",
+        "The essay does not imply that one city is right for everyone. An environment that energizes one person may merely pressure another. The useful question is fit: does the message of the place point in the same direction as the work one hopes to do?",
+        "Editorial take: some of the city's effect has moved into online networks and specialist communities, but the underlying point still applies. Even without relocating, people can shape their immediate environment through collaborators, learning groups, and sources that set a higher standard. This is an editorial extension, not a direct claim by the author."
+      ],
+      "takeaways": [
+        "Every environment reinforces a particular definition of success.",
+        "Peers move the ceiling of what we expect from ourselves.",
+        "Judge a place by fit with your work, not by prestige alone.",
+        "Editorial take: an online specialist community can supply part of a city's effect."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "پل گراهام در جستار «شهرها و جاه‌طلبی» (مه ۲۰۰۸) می‌گوید شهرهای بزرگ فقط محل زندگی نیستند؛ هرکدام به‌تدریج تعریف خاصی از موفقیت را پیش چشم ساکنانشان می‌گذارند. یک شهر ثروت را برجسته می‌کند، دیگری دانش را، و شهری دیگر قدرت یا سبک زندگی را. این پیام‌ها معمولاً در قالب شعار دیده نمی‌شوند، بلکه از آدم‌ها، گفت‌وگوها و چیزهایی که تحسین می‌شوند فهمیده می‌شوند.",
+        "نکته مرکزی جستار، قدرت همتایان است. وقتی در محیطی قرار می‌گیریم که افراد زیادی کاری دشوار و ارزشمند انجام می‌دهند، سطح انتظار ما از خودمان بالا می‌رود. برعکس، اگر پیرامون ما موفقیت معنای محدودی داشته باشد، ممکن است همان سقف را طبیعی فرض کنیم. از نگاه گراهام، انتخاب محل زندگی تا حدی انتخاب نوع جاه‌طلبی است.",
+        "او برای توضیح این تفاوت، شهرها و مراکز شناخته‌شده را با هم مقایسه می‌کند و نشان می‌دهد تمرکز یک نوع آدم و یک نوع ارزش، فضای فرهنگی متفاوتی می‌سازد. جایی که دانشگاه و ایده محور اصلی‌اند با جایی که مالیه یا شرکت‌های نوپا در مرکز توجه‌اند، رفتار و اولویت یکسانی تولید نمی‌کند؛ حتی اگر هر دو پر از افراد توانمند باشند.",
+        "جستار همچنین هشدار می‌دهد که شهر مناسب برای یک نفر الزاماً برای دیگری مناسب نیست. محیطی که کسی را به تلاش بیشتر وادارد، ممکن است برای فردی دیگر فقط فشار و مقایسه بی‌حاصل بسازد. پرسش اصلی این نیست که کدام شهر در رتبه‌بندی عمومی بالاتر است، بلکه این است که پیام آن شهر با کاری که می‌خواهیم انجام دهیم هم‌جهت است یا نه.",
+        "برداشت تحریریه: امروز بخشی از اثر شهر به شبکه‌های آنلاین و اجتماع‌های تخصصی منتقل شده است، اما اصل ایده همچنان کاربرد دارد. حتی بدون جابه‌جایی جغرافیایی می‌توان محیط نزدیک خود را آگاهانه‌تر ساخت؛ با انتخاب همکاران، گروه‌های یادگیری و منابعی که معیار بالاتری پیش رو می‌گذارند. این برداشت، افزوده تحریریه است و ادعای مستقیم نویسنده نیست."
+      ],
+      "takeaways": [
+        "هر محیطی تعریف خاصی از موفقیت را تقویت می‌کند.",
+        "همتایان، سقف انتظار ما از خودمان را جابه‌جا می‌کنند.",
+        "شهر مناسب را باید با نوع کار و هدف سنجید، نه فقط با شهرت آن.",
+        "تمرکز افراد هم‌مسیر، اثر محیط را نیرومندتر می‌کند.",
+        "برداشت تحریریه: اجتماع تخصصی آنلاین می‌تواند بخشی از نقش شهر را بازی کند."
+      ]
+    }
+  },
+  "Secrets of Sand Hill Road": {
+    "ar": {
+      "paragraphs": [
+        "ملاحظة عن تغطية المصادر: هذا النص تركيب يستند إلى تقديم الناشر Portfolio، ضمن Penguin Random House، وتوضيحات المؤلف عن كتاب سكوت كوبر «Secrets of Sand Hill Road» (٢٠١٩)، وليس نتيجة قراءة كاملة للكتاب، ولا يتضمن اقتباسات مباشرة.",
+        "الفكرة المحورية في تقديم الكتاب هي أن المؤسس يجمع رأس المال المغامر بصورة أفضل حين يفهم منطق الطرف الآخر. فالمستثمر لا ينظر إلى الفكرة وحدها، بل يوازن بين حجم السوق وإمكان النمو الكبير والفريق والتوقيت ومسار معقول للعائد. وفهم هذا الإطار يحوّل العرض من تقديم أحادي إلى فحص مشترك لفرصة.",
+        "ويشرح الكتاب، بحسب تقديم الناشر، صنع القرار في شركات رأس المال المغامر من الداخل: من أين يأتي المال، وكيف يصل الشركاء إلى رأي في صفقة، ولماذا قد لا تناسب بعض الشركات الجيدة هذا النوع من رأس المال. فالرفض لا يعني دائمًا ضعف الشركة؛ فقد لا يتطابق نموذج الصندوق مع مسارها.",
+        "قراءة تحريرية: السؤال الصحيح للمؤسس ليس فقط من سيقدم المال، بل ما إذا كانت حوافز المستثمر وأفقه الزمني وأسلوب قراره تناسب مسار الشركة. فالتقييم الأعلى ليس بالضرورة صفقة أفضل. هذه إضافة تحريرية، لا ادعاء مباشر من المؤلف."
+      ],
+      "takeaways": [
+        "يوازن المستثمر المغامر بين السوق والفريق والتوقيت والعائد معًا.",
+        "قد يعكس الرفض عدم تطابق نموذج رأس المال، لا ضعف الشركة فقط.",
+        "شروط الصفقة تتجاوز رقم التقييم بكثير.",
+        "قراءة تحريرية: قيّم توافق الحوافز والأفق الزمني إلى جانب مبلغ التمويل."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "A note on coverage: this piece is a synthesis based on the publisher Portfolio, part of Penguin Random House, and author introductions to Scott Kupor's Secrets of Sand Hill Road (2019). It is not the result of a full reading of the book, and it contains no direct quotations.",
+        "The central idea in the book's presentation is that founders raise venture capital better when they understand the other side's logic. Investors weigh more than an idea: market size, room for large growth, the team, timing, and a plausible path to returns all enter the decision. Seeing that framework turns a pitch from a one-way presentation into a joint examination of an opportunity.",
+        "As presented by the publisher, the book explains venture decision-making from inside: where the money comes from, how partners reach a view on a deal, and why some good businesses are still a poor fit for this kind of capital. A rejection, in other words, does not always mean a weak company; sometimes the fund's model and the company's path simply do not match.",
+        "Another part of the framework concerns negotiation and the relationship after investment. Deal terms are more than a valuation number, since economic and control provisions can shape a company's future. The investor relationship also continues after signing and affects later decisions, future rounds, and difficult periods.",
+        "Editorial take: the right founder question is not only who will provide money, but whether the investor's incentives, time horizon, and decision style fit the company's path. A higher valuation is not automatically a better deal. This is an editorial extension, not a direct claim by the author."
+      ],
+      "takeaways": [
+        "Venture investors weigh market, team, timing, and returns together.",
+        "Rejection can reflect a mismatch of capital model, not only a weak business.",
+        "Deal terms extend well beyond the valuation number.",
+        "Editorial take: assess incentive and horizon fit alongside the amount raised."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "درباره پوشش منابع این نوشته صادق باشیم: این متن سنتزی است بر اساس معرفی ناشر، Portfolio از مجموعه Penguin Random House، و توضیحات نویسنده درباره کتاب «Secrets of Sand Hill Road» اسکات کوپر (۲۰۱۹)، نه نتیجه خوانش کامل کتاب، و هیچ نقل‌قول مستقیمی از آن ندارد.",
+        "ایده محوری معرفی کتاب این است که بنیان‌گذار برای جذب سرمایه خطرپذیر باید منطق طرف مقابل را بشناسد. سرمایه‌گذار فقط به ایده نگاه نمی‌کند؛ اندازه بازار، امکان رشد بزرگ، تیم، زمان‌بندی و مسیر بازگشت سرمایه را کنار هم می‌سنجد. فهم این چارچوب کمک می‌کند گفت‌وگو از ارائه‌ای یک‌طرفه به بررسی مشترک یک فرصت تبدیل شود.",
+        "کتاب، بر اساس معرفی رسمی آن، فرایند تصمیم‌گیری در شرکت‌های سرمایه‌گذاری خطرپذیر را از درون توضیح می‌دهد: سرمایه از کجا می‌آید، شرکا چگونه درباره یک فرصت به جمع‌بندی می‌رسند و چرا برخی شرکت‌ها با وجود محصول خوب، برای این نوع سرمایه مناسب نیستند. نکته مهم این است که رد شدن همیشه به معنای بد بودن کسب‌وکار نیست؛ گاهی مدل سرمایه با مسیر شرکت هم‌خوان نیست.",
+        "بخش دیگری از چارچوب کتاب به مذاکره و رابطه پس از سرمایه‌گذاری مربوط است. شرایط معامله فقط عدد ارزش‌گذاری نیست و بندهای کنترلی و اقتصادی می‌توانند آینده شرکت را شکل دهند. همچنین رابطه با سرمایه‌گذار پس از امضا ادامه دارد و کیفیت آن بر تصمیم‌های بعدی، جذب سرمایه‌های تازه و روزهای دشوار اثر می‌گذارد.",
+        "برداشت تحریریه: برای بنیان‌گذار، پرسش درست فقط این نیست که چه کسی پول می‌دهد، بلکه این است که انگیزه‌ها، افق زمانی و شیوه تصمیم‌گیری سرمایه‌گذار با مسیر شرکت سازگار است یا نه. ارزش‌گذاری بالاتر همیشه معامله بهتر نیست. این برداشت تحریریه است و نباید به‌عنوان ادعای مستقیم نویسنده خوانده شود."
+      ],
+      "takeaways": [
+        "سرمایه‌گذار خطرپذیر بازار، تیم، زمان‌بندی و بازگشت سرمایه را با هم می‌سنجد.",
+        "رد شدن می‌تواند از ناهم‌خوانی مدل سرمایه با مسیر شرکت باشد، نه فقط ضعف کسب‌وکار.",
+        "شرایط معامله فراتر از عدد ارزش‌گذاری است.",
+        "رابطه با سرمایه‌گذار پس از امضا نیز بخشی از معامله است.",
+        "برداشت تحریریه: سازگاری انگیزه و افق زمانی را کنار مبلغ سرمایه بسنجید."
+      ]
+    }
+  },
+  "Good Strategy Bad Strategy": {
+    "ar": {
+      "paragraphs": [
+        "ملاحظة عن تغطية المصادر: هذا النص تركيب يستند إلى تقديم الناشر Crown Currency، ضمن Penguin Random House، وتوضيحات المؤلف عن كتاب ريتشارد روملت «Good Strategy Bad Strategy» (٢٠١١)، وليس نتيجة قراءة كاملة للكتاب، ولا يتضمن اقتباسات مباشرة.",
+        "التمييز المركزي في الكتاب هو بين الاستراتيجية الحقيقية وما يحمل الاسم فقط. فقوائم الأهداف الطموحة والشعارات العامة وأمنيات النمو ليست استراتيجية بذاتها. وتميل الاستراتيجية السيئة إلى تجنب المشكلة الصعبة، وبدلًا من الاختيار تعلن أن كل شيء مهم في وقت واحد.",
+        "وفي إطار الكتاب المعروف، تتكون نواة الاستراتيجية الجيدة من ثلاثة أجزاء: تشخيص واضح للمشكلة، وسياسة موجهة للتعامل معها، ومجموعة إجراءات متماسكة. فالتشخيص يسمي عنق الزجاجة الحقيقي، والسياسة الموجهة تختار اتجاه الاستجابة العام، والإجراءات المتماسكة يعزز بعضها بعضًا بدل قائمة مشاريع متناثرة.",
+        "قراءة تحريرية: اختبار بسيط لأي وثيقة استراتيجية هو أن نسأل ما المشكلة بالضبط، وما الاختيار الذي اتُّخذ، وما الذي لن يُفعل عمدًا. فإذا لم يكن أي من الثلاثة واضحًا، فالوثيقة غالبًا قائمة أمنيات. هذا تطبيق تحريري للإطار، لا ادعاء مباشر من المؤلف."
+      ],
+      "takeaways": [
+        "الأهداف والشعارات دون تشخيص ليست استراتيجية.",
+        "النواة: التشخيص والسياسة الموجهة والإجراءات المتماسكة.",
+        "الاستراتيجية السيئة تتجنب الاختيار والمشكلة الصعبة.",
+        "قراءة تحريرية: اسأل أي وثيقة استراتيجية عما لن يُفعل."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "A note on coverage: this piece is a synthesis based on the publisher Crown Currency, part of Penguin Random House, and author introductions to Richard Rumelt's Good Strategy Bad Strategy (2011). It is not the result of a full reading of the book, and it contains no direct quotations.",
+        "The book's central distinction is between real strategy and material that merely carries the name. Ambitious goal lists, broad slogans, and growth wishes are not strategy by themselves. Bad strategy tends to avoid the hard problem and, instead of choosing, declares everything important at once.",
+        "In the book's well-known framework, the kernel of good strategy has three parts: a clear diagnosis of the problem, a guiding policy for dealing with it, and a set of coherent actions. Diagnosis names the real bottleneck, the guiding policy chooses the overall direction of response, and coherent actions reinforce one another rather than forming a scattered project list.",
+        "On this view, strategic power comes from focus and leverage. Limited resources have outsized effect when they are concentrated on a pivotal point and actions pull in the same direction. An organization that spreads resources across incompatible goals may look busy while making far less progress than its effort warrants.",
+        "Editorial take: a simple test for any strategy document is to ask what exactly the problem is, what choice has been made, and what will deliberately not be done. If none of the three is clear, the document is probably a wish list. This test is an editorial application of the framework, not a direct claim by the author."
+      ],
+      "takeaways": [
+        "Goals and slogans without a diagnosis are not strategy.",
+        "The kernel: diagnosis, guiding policy, and coherent actions.",
+        "Bad strategy avoids choice and the hard problem.",
+        "Editorial take: ask any strategy document what will not be done."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "درباره پوشش منابع این نوشته صادق باشیم: این متن سنتزی است بر اساس معرفی ناشر، Crown Currency از مجموعه Penguin Random House، و توضیحات نویسنده درباره کتاب «Good Strategy Bad Strategy» ریچارد راملت (۲۰۱۱)، نه نتیجه خوانش کامل کتاب، و هیچ نقل‌قول مستقیمی از آن ندارد.",
+        "تمایز اصلی کتاب میان استراتژی واقعی و چیزی است که فقط نام استراتژی دارد. فهرست هدف‌های بلندپروازانه، شعارهای کلی و آرزوهای رشد، به‌تنهایی استراتژی نیستند. استراتژی بد معمولاً از روبه‌رو شدن با مسئله دشوار طفره می‌رود و به جای انتخاب، همه‌چیز را هم‌زمان مهم اعلام می‌کند.",
+        "در چارچوب شناخته‌شده کتاب، هسته استراتژی خوب سه بخش دارد: تشخیص روشن مسئله، سیاست راهنما برای برخورد با آن، و مجموعه‌ای از اقدام‌های هماهنگ. تشخیص یعنی نام بردن از گلوگاه واقعی؛ سیاست راهنما یعنی انتخاب جهت کلی پاسخ؛ و اقدام هماهنگ یعنی کارهایی که یکدیگر را تقویت می‌کنند، نه فهرستی پراکنده از پروژه‌ها.",
+        "از این نگاه، قدرت استراتژی در تمرکز و اهرم است. منابع محدود وقتی اثر بزرگ می‌سازند که روی نقطه‌ای کلیدی جمع شوند و اقدام‌ها در یک جهت قرار گیرند. سازمانی که منابعش را میان هدف‌های ناسازگار پخش می‌کند، ممکن است پرکار به نظر برسد اما پیشرفتی متناسب با تلاشش نبیند.",
+        "برداشت تحریریه: آزمون ساده‌ای برای هر سند استراتژی این است که بپرسیم مسئله دقیقاً چیست، چه انتخابی کرده‌ایم و چه کارهایی را آگاهانه انجام نمی‌دهیم. اگر پاسخ هر سه روشن نباشد، احتمالاً با فهرست آرزوها روبه‌رو هستیم. این آزمون، برداشت تحریریه از چارچوب کتاب است، نه ادعای مستقیم نویسنده."
+      ],
+      "takeaways": [
+        "هدف و شعار، بدون تشخیص مسئله، استراتژی نیستند.",
+        "هسته استراتژی: تشخیص، سیاست راهنما و اقدام‌های هماهنگ.",
+        "استراتژی بد از انتخاب و روبه‌رو شدن با مسئله دشوار طفره می‌رود.",
+        "تمرکز منابع روی نقطه کلیدی، اهرم می‌سازد.",
+        "برداشت تحریریه: از هر سند استراتژی بپرسید چه کارهایی انجام نمی‌شود."
       ]
     }
   },
