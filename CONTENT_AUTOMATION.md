@@ -77,3 +77,11 @@ and RSS feeds, and their generated pages carry `noindex, nofollow` until due.
 When a scheduled item becomes due, regenerate the site
 (`node scripts/generate-article-pages.mjs`), run the tests, and push, even if
 no new article is created that day; otherwise the article stays unlisted.
+
+## Article data locations
+
+`articleCatalog` (card/search metadata) lives in `script.js`; the trilingual
+essay bodies live in `data/article-essays.json`, keyed by article title, and
+are fetched lazily by the homepage reader. When adding an article, add the
+catalog entry to `script.js` and the essay to `data/article-essays.json`,
+then regenerate pages and run all tests.

@@ -6,7 +6,7 @@ import vm from "node:vm";
 const root = new URL("../", import.meta.url);
 const source = await readFile(new URL("script.js", root), "utf8");
 const dataStart = source.indexOf("const articleCategories =");
-const dataEnd = source.indexOf("const articleEssays =");
+const dataEnd = source.indexOf("const articleEssaysUrl =");
 const matchStart = source.indexOf("const advisorCategoryCues =");
 const matchEnd = source.indexOf("function appendAdvisorMessage");
 assert(dataStart > 0 && dataEnd > dataStart && matchStart > dataEnd && matchEnd > matchStart);

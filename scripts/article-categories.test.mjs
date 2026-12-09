@@ -6,7 +6,7 @@ import vm from "node:vm";
 const root = new URL("../", import.meta.url);
 const source = await readFile(new URL("script.js", root), "utf8");
 const start = source.indexOf("const articleCategories =");
-const end = source.indexOf("const articleEssays =");
+const end = source.indexOf("const articleEssaysUrl =");
 assert(start > 0 && end > start, "Article data declarations must exist");
 const data = vm.runInNewContext(
   source.slice(start, end) + ";({ articleCategories, articleCatalog })",

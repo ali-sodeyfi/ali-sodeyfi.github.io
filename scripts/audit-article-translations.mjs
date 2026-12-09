@@ -18,7 +18,7 @@ function fail(message) {
 async function loadData() {
   const source = await readFile(scriptPath, "utf8");
   const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + `
-globalThis.__articleAuditData = { articleCatalog, articleEssays, getArticleSlug };
+globalThis.__articleAuditData = { articleCatalog, getArticleSlug };
 `;
   const noop = () => {};
   const emptyElement = {
@@ -54,7 +54,8 @@ globalThis.__articleAuditData = { articleCatalog, articleEssays, getArticleSlug 
   };
 
   vm.runInNewContext(runtimeSource, context, { filename: scriptPath });
-  return context.__articleAuditData;
+  const articleEssays = JSON.parse(await readFile(join(siteRoot, "data", "article-essays.json"), "utf8"));
+  return { ...context.__articleAuditData, articleEssays };
 }
 
 async function main() {
