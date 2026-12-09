@@ -3937,3 +3937,136 @@ h3,
   }
 }
 
+/* css/09-print.css — Print layout (dark/print audit, 2026-12-09).
+   The site is a light-only design: :root declares color-scheme: light
+   (css/00-foundation.css) and every page head carries the matching
+   <meta name="color-scheme" content="light">, so browsers do not
+   auto-darken it or render dark form controls on a light page.
+   There is intentionally no prefers-color-scheme: dark palette yet:
+   the visual passes use many hard-coded light colors, so a token-only
+   dark theme would break contrast. Add one only as a full pass. */
+
+@page {
+  margin: 18mm 16mm;
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: visible;
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+    line-height: 1.8;
+    print-color-adjust: economy;
+    -webkit-print-color-adjust: economy;
+  }
+
+  /* Navigation, interactive widgets and calls to action do not print. */
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .hero-actions,
+  .article-search,
+  .article-topic-filter,
+  .article-advisor,
+  .article-feedback,
+  .article-share-button,
+  .article-archive-jump,
+  .article-results-status,
+  .contact {
+    display: none !important;
+  }
+
+  main,
+  .section,
+  .hero {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding-inline: 0;
+  }
+
+  .section,
+  .hero {
+    padding-block: 0 14pt;
+  }
+
+  /* Cards and panels print as plain text blocks, not shaded boxes. */
+  .article-card,
+  .daily-article,
+  .article-note,
+  .article-takeaways {
+    border: none;
+    background: #fff;
+    box-shadow: none;
+  }
+
+  .article-card {
+    break-inside: avoid;
+    padding-inline: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  .article-title,
+  .article-section-label {
+    break-after: avoid;
+    color: #000;
+  }
+
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  img,
+  svg,
+  table,
+  pre,
+  blockquote {
+    break-inside: avoid;
+  }
+
+  /* Undo the on-screen block/scroll treatment so tables print whole
+     and their header row repeats on every page. */
+  .article-body table {
+    display: table;
+    width: 100%;
+    overflow: visible;
+  }
+
+  .article-body thead {
+    display: table-header-group;
+  }
+
+  .article-body pre {
+    overflow: visible;
+    white-space: pre-wrap;
+  }
+
+  a {
+    color: #000;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  /* Printed articles keep their source links readable on paper. */
+  .article-body a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    direction: ltr;
+    unicode-bidi: embed;
+    font-size: 0.85em;
+    overflow-wrap: anywhere;
+  }
+}
+

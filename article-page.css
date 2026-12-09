@@ -450,3 +450,66 @@ html[dir="rtl"] .article-page-body .article-note {
     flex: none;
   }
 }
+
+/* Print layout (dark/print audit, 2026-12-09), mirroring css/09-print.css. */
+@media print {
+  .article-page-header,
+  .article-page-actions,
+  .article-page-share,
+  .article-page-status,
+  .article-feedback,
+  .article-related,
+  .article-page-footer {
+    display: none !important;
+  }
+  .article-page {
+    min-height: auto;
+  }
+  .article-page-main {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+  .article-page-card {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    border: none;
+    background: #fff;
+    box-shadow: none;
+  }
+  .article-page-card::before {
+    display: none;
+  }
+  .article-page-topline {
+    margin-bottom: 12pt;
+  }
+  .article-page-heading-row .article-title {
+    font-size: 26pt;
+    line-height: 1.35;
+  }
+  .article-page-summary {
+    max-width: none;
+    color: #000;
+    font-size: 12pt;
+  }
+  .article-page-body {
+    max-width: none;
+    margin-top: 18pt;
+    padding-top: 0;
+  }
+  .article-page-body table {
+    display: table;
+    width: 100%;
+    overflow: visible;
+  }
+  .article-page-body thead {
+    display: table-header-group;
+  }
+  .article-page-body pre {
+    overflow: visible;
+    white-space: pre-wrap;
+  }
+}

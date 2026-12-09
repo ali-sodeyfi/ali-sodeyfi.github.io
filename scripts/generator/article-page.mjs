@@ -285,6 +285,7 @@ export function getPageHtml(data, article, language) {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0e7068" />
+    <meta name="color-scheme" content="light" />
     <meta name="description" content="${escapeHtml(metaDescription)}" />
     <meta name="robots" content="${isFutureScheduled(data, article) ? "noindex, nofollow" : "index, follow, max-image-preview:large"}" />
     <link rel="canonical" href="${canonicalUrl}" />
@@ -309,7 +310,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
     <title>${escapeHtml(title)}</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/styles.css?v=${stylesheetVersion}" />
-    <link rel="stylesheet" href="/article-page.css?v=${relatedArticles ? "20260926-related" : stylesheetVersion}" />
+    <link rel="stylesheet" href="/article-page.css?v=${stylesheetVersion}" />
     <script type="application/ld+json">${escapeJsonLd(structuredData)}</script>
     <script type="application/ld+json">${escapeJsonLd(breadcrumbData)}</script>
   </head>

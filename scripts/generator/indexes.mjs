@@ -115,6 +115,7 @@ export function getTopicPageHtml(data, category, language) {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0e7068" />
+    <meta name="color-scheme" content="light" />
     <meta name="description" content="${escapeHtml(description)}" />
     <meta property="og:title" content="${escapeHtml(label)} | Ali Sodeyfi" />
     <meta property="og:description" content="${escapeHtml(description)}" />

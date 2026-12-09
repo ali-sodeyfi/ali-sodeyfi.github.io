@@ -15,6 +15,7 @@ export const styleModulePaths = [
   "css/06-premium-ui.css",
   "css/07-executive-ui.css",
   "css/08-reading-a11y.css",
+  "css/09-print.css",
 ];
 
 export async function readStyleSource(siteRoot) {
