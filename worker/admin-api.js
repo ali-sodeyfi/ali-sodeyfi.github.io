@@ -5,6 +5,7 @@ const SESSION_TTL_SECONDS = 60 * 60 * 12;
 const OTP_TTL_SECONDS = 5 * 60;
 const OTP_THROTTLE_SECONDS = 60;
 const MAX_CONTENT_BYTES = 500000;
+const MAX_REQUEST_BYTES = 600000;
 
 export default {
   async fetch(request, env) {
@@ -49,7 +50,14 @@ export default {
       throw new HttpError(404, "Not found");
     } catch (error) {
       const status = error instanceof HttpError ? error.status : 500;
-      const message = error instanceof Error ? error.message : "Unexpected error";
+      // Never leak internal details (missing secret names, upstream
+      // provider messages) to unauthenticated callers.
+      const message =
+        status >= 500
+          ? "خطای داخلی رخ داد. کمی بعد دوباره تلاش کن."
+          : error instanceof Error
+            ? error.message
+            : "درخواست انجام نشد.";
       return json({ ok: false, error: message }, status, corsHeaders);
     }
   },
@@ -102,7 +110,8 @@ async function verifyLoginCode(request, env, corsHeaders) {
   const ownerPhone = normalizeIranPhone(env.OWNER_PHONE);
 
   if (normalizedPhone !== ownerPhone) {
-    throw new HttpError(403, "این شماره اجازه ورود ندارد.");
+    // Same response as a wrong code so the owner number cannot be probed.
+    throw new HttpError(401, "کد ورود اشتباه است.");
   }
 
   const otpKey = `otp:${ownerPhone}`;
@@ -150,6 +159,10 @@ async function requireSession(request, env) {
   }
 
   const token = authorization.slice("Bearer ".length).trim();
+
+  if (!/^[A-Za-z0-9_-]{32,128}$/.test(token)) {
+    throw new HttpError(401, "ورود لازم است.");
+  }
   const tokenHash = await hmacHex(env.SESSION_SECRET, token);
   const session = await env.ADMIN_AUTH.get(`session:${tokenHash}`);
 
@@ -327,7 +340,7 @@ async function githubRequest(env, path, options = {}) {
   const payload = await response.json().catch(() => ({}));
 
   if (!response.ok) {
-    throw new HttpError(response.status, payload.message ?? "GitHub request failed");
+    throw new HttpError(502, "خطای داخلی رخ داد. کمی بعد دوباره تلاش کن.");
   }
 
   return payload;
@@ -343,7 +356,7 @@ async function sendKavenegarOtp(phone, code, env) {
   const payload = await response.json().catch(() => ({}));
 
   if (!response.ok || payload.return?.status !== 200) {
-    throw new HttpError(502, payload.return?.message ?? "ارسال پیامک ناموفق بود.");
+    throw new HttpError(502, "ارسال پیامک ناموفق بود.");
   }
 }
 
@@ -356,9 +369,9 @@ function validateContent(content) {
     schemaVersion: Number(content.schemaVersion) || 1,
     updatedAt: content.updatedAt || new Date().toISOString(),
     translations: {
-      fa: content.translations?.fa ?? {},
-      en: content.translations?.en ?? {},
-      ar: content.translations?.ar ?? {},
+      fa: sanitizeTranslationMap(content.translations?.fa),
+      en: sanitizeTranslationMap(content.translations?.en),
+      ar: sanitizeTranslationMap(content.translations?.ar),
     },
   };
 
@@ -373,6 +386,28 @@ function validateContent(content) {
   }
 
   return normalized;
+}
+
+const DANGEROUS_KEYS = new Set(["__proto__", "constructor", "prototype"]);
+
+function sanitizeTranslationMap(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    return {};
+  }
+
+  const sanitized = {};
+  Object.entries(value).forEach(([key, entry]) => {
+    if (
+      DANGEROUS_KEYS.has(key) ||
+      !/^[A-Za-z0-9_.-]{1,80}$/.test(key) ||
+      typeof entry !== "string" ||
+      entry.length > 10000
+    ) {
+      return;
+    }
+    sanitized[key] = entry;
+  });
+  return sanitized;
 }
 
 function normalizePublishing(publishing) {
@@ -451,7 +486,21 @@ async function readJson(request) {
     throw new HttpError(415, "Content-Type باید application/json باشد.");
   }
 
-  return request.json();
+  const declaredLength = Number(request.headers.get("Content-Length") ?? 0);
+  if (declaredLength > MAX_REQUEST_BYTES) {
+    throw new HttpError(413, "حجم درخواست بیش از حد بزرگ است.");
+  }
+
+  const text = await request.text();
+  if (new TextEncoder().encode(text).length > MAX_REQUEST_BYTES) {
+    throw new HttpError(413, "حجم درخواست بیش از حد بزرگ است.");
+  }
+
+  try {
+    return JSON.parse(text);
+  } catch {
+    throw new HttpError(400, "بدنه درخواست JSON معتبر نیست.");
+  }
 }
 
 function getCorsHeaders(request, env) {
@@ -476,7 +525,9 @@ function json(data, status = 200, headers = {}) {
     status,
     headers: {
       ...headers,
+      "Cache-Control": "no-store",
       "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": "nosniff",
     },
   });
 }
@@ -484,7 +535,7 @@ function json(data, status = 200, headers = {}) {
 function assertConfigured(env, keys) {
   keys.forEach((key) => {
     if (!env[key]) {
-      throw new HttpError(500, `Missing ${key}`);
+      throw new HttpError(500, "پیکربندی سرور کامل نیست.");
     }
   });
 }

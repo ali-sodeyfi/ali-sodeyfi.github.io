@@ -11,6 +11,10 @@ function mergeDeep(target, source) {
   }
 
   Object.entries(source).forEach(([key, value]) => {
+    if (key === "__proto__" || key === "constructor" || key === "prototype") {
+      return;
+    }
+
     if (isPlainObject(value) && isPlainObject(target[key])) {
       mergeDeep(target[key], value);
       return;

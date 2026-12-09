@@ -1,0 +1,8 @@
+# Secrets and local-only config must never be committed.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+worker/wrangler.toml
+.dev.vars

@@ -78,6 +78,7 @@ window.ADMIN_CONFIG = {
 https://ali-sodeyfi.github.io/admin/
 ```
 
-## Local Debug Mode
+## No Debug OTP
 
-For local-only testing without Kavenegar, set `OTP_DEBUG=true` in Worker vars. The API will return `debugCode` from `/auth/request-code`. Do not use this in production.
+There is intentionally no debug mode: `/auth/request-code` never returns the
+OTP code in its response. Do not add one; test login with a real SMS.
