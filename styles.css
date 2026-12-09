@@ -3765,3 +3765,117 @@ h1 {
 }
 .article-search input:focus-visible { border-color: var(--accent); }
 
+/* Accessibility audit pass (2026-12-09): text contrast, touch targets,
+   forced colours and anchor offset under the sticky header. Decorative
+   accent tokens stay as they are; text uses darker variants that clear
+   WCAG AA (4.5:1) on every soft background used by the site. */
+:root {
+  --accent-warm-text: #96401d;
+  --accent-blue-text: #2a5f8a;
+  --accent-gold-text: #756118;
+  --accent-rose-text: #85586b;
+  --muted-text: #556166;
+}
+
+html { scroll-padding-top: 6.5rem; }
+
+.section-number { color: var(--accent-warm-text); }
+.article-advisor-results a:hover,
+.article-advisor-results a:focus-visible { color: var(--accent-blue-text); }
+
+/* Minimum 44px touch targets for primary controls. */
+.main-nav a,
+.language-switcher button,
+.button,
+.article-feedback-choice,
+.article-card-action,
+.article-archive-jump {
+  min-height: 2.75rem;
+}
+.main-nav a,
+.language-switcher button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.article-share-button {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+.article-search input { min-height: 2.75rem; }
+.article-search input::placeholder,
+.article-advisor-form textarea::placeholder,
+.article-feedback-field textarea::placeholder {
+  color: var(--muted-text);
+  opacity: 1;
+}
+.brand,
+.article-page-brand { min-height: 2.75rem; }
+.site-footer a,
+.article-page-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+/* Topic listing and 404 pages: distinguishable, tappable links. */
+.topic-page-main a,
+.not-found a {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.topic-page-main li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+.not-found a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 0.35rem;
+}
+
+/* The skip-link target receives focus without a visible ring of its own. */
+main[tabindex="-1"]:focus { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  body { background-attachment: scroll; }
+  .button:hover,
+  .button:focus-visible,
+  .article-share-button:hover,
+  .article-share-button:focus-visible,
+  .article-card-action:hover,
+  .article-card-action:focus-visible,
+  .article-feedback-choice:hover,
+  .article-feedback-choice:focus-visible {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :focus-visible { outline: 3px solid Highlight !important; }
+  .skip-link {
+    background: Canvas;
+    color: LinkText;
+    border: 1px solid CanvasText;
+  }
+  .button,
+  .article-topic-filter,
+  .article-feedback-choice,
+  .article-card-action,
+  .language-switcher button,
+  .main-nav a {
+    border: 1px solid ButtonText;
+  }
+  .article-topic-filter[aria-pressed="true"],
+  .language-switcher button[aria-pressed="true"],
+  .article-feedback-choice.is-selected {
+    background: Highlight;
+    color: HighlightText;
+    forced-color-adjust: none;
+  }
+}
+

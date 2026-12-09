@@ -272,6 +272,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
     <script type="application/ld+json">${escapeJsonLd(structuredData)}</script>
   </head>
   <body class="article-page">
+    <a class="skip-link" href="#top">${{ fa: "رد شدن از ناوبری", en: "Skip to content", ar: "تخطَّ إلى المحتوى" }[language]}</a>
     <header class="article-page-header">
       <a class="article-page-brand" href="${getHomepagePath(language)}" aria-label="Ali Sodeyfi">
         <span class="article-page-brand-mark">AS</span>
@@ -280,14 +281,14 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
           <small>${escapeHtml(getBrandSubtitle(language))}</small>
         </span>
       </a>
-      <nav class="article-page-languages" aria-label="Language">
-        <a href="${getArticleUrl(slug, "fa")}"${language === "fa" ? ' aria-current="page"' : ""}>FA</a>
-        <a href="${getArticleUrl(slug, "en")}"${language === "en" ? ' aria-current="page"' : ""}>EN</a>
-        <a href="${getArticleUrl(slug, "ar")}"${language === "ar" ? ' aria-current="page"' : ""}>AR</a>
+      <nav class="article-page-languages" aria-label="${{ fa: "زبان", en: "Language", ar: "اللغة" }[language]}">
+        <a href="${getArticleUrl(slug, "fa")}" lang="fa" hreflang="fa" aria-label="فارسی"${language === "fa" ? ' aria-current="page"' : ""}>FA</a>
+        <a href="${getArticleUrl(slug, "en")}" lang="en" hreflang="en" aria-label="English"${language === "en" ? ' aria-current="page"' : ""}>EN</a>
+        <a href="${getArticleUrl(slug, "ar")}" lang="ar" hreflang="ar" aria-label="العربية"${language === "ar" ? ' aria-current="page"' : ""}>AR</a>
       </nav>
     </header>
 
-    <main class="article-page-main">
+    <main class="article-page-main" id="top" tabindex="-1">
       <article class="article-page-card" aria-labelledby="article-page-title">
         <div class="article-page-topline">
           <span>${escapeHtml(getArticleContentTypeLabel(article, language) ? `${getArticleContentTypeLabel(article, language)} · ${translationLabel}` : translationLabel)}</span>

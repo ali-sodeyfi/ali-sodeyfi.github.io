@@ -87,6 +87,16 @@ export function renderLocalizedHomepage(source, data, language) {
       `$1${escapeHtml(dictionary.articleSearchPlaceholder)}$2`);
   }
   const skipLabels = { fa: "رد شدن از ناوبری", en: "Skip to content", ar: "تخطَّ إلى المحتوى" };
+  const ariaLabels = {
+    fa: { nav: "ناوبری اصلی", language: "زبان", portrait: "تصویر و نمای کلی علی سدیفی", signals: "نشانه‌های برند شخصی" },
+    en: { nav: "Main navigation", language: "Language", portrait: "Ali Sodeyfi portrait and snapshot", signals: "Personal brand signals" },
+    ar: { nav: "التنقل الرئيسي", language: "اللغة", portrait: "صورة علي صديفي ونبذة عنه", signals: "مؤشرات العلامة الشخصية" },
+  }[language];
+  html = html
+    .replace(/(<nav class="main-nav" aria-label=")[^"]*(")/, `$1${ariaLabels.nav}$2`)
+    .replace(/(<div class="language-switcher" role="group" aria-label=")[^"]*(")/, `$1${ariaLabels.language}$2`)
+    .replace(/(<aside class="portrait-panel" aria-label=")[^"]*(")/, `$1${ariaLabels.portrait}$2`)
+    .replace(/(<div class="brief-list" aria-label=")[^"]*(")/, `$1${ariaLabels.signals}$2`);
   html = html.replace(
     /(<a class="skip-link" href="#top">)[^<]*(<\/a>)/,
     `$1${skipLabels[language] ?? skipLabels.fa}$2`,

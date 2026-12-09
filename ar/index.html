@@ -41,7 +41,7 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <meta name="google-site-verification" content="Q6Qpsd0tDDtDIqz8T6yrblTL6ehPZotrE9IXDDj8Nvg" />
     <link rel="preload" href="../assets/fonts/Vazirmatn-variable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="../styles.css?v=20261209-css-bundle" />
+  <link rel="stylesheet" href="../styles.css?v=20261209-a11y" />
     <script type="application/ld+json" id="structured-data-person">
       {
         "@context": "https://schema.org",
@@ -82,21 +82,21 @@
       </a>
 
       <div class="header-tools">
-        <nav class="main-nav" aria-label="Main navigation">
+        <nav class="main-nav" aria-label="التنقل الرئيسي">
           <a href="#work" data-i18n="navWork">التجارب</a>
           <a href="#thesis" data-i18n="navThesis">المنهج</a>
           <a href="#articles" data-i18n="navArticles">مقالات</a>
           <a href="#contact" data-i18n="navContact">التواصل</a>
         </nav>
-        <div class="language-switcher" aria-label="Language">
-          <button type="button" data-lang="fa" aria-pressed="false">FA</button>
-          <button type="button" data-lang="en" aria-pressed="false">EN</button>
-          <button type="button" data-lang="ar" aria-pressed="true">AR</button>
+        <div class="language-switcher" role="group" aria-label="اللغة">
+          <button type="button" data-lang="fa" aria-pressed="false" lang="fa" aria-label="فارسی">FA</button>
+          <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+          <button type="button" data-lang="ar" aria-pressed="true" lang="ar" aria-label="العربية">AR</button>
         </div>
       </div>
     </header>
 
-    <main id="top">
+    <main id="top" tabindex="-1">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow" data-i18n="eyebrow">ملاحظات عن البناء</p>
@@ -109,7 +109,7 @@
           </div>
         </div>
 
-        <aside class="portrait-panel" aria-label="Ali Sodeyfi portrait and snapshot">
+        <aside class="portrait-panel" aria-label="صورة علي صديفي ونبذة عنه">
           <img class="portrait-photo" src="../assets/ali-sodeyfi-460.jpg" srcset="./assets/ali-sodeyfi-460.jpg 460w, ./assets/ali-sodeyfi.jpg 900w" sizes="(max-width: 640px) 70vw, 230px" width="460" height="460" fetchpriority="high" decoding="async" alt="Ali Sodeyfi portrait" />
           <div class="profile-caption">
             <span data-i18n="profileCaptionLabel">الآن</span>
@@ -126,7 +126,7 @@
         <div class="intro-copy">
           <h2 id="intro-title" data-i18n="positioningTitle">البناء يعني تحويل الغموض إلى قرار يمكن اختباره.</h2>
           <p data-i18n="positioningBody">في كل مشروع توجد فجوة بين افتراضات الفريق وسلوك السوق وقرار اليوم. قيمة العمل هي تقصير هذه الفجوة.</p>
-          <div class="brief-list" aria-label="Personal brand signals">
+          <div class="brief-list" aria-label="مؤشرات العلامة الشخصية">
             <p>
               <span data-i18n="briefOneLabel">المشكلة</span>
               <strong data-i18n="briefOne">عرّف المشكلة من خلال السلوك والتكلفة الحالية، لا من خلال الحل الذي نفضله مسبقا.</strong>

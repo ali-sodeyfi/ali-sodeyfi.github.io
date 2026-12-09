@@ -92,7 +92,7 @@ ${alternates}
     <link rel="stylesheet" href="/styles.css?v=${stylesheetVersion}" />
   </head>
   <body>
-    <main style="max-width: 46rem; margin: 8vh auto; padding: 1.5rem;">
+    <main class="topic-page-main" id="top" tabindex="-1" style="max-width: 46rem; margin: 8vh auto; padding: 1.5rem;">
       <p><a href="${getHomepagePath(language)}">Ali Sodeyfi</a></p>
       <h1>${escapeHtml(label)}</h1>
       <ul>

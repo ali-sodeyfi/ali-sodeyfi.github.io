@@ -41,7 +41,7 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <meta name="google-site-verification" content="Q6Qpsd0tDDtDIqz8T6yrblTL6ehPZotrE9IXDDj8Nvg" />
     <link rel="preload" href="../assets/fonts/Vazirmatn-variable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="../styles.css?v=20261209-css-bundle" />
+  <link rel="stylesheet" href="../styles.css?v=20261209-a11y" />
     <script type="application/ld+json" id="structured-data-person">
       {
         "@context": "https://schema.org",
@@ -88,15 +88,15 @@
           <a href="#articles" data-i18n="navArticles">Articles</a>
           <a href="#contact" data-i18n="navContact">Contact</a>
         </nav>
-        <div class="language-switcher" aria-label="Language">
-          <button type="button" data-lang="fa" aria-pressed="false">FA</button>
-          <button type="button" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+        <div class="language-switcher" role="group" aria-label="Language">
+          <button type="button" data-lang="fa" aria-pressed="false" lang="fa" aria-label="فارسی">FA</button>
+          <button type="button" data-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button>
+          <button type="button" data-lang="ar" aria-pressed="false" lang="ar" aria-label="العربية">AR</button>
         </div>
       </div>
     </header>
 
-    <main id="top">
+    <main id="top" tabindex="-1">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow" data-i18n="eyebrow">Notes on building</p>

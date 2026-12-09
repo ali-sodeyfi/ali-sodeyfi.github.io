@@ -41,7 +41,7 @@
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <meta name="google-site-verification" content="Q6Qpsd0tDDtDIqz8T6yrblTL6ehPZotrE9IXDDj8Nvg" />
     <link rel="preload" href="./assets/fonts/Vazirmatn-variable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="./styles.css?v=20261209-css-bundle" />
+  <link rel="stylesheet" href="./styles.css?v=20261209-a11y" />
     <script type="application/ld+json" id="structured-data-person">
       {
         "@context": "https://schema.org",
@@ -82,21 +82,21 @@
       </a>
 
       <div class="header-tools">
-        <nav class="main-nav" aria-label="Main navigation">
+        <nav class="main-nav" aria-label="ناوبری اصلی">
           <a href="#work" data-i18n="navWork">تجربه‌ها</a>
           <a href="#thesis" data-i18n="navThesis">تمرکز</a>
           <a href="#articles" data-i18n="navArticles">مقالات</a>
           <a href="#contact" data-i18n="navContact">تماس</a>
         </nav>
-        <div class="language-switcher" aria-label="Language">
-          <button type="button" data-lang="fa" aria-pressed="true">FA</button>
-          <button type="button" data-lang="en" aria-pressed="false">EN</button>
-          <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+        <div class="language-switcher" role="group" aria-label="زبان">
+          <button type="button" data-lang="fa" aria-pressed="true" lang="fa" aria-label="فارسی">FA</button>
+          <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+          <button type="button" data-lang="ar" aria-pressed="false" lang="ar" aria-label="العربية">AR</button>
         </div>
       </div>
     </header>
 
-    <main id="top">
+    <main id="top" tabindex="-1">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow" data-i18n="eyebrow">یادداشت‌های ساختن</p>
@@ -113,7 +113,7 @@
           </div>
         </div>
 
-        <aside class="portrait-panel" aria-label="Ali Sodeyfi portrait and snapshot">
+        <aside class="portrait-panel" aria-label="تصویر و نمای کلی علی سدیفی">
           <img class="portrait-photo" src="./assets/ali-sodeyfi-460.jpg" srcset="./assets/ali-sodeyfi-460.jpg 460w, ./assets/ali-sodeyfi.jpg 900w" sizes="(max-width: 640px) 70vw, 230px" width="460" height="460" fetchpriority="high" decoding="async" alt="Ali Sodeyfi portrait" />
           <div class="profile-caption">
             <span data-i18n="profileCaptionLabel">اکنون</span>
@@ -132,7 +132,7 @@
           <p data-i18n="positioningBody">
             در هر پروژه، فاصله‌ای میان فرض تیم، رفتار بازار و تصمیم روز وجود دارد. ارزش کار در کوتاه‌کردن همین فاصله است.
           </p>
-          <div class="brief-list" aria-label="Personal brand signals">
+          <div class="brief-list" aria-label="نشانه‌های برند شخصی">
             <p>
               <span data-i18n="briefOneLabel">مسئله</span>
               <strong data-i18n="briefOne">مسئله را با رفتار و هزینه‌ای که امروز وجود دارد تعریف کن، نه با راه‌حلی که از قبل دوستش داریم.</strong>

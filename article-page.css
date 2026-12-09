@@ -398,3 +398,16 @@ html[dir="rtl"] .article-page-body .article-note {
     max-width: 640px;
   }
 }
+
+/* Accessibility audit pass (2026-12-09), mirroring css/08-reading-a11y.css. */
+.article-page-languages a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+}
+.article-related a:hover { color: var(--accent-blue-text, #2a5f8a); }
+.article-related a { min-height: 2.75rem; }
+.article-page-actions .button { min-height: 2.75rem; }
+.article-page-meta span + span::before { color: var(--accent-warm-text, #96401d); }
