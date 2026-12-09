@@ -6788,6 +6788,286 @@
         "articleSlug": "the-shallows",
         "publishAt": "2027-11-24T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2027-11-25-site-quiet",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "quiet",
+        "publishAt": "2027-11-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-26-site-give-and-take",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "give-and-take",
+        "publishAt": "2027-11-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-27-site-think-again",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "think-again",
+        "publishAt": "2027-11-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-28-site-the-power-of-moments",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-power-of-moments",
+        "publishAt": "2027-11-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-29-site-upstream",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "upstream",
+        "publishAt": "2027-11-29T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-30-site-smart-choices",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "smart-choices",
+        "publishAt": "2027-11-30T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-01-site-alchemy",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "alchemy",
+        "publishAt": "2027-12-01T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-02-site-sales-pitch",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "sales-pitch",
+        "publishAt": "2027-12-02T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-03-site-outcomes-over-output",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "outcomes-over-output",
+        "publishAt": "2027-12-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-04-site-sense-and-respond",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "sense-and-respond",
+        "publishAt": "2027-12-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-05-site-lean-ux",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "lean-ux",
+        "publishAt": "2027-12-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-06-site-impact-mapping",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "impact-mapping",
+        "publishAt": "2027-12-06T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-07-site-the-choice-factory",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-choice-factory",
+        "publishAt": "2027-12-07T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-08-site-they-ask-you-answer",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "they-ask-you-answer",
+        "publishAt": "2027-12-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-09-site-clean-code",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "clean-code",
+        "publishAt": "2027-12-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-10-site-working-effectively-with-legacy-code",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "working-effectively-with-legacy-code",
+        "publishAt": "2027-12-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-11-site-building-microservices",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "building-microservices",
+        "publishAt": "2027-12-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-12-site-fundamentals-of-software-architecture",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "fundamentals-of-software-architecture",
+        "publishAt": "2027-12-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-13-site-designing-machine-learning-systems",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "designing-machine-learning-systems",
+        "publishAt": "2027-12-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-14-site-ai-engineering",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "ai-engineering",
+        "publishAt": "2027-12-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-15-site-database-internals",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "database-internals",
+        "publishAt": "2027-12-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-16-site-the-dhandho-investor",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-dhandho-investor",
+        "publishAt": "2027-12-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-17-site-richer-wiser-happier",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "richer-wiser-happier",
+        "publishAt": "2027-12-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-18-site-narrative-and-numbers",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "narrative-and-numbers",
+        "publishAt": "2027-12-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-19-site-financial-shenanigans",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "financial-shenanigans",
+        "publishAt": "2027-12-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-20-site-the-undercover-economist",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-undercover-economist",
+        "publishAt": "2027-12-20T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-21-site-freakonomics",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "freakonomics",
+        "publishAt": "2027-12-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-22-site-average-is-over",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "average-is-over",
+        "publishAt": "2027-12-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-23-site-the-information",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-information",
+        "publishAt": "2027-12-23T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-24-site-the-emperor-of-all-maladies",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-emperor-of-all-maladies",
+        "publishAt": "2027-12-24T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-25-site-being-mortal",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "being-mortal",
+        "publishAt": "2027-12-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-26-site-a-short-history-of-nearly-everything",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "a-short-history-of-nearly-everything",
+        "publishAt": "2027-12-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-27-site-leonardo-da-vinci",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "leonardo-da-vinci",
+        "publishAt": "2027-12-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-28-site-team-of-rivals",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "team-of-rivals",
+        "publishAt": "2027-12-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-12-29-site-the-power-broker",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-power-broker",
+        "publishAt": "2027-12-29T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
