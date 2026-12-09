@@ -1674,12 +1674,24 @@ h2 {
 }
 
 .article-category-label {
-  display: block;
+  display: inline-block;
   margin-block-end: 0.45rem;
   color: var(--accent-strong);
   font-size: 0.8rem;
   font-weight: 700;
   text-align: start;
+}
+
+.article-content-type-label {
+  display: inline-block;
+  margin-inline-start: 0.4rem;
+  margin-block-end: 0.45rem;
+  padding: 0.05rem 0.45rem;
+  border: 1px solid var(--accent-strong);
+  border-radius: 999px;
+  color: var(--accent-strong);
+  font-size: 0.72rem;
+  font-weight: 700;
 }
 
 .article-list-head {
