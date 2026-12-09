@@ -3,18 +3,11 @@
 import vm from "node:vm";
 import { siteUrl } from "./config.mjs";
 
-export function getSiteData(source, articleEssays, articleCatalog, scriptPath) {
-  const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + `
-articleCatalog = globalThis.__injectedCatalog;` + `
-globalThis.__articlePageData = {
-  articleCategories,
-  defaultArticleEssay,
-  articleEssayExpansion,
-  translations,
-  getArticleSlug,
-  renderArticleArchiveCards,
-};
-`;
+// Evaluates the runtime modules (minus the browser bootstrap) in a VM
+// sandbox with a minimal DOM stub. `trailer` runs inside the sandbox to
+// expose globals; `extraContext` injects values it can read.
+export function runRuntimeSource(source, scriptPath, trailer, extraContext = {}) {
+  const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + trailer;
 
   const emptyElement = {
     dataset: {},
@@ -67,9 +60,26 @@ globalThis.__articlePageData = {
     Element: class Element {},
   };
 
-  context.__injectedCatalog = articleCatalog;
+  Object.assign(context, extraContext);
   vm.runInNewContext(runtimeSource, context, { filename: scriptPath });
+  return context;
+}
 
+export function getSiteData(source, articleEssays, articleCatalog, scriptPath) {
+  const trailer = `
+articleCatalog = globalThis.__injectedCatalog;
+globalThis.__articlePageData = {
+  articleCategories,
+  defaultArticleEssay,
+  articleEssayExpansion,
+  translations,
+  getArticleSlug,
+  renderArticleArchiveCards,
+};
+`;
+  const context = runRuntimeSource(source, scriptPath, trailer, {
+    __injectedCatalog: articleCatalog,
+  });
   return { ...context.__articlePageData, articleEssays, articleCatalog };
 }
 

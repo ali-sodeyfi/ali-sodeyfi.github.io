@@ -3,8 +3,8 @@
 import { readFile, readdir } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import vm from "node:vm";
 import { readRuntimeSource } from "./runtime-modules.mjs";
+import { runRuntimeSource } from "./generator/site-data.mjs";
 
 const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const scriptPath = join(siteRoot, "js");
@@ -18,43 +18,11 @@ function fail(message) {
 
 async function loadData() {
   const source = await readRuntimeSource(siteRoot);
-  const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + `
-globalThis.__articleAuditData = { getArticleSlug };
-`;
-  const noop = () => {};
-  const emptyElement = {
-    dataset: {},
-    textContent: "",
-    setAttribute: noop,
-    getAttribute: () => null,
-  };
-  const context = {
-    console,
-    Date,
-    Intl,
-    URL,
-    URLSearchParams,
-    document: {
-      documentElement: { lang: "fa", dir: "rtl" },
-      querySelector: () => null,
-      querySelectorAll: () => [],
-      getElementById: () => null,
-      createElement: () => emptyElement,
-    },
-    window: {
-      location: { search: "", href: "https://alisodeyfi.ir/" },
-      history: {},
-      addEventListener: noop,
-    },
-    localStorage: { getItem: () => null, setItem: noop },
-    navigator: {},
-    fetch: async () => ({ ok: false }),
-    setTimeout,
-    requestAnimationFrame: noop,
-    Element: class Element {},
-  };
-
-  vm.runInNewContext(runtimeSource, context, { filename: scriptPath });
+  const context = runRuntimeSource(
+    source,
+    scriptPath,
+    "\nglobalThis.__articleAuditData = { getArticleSlug };\n",
+  );
   const articleEssays = JSON.parse(await readFile(join(siteRoot, "data", "article-essays.json"), "utf8"));
   const articleCatalog = JSON.parse(await readFile(join(siteRoot, "data", "article-catalog.json"), "utf8"));
   return { ...context.__articleAuditData, articleEssays, articleCatalog };
