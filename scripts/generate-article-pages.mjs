@@ -125,6 +125,14 @@ function renderLocalizedHomepage(source, data, language) {
     /<link rel="alternate" type="application\/rss\+xml"[^>]*\/>/i,
     `<link rel="alternate" type="application/rss+xml" title="Ali Sodeyfi" href="${getFeedUrl(language)}" />`,
   );
+  if (dictionary.articleSearchLabel) {
+    html = html.replace(/(<input[^>]*data-article-search[^>]*aria-label=")[^"]*(")/,
+      `$1${escapeHtml(dictionary.articleSearchLabel)}$2`);
+  }
+  if (dictionary.articleSearchPlaceholder) {
+    html = html.replace(/(<input[^>]*data-article-search[^>]*placeholder=")[^"]*(")/,
+      `$1${escapeHtml(dictionary.articleSearchPlaceholder)}$2`);
+  }
   const skipLabels = { fa: "رد شدن از ناوبری", en: "Skip to content", ar: "تخطَّ إلى المحتوى" };
   html = html.replace(
     /(<a class="skip-link" href="#top">)[^<]*(<\/a>)/,
@@ -379,6 +387,14 @@ function getArticleContentTypeLabel(article, language) {
   return { fa: "خلاصهٔ کتاب", en: "Book summary", ar: "ملخص كتاب" }[language] ?? "Book summary";
 }
 
+function truncateMetaDescription(value, limit = 165) {
+  const text = String(value ?? "").trim();
+  if (text.length <= limit) return text;
+  const cut = text.slice(0, limit - 1);
+  const boundary = Math.max(cut.lastIndexOf(" "), cut.lastIndexOf("،"), cut.lastIndexOf(","));
+  return `${(boundary > limit * 0.6 ? cut.slice(0, boundary) : cut).trim()}…`;
+}
+
 function getPageHtml(data, article, language) {
   const dictionary = data.translations[language] ?? data.translations.fa;
   const essay = getEssay(data, article, language);
@@ -386,6 +402,7 @@ function getPageHtml(data, article, language) {
   const canonicalUrl = getArticleUrl(slug, language);
   const title = getPageTitle(article, language, dictionary);
   const description = article.seoDescription?.[language] ?? article.summary[language] ?? article.summary.en;
+  const metaDescription = truncateMetaDescription(description);
   const direction = language === "en" ? "ltr" : "rtl";
   const sourceLabel = dictionary.articleReadLabel ?? "Original source";
   const homeLabel =
@@ -440,13 +457,13 @@ function getPageHtml(data, article, language) {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0e7068" />
-    <meta name="description" content="${escapeHtml(description)}" />
+    <meta name="description" content="${escapeHtml(metaDescription)}" />
     <meta name="robots" content="${isFutureScheduled(data, article) ? "noindex, nofollow" : "index, follow, max-image-preview:large"}" />
     <link rel="canonical" href="${canonicalUrl}" />
     <link rel="alternate" type="application/rss+xml" title="Ali Sodeyfi" href="${getFeedUrl(language)}" />
     ${alternateLinks}
     <meta property="og:title" content="${escapeHtml(title)}" />
-    <meta property="og:description" content="${escapeHtml(description)}" />
+    <meta property="og:description" content="${escapeHtml(metaDescription)}" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="${canonicalUrl}" />
     <meta property="og:site_name" content="Ali Sodeyfi" />
@@ -455,9 +472,10 @@ function getPageHtml(data, article, language) {
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Ali Sodeyfi" />
     <meta property="og:locale" content="${language === "fa" ? "fa_IR" : language === "ar" ? "ar_EG" : "en_US"}" />
+${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" : language === "ar" ? "ar_EG" : "en_US")).map((l) => `    <meta property="og:locale:alternate" content="${l}" />`).join("\n")}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escapeHtml(title)}" />
-    <meta name="twitter:description" content="${escapeHtml(description)}" />
+    <meta name="twitter:description" content="${escapeHtml(metaDescription)}" />
     <meta name="twitter:image" content="${siteUrl}/assets/og-cover.jpg" />
     <title>${escapeHtml(title)}</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -649,6 +667,12 @@ function getTopicUrl(categoryId, language) {
 
 function getTopicPageHtml(data, category, language) {
   const label = category.label[language];
+  const locale = language === "fa" ? "fa_IR" : language === "ar" ? "ar_EG" : "en_US";
+  const description = {
+    fa: `مجموعه یادداشت‌های علی سدیفی درباره ${label}؛ خلاصه‌ها و برداشت‌های کاربردی برای ساختن شرکت و محصول بهتر.`,
+    en: `Ali Sodeyfi's notes on ${label}: concise, practical summaries and takeaways for building better companies and products.`,
+    ar: `ملاحظات علي صديفي حول ${label}: ملخصات موجزة وعملية لبناء شركات ومنتجات أفضل.`,
+  }[language];
   const direction = language === "en" ? "ltr" : "rtl";
   const canonicalUrl = getTopicUrl(category.id, language);
   const alternates = ["fa", "en", "ar", "x-default"].map((l) =>
@@ -666,7 +690,18 @@ function getTopicPageHtml(data, category, language) {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0e7068" />
-    <meta name="description" content="${escapeHtml(label)} — Ali Sodeyfi" />
+    <meta name="description" content="${escapeHtml(description)}" />
+    <meta property="og:title" content="${escapeHtml(label)} | Ali Sodeyfi" />
+    <meta property="og:description" content="${escapeHtml(description)}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="${canonicalUrl}" />
+    <meta property="og:site_name" content="Ali Sodeyfi" />
+    <meta property="og:image" content="${siteUrl}/assets/og-cover.jpg" />
+    <meta property="og:locale" content="${locale}" />
+${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== locale).map((l) => `    <meta property="og:locale:alternate" content="${l}" />`).join("\n")}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${escapeHtml(label)} | Ali Sodeyfi" />
+    <meta name="twitter:description" content="${escapeHtml(description)}" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="${canonicalUrl}" />
 ${alternates}
