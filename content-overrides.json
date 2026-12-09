@@ -4100,6 +4100,62 @@
         "articleSlug": "good-strategy-bad-strategy",
         "publishAt": "2026-12-23T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2026-12-24-site-zero-to-one",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "zero-to-one",
+        "publishAt": "2026-12-24T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-25-site-continuous-discovery-habits",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "continuous-discovery-habits",
+        "publishAt": "2026-12-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-26-site-hacking-growth",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "hacking-growth",
+        "publishAt": "2026-12-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-27-site-the-making-of-a-manager",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-making-of-a-manager",
+        "publishAt": "2026-12-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-28-site-life-is-short",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "life-is-short",
+        "publishAt": "2026-12-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-29-site-angel",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "angel",
+        "publishAt": "2026-12-29T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-30-site-thinking-in-systems",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "thinking-in-systems",
+        "publishAt": "2026-12-30T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []

@@ -3110,6 +3110,263 @@ const articleCatalog = [
     "url": "https://www.penguinrandomhouse.com/books/208668/good-strategy-bad-strategy-by-richard-rumelt/",
     "year": "2011"
   },
+  {
+    "author": "Peter Thiel with Blake Masters",
+    "bookTitle": "Zero to One: Notes on Startups, or How to Build the Future",
+    "category": "building",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Zero to One: ما معنى الانتقال من صفر إلى واحد؟",
+      "en": "Zero to One Book Summary: What Going from Zero to One Means",
+      "fa": "خلاصه کتاب Zero to One؛ از صفر تا یک یعنی چه؟"
+    },
+    "source": "Crown Business / Penguin Random House",
+    "summary": {
+      "ar": "تركيب يستند إلى تقديم الناشر والمؤلف لكتاب بيتر ثيل وبليك ماسترز (٢٠١٤) حول صنع شيء جديد بدل نسخ الموجود والبحث عن القيمة في أماكن غير متوقعة؛ وليس نتيجة قراءة كاملة ولا يتضمن اقتباسات مباشرة.",
+      "en": "A synthesis based on publisher and author introductions to Peter Thiel and Blake Masters' 2014 book on creating something new rather than copying what exists, and on looking for value in unexpected places; it is not based on a full reading and contains no direct quotations.",
+      "fa": "سنتزی بر اساس معرفی ناشر و نویسنده از کتاب پیتر تیل و بلیک مسترز (۲۰۱۴) درباره تفاوت ساختن چیزی تازه با تکثیر الگوهای موجود و جست‌وجوی ارزش در جاهای کمتر دیده‌شده؛ این متن حاصل خوانش کامل کتاب نیست و نقل‌قول مستقیم ندارد."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "الشركات الناشئة",
+        "الابتكار"
+      ],
+      "en": [
+        "book summary",
+        "startups",
+        "innovation"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "استارتاپ",
+        "نوآوری"
+      ]
+    },
+    "title": "Zero to One",
+    "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+    "year": "2014"
+  },
+  {
+    "author": "Teresa Torres",
+    "bookTitle": "Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value",
+    "category": "product",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Continuous Discovery Habits: اكتشاف مستمر للمنتج",
+      "en": "Continuous Discovery Habits Book Summary: Ongoing Product Discovery",
+      "fa": "خلاصه کتاب Continuous Discovery Habits؛ کشف پیوسته محصول"
+    },
+    "source": "Product Talk LLC",
+    "summary": {
+      "ar": "تركيب يستند إلى تقديم الناشر والمؤلف لكتاب تيريزا توريس (٢٠٢١) حول التواصل الأسبوعي لفريق المنتج مع العملاء والبدء من النتيجة المرغوبة وشجرة الفرص والحلول واختبار الافتراضات؛ وليس نتيجة قراءة كاملة ولا يتضمن اقتباسات مباشرة.",
+      "en": "A synthesis based on publisher and author introductions to Teresa Torres' 2021 book on weekly customer contact by the product team, starting from a desired outcome, the opportunity solution tree, and assumption testing; it is not based on a full reading and contains no direct quotations.",
+      "fa": "سنتزی بر اساس معرفی ناشر و نویسنده از کتاب ترزا تورس (۲۰۲۱) درباره تماس هفتگی تیم محصول با مشتری، شروع از نتیجه مطلوب، درخت فرصت و راه‌حل و آزمون فرضیه‌ها؛ این متن حاصل خوانش کامل کتاب نیست و نقل‌قول مستقیم ندارد."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "اكتشاف المنتج",
+        "مقابلات العملاء"
+      ],
+      "en": [
+        "book summary",
+        "product discovery",
+        "customer interviews"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "کشف محصول",
+        "مصاحبه با مشتری"
+      ]
+    },
+    "title": "Continuous Discovery Habits",
+    "url": "https://www.producttalk.org/continuous-discovery-habits/",
+    "year": "2021"
+  },
+  {
+    "title": "Hacking Growth",
+    "contentType": "book-summary",
+    "bookTitle": "Hacking Growth: How Today's Fastest-Growing Companies Drive Breakout Success",
+    "category": "growth",
+    "author": "Sean Ellis and Morgan Brown",
+    "source": "Crown Currency / Penguin Random House",
+    "year": "2017",
+    "url": "https://www.penguinrandomhouse.com/books/545936/hacking-growth-by-sean-ellis-founder-of-growthhackerscom-and-morgan-brown/",
+    "tags": {
+      "fa": [
+        "خلاصه کتاب",
+        "رشد محصول",
+        "آزمایش"
+      ],
+      "en": [
+        "book summary",
+        "product growth",
+        "experimentation"
+      ],
+      "ar": [
+        "ملخص كتاب",
+        "نمو المنتج",
+        "التجريب"
+      ]
+    },
+    "summary": {
+      "fa": "سنتزی اصیل و کوتاه بر اساس معرفی ناشر و نویسندگان از کتاب Hacking Growth درباره رشد به‌مثابه فرایندی تیمی و آزمایش‌محور؛ این متن حاصل خوانش کامل کتاب نیست.",
+      "en": "A short, original synthesis based on publisher and author introductions to Hacking Growth on growth as a team-based, experiment-driven process; it is not based on a full reading of the book.",
+      "ar": "تركيب أصيل وموجز مبني على تقديم الناشر والمؤلفين لكتاب Hacking Growth حول النمو بوصفه عملية جماعية قائمة على التجريب، وليس نتيجة قراءة كاملة للكتاب."
+    },
+    "seoTitle": {
+      "fa": "خلاصه کتاب Hacking Growth؛ رشد با تیم و آزمایش پیوسته",
+      "en": "Hacking Growth Book Summary: Team-Based, Experiment-Driven Growth",
+      "ar": "ملخص كتاب Hacking Growth: النمو بالفريق والتجريب المستمر"
+    }
+  },
+  {
+    "title": "The Making of a Manager",
+    "contentType": "book-summary",
+    "bookTitle": "The Making of a Manager: What to Do When Everyone Looks to You",
+    "category": "leadership",
+    "author": "Julie Zhuo",
+    "source": "Portfolio / Penguin Random House",
+    "year": "2019",
+    "url": "https://www.penguinrandomhouse.com/books/558155/the-making-of-a-manager-by-julie-zhuo/?ref=PRH04B4C054C430&aid=5020&linkid=PRH04B4C054C430",
+    "tags": {
+      "fa": [
+        "خلاصه کتاب",
+        "رهبری",
+        "مدیر تازه‌کار"
+      ],
+      "en": [
+        "book summary",
+        "leadership",
+        "new manager"
+      ],
+      "ar": [
+        "ملخص كتاب",
+        "القيادة",
+        "المدير الجديد"
+      ]
+    },
+    "summary": {
+      "fa": "سنتزی اصیل و کوتاه بر اساس معرفی ناشر و نویسنده از کتاب The Making of a Manager درباره گذار به مدیریت و ساختن اعتماد و بازخورد؛ این متن حاصل خوانش کامل کتاب نیست.",
+      "en": "A short, original synthesis based on publisher and author introductions to The Making of a Manager on moving into management and building trust and feedback; it is not based on a full reading of the book.",
+      "ar": "تركيب أصيل وموجز مبني على تقديم الناشر والمؤلفة لكتاب The Making of a Manager حول الانتقال إلى الإدارة وبناء الثقة والتغذية الراجعة، وليس نتيجة قراءة كاملة للكتاب."
+    },
+    "seoTitle": {
+      "fa": "خلاصه کتاب The Making of a Manager؛ آغاز مدیریت با اعتماد و بازخورد",
+      "en": "The Making of a Manager Book Summary: Trust and Feedback for New Managers",
+      "ar": "ملخص كتاب The Making of a Manager: الثقة والتغذية الراجعة للمدير الجديد"
+    }
+  },
+  {
+    "author": "Paul Graham",
+    "category": "ideas",
+    "seoTitle": {
+      "ar": "الحياة قصيرة: بول غراهام عن الوقت والأولويات",
+      "en": "Life is Short: Paul Graham on Time and Priorities",
+      "fa": "زندگی کوتاه است؛ خوانشی از جستار پل گراهام درباره زمان و اولویت"
+    },
+    "source": "paulgraham.com",
+    "summary": {
+      "ar": "قراءة أصلية موجزة في مقال بول غراهام عن محدودية الوقت فعلًا وضرورة حذف الالتزامات قليلة القيمة وعدم تأجيل ما يهم.",
+      "en": "A short original reading of Paul Graham's essay on the real finiteness of time and the need to cut low-value obligations and stop postponing what matters.",
+      "fa": "خوانشی اصیل و کوتاه از جستار پل گراهام درباره محدود بودن واقعی زمان و ضرورت کنار گذاشتن کارهای کم‌ارزش و به‌تعویق‌نینداختن امور مهم."
+    },
+    "tags": {
+      "ar": [
+        "الوقت",
+        "الأولويات",
+        "الحياة"
+      ],
+      "en": [
+        "time",
+        "priorities",
+        "life"
+      ],
+      "fa": [
+        "زمان",
+        "اولویت‌بندی",
+        "زندگی"
+      ]
+    },
+    "title": "Life is Short",
+    "url": "https://paulgraham.com/vb.html",
+    "year": "2016"
+  },
+  {
+    "author": "Jason Calacanis",
+    "bookTitle": "Angel: How to Invest in Technology Startups",
+    "category": "funding",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Angel لجيسون كالاكانيس: الاستثمار الملائكي في الشركات الناشئة",
+      "en": "Angel by Jason Calacanis: A Book Summary on Angel Investing",
+      "fa": "خلاصه کتاب Angel جیسون کالاکانیس؛ سرمایه‌گذاری فرشته در استارتاپ‌های فناوری"
+    },
+    "source": "Harper Business / HarperCollins",
+    "summary": {
+      "ar": "تركيب مبني على تقديم الناشر لكتاب Angel لجيسون كالاكانيس حول تقييم الشركات الناشئة التقنية والوصول إلى الصفقات وتقييم مرحلة البذرة، وليس نتيجة قراءة كاملة للكتاب.",
+      "en": "A synthesis based on the publisher's introduction to Jason Calacanis's Angel, covering evaluation of technology startups, access to deals, and seed-stage valuation; it is not based on a full reading of the book.",
+      "fa": "سنتزی بر اساس معرفی ناشر از کتاب Angel جیسون کالاکانیس درباره ارزیابی استارتاپ‌های فناوری، دسترسی به فرصت‌های سرمایه‌گذاری و ارزش‌گذاری مرحله بذری؛ این متن حاصل خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "الاستثمار الملائكي",
+        "تمويل الشركات الناشئة"
+      ],
+      "en": [
+        "book summary",
+        "angel investing",
+        "startup funding"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "سرمایه‌گذاری فرشته",
+        "تأمین مالی استارتاپ"
+      ]
+    },
+    "title": "Angel",
+    "url": "https://www.harpercollins.com/products/angel-jason-calacanis",
+    "year": "2017"
+  },
+  {
+    "author": "Donella H. Meadows",
+    "bookTitle": "Thinking in Systems: A Primer",
+    "category": "building",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Thinking in Systems لدونيلا ميدوز: التفكير المنظومي",
+      "en": "Thinking in Systems by Donella Meadows: A Book Summary",
+      "fa": "خلاصه کتاب Thinking in Systems دونلا مدوز؛ تفکر سیستمی برای ساختن بهتر"
+    },
+    "source": "Chelsea Green Publishing",
+    "summary": {
+      "ar": "تركيب مبني على تقديم الناشر لكتاب Thinking in Systems لدونيلا إتش. ميدوز حول رؤية المشكلات منظومات مترابطة من النطاق الشخصي إلى العالمي، وليس نتيجة قراءة كاملة للكتاب.",
+      "en": "A synthesis based on the publisher's introduction to Donella H. Meadows's Thinking in Systems, on seeing problems as interconnected systems from personal to global scale; it is not based on a full reading of the book.",
+      "fa": "سنتزی بر اساس معرفی ناشر از کتاب Thinking in Systems دونلا اچ. مدوز درباره دیدن مسئله‌ها در قالب سیستم‌های به‌هم‌پیوسته، از مقیاس شخصی تا جهانی؛ این متن حاصل خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "التفكير المنظومي",
+        "بناء المنظمات"
+      ],
+      "en": [
+        "book summary",
+        "systems thinking",
+        "building organizations"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "تفکر سیستمی",
+        "ساختن سازمان"
+      ]
+    },
+    "title": "Thinking in Systems",
+    "url": "https://www.penguinrandomhouse.com/books/801035/thinking-in-systems-by-donella-meadows/",
+    "year": "2008"
+  },
 ];
 
 const articleEssays = {
@@ -9286,6 +9543,336 @@ const articleEssays = {
         "استراتژی بد از انتخاب و روبه‌رو شدن با مسئله دشوار طفره می‌رود.",
         "تمرکز منابع روی نقطه کلیدی، اهرم می‌سازد.",
         "برداشت تحریریه: از هر سند استراتژی بپرسید چه کارهایی انجام نمی‌شود."
+      ]
+    }
+  },
+  "Zero to One": {
+    "ar": {
+      "paragraphs": [
+        "ملاحظة عن تغطية المصادر: هذا النص تركيب يستند إلى تقديم الناشر Crown Business، ضمن Penguin Random House، وتوضيحات المؤلف عن كتاب «Zero to One» لبيتر ثيل مع بليك ماسترز (٢٠١٤)، وليس نتيجة قراءة كاملة للكتاب، ولا يتضمن اقتباسات مباشرة.",
+        "الفكرة المركزية، كما يعرضها الناشر، هي التمييز بين نوعين من التقدم: مضاعفة شيء موجود أصلًا، وصنع شيء لم يكن موجودًا من قبل. الأول يضيف الحجم، والثاني يضيف إمكانية جديدة، وإلى هذا الانتقال من العدم إلى الوجود يشير العنوان.",
+        "يقدّم الناشر الكتاب عبر توتر واضح: الحياة اليومية مليئة بالأجهزة الرقمية، ومع ذلك قد يكون التقدم التقني أبطأ مما يوحي به هذا السطح. ومن هذه الزاوية، التحدي ليس تأسيس شركة أخرى فحسب، بل إيجاد مسار لم يصبح بديهيًا للجميع بعد.",
+        "قراءة تحريرية: اختبار عملي لأي فريق جديد هو أن يسأل ما الإمكانية التي ستختفي من العالم لو لم يوجد منتجه، وكيف تختلف الإجابة عن إجابة المنافسين. فإذا كان الفرق في التنفيذ والسرعة فقط، فنحن أمام مضاعفة لا صنع. هذا تطبيق تحريري، لا ادعاء مباشر من المؤلفين."
+      ],
+      "takeaways": [
+        "مضاعفة نمط موجود ليست كصنع إمكانية جديدة.",
+        "الأسئلة الأقل طرحًا قد تخفي القيمة.",
+        "نسخ الناجحين وحده لا يبني ميزة دائمة.",
+        "يستند هذا الملخص إلى تقديم الناشر والمؤلف، لا إلى قراءة كاملة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "A note on coverage: this piece is a synthesis based on the publisher Crown Business, part of Penguin Random House, and author introductions to Zero to One by Peter Thiel with Blake Masters (2014). It is not the result of a full reading of the book, and it contains no direct quotations.",
+        "The central idea, as the publisher presents it, is a distinction between two kinds of progress: multiplying something that already exists, and creating something that did not exist before. The first adds scale; the second adds a new possibility, and the title points to that move from absence to presence.",
+        "The publisher introduces the book through a tension: daily life is full of digital devices, yet technological progress may be slower than that surface suggests. On that reading, the challenge is not simply to start another company, but to find a path that has not yet become obvious to everyone else.",
+        "Copying successful examples, in this framing, does not by itself create a lasting advantage, because the same path remains open to rivals. Value is more likely to hide in questions whose answers have not yet settled into market convention, and seeing them requires thinking independently of the prevailing wave.",
+        "Editorial take: a practical test for a new team is to ask what possibility would disappear from the world if its product did not exist, and how that answer differs from a competitor's. If the difference is only execution and speed, it is still multiplication rather than creation. This test is an editorial application, not a direct claim by the authors."
+      ],
+      "takeaways": [
+        "Multiplying an existing pattern is not the same as creating a new possibility.",
+        "Less-asked questions can be where value is hiding.",
+        "Copying successful examples alone does not build a lasting advantage.",
+        "This summary rests on publisher and author introductions, not a full reading."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "درباره پوشش منابع این نوشته صادق باشیم: این متن سنتزی است بر اساس معرفی ناشر، Crown Business از مجموعه Penguin Random House، و توضیحات نویسنده درباره کتاب «Zero to One» پیتر تیل با بلیک مسترز (۲۰۱۴)، نه نتیجه خوانش کامل کتاب، و هیچ نقل‌قول مستقیمی از آن ندارد.",
+        "ایده مرکزی کتاب، چنان‌که در معرفی ناشر آمده، تمایز میان دو نوع پیشرفت است: تکثیر چیزی که از پیش وجود دارد و ساختن چیزی که پیش‌تر نبوده است. اولی مقیاس را بزرگ‌تر می‌کند، اما دومی امکان تازه‌ای به جهان اضافه می‌کند؛ عنوان کتاب به همین گذار از نبودن به بودن اشاره دارد.",
+        "ناشر کتاب را با این پرسش معرفی می‌کند که در دوره‌ای پر از ابزارهای دیجیتال، چرا پیشرفت فناورانه ممکن است کندتر از آن چیزی باشد که ظاهر زندگی روزمره نشان می‌دهد. از این زاویه، مسئله فقط ساختن یک شرکت دیگر نیست؛ مسئله پیدا کردن مسیری است که هنوز برای دیگران بدیهی نشده است.",
+        "در همین چارچوب، تقلید از نمونه‌های موفق به‌تنهایی مزیت پایدار نمی‌سازد، چون همان مسیر برای رقیبان هم باز است. ارزش، طبق معرفی کتاب، بیشتر در پرسش‌هایی پنهان است که پاسخشان هنوز در عرف بازار جا نیفتاده و دیدنشان نیازمند فکر کردن مستقل از موج رایج است.",
+        "برداشت تحریریه: آزمون عملی این ایده برای یک تیم تازه‌کار این است که بپرسد اگر این محصول وجود نداشت، چه امکانی از جهان کم می‌شد و پاسخ آن با پاسخ رقیبان چه تفاوتی دارد. اگر تفاوت فقط در اجرا و سرعت باشد، هنوز با تکثیر روبه‌رو هستیم، نه ساختن. این آزمون برداشت تحریریه است، نه ادعای مستقیم نویسندگان."
+      ],
+      "takeaways": [
+        "تکثیر الگوی موجود با ساختن امکان تازه یکی نیست.",
+        "پرسش‌های کمتر پرسیده‌شده می‌توانند محل پنهان ارزش باشند.",
+        "تقلید از موفق‌ها به‌تنهایی مزیت پایدار نمی‌سازد.",
+        "فکر کردن مستقل از موج رایج، نقطه شروع نوآوری است.",
+        "این خلاصه بر معرفی ناشر و نویسنده تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "Continuous Discovery Habits": {
+    "ar": {
+      "paragraphs": [
+        "ملاحظة عن تغطية المصادر: هذا النص تركيب يستند إلى تقديم الناشر والمؤلف في Product Talk لكتاب «Continuous Discovery Habits» لتيريزا توريس (٢٠٢١)، وليس نتيجة قراءة كاملة للكتاب، ولا يتضمن اقتباسات مباشرة.",
+        "الفكرة المركزية في الكتاب أن التعلم من العملاء لا ينبغي أن يكون مشروعًا عابرًا قبل البناء، بل عادة مستمرة داخل عمل الفريق الأسبوعي. وكما تعرضه المؤلفة، يقوم بهذا التواصل المنتظم الفريق الذي يبني المنتج نفسه، لا وحدة منفصلة تسلّم التقارير.",
+        "نقطة البداية في هذا الإطار هي النتيجة المرغوبة، لا قائمة المزايا. يوضح الفريق أولًا التغيير الذي يريده للعملاء وللعمل، ثم يجري المقابلات لاكتشاف الفرص والحاجات غير الملباة، وبعدها فقط ينتقل إلى الحلول الممكنة، مستعينًا بشجرة الفرص والحلول لربط كل حل بفرصته.",
+        "قراءة تحريرية: القيمة العملية لهذه العادة هي إبقاء دورة التعلم صغيرة؛ تواصل واحد مع عميل واختبار صغير واحد لافتراض كل أسبوع أرخص بكثير من البناء لأشهر ثم اكتشاف أن المشكلة كانت خاطئة. هذا تلخيص تحريري، لا ادعاء مباشر من المؤلفة."
+      ],
+      "takeaways": [
+        "التعلم من العملاء عادة أسبوعية لفريق البناء، لا مشروع عابر.",
+        "ابدأ من النتيجة المرغوبة، لا من قائمة المزايا.",
+        "قابل العملاء لاكتشاف الفرص قبل اختيار الحلول.",
+        "يستند هذا الملخص إلى تقديم الناشر والمؤلف، لا إلى قراءة كاملة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "A note on coverage: this piece is a synthesis based on publisher and author introductions at Product Talk to Continuous Discovery Habits by Teresa Torres (2021). It is not the result of a full reading of the book, and it contains no direct quotations.",
+        "The book's central idea is that learning from customers should not be a one-off project before building, but a continuing habit inside the team's weekly work. As the author presents it, that regular contact is done by the team building the product, not by a separate unit handing over reports.",
+        "The starting point in this framework is a desired outcome, not a feature list. The team first clarifies what change it wants for customers and the business, then interviews to surface opportunities and unmet needs, and only then turns to possible solutions.",
+        "The book's visual tool is the opportunity solution tree: the outcome at the top, opportunities in the middle, and candidate solutions below. The map helps the team and stakeholders see which opportunity each solution connects to and where choices came from.",
+        "Editorial take: the practical value of the habit is keeping the learning cycle small; one customer touchpoint and one small assumption test each week cost far less than building for months and then learning the problem was wrong. This is an editorial summary, not a direct claim by the author."
+      ],
+      "takeaways": [
+        "Customer learning is a weekly habit of the building team, not a one-off project.",
+        "Start from the desired outcome, not a feature list.",
+        "Interview to discover opportunities before choosing solutions.",
+        "This summary rests on publisher and author introductions, not a full reading."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "درباره پوشش منابع این نوشته صادق باشیم: این متن سنتزی است بر اساس معرفی ناشر و نویسنده در Product Talk درباره کتاب «Continuous Discovery Habits» ترزا تورس (۲۰۲۱)، نه نتیجه خوانش کامل کتاب، و هیچ نقل‌قول مستقیمی از آن ندارد.",
+        "ایده اصلی کتاب این است که شناخت مشتری نباید پروژه‌ای مقطعی پیش از ساخت محصول باشد، بلکه عادتی پیوسته در کار هفتگی تیم است. طبق معرفی نویسنده، این تماس منظم را همان تیمی انجام می‌دهد که محصول را می‌سازد، نه واحدی جدا که گزارش تحویل دهد.",
+        "نقطه شروع در این چارچوب، نتیجه مطلوب است، نه فهرست ویژگی‌ها. تیم ابتدا روشن می‌کند چه تغییری برای مشتری و کسب‌وکار می‌خواهد، بعد با مصاحبه فرصت‌ها و نیازهای برآورده‌نشده را پیدا می‌کند و تنها سپس سراغ راه‌حل‌ها می‌رود.",
+        "ابزار تصویری کتاب، درخت فرصت و راه‌حل است: نتیجه در بالا، فرصت‌ها در میانه و راه‌حل‌های ممکن پایین‌تر. این نقشه کمک می‌کند تیم و ذی‌نفعان ببینند هر راه‌حل به کدام فرصت وصل است و انتخاب‌ها از کجا آمده‌اند.",
+        "برداشت تحریریه: ارزش عملی این عادت در کوچک نگه داشتن چرخه یادگیری است؛ هر هفته یک تماس و یک آزمون کوچک فرضیه، ارزان‌تر از آن است که ماه‌ها بسازیم و بعد بفهمیم مسئله اشتباه بوده است. این جمع‌بندی برداشت تحریریه است، نه ادعای مستقیم نویسنده."
+      ],
+      "takeaways": [
+        "شناخت مشتری عادت هفتگی تیم سازنده است، نه پروژه مقطعی.",
+        "از نتیجه مطلوب شروع کنید، نه از فهرست ویژگی‌ها.",
+        "مصاحبه برای کشف فرصت است، پیش از انتخاب راه‌حل.",
+        "درخت فرصت و راه‌حل، منطق انتخاب‌ها را شفاف می‌کند.",
+        "این خلاصه بر معرفی ناشر و نویسنده تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "Hacking Growth": {
+    "fa": {
+      "paragraphs": [
+        "این یادداشت سنتزی کوتاه بر اساس معرفی ناشر و نویسندگان کتاب Hacking Growth است و حاصل خوانش کامل کتاب نیست. شان الیس و مورگان براون رشد را نه ترفندی مقطعی، بلکه کاری نظام‌مند معرفی می‌کنند که در آن شناخت مشتری و آزمون پیوسته کنار هم قرار می‌گیرند.",
+        "در این چارچوب، تیمی میان‌رشته‌ای مسئله رشد را مالک می‌شود؛ داده، محصول، مهندسی و بازاریابی جدا از هم تصمیم نمی‌گیرند. ایده‌ها به فرضیه‌های قابل سنجش تبدیل می‌شوند و نتیجه هر آزمون، چه موفق و چه ناموفق، ورودی تصمیم بعدی است.",
+        "توجه کتاب، بر پایه معرفی ناشر، بر چرخه جذب، فعال‌سازی، نگهداشت و درآمدزایی است. نکته مهم ترتیب کار است: پیش از شتاب‌دادن به جذب، باید روشن شود محصول برای چه کسی ارزش واقعی می‌سازد و کاربران چرا بازمی‌گردند.",
+        "سرعت در اینجا به معنای شتاب‌زدگی نیست؛ به معنای کوتاه‌کردن فاصله میان ایده، آزمون و یادگیری است. اولویت‌بندی ایده‌ها و ثبت آموخته‌ها کمک می‌کند منابع محدود روی پرسش‌هایی صرف شود که بیشترین عدم‌قطعیت را کم می‌کنند.",
+        "برداشت تحریریه: ارزش عملی این نگاه برای تیم‌های کوچک در انضباط آن است، نه در تعداد آزمایش‌ها. یک پرسش روشن، یک شاخص اصلی و بازبینی منظم نتیجه‌ها می‌تواند از انبوه فعالیت‌های پراکنده مؤثرتر باشد؛ این برداشت، ادعای نویسندگان نیست و باید با شرایط هر محصول سنجیده شود."
+      ],
+      "takeaways": [
+        "رشد را فرایندی تیمی و پیوسته ببینید، نه کمپینی مقطعی.",
+        "پیش از مقیاس‌دادن جذب، ارزش محصول و دلیل بازگشت کاربر را روشن کنید.",
+        "هر ایده رشد را به فرضیه‌ای قابل سنجش تبدیل کنید.",
+        "نتیجه آزمون‌های ناموفق را هم به‌عنوان یادگیری ثبت و استفاده کنید.",
+        "سرعت یعنی کوتاه‌کردن چرخه یادگیری، نه افزایش بی‌هدف فعالیت‌ها."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This note is a short synthesis based on publisher and author introductions to Hacking Growth, not on a full reading of the book. Sean Ellis and Morgan Brown present growth as a systematic practice that joins customer understanding with continuous testing.",
+        "A cross-functional team owns the problem, so data, product, engineering, and marketing do not decide in isolation. Ideas become testable hypotheses, and each result, successful or not, informs the next decision.",
+        "The publisher's introduction emphasizes acquisition, activation, retention, and monetization. Sequence matters: before accelerating acquisition, a team should understand for whom the product creates real value and why users return.",
+        "Editorial take: the practical value lies less in running many experiments than in discipline around them. One clear question, one primary metric, and a regular review of results can beat scattered activity; this is an editorial interpretation, not a claim by the authors, and it should be tested against each product's context."
+      ],
+      "takeaways": [
+        "Treat growth as a continuous team process, not a one-off campaign.",
+        "Clarify product value and retention before scaling acquisition.",
+        "Turn growth ideas into measurable hypotheses.",
+        "Record failed tests as learning for the next decision."
+      ]
+    },
+    "ar": {
+      "paragraphs": [
+        "هذه المذكرة تركيب موجز مبني على تقديم الناشر والمؤلفين لكتاب Hacking Growth، وليست نتيجة قراءة كاملة للكتاب. يقدّم شان إليس ومورغان براون النمو بوصفه ممارسة منهجية تجمع فهم العميل بالاختبار المستمر.",
+        "يتولى فريق متعدد التخصصات المشكلة، فلا تتخذ البيانات والمنتج والهندسة والتسويق قرارات منعزلة. تتحول الأفكار إلى فرضيات قابلة للقياس، وتغذي نتيجة كل اختبار القرار التالي.",
+        "يركز تقديم الناشر على الاستحواذ والتفعيل والاحتفاظ وتحقيق الدخل. وقبل تسريع الاستحواذ، ينبغي فهم لمن يخلق المنتج قيمة حقيقية ولماذا يعود المستخدمون.",
+        "رأي تحريري: القيمة العملية ليست في كثرة التجارب بل في الانضباط حولها؛ سؤال واضح ومؤشر رئيسي ومراجعة منتظمة قد تفوق نشاطًا مبعثرًا. هذا تفسير تحريري لا ادعاء من المؤلفين."
+      ],
+      "takeaways": [
+        "عامل النمو كعملية جماعية مستمرة لا حملة مؤقتة.",
+        "وضّح قيمة المنتج والاحتفاظ قبل توسيع الاستحواذ.",
+        "حوّل أفكار النمو إلى فرضيات قابلة للقياس.",
+        "سجّل الاختبارات الفاشلة بوصفها تعلمًا للقرار التالي."
+      ]
+    }
+  },
+  "The Making of a Manager": {
+    "fa": {
+      "paragraphs": [
+        "این یادداشت سنتزی کوتاه بر اساس معرفی ناشر و نویسنده کتاب The Making of a Manager است و حاصل خوانش کامل کتاب نیست. جولی ژوو مدیریت را مهارتی آموختنی معرفی می‌کند که با تغییر نقش، از انجام‌دادن کار فردی به توانمندکردن دیگران معنا پیدا می‌کند.",
+        "در آغاز این گذار، مدیر تازه‌کار ممکن است هنوز با معیارهای نقش قبلی خود را بسنجد. معرفی کتاب بر این نکته تکیه دارد که موفقیت مدیر در نتیجه تیم دیده می‌شود و برای آن، وضوح هدف و حمایت از افراد هر دو لازم‌اند.",
+        "اعتماد، بازخورد و گفت‌وگوهای منظم از محورهای اصلی این معرفی‌اند. بازخورد مفید هم به‌موقع و مشخص است و هم در فضایی گفته می‌شود که فرد بتواند بدون دفاعی‌شدن، آن را به بهبود کار تبدیل کند.",
+        "کتاب همچنین، بر پایه معرفی ناشر، به استخدام، پرورش افراد و فرهنگ تیم می‌پردازد. مدیر فقط کارها را تقسیم نمی‌کند؛ درباره اینکه چه کسی در تیم باشد، افراد چگونه رشد کنند و چه رفتارهایی تشویق شوند نیز اثر می‌گذارد.",
+        "برداشت تحریریه: دشوارترین بخش مدیریت تازه‌کار شاید پذیرفتن این جابه‌جایی هویتی باشد؛ اینکه کمتر دیده‌شدن در اجرای مستقیم، نشانه کم‌کاری نیست. این برداشت تحریریه است، نه ادعای نویسنده، و در تیم‌های کوچک باید با نیاز واقعی کار و ظرفیت افراد تنظیم شود."
+      ],
+      "takeaways": [
+        "موفقیت مدیر را در نتیجه و رشد تیم بسنجید، نه فقط در کار فردی او.",
+        "هدف‌ها را روشن کنید و هم‌زمان از افراد برای رسیدن به آن‌ها حمایت کنید.",
+        "بازخورد را مشخص، به‌موقع و در فضای امن بیان کنید.",
+        "استخدام و فرهنگ تیم بخشی از کار مدیریت است، نه کاری حاشیه‌ای.",
+        "گفت‌وگوهای منظم با افراد را به عادتی پایدار تبدیل کنید."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This note is a short synthesis based on publisher and author introductions to The Making of a Manager, not on a full reading of the book. Julie Zhuo presents management as a learnable skill whose center shifts from individual output to enabling others.",
+        "New managers may still judge themselves by the standards of their previous role. The book's introduction instead ties a manager's success to the team's results, which require both clear goals and genuine support for people.",
+        "Trust, feedback, and regular conversations are central themes. Useful feedback is specific and timely, and it lands best where people can hear it without becoming defensive and turn it into better work.",
+        "The publisher's introduction also points to hiring, developing people, and team culture. A manager shapes who joins, how people grow, and which behaviors get encouraged, not only how tasks are assigned.",
+        "Editorial take: the hardest part of the transition may be accepting a new professional identity, where less direct execution is not a sign of doing less. This is an editorial interpretation, not a claim by the author, and it needs adjusting to each team's real workload and capacity."
+      ],
+      "takeaways": [
+        "Judge a manager by team results and growth, not individual output alone.",
+        "Pair clear goals with real support for people.",
+        "Give feedback that is specific, timely, and safe to hear.",
+        "Treat hiring and culture as core management work."
+      ]
+    },
+    "ar": {
+      "paragraphs": [
+        "هذه المذكرة تركيب موجز مبني على تقديم الناشر والمؤلفة لكتاب The Making of a Manager، وليست نتيجة قراءة كاملة للكتاب. تقدّم جولي تشو الإدارة بوصفها مهارة قابلة للتعلم ينتقل مركزها من الإنجاز الفردي إلى تمكين الآخرين.",
+        "قد يستمر المدير الجديد في قياس نفسه بمعايير دوره السابق، بينما يربط تقديم الكتاب نجاح المدير بنتائج الفريق، وهو ما يتطلب أهدافًا واضحة ودعمًا حقيقيًا للأفراد معًا.",
+        "الثقة والتغذية الراجعة والمحادثات المنتظمة محاور أساسية. والتغذية الراجعة المفيدة محددة وفي وقتها، وتصل أفضل في بيئة آمنة لا تدفع الفرد إلى الدفاعية.",
+        "رأي تحريري: قد يكون أصعب ما في الانتقال قبول هوية مهنية جديدة لا يعني فيها قلة التنفيذ المباشر قلة العمل. هذا تفسير تحريري لا ادعاء من المؤلفة، ويحتاج إلى مواءمة مع عبء كل فريق وقدرته."
+      ],
+      "takeaways": [
+        "قِس نجاح المدير بنتائج الفريق ونموه لا بإنجازه الفردي وحده.",
+        "اجمع بين وضوح الأهداف والدعم الحقيقي للأفراد.",
+        "قدّم تغذية راجعة محددة وفي وقتها وآمنة للتلقي.",
+        "عامل التوظيف والثقافة بوصفهما من صميم عمل الإدارة."
+      ]
+    }
+  },
+  "Life is Short": {
+    "ar": {
+      "paragraphs": [
+        "يسأل بول غراهام في هذا المقال القصير عمّا إذا كانت الحياة قصيرة حقًا أم أننا نضيق فقط من كونها تنتهي. ويرى أن الحد يصبح أوضح حين نعدّ الوقت بمناسبات محددة لا بسنوات مجردة.",
+        "قد تبدو السنوات كثيرة على التقويم، لكن فرص فعل شيء معين مع أشخاص معينين في مرحلة معينة أقل بكثير. لذلك يكون التأجيل أغلى مما نشعر به عادة، وتستهلك الالتزامات قليلة القيمة وقتًا كان يمكن أن يذهب إلى ما هو أهم.",
+        "يقترح الكاتب حذف الأعباء غير المجدية باستمرار، والتحرك مبكرًا نحو الأولويات الحقيقية، والانتباه إلى الوقت المتبقي والاستمتاع به.",
+        "ومن منظور تحريري، يمكن تحويل الفكرة إلى مراجعة دورية للتقويم: ما الذي يمكن حذفه دون خسارة حقيقية؟ وما الأمر المهم الذي نؤجله كل أسبوع؟ الهدف ليس العجلة الدائمة، بل اختيار أدق وحضور أعمق."
+      ],
+      "takeaways": [
+        "عدّ المناسبات المحددة يجعل محدودية الوقت ملموسة.",
+        "الالتزامات قليلة القيمة تزاحم العمل والعلاقات المهمة.",
+        "حذف الهدر يجب أن يقترن بالتحرك المبكر نحو الأولويات.",
+        "الهدف اختيار أفضل وانتباه أعمق، لا عجلة أكبر."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "Paul Graham's short essay asks whether life is genuinely short or whether people merely resent that it ends. His answer is that the limit becomes clearer when time is counted not in abstract years but in specific occasions that cannot repeat indefinitely.",
+        "That shift in counting changes the cost of delay. A calendar may seem to contain many years, yet the number of chances to do a particular thing, with particular people, at a particular stage of life is far smaller. Postponement is therefore more expensive than it usually feels.",
+        "Graham argues that much time is absorbed by obligations and activities that produce neither real pleasure nor important results. Their danger is not only busyness; unexamined, they crowd out the work and relationships that would have mattered more.",
+        "His remedy combines subtraction with attention: remove pointless burdens persistently, act sooner on what matters, and savor the time that remains. In our editorial reading, a periodic calendar review is the practical form of this idea: identify what could disappear without real loss, and name the important thing that keeps being moved to next week."
+      ],
+      "takeaways": [
+        "Counting specific occasions makes finiteness concrete.",
+        "Low-value obligations quietly displace important work and relationships.",
+        "Cutting waste should be paired with acting sooner on priorities.",
+        "The aim is not hurry, but better choices and fuller attention."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "پل گراهام در این جستار کوتاه از یک پرسش ساده شروع می‌کند: آیا زندگی واقعاً کوتاه است یا فقط از پایان‌پذیر بودنش ناراحتیم؟ پاسخ او این است که کوتاهی زندگی فقط یک حس مبهم نیست؛ وقتی زمان را به مناسبت‌ها و فرصت‌های مشخص تقسیم کنیم، محدودیت آن آشکارتر می‌شود.",
+        "نکته محوری متن، تفاوت میان زمان پیوسته و تجربه‌های تکرارناپذیر است. سال‌ها روی تقویم زیاد به نظر می‌رسند، اما تعداد دفعاتی که می‌توانیم کاری معین را با آدم‌هایی معین و در شرایطی معین تجربه کنیم، بسیار کمتر است. همین شمارش، تعویق را پرهزینه‌تر از آنچه معمولاً تصور می‌کنیم نشان می‌دهد.",
+        "از نگاه نویسنده، بخش بزرگی از زندگی صرف تعهدها، معاشرت‌ها و کارهایی می‌شود که نه لذت عمیقی دارند و نه نتیجه مهمی. مسئله فقط شلوغی نیست؛ مسئله این است که این امور بی‌آنکه انتخابی آگاهانه باشند، جای تجربه‌ها و کارهای معنادار را می‌گیرند.",
+        "پاسخ پیشنهادی جستار دو بخش دارد: از یک سو حذف پیگیرانه امور زائد و از سوی دیگر توجه فعال به زمان باقی‌مانده. کم کردن بارهای بی‌ثمر به‌تنهایی کافی نیست؛ باید برای چیزهایی که واقعاً مهم‌اند، بی‌صبری سالم داشت و آن‌ها را به آینده‌ای نامعلوم نسپرد.",
+        "برداشت تحریریه ما این است که این متن را می‌توان به یک بازبینی دوره‌ای تقویم تبدیل کرد: کدام قرارها و وظیفه‌ها اگر حذف شوند، هیچ فقدان واقعی ایجاد نمی‌کنند؟ و کدام کار یا رابطه مهم است که مدام به هفته بعد منتقل می‌شود؟ پاسخ صادقانه به این دو پرسش، از هر برنامه‌ریزی پیچیده‌ای کاربردی‌تر است.",
+        "در نهایت، پیام جستار دعوت به عجله دائمی نیست. برعکس، توجه به محدودیت زمان باید هم انتخاب‌ها را دقیق‌تر کند و هم حضور در لحظه‌های ارزشمند را عمیق‌تر؛ یعنی هم کمتر تلف کنیم و هم بهتر تجربه کنیم."
+      ],
+      "takeaways": [
+        "محدودیت زمان وقتی به فرصت‌های مشخص تبدیل شود، ملموس‌تر می‌شود.",
+        "کارها و رابطه‌های کم‌ارزش، بی‌سروصدا جای امور مهم را می‌گیرند.",
+        "حذف امور زائد باید با اقدام زودتر برای اولویت‌های واقعی همراه شود.",
+        "هدف، عجله بیشتر نیست؛ انتخاب دقیق‌تر و حضور عمیق‌تر است.",
+        "بازبینی تقویم با پرسش از حذف و تعویق، کاربرد عملی این ایده است."
+      ]
+    }
+  },
+  "Angel": {
+    "ar": {
+      "paragraphs": [
+        "هذا تركيب مبني على تقديم الناشر، وليس نتيجة قراءة كاملة للكتاب. يقدم الناشر كتاب Angel بوصفه دليلًا عمليًا من جيسون كالاكانيس للاستثمار الملائكي في الشركات الناشئة التقنية، مستندًا إلى خبرته في اكتشاف الشركات الناشئة ودعمها وتمويلها.",
+        "يركز الكتاب على كيفية تقييم المستثمرين الملائكيين للشركات المبكرة وموازنة المخاطر والعائد المحتمل حين تكون البيانات الحاسمة قليلة، فتزداد أهمية الفريق وحجم الفرصة ومؤشرات النمو الأولى.",
+        "كما يتناول الوصول إلى الصفقات الجيدة وبناء الشبكات، والفرق بين الشركات قبل تحقيق الجذب في السوق وبعده، وعوامل تقييم جولة البذرة وتوقيت زيادة الاستثمار في الشركات الأفضل أداءً.",
+        "ومن منظور تحريري، تكمن قيمة الكتاب في عرض عقلية مستثمر نشط، لا في تقديم معادلة مضمونة للربح. ولأنه صدر عام 2017، ينبغي التحقق من تفاصيل السوق وأدواته بمصادر حديثة."
+      ],
+      "takeaways": [
+        "يعتمد هذا التركيب على تقديم الناشر لا على قراءة كاملة.",
+        "الفريق والفرصة ومؤشرات الجذب أساس الحكم المبكر.",
+        "تدفق الصفقات والشبكات لا يقل أهمية عن رأس المال.",
+        "خبرة المؤلف دليل عملي، لا ضمان للنتيجة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a synthesis based on the publisher's introduction, not a full reading of the book. HarperCollins presents Angel as Jason Calacanis's step-by-step guide to angel investing in technology startups, drawing on his experience spotting, supporting, and funding young companies.",
+        "One central theme is how angel investors judge early-stage companies and weigh risk against possible reward when hard data is scarce. Team quality, the size of the opportunity, and early signs of traction therefore carry unusual weight.",
+        "A second theme is deal flow: capital alone is not enough if an investor never sees strong founders early. The publisher's introduction also stresses the founder's side of the relationship, including how startups can use an angel's network and support rather than treating the check as the whole transaction.",
+        "A third theme concerns valuation and follow-on decisions: how pre-traction companies differ from those showing growth, what shapes a seed-round valuation, and when to invest more in companies that are performing. Angel investing thus appears as a sequence of staged judgments rather than a single bet.",
+        "In our editorial reading, the book's value lies in revealing one active investor's mindset, not in offering a guaranteed formula. Because it was published in 2017, its market conventions and tools should be checked against current sources, and the author's experience should not be mistaken for a promise of similar outcomes."
+      ],
+      "takeaways": [
+        "This synthesis rests on the publisher's introduction, not a full reading.",
+        "Team, opportunity, and traction signals anchor early judgment.",
+        "Deal flow and networks matter alongside capital.",
+        "Seed valuation and follow-on investing are staged decisions."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی بر اساس معرفی ناشر از کتاب است و حاصل خوانش کامل آن نیست. ناشر، Angel را راهنمای گام‌به‌گام جیسون کالاکانیس برای ورود به سرمایه‌گذاری فرشته در استارتاپ‌های فناوری معرفی می‌کند؛ کتابی متکی بر تجربه شخصی نویسنده در شناسایی، حمایت و تأمین مالی شرکت‌های نوپا.",
+        "محور نخست کتاب، فهم منطق تصمیم‌گیری سرمایه‌گذاران فرشته است: آن‌ها چگونه شرکت‌های مراحل اولیه را ارزیابی می‌کنند و ریسک را در برابر بازده احتمالی می‌سنجند؟ در این مرحله، داده‌های قطعی کم‌اند و کیفیت تیم، اندازه فرصت و نشانه‌های اولیه کشش بازار اهمیت زیادی پیدا می‌کند.",
+        "محور دوم، دسترسی به فرصت‌های خوب یا همان جریان معامله است. معرفی ناشر تأکید می‌کند که فقط داشتن سرمایه کافی نیست؛ سرمایه‌گذار باید در شبکه‌ای قرار گیرد که بنیان‌گذاران توانمند را زود ببیند و بنیان‌گذار نیز باید بداند چگونه از رابطه با سرمایه‌گذار فرشته برای رشد شرکت استفاده کند.",
+        "محور سوم به ارزش‌گذاری و تصمیم‌های بعدی مربوط است: تفاوت شرکت پیش از کشش بازار با شرکت دارای نشانه‌های رشد، عوامل تعیین‌کننده ارزش در دور بذری و زمان افزایش سرمایه‌گذاری در شرکت‌هایی که عملکرد بهتری نشان می‌دهند. این بخش، سرمایه‌گذاری فرشته را از یک شرط‌بندی منفرد به مجموعه‌ای از تصمیم‌های مرحله‌ای تبدیل می‌کند.",
+        "برداشت تحریریه ما این است که ارزش اصلی چنین کتابی در نشان دادن ذهنیت یک سرمایه‌گذار فعال است، نه در ارائه فرمول تضمینی سود. چون کتاب در سال ۲۰۱۷ منتشر شده، جزئیات مربوط به ابزارها، عرف‌های معامله و شرایط بازار باید با منابع روز سنجیده شود و تجربه نویسنده نیز نباید با نتیجه قطعی برای دیگران یکی گرفته شود.",
+        "برای بنیان‌گذار، خواندن این معرفی یک پیام عملی دارد: سرمایه‌گذار فرشته فقط پول نمی‌آورد؛ قضاوت، شبکه و اعتبار او هم بخشی از معامله است. برای سرمایه‌گذار تازه‌کار نیز پیام مکمل روشن است: دسترسی به فرصت، بدون انضباط در ارزیابی و مدیریت سبد، مزیت پایدار نمی‌سازد."
+      ],
+      "takeaways": [
+        "این سنتز بر معرفی ناشر تکیه دارد، نه خوانش کامل کتاب.",
+        "ارزیابی تیم، فرصت و نشانه‌های کشش، قلب تصمیم فرشته است.",
+        "جریان معامله و شبکه، به اندازه سرمایه اهمیت دارد.",
+        "ارزش‌گذاری بذری و افزایش سرمایه در برندگان، تصمیم‌هایی مرحله‌ای‌اند.",
+        "تجربه نویسنده راهنماست، نه تضمین نتیجه؛ جزئیات بازار را باید به‌روز بررسی کرد."
+      ]
+    }
+  },
+  "Thinking in Systems": {
+    "ar": {
+      "paragraphs": [
+        "هذا تركيب مبني على تقديم الناشر، وليس نتيجة قراءة كاملة للكتاب. يقدم الناشر Thinking in Systems بوصفه مدخلًا موجزًا إلى التفكير المنظومي يخرج تحليل المنظومات من الحواسيب والمعادلات إلى حل المشكلات من النطاق الشخصي إلى العالمي.",
+        "الفكرة الأساسية أن سلوك المنظومة لا يأتي من أجزائها فقط، بل من العلاقات بينها ومن التغذية الراجعة والتأخيرات. لذلك قد يخلق تدخل يبدو صحيحًا في موضع آثارًا غير مرغوبة في موضع آخر.",
+        "ينتقل السؤال من تحديد المخطئ إلى فهم البنية التي تنتج السلوك، مع الانتباه إلى المخزونات والتدفقات وحلقات التعزيز والموازنة والزمن بين السبب والأثر.",
+        "ومن منظور تحريري لبناء المنظمات والمنتجات، ينبغي رسم خريطة العلاقات والتأخيرات قبل إضافة قواعد أو أشخاص أو أدوات جديدة، فالمشكلات المتكررة غالبًا نتاج بنية تكافئ السلوك الخاطئ أو توصل المعلومات متأخرة."
+      ],
+      "takeaways": [
+        "يعتمد هذا التركيب على تقديم الناشر لا على قراءة كاملة.",
+        "ينشأ سلوك المنظومة من العلاقات والتغذية الراجعة والتأخير.",
+        "افحص البنية المنتجة للسلوك قبل لوم الأفراد.",
+        "نقاط الرافعة تتيح تغييرًا صغيرًا بأثر واسع."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a synthesis based on the publisher's introduction, not a full reading of the book. The publisher presents Thinking in Systems as a concise primer that brings systems analysis out of computers and equations and into problem solving from the personal to the global scale.",
+        "The core idea is that a system's behavior comes not only from its parts but from the relationships among them, including feedback and delays. An intervention that looks right in one place can therefore create unwanted effects elsewhere or reverse itself over time.",
+        "This shifts the guiding question from who is at fault to how the structure produces the observed behavior. Stocks, flows, reinforcing and balancing loops, and the time between cause and effect help explain why reacting only to symptoms so often fails.",
+        "The publisher's introduction emphasizes using this lens to avoid confusion and helplessness in a complex, interdependent world. Seeing connections makes leverage points easier to identify: places where a small, well-chosen change can shift the behavior of the whole.",
+        "In our editorial reading for builders, the practical lesson is to map relationships and delays before adding rules, people, or tools. Recurring problems are often not a shortage of effort but a structure that rewards the wrong behavior or delivers information too late."
+      ],
+      "takeaways": [
+        "This synthesis rests on the publisher's introduction, not a full reading.",
+        "System behavior emerges from relationships, feedback, and delays.",
+        "Examine the structure producing behavior before blaming individuals.",
+        "Leverage points allow small changes with system-wide effects."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی بر اساس معرفی ناشر از کتاب است و حاصل خوانش کامل آن نیست. ناشر، Thinking in Systems را درآمدی فشرده بر تفکر سیستمی معرفی می‌کند که روش تحلیل سیستم‌ها را از قلمرو رایانه و معادله بیرون می‌آورد و برای حل مسئله در مقیاس شخصی تا جهانی به کار می‌گیرد.",
+        "ایده بنیادین تفکر سیستمی این است که رفتار یک مجموعه فقط از اجزای آن نمی‌آید، بلکه از رابطه میان اجزا، بازخوردها و تأخیرها شکل می‌گیرد. به همین دلیل، مداخله‌ای که در یک نقطه درست به نظر می‌رسد ممکن است در نقطه‌ای دیگر پیامد ناخواسته بسازد یا پس از مدتی اثر معکوس نشان دهد.",
+        "در چنین نگاهی، پرسش اصلی از «مقصر کیست؟» به «ساختار مسئله چگونه این رفتار را تولید می‌کند؟» تغییر می‌کند. انباشت‌ها، جریان‌ها، حلقه‌های تقویت‌کننده و متعادل‌کننده و فاصله زمانی میان علت و اثر، ابزارهایی هستند که به جای واکنش سریع به نشانه‌ها، فهم عمیق‌تر سازوکار را ممکن می‌کنند.",
+        "معرفی ناشر بر کاربرد این مهارت برای پرهیز از سردرگمی و احساس ناتوانی در برابر پیچیدگی تأکید دارد. وقتی پیوندها دیده شوند، نقاط اهرمی مداخله نیز بهتر شناخته می‌شوند؛ جاهایی که تغییری کوچک اما درست می‌تواند رفتار کل سیستم را جابه‌جا کند.",
+        "برداشت تحریریه ما برای ساختن سازمان و محصول این است: پیش از افزودن قانون، نیرو یا ابزار تازه، نقشه رابطه‌ها و تأخیرها را بکشید. بسیاری از مسئله‌های تکراری، کمبود تلاش نیستند؛ نتیجه ساختاری‌اند که رفتار نامطلوب را پاداش می‌دهد یا اطلاعات لازم را دیر به تصمیم‌گیرنده می‌رساند.",
+        "این کتاب، بر اساس معرفی ناشر، دعوتی است به فروتنی در برابر سیستم‌های پیچیده: مدل ذهنی ما همیشه ناقص است، پس باید آن را با مشاهده رفتار واقعی سیستم اصلاح کنیم، نه اینکه واقعیت را مجبور کنیم با مدل ما جور شود."
+      ],
+      "takeaways": [
+        "این سنتز بر معرفی ناشر تکیه دارد، نه خوانش کامل کتاب.",
+        "رفتار سیستم از رابطه اجزا، بازخورد و تأخیر پدید می‌آید.",
+        "به جای سرزنش افراد، ساختار تولیدکننده رفتار را بررسی کنید.",
+        "نقاط اهرمی، مداخله کوچک اما مؤثر را ممکن می‌کنند.",
+        "مدل ذهنی باید با رفتار واقعی سیستم اصلاح شود."
       ]
     }
   },
