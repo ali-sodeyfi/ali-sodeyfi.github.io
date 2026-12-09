@@ -80,7 +80,7 @@ function replaceMetaContent(html, selector, value) {
 function renderLocalizedHomepage(source, data, language) {
   const dictionary = data.translations[language] ?? data.translations.fa;
   const canonicalUrl = getHomepageUrl(language);
-  const locale = language === "en" ? "en_US" : language === "ar" ? "ar" : "fa_IR";
+  const locale = language === "en" ? "en_US" : language === "ar" ? "ar_EG" : "fa_IR";
   const direction = language === "en" ? "ltr" : "rtl";
   let html = injectStaticArticleLinks(source, data, language)
     .replace('<html lang="fa" dir="rtl">', `<html lang="${language}" dir="${direction}">`)
@@ -91,6 +91,10 @@ function renderLocalizedHomepage(source, data, language) {
   html = replaceMetaContent(html, 'property="og:description"', dictionary.metaDescription);
   html = replaceMetaContent(html, 'property="og:url"', canonicalUrl);
   html = replaceMetaContent(html, 'property="og:locale"', locale);
+  const alternateLocales = ["fa_IR", "en_US", "ar_EG"].filter((item) => item !== locale);
+  let alternateIndex = 0;
+  html = html.replace(/<meta property="og:locale:alternate" content="[^"]*" \/>/g,
+    () => `<meta property="og:locale:alternate" content="${alternateLocales[alternateIndex++]}" />`);
   html = replaceMetaContent(html, 'name="twitter:title"', dictionary.documentTitle);
   html = replaceMetaContent(html, 'name="twitter:description"', dictionary.metaDescription);
   html = html.replace(/<title>[^<]*<\/title>/i, `<title>${escapeHtml(dictionary.documentTitle)}</title>`);
@@ -448,7 +452,7 @@ function getPageHtml(data, article, language) {
     <meta property="og:image:width" content="900" />
     <meta property="og:image:height" content="900" />
     <meta property="og:image:alt" content="Ali Sodeyfi" />
-    <meta property="og:locale" content="${language === "fa" ? "fa_IR" : language === "ar" ? "ar" : "en_US"}" />
+    <meta property="og:locale" content="${language === "fa" ? "fa_IR" : language === "ar" ? "ar_EG" : "en_US"}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
@@ -645,8 +649,8 @@ function getTopicPageHtml(data, category, language) {
   const label = category.label[language];
   const direction = language === "en" ? "ltr" : "rtl";
   const canonicalUrl = getTopicUrl(category.id, language);
-  const alternates = ["fa", "en", "ar"].map((l) =>
-    `    <link rel="alternate" hreflang="${l}" href="${getTopicUrl(category.id, l)}" />`).join("\n");
+  const alternates = ["fa", "en", "ar", "x-default"].map((l) =>
+    `    <link rel="alternate" hreflang="${l}" href="${getTopicUrl(category.id, l === "x-default" ? "fa" : l)}" />`).join("\n");
   const items = data.articleCatalog
     .filter((article) => article.category === category.id && !isFutureScheduled(data, article))
     .map((article) => {

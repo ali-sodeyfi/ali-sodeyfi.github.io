@@ -17,11 +17,11 @@
   --accent: #0e7068;
   --accent-strong: #094d48;
   --accent-soft: #dff2ee;
-  --accent-warm: #bd6038;
+  --accent-warm: #a34d28;
   --accent-warm-soft: #fff0de;
   --accent-blue: #2f629d;
   --accent-blue-soft: #e5effa;
-  --accent-gold: #8a731f;
+  --accent-gold: #756118;
   --accent-gold-soft: #f4edcb;
   --accent-rose: #85586b;
   --accent-rose-soft: #f4e5ea;
@@ -3893,7 +3893,7 @@ h1 {
   transition: inset-block-start 0.15s ease;
 }
 .skip-link:focus-visible { inset-block-start: 0; }
-:focus-visible { outline: 3px solid var(--accent-blue); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--accent-blue) !important; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
