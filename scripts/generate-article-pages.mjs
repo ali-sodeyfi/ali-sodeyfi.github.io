@@ -132,6 +132,7 @@ function getSiteData(source) {
   const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + `
 globalThis.__articlePageData = {
   articleCatalog,
+  articleCategories,
   articleEssays,
   defaultArticleEssay,
   articleEssayExpansion,
@@ -593,6 +594,10 @@ function buildSitemap(data, dates) {
     getHomepageUrl("ar"),
   ];
 
+  data.articleCategories.forEach((category) => {
+    ["fa", "en", "ar"].forEach((language) => urls.push(getTopicUrl(category.id, language)));
+  });
+
   data.articleCatalog.forEach((article) => {
     const slug = data.getArticleSlug(article);
     ["fa", "en", "ar"].forEach((language) => {
@@ -613,6 +618,51 @@ function buildSitemap(data, dates) {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${body}
 </urlset>
+`;
+}
+
+function getTopicUrl(categoryId, language) {
+  return `${siteUrl}/topics/${categoryId}/${language}/`;
+}
+
+function getTopicPageHtml(data, category, language) {
+  const label = category.label[language];
+  const direction = language === "en" ? "ltr" : "rtl";
+  const canonicalUrl = getTopicUrl(category.id, language);
+  const alternates = ["fa", "en", "ar"].map((l) =>
+    `    <link rel="alternate" hreflang="${l}" href="${getTopicUrl(category.id, l)}" />`).join("\n");
+  const items = data.articleCatalog
+    .filter((article) => article.category === category.id)
+    .map((article) => {
+      const url = getArticleUrl(data.getArticleSlug(article), language);
+      const summary = article.summary?.[language] ?? "";
+      return `      <li><a href="${escapeHtml(url)}">${escapeHtml(article.seoTitle?.[language] ?? article.title)}</a><p>${escapeHtml(summary)}</p></li>`;
+    }).join("\n");
+  return `<!doctype html>
+<html lang="${language}" dir="${direction}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e7068" />
+    <meta name="description" content="${escapeHtml(label)} — Ali Sodeyfi" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="${canonicalUrl}" />
+${alternates}
+    <link rel="alternate" type="application/rss+xml" title="Ali Sodeyfi" href="${getFeedUrl(language)}" />
+    <title>${escapeHtml(label)} | Ali Sodeyfi</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css?v=${stylesheetVersion}" />
+  </head>
+  <body>
+    <main style="max-width: 46rem; margin: 8vh auto; padding: 1.5rem;">
+      <p><a href="${getHomepagePath(language)}">Ali Sodeyfi</a></p>
+      <h1>${escapeHtml(label)}</h1>
+      <ul>
+${items}
+      </ul>
+    </main>
+  </body>
+</html>
 `;
 }
 
@@ -677,6 +727,14 @@ async function main() {
         cleanTrailingWhitespace(getPageHtml(data, article, language)),
         "utf8",
       );
+    }
+  }
+
+  for (const category of data.articleCategories) {
+    for (const language of ["fa", "en", "ar"]) {
+      const directory = join(siteRoot, "topics", category.id, language);
+      await mkdir(directory, { recursive: true });
+      await writeFile(join(directory, "index.html"), getTopicPageHtml(data, category, language), "utf8");
     }
   }
 
