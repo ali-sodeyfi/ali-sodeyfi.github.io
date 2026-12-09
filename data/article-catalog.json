@@ -10564,5 +10564,1300 @@
   "title": "The Signal and the Noise: Forecasting with Probabilities",
   "url": "https://books.google.com/books?id=SI-VqAT4_hYC",
   "year": "2012"
+ },
+ {
+  "author": "Eliyahu M. Goldratt and Jeff Cox",
+  "bookTitle": "The Goal: A Process of Ongoing Improvement",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب The Goal | نظرية القيود والتحسين المستمر",
+   "en": "The Goal Book Summary | Theory of Constraints and Ongoing Improvement",
+   "fa": "خلاصهٔ کتاب The Goal | نظریهٔ محدودیت‌ها و بهبود مستمر"
+  },
+  "source": "North River Press",
+  "summary": {
+   "ar": "رواية إدارية يتعلّم فيها مدير مصنع تحسين الأداء عبر اكتشاف القيد الذي يحدّ من النظام كله وإدارته.",
+   "en": "A business novel in which a plant manager learns to improve performance by finding and managing the constraint that limits the whole system.",
+   "fa": "این خلاصه بر پایهٔ معرفی ناشر است و روایت رمان‌گونهٔ کتاب را به زبان خود بازگو می‌کند: مدیری کارخانه‌ای گرفتار زیان می‌کوشد با یافتن محدودیت اصلی سیستم، جریان تولید و سودآوری را بهبود دهد."
+  },
+  "tags": {
+   "ar": [
+    "نظرية القيود",
+    "تحسين العمليات",
+    "عنق الزجاجة"
+   ],
+   "en": [
+    "theory of constraints",
+    "operations improvement",
+    "bottlenecks"
+   ],
+   "fa": [
+    "نظریهٔ محدودیت‌ها",
+    "بهبود عملیات",
+    "گلوگاه"
+   ]
+  },
+  "title": "The Goal",
+  "url": "https://www.google.fr/books/edition/The_Goal/_JY0ADdZ3h4C?sa=X&ved=2ahUKEwiomqfh5vmXAxVjlmoFHQVsPZcQiKUDegQIDBAK",
+  "year": "1984"
+ },
+ {
+  "author": "Gene Kim, Kevin Behr, and George Spafford",
+  "bookTitle": "The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب The Phoenix Project | ديف أوبس وتدفق عمل تقنية المعلومات",
+   "en": "The Phoenix Project Book Summary | DevOps and IT Flow",
+   "fa": "خلاصهٔ کتاب The Phoenix Project | دواپس و نجات پروژهٔ فناوری"
+  },
+  "source": "IT Revolution Press",
+  "summary": {
+   "ar": "رواية تنظيمية عن إنقاذ مشروع تقني مهم عبر تحسين تدفق العمل والتغذية الراجعة والتعلم المستمر بين تقنية المعلومات والأعمال.",
+   "en": "An organizational novel about rescuing a critical technology project by improving flow, feedback, and continual learning across IT and the business.",
+   "fa": "این خلاصه بر پایهٔ معرفی ناشر است: رمانی سازمانی دربارهٔ مدیری که باید پروژه‌ای حیاتی و گرفتار آشفتگی فناوری اطلاعات را نجات دهد و در مسیر، اهمیت جریان کار، بازخورد سریع و یادگیری مداوم را درمی‌یابد."
+  },
+  "tags": {
+   "ar": [
+    "ديف أوبس",
+    "تدفق عمل تقنية المعلومات",
+    "الموثوقية"
+   ],
+   "en": [
+    "DevOps",
+    "IT workflow",
+    "reliability"
+   ],
+   "fa": [
+    "دواپس",
+    "جریان کار فناوری اطلاعات",
+    "قابلیت اطمینان"
+   ]
+  },
+  "title": "The Phoenix Project",
+  "url": "https://www.google.pl/books/edition/_/H6x-DwAAQBAJ?hl=en&sa=X&ved=2ahUKEwi8suDUx4WXAxXjLFkFHQAPLXIQ8fIDegQIFhAQ",
+  "year": "2013"
+ },
+ {
+  "author": "Nicole Forsgren, Jez Humble, and Gene Kim",
+  "bookTitle": "Accelerate: The Science of Lean Software and DevOps",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Accelerate | قياس أداء تسليم البرمجيات وتحسينه",
+   "en": "Accelerate Book Summary | Measuring Software Delivery Performance",
+   "fa": "خلاصهٔ کتاب Accelerate | سنجش و بهبود تحویل نرم‌افزار"
+  },
+  "source": "IT Revolution Press",
+  "summary": {
+   "ar": "إرشاد قائم على البحث يربط تسليم البرمجيات بسرعة واستقرار بأداء المنظمة وبالقدرات التقنية والثقافية الداعمة له.",
+   "en": "Research-based guidance linking fast, stable software delivery with organizational performance and the technical and cultural capabilities behind it.",
+   "fa": "این خلاصه بر پایهٔ معرفی ناشر است: پژوهشی دربارهٔ پیوند میان توانایی تحویل سریع و پایدار نرم‌افزار با عملکرد سازمان و قابلیت‌هایی فنی و فرهنگی که این توانایی را تقویت می‌کنند."
+  },
+  "tags": {
+   "ar": [
+    "أداء تسليم البرمجيات",
+    "ديف أوبس",
+    "القياس التنظيمي"
+   ],
+   "en": [
+    "software delivery performance",
+    "DevOps",
+    "organizational measurement"
+   ],
+   "fa": [
+    "عملکرد تحویل نرم‌افزار",
+    "دواپس",
+    "سنجش سازمانی"
+   ]
+  },
+  "title": "Accelerate",
+  "url": "https://www.google.com.br/books/edition/Accelerate/Kax-DwAAQBAJ?sa=X&ved=2ahUKEwi1zqL3l_qWAxUtjIkEHQ6uIf0QiqUDegQICxAO",
+  "year": "2018"
+ },
+ {
+  "author": "Matthew Skelton and Manuel Pais",
+  "bookTitle": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Team Topologies | تصميم الفرق لتدفق سريع للقيمة",
+   "en": "Team Topologies Book Summary | Designing Teams for Fast Flow",
+   "fa": "خلاصهٔ کتاب Team Topologies | طراحی تیم برای جریان سریع ارزش"
+  },
+  "source": "IT Revolution Press",
+  "summary": {
+   "ar": "إطار لتصميم فرق الأعمال والتقنية وتفاعلاتها بما يدعم تدفقًا أسرع للقيمة وحملًا معرفيًا يمكن إدارته.",
+   "en": "A framework for designing business and technology teams and their interactions to support faster flow and manageable cognitive load.",
+   "fa": "این خلاصه بر پایهٔ معرفی ناشر است: چارچوبی برای طراحی تیم‌های کسب‌وکار و فناوری و شیوهٔ تعامل آن‌ها، با هدف جریان سریع‌تر ارزش و کاهش بار شناختی تیم‌ها."
+  },
+  "tags": {
+   "ar": [
+    "تصميم المنظمة",
+    "فرق التقنية",
+    "الحمل المعرفي"
+   ],
+   "en": [
+    "organization design",
+    "technology teams",
+    "cognitive load"
+   ],
+   "fa": [
+    "طراحی سازمان",
+    "تیم‌های فناوری",
+    "بار شناختی"
+   ]
+  },
+  "title": "Team Topologies",
+  "url": "https://www.google.nl/books/edition/_/LXZbEQAAQBAJ?sa=X&ved=2ahUKEwjK-IqM4ZKXAxVtLFkFHYUKE9EQ8fIDegQIEBAI",
+  "year": "2019"
+ },
+ {
+  "author": "Martin Kleppmann",
+  "bookTitle": "Designing Data-Intensive Applications",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Designing Data-Intensive Applications | أنظمة بيانات موثوقة وقابلة للتوسع",
+   "en": "Designing Data-Intensive Applications Book Summary | Reliable and Scalable Data Systems",
+   "fa": "خلاصهٔ کتاب Designing Data-Intensive Applications | طراحی سامانه‌های داده‌محور"
+  },
+  "source": "O'Reilly Media",
+  "summary": {
+   "ar": "دليل مفاهيمي لمفاضلات تخزين البيانات ومعالجتها ونقلها في أنظمة موثوقة وقابلة للتوسع والصيانة.",
+   "en": "A conceptual guide to the trade-offs of storing, processing, and moving data in reliable, scalable, and maintainable systems.",
+   "fa": "این خلاصه بر پایهٔ معرفی ناشر است: راهنمایی مفهومی برای شناخت مبادله‌های ذخیره‌سازی، پردازش و انتقال داده در سامانه‌هایی که باید قابل اعتماد، مقیاس‌پذیر و نگهداشت‌پذیر باشند."
+  },
+  "tags": {
+   "ar": [
+    "الأنظمة كثيفة البيانات",
+    "قابلية التوسع",
+    "الموثوقية"
+   ],
+   "en": [
+    "data-intensive systems",
+    "scalability",
+    "reliability"
+   ],
+   "fa": [
+    "سامانه‌های داده‌محور",
+    "مقیاس‌پذیری",
+    "قابلیت اطمینان"
+   ]
+  },
+  "title": "Designing Data-Intensive Applications",
+  "url": "https://www.google.nl/books/edition/_/p1heDgAAQBAJ?sa=X&ved=2ahUKEwjkluyBwLCXAxVSvokEHYRZKPUQ8fIDegQIEBAQ",
+  "year": "2017"
+ },
+ {
+  "author": "Andrew Hunt and David Thomas",
+  "bookTitle": "The Pragmatic Programmer: Your Journey to Mastery",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب The Pragmatic Programmer | عادات حرفة البرمجة الاحترافية",
+   "en": "The Pragmatic Programmer Book Summary | Habits of Professional Software Craft",
+   "fa": "خلاصهٔ کتاب The Pragmatic Programmer | عادت‌های برنامه‌نویس حرفه‌ای"
+  },
+  "source": "Addison-Wesley",
+  "summary": {
+   "ar": "عادات وأحكام عملية للمبرمجين الراغبين في بناء برمجيات بمسؤولية ومرونة وجودة دائمة.",
+   "en": "Practical habits and judgments for programmers who want to build software responsibly, adaptably, and with lasting quality.",
+   "fa": "این خلاصه بر پایهٔ معرفی ناشر است: مجموعه‌ای از عادت‌ها و قضاوت‌های عملی برای برنامه‌نویس که می‌خواهد مسئولانه‌تر، انعطاف‌پذیرتر و با کیفیت پایدارتر نرم‌افزار بسازد."
+  },
+  "tags": {
+   "ar": [
+    "حرفة البرمجة",
+    "جودة البرمجيات",
+    "التحسين المستمر"
+   ],
+   "en": [
+    "programming craft",
+    "software quality",
+    "continuous improvement"
+   ],
+   "fa": [
+    "مهارت برنامه‌نویسی",
+    "کیفیت نرم‌افزار",
+    "بهبود مستمر"
+   ]
+  },
+  "title": "The Pragmatic Programmer",
+  "url": "https://www.pearson.com/en-us/subject-catalog/p/pragmatic-programmer-the-your-journey-to-mastery-20th-anniversary-edition/P200000000337",
+  "year": "2019"
+ },
+ {
+  "author": "Martin Fowler",
+  "bookTitle": "Refactoring: Improving the Design of Existing Code",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Refactoring | تحسين تصميم الكود القائم بأمان",
+   "en": "Refactoring Book Summary | Safely Improving Existing Code Design",
+   "fa": "خلاصهٔ کتاب Refactoring | بهبود امن طراحی کد موجود"
+  },
+  "source": "Addison-Wesley",
+  "summary": {
+   "ar": "إرشاد لتحسين البنية الداخلية للكود القائم بخطوات صغيرة ومضبوطة من دون تغيير سلوكه الخارجي.",
+   "en": "Guidance on improving the internal structure of existing code in small, controlled steps without changing its external behavior.",
+   "fa": "این خلاصه بر پایهٔ معرفی ناشر است: راهنمایی برای بهبود ساختار درونی کد موجود با گام‌های کوچک و کنترل‌شده، بدون تغییر رفتار بیرونی آن، تا فهم و نگهداشت نرم‌افزار آسان‌تر شود."
+  },
+  "tags": {
+   "ar": [
+    "إعادة هيكلة الكود",
+    "صيانة البرمجيات",
+    "تصميم الكود"
+   ],
+   "en": [
+    "code refactoring",
+    "software maintenance",
+    "code design"
+   ],
+   "fa": [
+    "بازآرایی کد",
+    "نگهداشت نرم‌افزار",
+    "طراحی کد"
+   ]
+  },
+  "title": "Refactoring",
+  "url": "https://www.pearson.com/en-us/subject-catalog/p/Fowler-Refactoring-Improving-the-Design-of-Existing-Code-2-e-2nd-Edition/P200000000254/9780134757704",
+  "year": "2018"
+ },
+ {
+  "author": "Eric Evans",
+  "bookTitle": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Domain-Driven Design | التصميم الموجّه بالمجال",
+   "en": "Domain-Driven Design | Book Summary",
+   "fa": "خلاصه کتاب Domain-Driven Design | طراحی دامنه‌محور"
+  },
+  "source": "Addison-Wesley",
+  "summary": {
+   "ar": "ملخص تحريري أصيل يستند إلى وصف الناشر: تبقى البرمجيات المعقدة قابلة للإدارة حين يتشارك خبراء المجال والمطورون نموذجًا ولغة واحدة متطورة.",
+   "en": "An original editorial summary based on the publisher description: complex software stays manageable when domain experts and developers share one evolving model and language.",
+   "fa": "این خلاصه بر پایه معرفی ناشر است و متن اصیل تحریریه‌ای دارد. کتاب نشان می‌دهد در سامانه‌های پیچیده، مدل مشترک میان متخصصان حوزه و توسعه‌دهندگان باید قلب طراحی باشد تا زبان کسب‌وکار و کد از هم دور نشوند."
+  },
+  "tags": {
+   "ar": [
+    "التصميم الموجّه بالمجال",
+    "نمذجة البرمجيات",
+    "معمارية المنتج"
+   ],
+   "en": [
+    "domain-driven design",
+    "software modeling",
+    "product architecture"
+   ],
+   "fa": [
+    "طراحی دامنه‌محور",
+    "مدل‌سازی نرم‌افزار",
+    "معماری محصول"
+   ]
+  },
+  "title": "Domain-Driven Design",
+  "url": "https://www.pearson.com/en-gb/subject-catalog/p/domain-driven-design-tackling-complexity-in-the-heart-of-software/P200000009375",
+  "year": "2003"
+ },
+ {
+  "author": "Michael T. Nygard",
+  "bookTitle": "Release It!: Design and Deploy Production-Ready Software",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Release It! | بناء أنظمة مرنة",
+   "en": "Release It! | Book Summary",
+   "fa": "خلاصه کتاب Release It! | ساخت سامانه تاب‌آور"
+  },
+  "source": "Pragmatic Bookshelf",
+  "summary": {
+   "ar": "ملخص تحريري أصيل يستند إلى وصف الناشر: البرمجيات الجاهزة للإنتاج تُصمَّم مسبقًا للأعطال وبطء التبعيات والأحمال المفاجئة، لا تُرقَّع بعد الحوادث.",
+   "en": "An original editorial summary based on the publisher description: production-ready software is designed in advance for failures, slow dependencies, and sudden load, not patched after incidents.",
+   "fa": "این خلاصه بر پایه معرفی ناشر است و متن اصیل تحریریه‌ای دارد. کتاب با نمونه‌های واقعی نشان می‌دهد سامانه آماده تولید باید برای خرابی، کندی وابستگی‌ها و فشار ناگهانی از پیش طراحی شده باشد، نه اینکه پس از حادثه اصلاح شود."
+  },
+  "tags": {
+   "ar": [
+    "مرونة الأنظمة",
+    "عمليات الإنتاج",
+    "معمارية البرمجيات"
+   ],
+   "en": [
+    "system resilience",
+    "production operations",
+    "software architecture"
+   ],
+   "fa": [
+    "تاب‌آوری سامانه",
+    "عملیات تولید",
+    "معماری نرم‌افزار"
+   ]
+  },
+  "title": "Release It!",
+  "url": "https://www.google.nl/books/edition/Release_It_/gMlYEQAAQBAJ?sa=X&ved=2ahUKEwjynt2WhoeXAxUmzvACHVWsG44QiKUDegQIDhAE",
+  "year": "2018"
+ },
+ {
+  "author": "Betsy Beyer, Chris Jones, Jennifer Petoff, and Niall Richard Murphy",
+  "bookTitle": "Site Reliability Engineering: How Google Runs Production Systems",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Site Reliability Engineering | هندسة الموثوقية",
+   "en": "Site Reliability Engineering | Book Summary",
+   "fa": "خلاصه کتاب Site Reliability Engineering | مهندسی قابلیت اطمینان"
+  },
+  "source": "O'Reilly Media",
+  "summary": {
+   "ar": "ملخص تحريري أصيل يستند إلى وصف الناشر: تشرح فرق جوجل كيف تصبح الموثوقية تخصصًا هندسيًا يُقاس بأهداف مستوى الخدمة وميزانيات الخطأ والأتمتة.",
+   "en": "An original editorial summary based on the publisher description: Google teams explain how reliability becomes an engineering discipline measured with service-level objectives, error budgets, and automation.",
+   "fa": "این خلاصه بر پایه معرفی ناشر است و متن اصیل تحریریه‌ای دارد. کتاب تجربه تیم‌های گوگل را در اداره سامانه‌های عظیم شرح می‌دهد و قابلیت اطمینان را مسئله‌ای مهندسی با شاخص، بودجه خطا و خودکارسازی می‌داند."
+  },
+  "tags": {
+   "ar": [
+    "هندسة موثوقية المواقع",
+    "عمليات جوجل",
+    "ميزانيات الخطأ"
+   ],
+   "en": [
+    "site reliability engineering",
+    "Google operations",
+    "error budgets"
+   ],
+   "fa": [
+    "مهندسی قابلیت اطمینان",
+    "عملیات گوگل",
+    "بودجه خطا"
+   ]
+  },
+  "title": "Site Reliability Engineering",
+  "url": "https://www.oreilly.com/library/view/site-reliability-engineering/9781491929117/",
+  "year": "2016"
+ },
+ {
+  "author": "Jeff Patton",
+  "bookTitle": "User Story Mapping: Discover the Whole Story, Build the Right Product",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب User Story Mapping | خرائط قصص المستخدم",
+   "en": "User Story Mapping | Book Summary",
+   "fa": "خلاصه کتاب User Story Mapping | نقشه داستان کاربر"
+  },
+  "source": "O'Reilly Media",
+  "summary": {
+   "ar": "ملخص تحريري أصيل يستند إلى وصف الناشر: ترتيب قصص المستخدم في خريطة لرحلته يحفظ الصورة الكاملة ويربط شرائح الإصدار بنتائج للمستخدم.",
+   "en": "An original editorial summary based on the publisher description: arranging user stories as a map of the user journey preserves the big picture and ties release slices to user outcomes.",
+   "fa": "این خلاصه بر پایه معرفی ناشر است و متن اصیل تحریریه‌ای دارد. کتاب نشان می‌دهد چیدن داستان‌های کاربر در قالب نقشه‌ای از سفر کاربر، تصویر کلی محصول را حفظ می‌کند و برش انتشارها را به نتیجه برای کاربر گره می‌زند."
+  },
+  "tags": {
+   "ar": [
+    "رسم خرائط قصص المستخدم",
+    "اكتشاف المنتج",
+    "تخطيط الإصدارات"
+   ],
+   "en": [
+    "user story mapping",
+    "product discovery",
+    "release planning"
+   ],
+   "fa": [
+    "نقشه داستان کاربر",
+    "کشف محصول",
+    "برنامه‌ریزی انتشار"
+   ]
+  },
+  "title": "User Story Mapping",
+  "url": "https://www.google.fr/books/edition/_/edIxzwEACAAJ?sa=X&ved=2ahUKEwih6sOUh7-XAxU-z_ACHYOGDK0Q7_IDegQIDBAH",
+  "year": "2014"
+ },
+ {
+  "author": "Robert Cialdini",
+  "bookTitle": "Pre-Suasion: A Revolutionary Way to Influence and Persuade",
+  "category": "growth",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Pre-Suasion | فن التمهيد للإقناع",
+   "en": "Pre-Suasion | Book Summary",
+   "fa": "خلاصه کتاب Pre-Suasion | هنر زمینه‌سازی برای اقناع"
+  },
+  "source": "Simon & Schuster",
+  "summary": {
+   "ar": "ملخص تحريري أصيل يستند إلى وصف الناشر: لا يعتمد الإقناع على الرسالة وحدها بل على اللحظة التي تسبقها، إذ تشكّل الانتباه والاستعداد الذهني.",
+   "en": "An original editorial summary based on the publisher description: persuasion depends not only on the message but on the moment before it, which shapes attention and receptivity.",
+   "fa": "این خلاصه بر پایه معرفی ناشر است و متن اصیل تحریریه‌ای دارد. کتاب می‌گوید نتیجه اقناع فقط به خود پیام بستگی ندارد؛ لحظه و زمینه پیش از پیام، توجه و آمادگی ذهن مخاطب را شکل می‌دهد."
+  },
+  "tags": {
+   "ar": [
+    "الإقناع",
+    "الانتباه والسياق",
+    "علم نفس التسويق"
+   ],
+   "en": [
+    "persuasion",
+    "attention and context",
+    "marketing psychology"
+   ],
+   "fa": [
+    "اقناع",
+    "توجه و زمینه",
+    "روان‌شناسی بازاریابی"
+   ]
+  },
+  "title": "Pre-Suasion",
+  "url": "https://www.google.com/books/edition/Pre_Suasion/RmOdCwAAQBAJ?hl=en&gbpv=0",
+  "year": "2016"
+ },
+ {
+  "author": "Dan Ariely",
+  "bookTitle": "Predictably Irrational: The Hidden Forces That Shape Our Decisions",
+  "category": "ideas",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Predictably Irrational | لاعقلانية قابلة للتنبؤ",
+   "en": "Predictably Irrational | Book Summary",
+   "fa": "خلاصه کتاب Predictably Irrational | نابخردی پیش‌بینی‌پذیر"
+  },
+  "source": "Harper",
+  "summary": {
+   "ar": "ملخص تحريري أصيل يستند إلى وصف الناشر: تُظهر التجارب السلوكية أن أخطاء القرار البشري ليست عشوائية بل تتبع أنماطًا قابلة للتنبؤ.",
+   "en": "An original editorial summary based on the publisher description: behavioral experiments show that human decision errors are not random but follow predictable patterns.",
+   "fa": "این خلاصه بر پایه معرفی ناشر است و متن اصیل تحریریه‌ای دارد. کتاب با آزمایش‌های رفتاری نشان می‌دهد خطاهای تصمیم‌گیری انسان تصادفی نیستند و الگوهای قابل پیش‌بینی دارند."
+  },
+  "tags": {
+   "ar": [
+    "الاقتصاد السلوكي",
+    "انحياز القرار",
+    "علم نفس الاختيار"
+   ],
+   "en": [
+    "behavioral economics",
+    "decision bias",
+    "psychology of choice"
+   ],
+   "fa": [
+    "اقتصاد رفتاری",
+    "سوگیری تصمیم",
+    "روان‌شناسی انتخاب"
+   ]
+  },
+  "title": "Predictably Irrational",
+  "url": "https://www.google.ws/books/edition/_/lwKRgkLNgXsC?sa=X&ved=2ahUKEwj2_b6m3KyXAxURQzABHbpuGkcQ7_IDegQIDBAI",
+  "year": "2008"
+ },
+ {
+  "author": "Richard H. Thaler",
+  "bookTitle": "Misbehaving: The Making of Behavioral Economics",
+  "category": "ideas",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Misbehaving | نشأة الاقتصاد السلوكي",
+   "en": "Misbehaving | Book Summary",
+   "fa": "خلاصه کتاب Misbehaving | پیدایش اقتصاد رفتاری"
+  },
+  "source": "W. W. Norton & Company",
+  "summary": {
+   "ar": "ملخص تحريري أصيل يستند إلى وصف الناشر: قصة الاقتصاد السلوكي والجهد لإدخال الإنسان الحقيقي، بأخطائه وعاداته، إلى النماذج الاقتصادية.",
+   "en": "An original editorial summary based on the publisher description: the story of behavioral economics and the effort to bring real, error-prone humans into economic models.",
+   "fa": "این خلاصه بر پایه معرفی ناشر است و متن اصیل تحریریه‌ای دارد. کتاب روایت شکل‌گیری اقتصاد رفتاری است؛ تلاشی برای واردکردن انسان واقعی، با خطاها و عادت‌هایش، به مدل‌های اقتصادی."
+  },
+  "tags": {
+   "ar": [
+    "الاقتصاد السلوكي",
+    "تاريخ تخصص",
+    "اتخاذ القرار البشري"
+   ],
+   "en": [
+    "behavioral economics",
+    "history of a field",
+    "human decision-making"
+   ],
+   "fa": [
+    "اقتصاد رفتاری",
+    "تاریخ یک رشته",
+    "تصمیم‌گیری انسانی"
+   ]
+  },
+  "title": "Misbehaving",
+  "url": "https://wwnorton.com/books/Misbehaving",
+  "year": "2015"
+ },
+ {
+  "author": "Sendhil Mullainathan and Eldar Shafir",
+  "bookTitle": "Scarcity: Why Having Too Little Means So Much",
+  "category": "ideas",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Scarcity؛ سيكولوجية الندرة واتخاذ القرار",
+   "en": "Scarcity Book Summary | The Psychology of Having Too Little",
+   "fa": "خلاصه کتاب Scarcity؛ روان‌شناسی کمبود و تصمیم‌گیری"
+  },
+  "source": "Times Books",
+  "summary": {
+   "ar": "ملخص يستند إلى تعريف الناشر عن كيفية استحواذ ندرة المال أو الوقت أو الانتباه على الذهن وتضييق التركيز وتقليل القدرة على القرارات طويلة الأمد.",
+   "en": "Based on the publisher description, scarcity of money, time, or attention captures the mind, narrows focus, and reduces capacity for long-term decisions.",
+   "fa": "خلاصه‌ای بر پایه معرفی ناشر از اینکه کمبود پول، زمان یا توجه چگونه ذهن را درگیر می‌کند، تمرکز را تنگ و ظرفیت تصمیم‌گیری بلندمدت را کم می‌کند."
+  },
+  "tags": {
+   "ar": [
+    "الندرة",
+    "اتخاذ القرار",
+    "الاقتصاد السلوكي"
+   ],
+   "en": [
+    "scarcity",
+    "decision-making",
+    "behavioral economics"
+   ],
+   "fa": [
+    "کمبود",
+    "تصمیم‌گیری",
+    "اقتصاد رفتاری"
+   ]
+  },
+  "title": "Scarcity",
+  "url": "https://us.macmillan.com/books/9781250056115/scarcity/",
+  "year": "2013"
+ },
+ {
+  "author": "Angela Duckworth",
+  "bookTitle": "Grit: The Power of Passion and Perseverance",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Grit؛ قوة الشغف والمثابرة",
+   "en": "Grit Book Summary | Passion and Perseverance",
+   "fa": "خلاصه کتاب Grit؛ قدرت علاقه و پشتکار"
+  },
+  "source": "Scribner",
+  "summary": {
+   "ar": "ملخص يستند إلى تعريف الناشر عن بحث أنجيلا داكوورث في دور الشغف المستدام والمثابرة طويلة الأمد في الإنجاز بما يتجاوز الموهبة الخام.",
+   "en": "Based on the publisher description, Angela Duckworth examines how sustained passion and perseverance contribute to achievement beyond raw talent.",
+   "fa": "خلاصه‌ای بر پایه معرفی ناشر از پژوهش آنجلا داک‌ورث درباره ترکیب علاقهٔ پایدار و پشتکار بلندمدت و نقش آن در دستاورد، فراتر از استعداد خام."
+  },
+  "tags": {
+   "ar": [
+    "المثابرة",
+    "الشغف",
+    "النجاح طويل الأمد"
+   ],
+   "en": [
+    "grit",
+    "passion",
+    "perseverance"
+   ],
+   "fa": [
+    "پشتکار",
+    "علاقه",
+    "موفقیت بلندمدت"
+   ]
+  },
+  "title": "Grit",
+  "url": "https://www.simonandschuster.com/books/Grit/Angela-Duckworth/9781501111105",
+  "year": "2016"
+ },
+ {
+  "author": "Carol S. Dweck",
+  "bookTitle": "Mindset: The New Psychology of Success",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Mindset؛ عقلية النمو والنجاح",
+   "en": "Mindset Book Summary | Fixed and Growth Mindsets",
+   "fa": "خلاصه کتاب Mindset؛ طرز فکر رشد و موفقیت"
+  },
+  "source": "Random House",
+  "summary": {
+   "ar": "ملخص يستند إلى تعريف الناشر عن تمييز كارول دويك بين العقلية الثابتة وعقلية النمو وأثرهما في التعلم والفشل والقيادة والعلاقات.",
+   "en": "Based on the publisher description, Carol Dweck distinguishes fixed and growth mindsets and their effects on learning, failure, leadership, and relationships.",
+   "fa": "خلاصه‌ای بر پایه معرفی ناشر از تمایز طرز فکر ثابت و رشد و اثر باور درباره توانایی بر یادگیری، شکست، رهبری و روابط."
+  },
+  "tags": {
+   "ar": [
+    "عقلية النمو",
+    "التعلم",
+    "القيادة"
+   ],
+   "en": [
+    "growth mindset",
+    "learning",
+    "leadership"
+   ],
+   "fa": [
+    "طرز فکر رشد",
+    "یادگیری",
+    "رهبری"
+   ]
+  },
+  "title": "Mindset",
+  "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/",
+  "year": "2006"
+ },
+ {
+  "author": "Anders Ericsson and Robert Pool",
+  "bookTitle": "Peak: Secrets from the New Science of Expertise",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Peak؛ علم الخبرة والممارسة المتعمدة",
+   "en": "Peak Book Summary | Deliberate Practice and Expertise",
+   "fa": "خلاصه کتاب Peak؛ علم تخصص و تمرین هدفمند"
+  },
+  "source": "Houghton Mifflin Harcourt",
+  "summary": {
+   "ar": "ملخص يستند إلى تعريف الناشر عن بحث أندرس إريكسون في الممارسة المتعمدة والتمثيلات الذهنية وبناء الخبرة بما يتجاوز التكرار البسيط.",
+   "en": "Based on the publisher description, Anders Ericsson explains deliberate practice, mental representations, and how expertise develops beyond simple repetition.",
+   "fa": "خلاصه‌ای بر پایه معرفی ناشر از پژوهش آندرس اریکسون درباره تمرین هدفمند، بازنمایی ذهنی و مسیر ساختن تخصص فراتر از تکرار ساده."
+  },
+  "tags": {
+   "ar": [
+    "الممارسة المتعمدة",
+    "الخبرة",
+    "التعلم"
+   ],
+   "en": [
+    "deliberate practice",
+    "expertise",
+    "learning"
+   ],
+   "fa": [
+    "تمرین هدفمند",
+    "تخصص",
+    "یادگیری"
+   ]
+  },
+  "title": "Peak",
+  "url": "https://www.harpercollins.com/products/peak-anders-ericssonrobert-pool?variant=39936125763618",
+  "year": "2016"
+ },
+ {
+  "author": "Malcolm Gladwell",
+  "bookTitle": "Outliers: The Story of Success",
+  "category": "ideas",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Outliers؛ الفرصة والثقافة والنجاح",
+   "en": "Outliers Book Summary | Opportunity, Culture, and Success",
+   "fa": "خلاصه کتاب Outliers؛ داستان موفقیت و فرصت"
+  },
+  "source": "Little, Brown and Company",
+  "summary": {
+   "ar": "ملخص يستند إلى تعريف الناشر عن نظرة مالكولم غلادويل إلى دور الفرصة والتوقيت والثقافة والأسرة والممارسة الواسعة في النجاح الاستثنائي.",
+   "en": "Based on the publisher description, Malcolm Gladwell examines opportunity, timing, culture, family, and extensive practice in exceptional success.",
+   "fa": "خلاصه‌ای بر پایه معرفی ناشر از نگاه مالکوم گلدول به نقش فرصت، زمان‌بندی، فرهنگ، خانواده و تمرین گسترده در موفقیت‌های استثنایی."
+  },
+  "tags": {
+   "ar": [
+    "النجاح",
+    "الفرصة",
+    "الثقافة"
+   ],
+   "en": [
+    "success",
+    "opportunity",
+    "culture"
+   ],
+   "fa": [
+    "موفقیت",
+    "فرصت",
+    "فرهنگ"
+   ]
+  },
+  "title": "Outliers",
+  "url": "https://www.hachettebookgroup.com/products/meta/9780316024976/",
+  "year": "2008"
+ },
+ {
+  "author": "Malcolm Gladwell",
+  "bookTitle": "Blink: The Power of Thinking Without Thinking",
+  "category": "ideas",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Blink؛ الحدس والحكم السريع",
+   "en": "Blink Book Summary | Intuition and Rapid Judgment",
+   "fa": "خلاصه کتاب Blink؛ قدرت فکر کردن بدون فکر کردن"
+  },
+  "source": "Little, Brown and Company",
+  "summary": {
+   "ar": "ملخص يستند إلى تعريف الناشر عن قوة الأحكام السريعة اللاواعية وخطرها والظروف التي تفعل حدس الخبرة أو التحيز الذهني.",
+   "en": "Based on the publisher description, Blink explores the power and danger of rapid unconscious judgments and when expertise or bias drives them.",
+   "fa": "خلاصه‌ای بر پایه معرفی ناشر از قدرت و خطر قضاوت‌های سریع و ناخودآگاه و شرایطی که شهود خبره یا سوگیری ذهنی را فعال می‌کند."
+  },
+  "tags": {
+   "ar": [
+    "الحدس",
+    "القرار السريع",
+    "اللاوعي"
+   ],
+   "en": [
+    "intuition",
+    "rapid decision",
+    "unconscious"
+   ],
+   "fa": [
+    "شهود",
+    "تصمیم سریع",
+    "ناخودآگاه"
+   ]
+  },
+  "title": "Blink",
+  "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316005043/",
+  "year": "2005"
+ },
+ {
+  "author": "Michael Lewis",
+  "bookTitle": "The Undoing Project: A Friendship That Changed Our Minds",
+  "category": "ideas",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب The Undoing Project؛ كانيمان وتفرسكي والتحيز",
+   "en": "The Undoing Project Summary | Kahneman, Tversky, and Bias",
+   "fa": "خلاصه کتاب The Undoing Project؛ کانمن، تورسکی و سوگیری"
+  },
+  "source": "W. W. Norton & Company",
+  "summary": {
+   "ar": "ملخص يستند إلى تعريف الناشر عن شراكة دانيال كانيمان وآموس تفرسكي وتشكل أبحاث تحيزات الحكم وأثرها في الاقتصاد السلوكي.",
+   "en": "Based on the publisher description, Michael Lewis recounts Daniel Kahneman and Amos Tversky's partnership and its influence on judgment research and behavioral economics.",
+   "fa": "خلاصه‌ای بر پایه معرفی ناشر از همکاری دنیل کانمن و آموس تورسکی، شکل‌گیری پژوهش سوگیری‌های قضاوت و اثر آن بر اقتصاد رفتاری."
+  },
+  "tags": {
+   "ar": [
+    "كانيمان وتفرسكي",
+    "التحيز المعرفي",
+    "الاقتصاد السلوكي"
+   ],
+   "en": [
+    "Kahneman and Tversky",
+    "cognitive bias",
+    "behavioral economics"
+   ],
+   "fa": [
+    "کانمن و تورسکی",
+    "سوگیری شناختی",
+    "اقتصاد رفتاری"
+   ]
+  },
+  "title": "The Undoing Project",
+  "url": "https://www.google.com.br/books/edition/The_Undoing_Project/xpJHDAAAQBAJ?sa=X&ved=2ahUKEwjGnrLXudeXAxWlkYkEHcGaBjMQiKUDegQIERAE",
+  "year": "2016"
+ },
+ {
+  "title": "Sapiens",
+  "category": "ideas",
+  "author": "Yuval Noah Harari",
+  "source": "Harper",
+  "year": "2015",
+  "url": "https://www.harpercollins.com/products/sapiens-yuval-noah-harari?variant=32122784022562",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "تاریخ بشر",
+    "روایت مشترک"
+   ],
+   "en": [
+    "book summary",
+    "human history",
+    "shared stories"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "تاريخ البشرية",
+    "القصص المشتركة"
+   ]
+  },
+  "summary": {
+   "fa": "خلاصه‌ای اصیل بر پایه معرفی ناشر است: چگونه روایت‌های مشترک، کشاورزی، امپراتوری و علم گونهٔ انسان را به نیروی مسلط زمین تبدیل کردند و چه پرسش‌هایی برای آینده باقی مانده است.",
+   "en": "An original summary of how shared stories, farming, empires, and science made humankind dominant, and what questions that dominance leaves open.",
+   "ar": "ملخص أصيل لكيف جعلت القصص المشتركة والزراعة والإمبراطوريات والعلم البشرية قوة مهيمنة، وما الأسئلة التي تتركها هذه الهيمنة مفتوحة."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب انسان خردمند؛ قدرت روایت‌های مشترک",
+   "en": "Sapiens Book Summary | The Power of Shared Stories",
+   "ar": "ملخص كتاب العاقل؛ قوة القصص المشتركة"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Sapiens: A Brief History of Humankind"
+ },
+ {
+  "title": "Scale",
+  "category": "ideas",
+  "author": "Geoffrey West",
+  "source": "Penguin Press",
+  "year": "2017",
+  "url": "https://www.penguinrandomhouse.com/books/314049/scale-by-geoffrey-west/9781101621509/",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "قوانین مقیاس",
+    "پیچیدگی"
+   ],
+   "en": [
+    "book summary",
+    "scaling laws",
+    "complexity"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "قوانين التوسع",
+    "التعقيد"
+   ]
+  },
+  "summary": {
+   "fa": "خلاصه‌ای اصیل بر پایه معرفی ناشر است: چگونه قوانین مقیاس در جانداران، شهرها و شرکت‌ها الگوهای مشابهی از رشد، مصرف انرژی و آهنگ زندگی می‌سازند و مرز این قیاس کجاست.",
+   "en": "An original summary of how scaling laws link organisms, cities, and companies through patterns of growth, energy use, and pace of life.",
+   "ar": "ملخص أصيل لكيف تربط قوانين التوسع بين الكائنات والمدن والشركات عبر أنماط النمو واستهلاك الطاقة وإيقاع الحياة."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب مقیاس؛ قوانین پنهان رشد",
+   "en": "Scale Book Summary | The Hidden Laws of Growth",
+   "ar": "ملخص كتاب الحجم؛ قوانين النمو الخفية"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Scale: The Universal Laws of Growth, Innovation, Sustainability, and the Pace of Life in Organisms, Cities, Economies, and Companies"
+ },
+ {
+  "title": "Why We Sleep",
+  "category": "ideas",
+  "author": "Matthew Walker",
+  "source": "Scribner",
+  "year": "2017",
+  "url": "https://www.simonandschuster.com/books/Why-We-Sleep/Matthew-Walker/9781501144318",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "خواب",
+    "سلامت مغز"
+   ],
+   "en": [
+    "book summary",
+    "sleep",
+    "brain health"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "النوم",
+    "صحة الدماغ"
+   ]
+  },
+  "summary": {
+   "fa": "خلاصه‌ای اصیل بر پایه معرفی ناشر است: چرا خواب برای یادگیری، حافظه، خلق‌وخو و سلامت بدن حیاتی است و کم‌خوابی مزمن چه هزینه‌هایی دارد.",
+   "en": "An original summary of why sleep matters for learning, memory, mood, and physical health, and what chronic short sleep costs.",
+   "ar": "ملخص أصيل لسبب أهمية النوم للتعلم والذاكرة والمزاج والصحة الجسدية، وكلفة قلة النوم المزمنة."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب چرا می‌خوابیم؛ خواب سرمایه است",
+   "en": "Why We Sleep Book Summary | Sleep Is an Investment",
+   "ar": "ملخص كتاب لماذا ننام؛ النوم استثمار"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Why We Sleep: Unlocking the Power of Sleep and Dreams"
+ },
+ {
+  "title": "Man's Search for Meaning",
+  "category": "leadership",
+  "author": "Viktor E. Frankl",
+  "source": "Beacon Press",
+  "year": "2006",
+  "url": "https://www.beacon.org/Mans-Search-for-Meaning-P2247.aspx",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "معنای زندگی",
+    "تاب‌آوری"
+   ],
+   "en": [
+    "book summary",
+    "meaning",
+    "resilience"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "معنى الحياة",
+    "الصمود"
+   ]
+  },
+  "summary": {
+   "fa": "خلاصه‌ای اصیل بر پایه معرفی ناشر است: روایت روان‌پزشکی از اردوگاه‌های مرگ و ایدهٔ او که انسان حتی در رنج ناگزیر می‌تواند معنایی برای ادامه دادن بیابد.",
+   "en": "An original summary of a psychiatrist's account of the death camps and his idea that meaning can be found even in unavoidable suffering.",
+   "ar": "ملخص أصيل لرواية طبيب نفسي عن معسكرات الموت وفكرته أن الإنسان يستطيع إيجاد معنى حتى في المعاناة التي لا مفر منها."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب انسان در جستجوی معنا؛ معنا در رنج",
+   "en": "Man's Search for Meaning Book Summary | Meaning in Suffering",
+   "ar": "ملخص كتاب الإنسان يبحث عن المعنى؛ المعنى في المعاناة"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Man's Search for Meaning"
+ },
+ {
+  "title": "On Writing Well",
+  "category": "ideas",
+  "author": "William Zinsser",
+  "source": "Harper Perennial",
+  "year": "2006",
+  "url": "https://www.google.com.br/books/edition/On_Writing_Well/tPkZ3WU1BM8C?sa=X&ved=2ahUKEwj3z4PxoY6YAxXumSYFHUh8O2YQiqUDegQICxAC",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "نویسندگی",
+    "وضوح"
+   ],
+   "en": [
+    "book summary",
+    "writing",
+    "clarity"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "الكتابة",
+    "الوضوح"
+   ]
+  },
+  "summary": {
+   "fa": "خلاصه‌ای اصیل بر پایه معرفی ناشر است: اصول نوشتن غیرداستانی روشن و بی‌پیرایه؛ سادگی، حذف زوائد و احترام به وقت خواننده.",
+   "en": "An original summary of the principles of clear nonfiction writing: simplicity, cutting clutter, and respect for the reader's time.",
+   "ar": "ملخص أصيل لمبادئ الكتابة غير الروائية الواضحة: البساطة وحذف الحشو واحترام وقت القارئ."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب خوب نوشتن؛ وضوح یعنی احترام",
+   "en": "On Writing Well Book Summary | Clarity Is Respect",
+   "ar": "ملخص كتاب الكتابة الجيدة؛ الوضوح احترام"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "On Writing Well: The Classic Guide to Writing Nonfiction"
+ },
+ {
+  "title": "Bird by Bird",
+  "category": "ideas",
+  "author": "Anne Lamott",
+  "source": "Anchor Books",
+  "year": "1995",
+  "url": "https://books.google.com/books?id=t9cuMLk15PYC&dq=inauthor%3AAnne+inauthor%3ALamott&pgis=1",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "نویسندگی",
+    "پیش‌نویس اول"
+   ],
+   "en": [
+    "book summary",
+    "writing",
+    "first drafts"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "الكتابة",
+    "المسودات الأولى"
+   ]
+  },
+  "summary": {
+   "fa": "خلاصه‌ای اصیل بر پایه معرفی ناشر است: چگونه کار بزرگ نوشتن را به گام‌های کوچک شکست، پیش‌نویس بد را پذیرفت و با کمال‌گرایی و حسادت کنار آمد.",
+   "en": "An original summary of how to break writing into small steps, accept bad first drafts, and live with perfectionism and envy.",
+   "ar": "ملخص أصيل لكيفية تقسيم الكتابة إلى خطوات صغيرة وقبول المسودات الأولى الرديئة والتعايش مع الكمالية والحسد."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب پرنده‌به‌پرنده؛ گام‌های کوچک",
+   "en": "Bird by Bird Book Summary | Small Steps",
+   "ar": "ملخص كتاب طائرا بعد طائر؛ خطوات صغيرة"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Bird by Bird: Some Instructions on Writing and Life"
+ },
+ {
+  "title": "The Creative Act",
+  "category": "ideas",
+  "author": "Rick Rubin",
+  "source": "Penguin Press",
+  "year": "2023",
+  "url": "https://www.penguinrandomhouse.com/books/717356/the-creative-act-by-rick-rubin/",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "خلاقیت",
+    "توجه"
+   ],
+   "en": [
+    "book summary",
+    "creativity",
+    "attention"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "الإبداع",
+    "الانتباه"
+   ]
+  },
+  "summary": {
+   "fa": "خلاصه‌ای اصیل بر پایه معرفی ناشر است: خلاقیت به‌مثابه شیوه‌ای از بودن؛ توجه، دریافت و رها کردن کنترل در فرایند آفرینش.",
+   "en": "An original summary of creativity as a way of being: attention, receptivity, and loosening control in the creative process.",
+   "ar": "ملخص أصيل للإبداع بوصفه طريقة في الوجود: الانتباه والتلقي وتخفيف السيطرة في عملية الخلق."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب عمل خلاقانه؛ توجه و دریافت",
+   "en": "The Creative Act Book Summary | Attention and Receptivity",
+   "ar": "ملخص كتاب الفعل الإبداعي؛ الانتباه والتلقي"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "The Creative Act: A Way of Being"
+ },
+ {
+  "title": "Flow",
+  "category": "ideas",
+  "author": "Mihaly Csikszentmihalyi",
+  "source": "Harper & Row",
+  "year": "1990",
+  "url": "https://books.google.com/books?id=epmhVuaaoK0C",
+  "tags": {
+   "fa": [
+    "جریان",
+    "تمرکز",
+    "تجربه بهینه"
+   ],
+   "en": [
+    "flow",
+    "focus",
+    "optimal experience"
+   ],
+   "ar": [
+    "التدفق",
+    "التركيز",
+    "التجربة المثلى"
+   ]
+  },
+  "summary": {
+   "fa": "این خلاصه بر پایه معرفی ناشر است و توضیح می‌دهد چگونه جذب‌شدن کامل در فعالیتی چالش‌برانگیز اما متناسب با توانایی، تجربه‌ای رضایت‌بخش و معنادار می‌سازد.",
+   "en": "Based on the publisher description, this summary explains how complete absorption in a challenging activity matched to our skills creates a satisfying, meaningful experience.",
+   "ar": "يستند هذا الملخص إلى تعريف الناشر ويشرح كيف يخلق الانغماس الكامل في نشاط صعب يتناسب مع مهاراتنا تجربة مرضية وذات معنى."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب Flow؛ روان‌شناسی تجربه بهینه",
+   "en": "Flow Book Summary | The Psychology of Optimal Experience",
+   "ar": "ملخص كتاب Flow؛ علم نفس التجربة المثلى"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Flow: The Psychology of Optimal Experience"
+ },
+ {
+  "title": "Life 3.0",
+  "category": "ideas",
+  "author": "Max Tegmark",
+  "source": "Alfred A. Knopf",
+  "year": "2017",
+  "url": "https://www.penguinrandomhouse.com/books/530584/life-30-by-max-tegmark/",
+  "tags": {
+   "fa": [
+    "هوش مصنوعی",
+    "آینده انسان",
+    "فناوری"
+   ],
+   "en": [
+    "artificial intelligence",
+    "human future",
+    "technology"
+   ],
+   "ar": [
+    "الذكاء الاصطناعي",
+    "مستقبل الإنسان",
+    "التقنية"
+   ]
+  },
+  "summary": {
+   "fa": "این خلاصه بر پایه معرفی ناشر است و پرسش‌های مکس تگمارک درباره اثر هوش مصنوعی بر کار، جنگ، عدالت، جامعه و معنای انسان بودن را مرور می‌کند.",
+   "en": "Based on the publisher description, this summary reviews Max Tegmark's questions about how AI may affect work, war, justice, society, and what it means to be human.",
+   "ar": "يستند هذا الملخص إلى تعريف الناشر ويعرض أسئلة ماكس تيغمارك عن أثر الذكاء الاصطناعي في العمل والحرب والعدالة والمجتمع ومعنى أن نكون بشرا."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب Life 3.0؛ انسان در عصر هوش مصنوعی",
+   "en": "Life 3.0 Book Summary | Being Human in the Age of AI",
+   "ar": "ملخص كتاب Life 3.0؛ الإنسان في عصر الذكاء الاصطناعي"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Life 3.0: Being Human in the Age of Artificial Intelligence"
+ },
+ {
+  "title": "Human Compatible",
+  "category": "ideas",
+  "author": "Stuart Russell",
+  "source": "Viking",
+  "year": "2019",
+  "url": "https://www.penguin.co.uk/books/307948/human-compatible-by-russell-stuart/9780241335246",
+  "tags": {
+   "fa": [
+    "هوش مصنوعی",
+    "کنترل",
+    "ایمنی"
+   ],
+   "en": [
+    "artificial intelligence",
+    "control",
+    "safety"
+   ],
+   "ar": [
+    "الذكاء الاصطناعي",
+    "التحكم",
+    "السلامة"
+   ]
+  },
+  "summary": {
+   "fa": "این خلاصه بر پایه معرفی ناشر است و استدلال استوارت راسل را توضیح می‌دهد که برای سازگار ماندن هوش مصنوعی با انسان باید هدف‌های ماشین را از نو تعریف کرد.",
+   "en": "Based on the publisher description, this summary explains Stuart Russell's argument that keeping AI compatible with humanity requires redefining the objectives we give machines.",
+   "ar": "يستند هذا الملخص إلى تعريف الناشر ويشرح حجة ستيوارت راسل بأن بقاء الذكاء الاصطناعي متوافقا مع الإنسان يتطلب إعادة تعريف الأهداف التي نعطيها للآلات."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب Human Compatible؛ هوش مصنوعی و مسئله کنترل",
+   "en": "Human Compatible Book Summary | AI and the Problem of Control",
+   "ar": "ملخص كتاب Human Compatible؛ الذكاء الاصطناعي ومشكلة التحكم"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Human Compatible: Artificial Intelligence and the Problem of Control"
+ },
+ {
+  "title": "The Alignment Problem",
+  "category": "ideas",
+  "author": "Brian Christian",
+  "source": "W. W. Norton & Company",
+  "year": "2020",
+  "url": "https://www.google.com.br/books/edition/The_Alignment_Problem/Lh_WDwAAQBAJ?sa=X&ved=2ahUKEwjciqmi4deXAxXlvokEHTIPBK8QiqUDegQIDxAC",
+  "tags": {
+   "fa": [
+    "هم‌سویی",
+    "یادگیری ماشین",
+    "ارزش‌های انسانی"
+   ],
+   "en": [
+    "alignment",
+    "machine learning",
+    "human values"
+   ],
+   "ar": [
+    "المواءمة",
+    "تعلم الآلة",
+    "القيم الإنسانية"
+   ]
+  },
+  "summary": {
+   "fa": "این خلاصه بر پایه معرفی ناشر است و روایت برایان کریستین از دشواری هم‌سو کردن یادگیری ماشین با هدف‌ها و ارزش‌های انسانی را مرور می‌کند.",
+   "en": "Based on the publisher description, this summary reviews Brian Christian's account of the difficulty of aligning machine learning with human goals and values.",
+   "ar": "يستند هذا الملخص إلى تعريف الناشر ويعرض رواية براين كريستيان لصعوبة مواءمة تعلم الآلة مع أهداف الإنسان وقيمه."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب The Alignment Problem؛ یادگیری ماشین و ارزش‌ها",
+   "en": "The Alignment Problem Book Summary | Machine Learning and Values",
+   "ar": "ملخص كتاب The Alignment Problem؛ تعلم الآلة والقيم"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "The Alignment Problem: Machine Learning and Human Values"
+ },
+ {
+  "title": "Algorithms to Live By",
+  "category": "ideas",
+  "author": "Brian Christian and Tom Griffiths",
+  "source": "Henry Holt and Company",
+  "year": "2016",
+  "url": "https://www.google.bs/books/edition/Algorithms_to_Live_By/Ydn_CwAAQBAJ?sa=X&ved=2ahUKEwjbhbyj_ZqYAxVrRzABHdz9I-kQiqUDegQIDxAC",
+  "tags": {
+   "fa": [
+    "الگوریتم",
+    "تصمیم‌گیری",
+    "علوم کامپیوتر"
+   ],
+   "en": [
+    "algorithms",
+    "decision-making",
+    "computer science"
+   ],
+   "ar": [
+    "الخوارزميات",
+    "اتخاذ القرار",
+    "علوم الحاسوب"
+   ]
+  },
+  "summary": {
+   "fa": "این خلاصه بر پایه معرفی ناشر است و نشان می‌دهد الگوریتم‌های علوم کامپیوتر چگونه برای تصمیم‌های روزمره انسانی راهبردهایی کاربردی پیشنهاد می‌کنند.",
+   "en": "Based on the publisher description, this summary shows how computer-science algorithms offer practical strategies for everyday human decisions.",
+   "ar": "يستند هذا الملخص إلى تعريف الناشر ويبين كيف تقدم خوارزميات علوم الحاسوب استراتيجيات عملية لقرارات الإنسان اليومية."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب Algorithms to Live By؛ الگوریتم برای تصمیم‌های زندگی",
+   "en": "Algorithms to Live By Book Summary | Computer Science of Decisions",
+   "ar": "ملخص كتاب Algorithms to Live By؛ علوم الحاسوب للقرارات"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Algorithms to Live By: The Computer Science of Human Decisions"
+ },
+ {
+  "title": "Weapons of Math Destruction",
+  "category": "ideas",
+  "author": "Cathy O'Neil",
+  "source": "Crown",
+  "year": "2016",
+  "url": "https://books.google.com/books?id=NgEwCwAAQBAJ",
+  "tags": {
+   "fa": [
+    "کلان‌داده",
+    "نابرابری",
+    "الگوریتم"
+   ],
+   "en": [
+    "big data",
+    "inequality",
+    "algorithms"
+   ],
+   "ar": [
+    "البيانات الضخمة",
+    "عدم المساواة",
+    "الخوارزميات"
+   ]
+  },
+  "summary": {
+   "fa": "این خلاصه بر پایه معرفی ناشر است و هشدار کتی اونیل درباره مدل‌های ریاضی مبهم و تنظیم‌نشده‌ای را توضیح می‌دهد که می‌توانند نابرابری را تشدید کنند.",
+   "en": "Based on the publisher description, this summary explains Cathy O'Neil's warning about opaque, unregulated mathematical models that can deepen inequality.",
+   "ar": "يستند هذا الملخص إلى تعريف الناشر ويشرح تحذير كاثي أونيل من النماذج الرياضية الغامضة وغير المنظمة التي قد تعمق عدم المساواة."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب Weapons of Math Destruction؛ کلان‌داده و نابرابری",
+   "en": "Weapons of Math Destruction Summary | Big Data and Inequality",
+   "ar": "ملخص كتاب Weapons of Math Destruction؛ البيانات وعدم المساواة"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy"
+ },
+ {
+  "title": "Co-Intelligence",
+  "category": "product",
+  "author": "Ethan Mollick",
+  "source": "Portfolio",
+  "year": "2024",
+  "url": "https://www.google.ca/books/edition/_/r13gEAAAQBAJ?hl=en&sa=X&ved=2ahUKEwiS6KGku4-YAxVJlGoFHSpNBDUQ7_IDegQIDBAF",
+  "tags": {
+   "fa": [
+    "هوش مصنوعی",
+    "همکاری",
+    "کار"
+   ],
+   "en": [
+    "artificial intelligence",
+    "collaboration",
+    "work"
+   ],
+   "ar": [
+    "الذكاء الاصطناعي",
+    "التعاون",
+    "العمل"
+   ]
+  },
+  "summary": {
+   "fa": "این خلاصه بر پایه معرفی ناشر است و راهنمای ایتن مولیک برای کار، یادگیری و زندگی در کنار هوش مصنوعی مولد را بدون از دست دادن قضاوت انسانی مرور می‌کند.",
+   "en": "Based on the publisher description, this summary reviews Ethan Mollick's guide to working, learning, and living with generative AI without surrendering human judgment.",
+   "ar": "يستند هذا الملخص إلى تعريف الناشر ويعرض دليل إيثان موليك للعمل والتعلم والعيش مع الذكاء الاصطناعي التوليدي دون التخلي عن الحكم البشري."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب Co-Intelligence؛ زندگی و کار با هوش مصنوعی",
+   "en": "Co-Intelligence Book Summary | Living and Working with AI",
+   "ar": "ملخص كتاب Co-Intelligence؛ العيش والعمل مع الذكاء الاصطناعي"
+  },
+  "contentType": "book-summary",
+  "bookTitle": "Co-Intelligence: Living and Working with AI"
  }
 ]

@@ -5668,6 +5668,286 @@
         "articleSlug": "the-signal-and-the-noise-forecasting-with-probabilities",
         "publishAt": "2027-07-07T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2027-07-08-site-the-goal",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-goal",
+        "publishAt": "2027-07-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-09-site-the-phoenix-project",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-phoenix-project",
+        "publishAt": "2027-07-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-10-site-accelerate",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "accelerate",
+        "publishAt": "2027-07-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-11-site-team-topologies",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "team-topologies",
+        "publishAt": "2027-07-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-12-site-designing-data-intensive-applications",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "designing-data-intensive-applications",
+        "publishAt": "2027-07-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-13-site-the-pragmatic-programmer",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-pragmatic-programmer",
+        "publishAt": "2027-07-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-14-site-refactoring",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "refactoring",
+        "publishAt": "2027-07-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-15-site-domain-driven-design",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "domain-driven-design",
+        "publishAt": "2027-07-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-16-site-release-it",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "release-it",
+        "publishAt": "2027-07-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-17-site-site-reliability-engineering",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "site-reliability-engineering",
+        "publishAt": "2027-07-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-18-site-user-story-mapping",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "user-story-mapping",
+        "publishAt": "2027-07-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-19-site-pre-suasion",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "pre-suasion",
+        "publishAt": "2027-07-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-20-site-predictably-irrational",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "predictably-irrational",
+        "publishAt": "2027-07-20T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-21-site-misbehaving",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "misbehaving",
+        "publishAt": "2027-07-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-22-site-scarcity",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "scarcity",
+        "publishAt": "2027-07-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-23-site-grit",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "grit",
+        "publishAt": "2027-07-23T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-24-site-mindset",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "mindset",
+        "publishAt": "2027-07-24T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-25-site-peak",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "peak",
+        "publishAt": "2027-07-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-26-site-outliers",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "outliers",
+        "publishAt": "2027-07-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-27-site-blink",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "blink",
+        "publishAt": "2027-07-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-28-site-the-undoing-project",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-undoing-project",
+        "publishAt": "2027-07-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-29-site-sapiens",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "sapiens",
+        "publishAt": "2027-07-29T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-30-site-scale",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "scale",
+        "publishAt": "2027-07-30T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-31-site-why-we-sleep",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "why-we-sleep",
+        "publishAt": "2027-07-31T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-01-site-mans-search-for-meaning",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "mans-search-for-meaning",
+        "publishAt": "2027-08-01T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-02-site-on-writing-well",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "on-writing-well",
+        "publishAt": "2027-08-02T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-03-site-bird-by-bird",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "bird-by-bird",
+        "publishAt": "2027-08-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-04-site-the-creative-act",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-creative-act",
+        "publishAt": "2027-08-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-05-site-flow",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "flow",
+        "publishAt": "2027-08-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-06-site-life-3-0",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "life-3-0",
+        "publishAt": "2027-08-06T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-07-site-human-compatible",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "human-compatible",
+        "publishAt": "2027-08-07T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-08-site-the-alignment-problem",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-alignment-problem",
+        "publishAt": "2027-08-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-09-site-algorithms-to-live-by",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "algorithms-to-live-by",
+        "publishAt": "2027-08-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-10-site-weapons-of-math-destruction",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "weapons-of-math-destruction",
+        "publishAt": "2027-08-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-08-11-site-co-intelligence",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "co-intelligence",
+        "publishAt": "2027-08-11T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
