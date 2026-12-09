@@ -341,6 +341,13 @@ function getBrandSubtitle(language) {
   return "Notes on building";
 }
 
+function getArticleContentTypeLabel(article, language) {
+  if (article.contentType !== "book-summary") {
+    return "";
+  }
+  return { fa: "خلاصهٔ کتاب", en: "Book summary", ar: "ملخص كتاب" }[language] ?? "Book summary";
+}
+
 function getPageHtml(data, article, language) {
   const dictionary = data.translations[language] ?? data.translations.fa;
   const essay = getEssay(data, article, language);
@@ -436,7 +443,7 @@ function getPageHtml(data, article, language) {
     <main class="article-page-main">
       <article class="article-page-card" aria-labelledby="article-page-title">
         <div class="article-page-topline">
-          <span>${escapeHtml(translationLabel)}</span>
+          <span>${escapeHtml(getArticleContentTypeLabel(article, language) ? `${getArticleContentTypeLabel(article, language)} · ${translationLabel}` : translationLabel)}</span>
           <span>${escapeHtml(getArticleCredit(article))}</span>
         </div>
 

@@ -27,7 +27,8 @@
       "isbn": "9781524761417",
       "articleSlug": "blitzscaling-book-summary",
       "requestedAt": "2026-10-21",
-      "status": "pending",
+      "status": "completed",
+      "completedAt": "2026-12-09T08:15:00+03:30",
       "supportingSources": [
         "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9781524761417",
         "https://www.strategy-business.com/article/The-Blitzscaling-Basics",

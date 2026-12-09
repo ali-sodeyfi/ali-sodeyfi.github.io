@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-16T05:44:59+03:30",
+  "updatedAt": "2026-12-09T08:15:00+03:30",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساخت کسب‌وکار",
@@ -3979,6 +3979,14 @@
           "en": "Slide 1: company power should start with more customer value.\nSlide 2: find one structural constraint and test a small way around it.\nSlide 3: source: Paul Graham — https://www.paulgraham.com/powerful.html | https://alisodeyfi.ir/articles/making-startups-powerful/en/#daily-article-reader",
           "ar": "الشريحة ۱: يجب أن تبدأ قوة الشركة من قيمة أكبر للعميل.\nالشريحة ۲: حدد قيدا هيكليا واختبر طريقة صغيرة لتجاوزه.\nالشريحة ۳: المصدر: Paul Graham — https://www.paulgraham.com/powerful.html | https://alisodeyfi.ir/articles/making-startups-powerful/ar/#daily-article-reader"
         }
+      },
+      {
+        "id": "2026-12-09-site-blitzscaling-book-summary",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "blitzscaling-book-summary",
+        "publishAt": "2026-12-09T08:15:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []

@@ -2567,6 +2567,31 @@ const articleCatalog = [
       ar: "لا تكفي محادثات العملاء وحدها؛ يجب أن توضح الشريحة ونموذج الإيرادات وافتراضات التسعير التي تبني عملا قابلا للتكرار.",
     },
   },
+  {
+    title: "Blitzscaling — Book Summary",
+    contentType: "book-summary",
+    bookTitle: "Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies",
+    category: "growth",
+    author: "Reid Hoffman and Chris Yeh",
+    source: "Currency",
+    year: "2018",
+    url: "https://www.blitzscaling.com/",
+    tags: {
+      fa: ["خلاصه کتاب", "رشد سریع", "مقیاس‌پذیری"],
+      en: ["book summary", "rapid growth", "scaling"],
+      ar: ["ملخص كتاب", "نمو سريع", "قابلية التوسع"],
+    },
+    summary: {
+      fa: "خلاصه‌ای اصیل از کتاب بلیتس‌اسکیلینگ: چه وقت سرعت بر کارآمدی مقدم است، چهار عامل رشد، پنج مرحله مقیاس و حدود این رویکرد.",
+      en: "An original summary of Blitzscaling: when speed beats efficiency, the four growth factors, five stages of scale, and the limits of the approach.",
+      ar: "ملخص أصيل لكتاب بليتزسكيلينغ: متى تتقدم السرعة على الكفاءة، وعوامل النمو الأربعة، ومراحل التوسع الخمس وحدود هذا النهج.",
+    },
+    seoTitle: {
+      fa: "خلاصه کتاب بلیتس‌اسکیلینگ؛ وقتی سرعت استراتژی است",
+      en: "Blitzscaling Book Summary | When Speed Is the Strategy",
+      ar: "ملخص كتاب بليتزسكيلينغ؛ عندما تكون السرعة هي الاستراتيجية",
+    },
+  },
 ];
 
 const articleEssays = {
@@ -8070,6 +8095,60 @@ const defaultArticleEssay = {
       "ابحث عن سلوك قابل للملاحظة يختبر الفكرة الأساسية.",
     ],
   },
+  "Blitzscaling — Book Summary": {
+    "fa": {
+      "paragraphs": [
+        "ایده مرکزی کتاب ساده و در عین حال پرریسک است: در بعضی بازارها، برنده کسی نیست که کارآمدتر است؛ برنده کسی است که زودتر به مقیاس می‌رسد. نویسندگان این راهبرد را «بلیتس‌اسکیلینگ» می‌نامند: اولویت دادن آگاهانه به سرعت، حتی به قیمت ناکارآمدی، در شرایطی که عدم‌قطعیت بالاست و بازار به اولین بازیگر بزرگ پاداش نامتناسب می‌دهد.",
+        "نکته مهم کتاب این است که بلیتس‌اسکیلینگ برای همه شرکت‌ها نیست. نویسندگان چهار عامل را شرط مناسب بودن آن می‌دانند: بازار بزرگ، کانال توزیع قابل اتکا، حاشیه سود ناخالص بالا، و اثر شبکه‌ای. هرچه این چهار عامل قوی‌تر باشند، سرعت بیشتر توجیه دارد؛ و هرچه ضعیف‌تر باشند، رشد شتاب‌زده فقط سوختن نقدینگی است.",
+        "کتاب همچنین سه نوع نوآوری را هم‌زمان لازم می‌داند: نوآوری در مدل کسب‌وکار، در استراتژی، و در مدیریت. پیام عملی‌اش این است که مقیاس فقط مسئله فروش بیشتر نیست؛ سازمانی که برای ده نفر طراحی شده، برای هزار نفر کار نمی‌کند.",
+        "برای همین، نویسندگان رشد را در پنج مرحله بر اساس اندازه تیم توضیح می‌دهند: خانواده (۱ تا ۹ نفر)، قبیله (۱۰ تا ۹۹)، روستا (۱۰۰ تا ۹۹۹)، شهر (۱٬۰۰۰ تا ۹٬۹۹۹) و ملت (۱۰٬۰۰۰ نفر به بالا). در هر گذار، عادت‌های مدیریت قبلی می‌شکنند و بنیان‌گذار باید نقشش را از نو تعریف کند؛ از انجام‌دهنده به سازنده سیستم.",
+        "بخش قابل توجه کتاب به تصمیم‌های خلاف شهود در دوره رشد سریع اختصاص دارد: پذیرفتن مقداری آشفتگی، خاموش کردن فقط آتش‌های حیاتی، استخدام «به‌اندازه کافی خوب برای همین مرحله» به جای انتظار برای فرد ایده‌آل، و تحمل موقت مدیریت ناقص تا وقتی ساختارها برسند. این‌ها توصیه به بی‌نظمی نیستند؛ اولویت‌بندی سخت‌گیرانه‌اند وقتی منابع و زمان محدود است.",
+        "حدود این رویکرد هم روشن است: خود نویسندگان تأکید می‌کنند که بلیتس‌اسکیلینگ بدون تناسب محصول و بازار، یا در بازاری که به مقیاس پاداش نمی‌دهد، نسخه‌ای برای شکست سریع‌تر است. هزینه‌اش هم واقعی است: فشار فرهنگی، خطاهای پرهزینه و وابستگی به سرمایه بیرونی. سرعت وقتی استراتژی است که بازار واقعاً «برنده تقریباً همه‌چیز را می‌برد» باشد.",
+        "برداشت تحریریه، جدا از ادعاهای نویسندگان: برای تیمی که در بازار ایران می‌سازد، ترجمه عملی کتاب می‌تواند یک آزمون چهارسؤالی قبل از هر جهش هزینه باشد: بازار چقدر بزرگ است؟ توزیع ما چقدر قابل تکرار است؟ حاشیه سود اجازه خطا می‌دهد؟ و اثر شبکه‌ای واقعی داریم یا فقط امیدواریم؟ اگر پاسخ بیشتر این‌ها منفی است، نسخه درست کتاب برای ما «آهسته‌تر و دقیق‌تر» است، نه سریع‌تر. و اگر مثبت است، درس دوم کتاب مهم می‌شود: مدیریت مرحله بعد را از امروز طراحی کنیم، نه وقتی بحران رسید.",
+        "درباره پوشش منابع: این متن یک سنتز اصیل و کوتاه بر اساس معرفی ناشر و نویسندگان، صفحه رسمی کتاب و منابع پشتیبان است؛ خوانش کامل کتاب نیست و هیچ نقل‌قول مستقیمی از کتاب در آن نیامده است."
+      ],
+      "takeaways": [
+        "قبل از جهش هزینه، چهار عامل رشد را صادقانه بسنج: اندازه بازار، توزیع، حاشیه سود و اثر شبکه‌ای.",
+        "بدون تناسب محصول و بازار، سرعت فقط شکست را سریع‌تر می‌کند.",
+        "در هر مرحله رشد، نقش بنیان‌گذار و عادت‌های مدیریت باید از نو طراحی شود.",
+        "در دوره رشد سریع فقط آتش‌های حیاتی را خاموش کن؛ بقیه را آگاهانه تحمل کن.",
+        "مدیریت مرحله بعد را پیش از رسیدن بحران طراحی کن."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "The book's central idea is simple and risky: in some markets the winner is not the most efficient company, but the one that reaches scale first. The authors call this blitzscaling — deliberately prioritizing speed over efficiency under uncertainty, when the market rewards the first mover at scale.",
+        "Crucially, the authors argue this path is not for every company. They point to four growth factors that make it viable: a large market, a dependable distribution channel, high gross margins, and network effects. The stronger these are, the more speed is justified; the weaker they are, the more rapid growth is just burning cash.",
+        "They also argue that scaling requires three kinds of innovation at once: in the business model, in strategy, and in management. A company designed for ten people does not work at a thousand.",
+        "Their five stages, by headcount — Family (1–9), Tribe (10–99), Village (100–999), City (1,000–9,999), Nation (10,000+) — describe how each transition breaks the previous management habits and forces founders to move from doing the work to building the system that does the work.",
+        "The counterintuitive part of the book is about triage under speed: accepting some chaos, fighting only the fires that matter, hiring people who are good enough for the current stage, and tolerating imperfect management until structure catches up. This is not a celebration of disorder; it is strict prioritization when time and resources are scarce.",
+        "The limits matter as much as the promise: without product–market fit, or in a market that does not reward scale, blitzscaling is a faster way to fail. Speed is a strategy only when the market truly is winner-take-most.",
+        "Editorial note, separate from the authors' claims: before any spending surge, test the four factors honestly — market size, repeatable distribution, margin headroom, and real network effects. If most answers are no, the right lesson is to go slower and sharper, not faster.",
+        "On source coverage: this is an original, concise synthesis based on the publisher's and authors' introductions, the book's official site, and supporting sources; it is not a full reading of the book and contains no direct quotations from it."
+      ],
+      "takeaways": [
+        "Test the four growth factors honestly before any spending surge.",
+        "Without product–market fit, speed only fails faster.",
+        "Redesign the founder's role and management habits at each stage of scale.",
+        "Under rapid growth, fight only the fires that matter.",
+        "Design next-stage management before the crisis arrives."
+      ]
+    },
+    "ar": {
+      "paragraphs": [
+        "الفكرة المركزية في الكتاب بسيطة ومحفوفة بالمخاطر: في بعض الأسواق، الفائز ليس الأكثر كفاءة بل من يصل إلى الحجم الكبير أولاً. يسمي المؤلفان ذلك «بليتزسكيلينغ»: تقديم السرعة على الكفاءة بوعي في ظل عدم اليقين، عندما يكافئ السوق أول من يصل إلى نطاق واسع.",
+        "يؤكد المؤلفان أن هذا المسار لا يناسب كل شركة؛ بل يحتاج إلى أربعة عوامل نمو: سوق كبير، وقناة توزيع موثوقة، وهوامش ربح إجمالية عالية، وتأثيرات شبكية. وكلما ضعفت هذه العوامل، أصبح النمو السريع مجرد حرق للنقد.",
+        "كما يصفان خمس مراحل للنمو بحسب حجم الفريق: العائلة (١–٩)، القبيلة (١٠–٩٩)، القرية (١٠٠–٩٩٩)، المدينة (١٬٠٠٠–٩٬٩٩٩)، الأمة (١٠٬٠٠٠ فأكثر)، حيث تنكسر عادات الإدارة السابقة عند كل انتقال. والحدّ الأساسي واضح: بلا ملاءمة بين المنتج والسوق، السرعة طريق أسرع إلى الفشل.",
+        "هذا ملخص أصيل وموجز يستند إلى تعريف الناشر والمؤلفين والموقع الرسمي للكتاب ومصادر داعمة؛ وليس قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة منه."
+      ],
+      "takeaways": [
+        "اختبر عوامل النمو الأربعة بصدق قبل أي قفزة في الإنفاق.",
+        "بلا ملاءمة بين المنتج والسوق، السرعة تسرّع الفشل فقط.",
+        "أعد تصميم دور المؤسس وعادات الإدارة في كل مرحلة نمو.",
+        "في النمو السريع، عالج الحرائق الحاسمة فقط."
+      ]
+    }
+  },
 };
 
 const articleEssayExpansion = {
@@ -8414,6 +8493,13 @@ function getArticleSlug(article) {
     .replace(/&/g, " and ")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
+}
+
+function getArticleContentTypeLabel(article, language) {
+  if (article.contentType !== "book-summary") {
+    return "";
+  }
+  return { fa: "خلاصهٔ کتاب", en: "Book summary", ar: "ملخص كتاب" }[language] ?? "Book summary";
 }
 
 function getArticleBySlug(slug) {
@@ -9001,7 +9087,7 @@ function renderArticleArchiveCards(language) {
     return `
           <article class="article-card" data-article-topic="${category.id}">
             <div>
-              <span class="article-category-label">${escapeHtml(category.label[language])}</span>
+              <span class="article-category-label">${escapeHtml(category.label[language])}</span>${getArticleContentTypeLabel(article, language) ? ` <span class="article-content-type-label">${escapeHtml(getArticleContentTypeLabel(article, language))}</span>` : ""}
               <h3 dir="ltr"><a href="${escapeHtml(pageUrl)}">${escapeHtml(article.title)}</a></h3>
               <p>${escapeHtml(summary)}</p>
             </div>
@@ -9071,7 +9157,7 @@ function renderArticles(language) {
 
   dailyArticleContainer.innerHTML = `
     <div class="daily-article-main">
-      <p class="article-kicker">${escapeHtml(articleKicker)}</p>
+      <p class="article-kicker">${escapeHtml(articleKicker)}${getArticleContentTypeLabel(dailyArticle, language) ? ` · ${escapeHtml(getArticleContentTypeLabel(dailyArticle, language))}` : ""}</p>
       <div class="article-title-row" id="daily-article-reader">
         <h3 class="article-title" dir="ltr">${escapeHtml(dailyArticle.title)}</h3>
         <button class="article-share-button" type="button" aria-label="${escapeHtml(dictionary.articleShareLabel)}" title="${escapeHtml(dictionary.articleShareLabel)}" data-article-share="${featuredIndex}" data-share-url="${escapeHtml(shareUrl)}">
