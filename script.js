@@ -7,6 +7,7 @@ const dailyArticleContainer = document.querySelector("[data-daily-article]");
 const articleListContainer = document.querySelector("[data-article-list]");
 const articleFiltersContainer = document.querySelector("[data-article-filters]");
 const articleResultsStatus = document.querySelector("[data-article-results]");
+const articleSearchInput = document.querySelector("[data-article-search]");
 const articleAdvisor = document.querySelector("[data-article-advisor]");
 const advisorLog = articleAdvisor?.querySelector("[data-advisor-log]");
 const advisorInput = articleAdvisor?.querySelector("[data-advisor-input]");
@@ -18,6 +19,7 @@ const contentOverrideUrl = `${liveSiteUrl}content-overrides.json`;
 let publishingPlan = null;
 let selectedArticleIndex = null;
 let selectedArticleCategory = "all";
+let articleSearchQuery = "";
 
 const translations = {
   fa: {
@@ -130,6 +132,8 @@ const translations = {
     articleArchiveLabel: "آرشیو مقاله‌ها",
     articleBrowseTopicsLabel: "انتخاب موضوع",
     articleAllTopicsLabel: "همه موضوع‌ها",
+    articleSearchLabel: "جستجو در مقاله‌ها",
+    articleSearchPlaceholder: "عنوان، نویسنده یا موضوع…",
     articleCountLabel: "{count} مقاله",
     articleSourceLabel: "منبع",
     articleDateLabel: "به‌روزرسانی منظم",
@@ -283,6 +287,8 @@ const translations = {
     articleArchiveLabel: "Article archive",
     articleBrowseTopicsLabel: "Browse topics",
     articleAllTopicsLabel: "All topics",
+    articleSearchLabel: "Search articles",
+    articleSearchPlaceholder: "Title, author, or topic…",
     articleCountLabel: "{count} articles",
     articleSourceLabel: "Source",
     articleDateLabel: "Regular update",
@@ -436,6 +442,8 @@ const translations = {
     articleArchiveLabel: "أرشيف المقالات",
     articleBrowseTopicsLabel: "تصفح المواضيع",
     articleAllTopicsLabel: "كل المواضيع",
+    articleSearchLabel: "ابحث في المقالات",
+    articleSearchPlaceholder: "العنوان أو المؤلف أو الموضوع…",
     articleCountLabel: "عدد المقالات: {count}",
     articleSourceLabel: "المصدر",
     articleDateLabel: "تحديث منتظم",
@@ -9084,8 +9092,11 @@ function renderArticleArchiveCards(language) {
     const category = getArticleCategory(article);
     const summary = article.summary[language] ?? article.summary.en;
     const pageUrl = getArticlePageUrl(article, language);
+    const searchText = [article.title, article.author, article.source,
+      ...Object.values(article.tags ?? {}).flat(),
+      ...Object.values(article.summary ?? {})].join(" ").toLowerCase();
     return `
-          <article class="article-card" data-article-topic="${category.id}">
+          <article class="article-card" data-article-topic="${category.id}" data-search-text="${escapeHtml(searchText)}">
             <div>
               <span class="article-category-label">${escapeHtml(category.label[language])}</span>${getArticleContentTypeLabel(article, language) ? ` <span class="article-content-type-label">${escapeHtml(getArticleContentTypeLabel(article, language))}</span>` : ""}
               <h3 dir="ltr"><a href="${escapeHtml(pageUrl)}">${escapeHtml(article.title)}</a></h3>
@@ -9124,8 +9135,11 @@ function filterArticleArchive(categoryId, language) {
   selectedArticleCategory = categoryId;
   window.history.replaceState({ ...window.history.state, articleCategory: categoryId }, "");
   let count = 0;
+  const query = articleSearchQuery.trim().toLowerCase();
   articleListContainer?.querySelectorAll("[data-article-topic]").forEach((card) => {
-    card.hidden = categoryId !== "all" && card.dataset.articleTopic !== categoryId;
+    const matchesCategory = categoryId === "all" || card.dataset.articleTopic === categoryId;
+    const matchesQuery = !query || (card.dataset.searchText ?? "").includes(query);
+    card.hidden = !(matchesCategory && matchesQuery);
     if (!card.hidden) count += 1;
   });
   articleFiltersContainer?.querySelectorAll("[data-article-category]").forEach((button) => {
@@ -9202,6 +9216,10 @@ function renderArticles(language) {
     articleFiltersContainer.innerHTML = renderArticleFilters(language);
     articleFiltersContainer.setAttribute("aria-label", dictionary.articleBrowseTopicsLabel);
     articleFiltersContainer.hidden = false;
+  }
+  if (articleSearchInput) {
+    articleSearchInput.setAttribute("aria-label", dictionary.articleSearchLabel);
+    articleSearchInput.placeholder = dictionary.articleSearchPlaceholder;
   }
   filterArticleArchive(selectedArticleCategory, language);
 }
@@ -9632,6 +9650,11 @@ articleFiltersContainer?.addEventListener("click", (event) => {
   if (button) {
     filterArticleArchive(button.dataset.articleCategory, html.lang || "fa");
   }
+});
+
+articleSearchInput?.addEventListener("input", () => {
+  articleSearchQuery = articleSearchInput.value;
+  filterArticleArchive(selectedArticleCategory, html.lang || "fa");
 });
 
 articleListContainer?.addEventListener("click", (event) => {
