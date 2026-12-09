@@ -1,3 +1,8 @@
+/* alisodeyfi.ir — homepage styles.
+   Structure: font + design tokens, base layout, sections, article reader,
+   then dated visual passes that intentionally override earlier rules.
+   Do not reorder the passes: later rules win by cascade order.
+   Vazirmatn is the Persian/Arabic font; keep its @font-face and fallbacks. */
 @font-face {
   font-family: "Vazirmatn";
   src: url("./assets/fonts/Vazirmatn-variable.woff2") format("woff2");
