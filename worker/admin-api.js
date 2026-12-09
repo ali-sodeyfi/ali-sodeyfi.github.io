@@ -4,6 +4,7 @@ const DEFAULT_BRANCH = "main";
 const SESSION_TTL_SECONDS = 60 * 60 * 12;
 const OTP_TTL_SECONDS = 5 * 60;
 const OTP_THROTTLE_SECONDS = 60;
+const OTP_DAILY_LIMIT = 10;
 const MAX_CONTENT_BYTES = 500000;
 const MAX_REQUEST_BYTES = 600000;
 
@@ -12,6 +13,10 @@ export default {
     const corsHeaders = getCorsHeaders(request, env);
 
     if (request.method === "OPTIONS") {
+      const origin = request.headers.get("Origin") ?? "";
+      if (origin && !corsHeaders["Access-Control-Allow-Origin"]) {
+        return json({ ok: false, error: "Origin مجاز نیست." }, 403, corsHeaders);
+      }
       return new Response(null, { status: 204, headers: corsHeaders });
     }
 
@@ -24,21 +29,27 @@ export default {
       }
 
       if (route === "POST /auth/request-code") {
-        return requestLoginCode(request, env, corsHeaders);
+        return await requestLoginCode(request, env, corsHeaders);
       }
 
       if (route === "POST /auth/verify-code") {
-        return verifyLoginCode(request, env, corsHeaders);
+        return await verifyLoginCode(request, env, corsHeaders);
+      }
+
+      if (route === "POST /auth/logout") {
+        const { tokenHash } = await requireSession(request, env);
+        await env.ADMIN_AUTH.delete(`session:${tokenHash}`);
+        return json({ ok: true }, 200, corsHeaders);
       }
 
       if (route === "GET /content") {
         await requireSession(request, env);
-        return getContent(env, corsHeaders);
+        return await getContent(env, corsHeaders);
       }
 
       if (route === "POST /content") {
         await requireSession(request, env);
-        return saveContent(request, env, corsHeaders);
+        return await saveContent(request, env, corsHeaders);
       }
 
       if (route === "POST /publishing/run") {
@@ -68,7 +79,13 @@ export default {
 };
 
 async function requestLoginCode(request, env, corsHeaders) {
-  assertConfigured(env, ["ADMIN_AUTH", "OWNER_PHONE", "SESSION_SECRET"]);
+  assertConfigured(env, [
+    "ADMIN_AUTH",
+    "OWNER_PHONE",
+    "SESSION_SECRET",
+    "KAVENEGAR_API_KEY",
+    "KAVENEGAR_TEMPLATE",
+  ]);
 
   const { phone } = await readJson(request);
   const normalizedPhone = normalizeIranPhone(phone);
@@ -85,6 +102,12 @@ async function requestLoginCode(request, env, corsHeaders) {
     throw new HttpError(429, "کد قبلی تازه ارسال شده است. کمی صبر کن.");
   }
 
+  const dailyKey = `otp-daily:${ownerPhone}:${new Date().toISOString().slice(0, 10)}`;
+  const dailyCount = Number((await env.ADMIN_AUTH.get(dailyKey)) ?? 0) || 0;
+  if (dailyCount >= OTP_DAILY_LIMIT) {
+    throw new HttpError(429, "سقف روزانه ارسال کد پر شده است. فردا دوباره تلاش کن.");
+  }
+
   const code = createNumericCode();
   const hash = await hmacHex(env.SESSION_SECRET, `${ownerPhone}:${code}`);
   const expiresAt = Date.now() + OTP_TTL_SECONDS * 1000;
@@ -95,9 +118,19 @@ async function requestLoginCode(request, env, corsHeaders) {
     { expirationTtl: OTP_TTL_SECONDS },
   );
   await env.ADMIN_AUTH.put(throttleKey, "1", { expirationTtl: OTP_THROTTLE_SECONDS });
+  await env.ADMIN_AUTH.put(dailyKey, String(dailyCount + 1), {
+    expirationTtl: 24 * 60 * 60,
+  });
 
-  assertConfigured(env, ["KAVENEGAR_API_KEY", "KAVENEGAR_TEMPLATE"]);
-  await sendKavenegarOtp(ownerPhone, code, env);
+  try {
+    await sendKavenegarOtp(ownerPhone, code, env);
+  } catch (error) {
+    // A provider failure must not leave a live code behind or throttle
+    // the owner's retry for a code that was never delivered.
+    await env.ADMIN_AUTH.delete(`otp:${ownerPhone}`);
+    await env.ADMIN_AUTH.delete(throttleKey);
+    throw error;
+  }
 
   return json({ ok: true }, 200, corsHeaders);
 }
@@ -108,8 +141,9 @@ async function verifyLoginCode(request, env, corsHeaders) {
   const { phone, code } = await readJson(request);
   const normalizedPhone = normalizeIranPhone(phone);
   const ownerPhone = normalizeIranPhone(env.OWNER_PHONE);
+  const normalizedCode = normalizeDigits(code).trim();
 
-  if (normalizedPhone !== ownerPhone) {
+  if (normalizedPhone !== ownerPhone || !/^\d{6}$/.test(normalizedCode)) {
     // Same response as a wrong code so the owner number cannot be probed.
     throw new HttpError(401, "کد ورود اشتباه است.");
   }
@@ -117,16 +151,22 @@ async function verifyLoginCode(request, env, corsHeaders) {
   const otpKey = `otp:${ownerPhone}`;
   const storedOtp = await env.ADMIN_AUTH.get(otpKey, "json");
 
-  if (!storedOtp || Date.now() > storedOtp.expiresAt) {
+  if (
+    !storedOtp ||
+    typeof storedOtp.hash !== "string" ||
+    !Number.isFinite(storedOtp.expiresAt) ||
+    Date.now() > storedOtp.expiresAt
+  ) {
     throw new HttpError(401, "کد منقضی شده است.");
   }
+  storedOtp.attempts = Number(storedOtp.attempts) || 0;
 
   if (storedOtp.attempts >= 5) {
     await env.ADMIN_AUTH.delete(otpKey);
     throw new HttpError(429, "تعداد تلاش‌ها زیاد شد. دوباره کد بگیر.");
   }
 
-  const expectedHash = await hmacHex(env.SESSION_SECRET, `${ownerPhone}:${String(code).trim()}`);
+  const expectedHash = await hmacHex(env.SESSION_SECRET, `${ownerPhone}:${normalizedCode}`);
 
   if (!timingSafeEqual(expectedHash, storedOtp.hash)) {
     storedOtp.attempts += 1;
@@ -170,7 +210,11 @@ async function requireSession(request, env) {
     throw new HttpError(401, "نشست ورود منقضی شده است.");
   }
 
-  return JSON.parse(session);
+  try {
+    return { ...JSON.parse(session), tokenHash };
+  } catch {
+    throw new HttpError(401, "نشست ورود منقضی شده است.");
+  }
 }
 
 async function getContent(env, corsHeaders) {
@@ -213,12 +257,28 @@ async function saveContent(request, env, corsHeaders) {
   );
 }
 
+function githubContentPath(env) {
+  const owner = String(env.GITHUB_OWNER ?? "");
+  const repo = String(env.GITHUB_REPO ?? "");
+  const path = String(env.CONTENT_PATH || DEFAULT_CONTENT_PATH);
+  const segments = path.split("/");
+  if (
+    !/^[A-Za-z0-9_.-]+$/.test(owner) ||
+    !/^[A-Za-z0-9_.-]+$/.test(repo) ||
+    segments.some((segment) => !segment || segment === "." || segment === ".." || segment.includes("\\"))
+  ) {
+    throw new HttpError(500, "پیکربندی سرور کامل نیست.");
+  }
+  return `/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/${segments
+    .map(encodeURIComponent)
+    .join("/")}`;
+}
+
 async function readGitHubContent(env) {
-  const path = env.CONTENT_PATH || DEFAULT_CONTENT_PATH;
   const branch = env.GITHUB_BRANCH || DEFAULT_BRANCH;
   const result = await githubRequest(
     env,
-    `/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/${path}?ref=${branch}`,
+    `${githubContentPath(env)}?ref=${encodeURIComponent(branch)}`,
   );
   const text = fromBase64(String(result.content ?? "").replace(/\n/g, ""));
 
@@ -229,7 +289,6 @@ async function readGitHubContent(env) {
 }
 
 async function writeGitHubContent(env, content, sha, message) {
-  const path = env.CONTENT_PATH || DEFAULT_CONTENT_PATH;
   const branch = env.GITHUB_BRANCH || DEFAULT_BRANCH;
   const body = {
     message,
@@ -238,7 +297,7 @@ async function writeGitHubContent(env, content, sha, message) {
     branch,
   };
 
-  return githubRequest(env, `/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/${path}`, {
+  return githubRequest(env, githubContentPath(env), {
     method: "PUT",
     body: JSON.stringify(body),
   });
@@ -365,9 +424,14 @@ function validateContent(content) {
     throw new HttpError(400, "ساختار محتوا معتبر نیست.");
   }
 
+  const schemaVersion = Math.trunc(Number(content.schemaVersion));
   const normalized = {
-    schemaVersion: Number(content.schemaVersion) || 1,
-    updatedAt: content.updatedAt || new Date().toISOString(),
+    schemaVersion:
+      Number.isFinite(schemaVersion) && schemaVersion > 0 ? Math.min(schemaVersion, 1000) : 1,
+    updatedAt:
+      typeof content.updatedAt === "string" && !Number.isNaN(Date.parse(content.updatedAt))
+        ? content.updatedAt
+        : new Date().toISOString(),
     translations: {
       fa: sanitizeTranslationMap(content.translations?.fa),
       en: sanitizeTranslationMap(content.translations?.en),
@@ -430,7 +494,10 @@ function normalizePublishing(publishing) {
     : [];
 
   return {
-    timezone: typeof publishing.timezone === "string" ? publishing.timezone : "Asia/Tehran",
+    timezone:
+      typeof publishing.timezone === "string" && /^[A-Za-z0-9_+/-]{1,64}$/.test(publishing.timezone)
+        ? publishing.timezone
+        : "Asia/Tehran",
     queue,
     history,
   };
@@ -443,14 +510,21 @@ function normalizePublishingItem(item) {
     return null;
   }
 
+  const channel = String(item.channel ?? "site");
+  const target = String(item.target ?? "site");
+  const status = String(item.status ?? "scheduled");
   const normalized = {
-    id: String(item.id ?? `${item.channel ?? "item"}-${publishAt}`),
-    channel: String(item.channel ?? "site"),
-    target: String(item.target ?? "site"),
-    articleSlug: String(item.articleSlug ?? ""),
+    id: String(item.id ?? `${channel}-${publishAt}`).slice(0, 240),
+    channel: /^[a-z0-9-]{1,40}$/.test(channel) ? channel : "site",
+    target: /^[a-z0-9-]{1,40}$/.test(target) ? target : "site",
+    articleSlug: String(item.articleSlug ?? "").slice(0, 240),
     publishAt,
-    status: String(item.status ?? "scheduled"),
+    status: /^[a-z0-9/-]{1,40}$/.test(status) ? status : "scheduled",
   };
+
+  if (typeof item.note === "string" && item.note) {
+    normalized.note = item.note.slice(0, 1000);
+  }
 
   if (item.publishedAt && !Number.isNaN(Date.parse(String(item.publishedAt)))) {
     normalized.publishedAt = String(item.publishedAt);
@@ -462,17 +536,17 @@ function normalizePublishingItem(item) {
 
   if (item.title && typeof item.title === "object" && !Array.isArray(item.title)) {
     normalized.title = {
-      fa: String(item.title.fa ?? ""),
-      en: String(item.title.en ?? ""),
-      ar: String(item.title.ar ?? ""),
+      fa: String(item.title.fa ?? "").slice(0, 500),
+      en: String(item.title.en ?? "").slice(0, 500),
+      ar: String(item.title.ar ?? "").slice(0, 500),
     };
   }
 
   if (item.body && typeof item.body === "object" && !Array.isArray(item.body)) {
     normalized.body = {
-      fa: String(item.body.fa ?? ""),
-      en: String(item.body.en ?? ""),
-      ar: String(item.body.ar ?? ""),
+      fa: String(item.body.fa ?? "").slice(0, 10000),
+      en: String(item.body.en ?? "").slice(0, 10000),
+      ar: String(item.body.ar ?? "").slice(0, 10000),
     };
   }
 
@@ -482,7 +556,7 @@ function normalizePublishingItem(item) {
 async function readJson(request) {
   const contentType = request.headers.get("Content-Type") ?? "";
 
-  if (!contentType.includes("application/json")) {
+  if (contentType.split(";")[0].trim().toLowerCase() !== "application/json") {
     throw new HttpError(415, "Content-Type باید application/json باشد.");
   }
 
@@ -496,11 +570,16 @@ async function readJson(request) {
     throw new HttpError(413, "حجم درخواست بیش از حد بزرگ است.");
   }
 
+  let parsed;
   try {
-    return JSON.parse(text);
+    parsed = JSON.parse(text);
   } catch {
     throw new HttpError(400, "بدنه درخواست JSON معتبر نیست.");
   }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    throw new HttpError(400, "بدنه درخواست JSON معتبر نیست.");
+  }
+  return parsed;
 }
 
 function getCorsHeaders(request, env) {
@@ -509,15 +588,16 @@ function getCorsHeaders(request, env) {
     .split(",")
     .map((item) => item.trim())
     .filter(Boolean);
-  const allowedOrigin = allowedOrigins.includes(origin) ? origin : allowedOrigins[0];
-
-  return {
-    "Access-Control-Allow-Origin": allowedOrigin,
+  const headers = {
     "Access-Control-Allow-Headers": "Authorization, Content-Type",
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
     "Access-Control-Max-Age": "86400",
     Vary: "Origin",
   };
+  if (allowedOrigins.includes(origin)) {
+    headers["Access-Control-Allow-Origin"] = origin;
+  }
+  return headers;
 }
 
 function json(data, status = 200, headers = {}) {
@@ -540,8 +620,14 @@ function assertConfigured(env, keys) {
   });
 }
 
+function normalizeDigits(value) {
+  return String(value ?? "")
+    .replace(/[۰-۹]/g, (digit) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(digit)))
+    .replace(/[٠-٩]/g, (digit) => String("٠١٢٣٤٥٦٧٨٩".indexOf(digit)));
+}
+
 function normalizeIranPhone(value) {
-  const raw = String(value ?? "").trim().replace(/[^\d+]/g, "");
+  const raw = normalizeDigits(value).trim().replace(/[^\d+]/g, "");
 
   if (raw.startsWith("+98")) {
     return `0${raw.slice(3)}`;

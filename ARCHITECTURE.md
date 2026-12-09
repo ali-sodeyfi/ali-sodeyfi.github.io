@@ -212,7 +212,7 @@ Node's built-in test runner; shared setup lives in
 node --test scripts/*.test.mjs
 ```
 
-As of 2026-12-09 the suite is 140 tests in 32 files (snapshot kept in
+As of 2026-12-09 the suite is 146 tests in 33 files (snapshot kept in
 sync by `scripts/docs-audit.test.mjs`). Coverage includes:
 catalog/essay completeness and content quality, categories, archive
 search and runtime behavior (filtering, reader fallback/escaping, essay

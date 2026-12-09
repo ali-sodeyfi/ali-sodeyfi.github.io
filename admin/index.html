@@ -54,8 +54,8 @@
             کد پیامکی
             <input autocomplete="one-time-code" name="code" aria-describedby="auth-status" data-code-input inputmode="numeric" maxlength="6" placeholder="123456" />
           </label>
-          <button class="button" type="submit">ورود به داشبورد</button>
-          <p class="status" id="auth-status" data-auth-status aria-live="polite"></p>
+          <button class="button" type="submit" data-verify-code>ورود به داشبورد</button>
+          <p class="status" id="auth-status" data-auth-status aria-live="polite" aria-atomic="true"></p>
         </form>
       </section>
 
@@ -63,12 +63,13 @@
         <div class="editor-topbar">
           <div>
             <p class="eyebrow">Content editor</p>
-            <h2>متن‌های برند شخصی</h2>
+            <h2 tabindex="-1" data-editor-title>متن‌های برند شخصی</h2>
             <p class="editor-note">صف انتشار در <code>publishing.queue</code> نگه‌داری می‌شود؛ تاریخ‌ها را با زمان تهران بنویس.</p>
           </div>
           <div class="editor-actions">
             <button class="button" type="button" data-reload-content>بارگذاری دوباره</button>
             <button class="button primary" type="button" data-save-content>ذخیره روی سایت</button>
+            <button class="button" type="button" data-logout>خروج</button>
           </div>
         </div>
 
@@ -86,7 +87,7 @@
           <button class="button" type="button" data-apply-raw>اعمال JSON روی فرم</button>
         </details>
 
-        <p class="status" data-editor-status aria-live="polite"></p>
+        <p class="status" data-editor-status aria-live="polite" aria-atomic="true"></p>
       </section>
     </main>
 

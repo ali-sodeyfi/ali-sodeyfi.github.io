@@ -1,5 +1,11 @@
 const config = window.ADMIN_CONFIG ?? {};
-const apiBase = String(config.apiBase ?? "").replace(/\/+$/, "");
+const configuredApiBase = String(config.apiBase ?? "").replace(/\/+$/, "");
+// The session token must never be sent to a plaintext or unexpected API.
+const apiBase =
+  configuredApiBase.startsWith("https://") ||
+  /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(configuredApiBase)
+    ? configuredApiBase
+    : "";
 
 const setupPanel = document.querySelector("[data-setup-panel]");
 const authPanel = document.querySelector("[data-auth-panel]");
@@ -15,6 +21,9 @@ const rawJson = document.querySelector("[data-raw-json]");
 const saveButton = document.querySelector("[data-save-content]");
 const reloadButton = document.querySelector("[data-reload-content]");
 const applyRawButton = document.querySelector("[data-apply-raw]");
+const logoutButton = document.querySelector("[data-logout]");
+const editorTitle = document.querySelector("[data-editor-title]");
+const verifyButton = document.querySelector("[data-verify-code]");
 const languageButtons = document.querySelectorAll("[data-editor-lang]");
 
 const languages = ["fa", "en", "ar"];
@@ -97,7 +106,33 @@ const editableGroups = [
 
 const longFieldPattern = /(Body|Lead|Thesis|Intro|Caption|Description|brief|footerText|metaDescription)/i;
 let activeLanguage = "fa";
-let sessionToken = sessionStorage.getItem("admin-session-token") ?? "";
+
+// sessionStorage can throw in private/sandboxed contexts; the panel must
+// still boot (the token simply will not survive a reload there).
+const safeSessionStorage = {
+  get(key) {
+    try {
+      return sessionStorage.getItem(key) ?? "";
+    } catch {
+      return "";
+    }
+  },
+  set(key, value) {
+    try {
+      sessionStorage.setItem(key, value);
+    } catch {
+      // Keep the in-memory token only.
+    }
+  },
+  remove(key) {
+    try {
+      sessionStorage.removeItem(key);
+    } catch {
+      // Nothing persisted to remove.
+    }
+  },
+};
+let sessionToken = safeSessionStorage.get("admin-session-token");
 let content = createEmptyContent();
 
 function createEmptyContent() {
@@ -140,15 +175,32 @@ function ensureContentShape(value) {
     next.schemaVersion = Number(value.schemaVersion) || 1;
     next.updatedAt = value.updatedAt ?? null;
     languages.forEach((language) => {
-      next.translations[language] = {
-        ...(value.translations?.[language] ?? {}),
-      };
+      const source = value.translations?.[language];
+      next.translations[language] = {};
+      if (source && typeof source === "object" && !Array.isArray(source)) {
+        Object.entries(source).forEach(([key, entry]) => {
+          if (
+            typeof entry === "string" &&
+            !["__proto__", "constructor", "prototype"].includes(key)
+          ) {
+            next.translations[language][key] = entry;
+          }
+        });
+      }
     });
     if (value.publishing && typeof value.publishing === "object" && !Array.isArray(value.publishing)) {
       next.publishing = {
         timezone: typeof value.publishing.timezone === "string" ? value.publishing.timezone : "Asia/Tehran",
-        queue: Array.isArray(value.publishing.queue) ? [...value.publishing.queue] : [],
-        history: Array.isArray(value.publishing.history) ? [...value.publishing.history] : [],
+        queue: Array.isArray(value.publishing.queue)
+          ? value.publishing.queue.filter(
+              (item) => item && typeof item === "object" && !Array.isArray(item),
+            )
+          : [],
+        history: Array.isArray(value.publishing.history)
+          ? value.publishing.history.filter(
+              (item) => item && typeof item === "object" && !Array.isArray(item),
+            )
+          : [],
       };
     }
   }
@@ -178,11 +230,12 @@ function renderForm() {
           const fieldId = `field-${activeLanguage}-${key}`;
           const isLong = longFieldPattern.test(key);
 
+          const direction = activeLanguage === "en" ? "ltr" : "rtl";
           if (isLong) {
             return `
               <label for="${fieldId}">
                 ${escapeHtml(label)}
-                <textarea id="${fieldId}" data-field-key="${escapeHtml(key)}">${escapeHtml(value)}</textarea>
+                <textarea id="${fieldId}" name="${escapeHtml(key)}" lang="${activeLanguage}" dir="${direction}" autocomplete="off" data-field-key="${escapeHtml(key)}">${escapeHtml(value)}</textarea>
               </label>
             `;
           }
@@ -190,7 +243,7 @@ function renderForm() {
           return `
             <label for="${fieldId}">
               ${escapeHtml(label)}
-              <input id="${fieldId}" data-field-key="${escapeHtml(key)}" value="${escapeHtml(value)}" />
+              <input id="${fieldId}" name="${escapeHtml(key)}" lang="${activeLanguage}" dir="${direction}" autocomplete="off" data-field-key="${escapeHtml(key)}" value="${escapeHtml(value)}" />
             </label>
           `;
         })
@@ -241,14 +294,29 @@ async function requestApi(path, options = {}) {
     headers.set("Authorization", `Bearer ${sessionToken}`);
   }
 
-  const response = await fetch(`${apiBase}${path}`, {
-    ...options,
-    headers,
-  });
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 20000);
+  let response;
+  try {
+    response = await fetch(`${apiBase}${path}`, {
+      ...options,
+      headers,
+      signal: controller.signal,
+    });
+  } catch (error) {
+    if (error?.name === "AbortError") {
+      throw new Error("پاسخ سرور طول کشید. دوباره تلاش کن.");
+    }
+    throw error;
+  } finally {
+    clearTimeout(timeout);
+  }
   const payload = await response.json().catch(() => ({}));
 
   if (!response.ok) {
-    throw new Error(payload.error ?? "درخواست انجام نشد.");
+    const error = new Error(payload.error ?? "درخواست انجام نشد.");
+    error.status = response.status;
+    throw error;
   }
 
   return payload;
@@ -266,7 +334,46 @@ async function loadLocalContent() {
   return response.json();
 }
 
-async function loadContent() {
+function showAuthPanel(message) {
+  sessionToken = "";
+  safeSessionStorage.remove("admin-session-token");
+  editorShell.hidden = true;
+  authPanel.hidden = false;
+  if (message) {
+    setStatus(authStatus, message, true);
+  }
+  phoneInput?.focus();
+}
+
+function handleUnauthorized(error) {
+  if (error?.status !== 401) {
+    return false;
+  }
+  showAuthPanel("نشست ورود منقضی شده است. دوباره وارد شو.");
+  return true;
+}
+
+async function logout() {
+  const token = sessionToken;
+  showAuthPanel("");
+  setStatus(authStatus, "خارج شدی.");
+  if (apiBase && token) {
+    try {
+      await fetch(`${apiBase}/auth/logout`, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/json",
+        },
+        body: "{}",
+      });
+    } catch {
+      // Local sign-out already happened; the server session expires anyway.
+    }
+  }
+}
+
+async function loadContent({ focusEditor = false } = {}) {
   setStatus(editorStatus, "در حال بارگذاری محتوا...");
 
   try {
@@ -277,12 +384,21 @@ async function loadContent() {
     content = ensureContentShape(payload.content ?? payload);
     renderForm();
     editorShell.hidden = false;
+    if (focusEditor) {
+      editorTitle?.focus();
+    }
     setStatus(
       editorStatus,
       apiBase ? "محتوا آماده و قابل ذخیره است." : "حالت محلی: برای ذخیره واقعی، backend را تنظیم کن.",
       !apiBase,
     );
   } catch (error) {
+    if (handleUnauthorized(error)) {
+      return;
+    }
+    // Keep reload/logout reachable instead of stranding the user on a
+    // hidden editor with the error message inside it.
+    editorShell.hidden = false;
     setStatus(editorStatus, error.message, true);
   }
 }
@@ -331,6 +447,9 @@ async function verifyLogin(event) {
   codeInput.removeAttribute("aria-invalid");
 
   setStatus(authStatus, "در حال بررسی کد...");
+  if (verifyButton) {
+    verifyButton.disabled = true;
+  }
 
   try {
     const payload = await requestApi("/auth/verify-code", {
@@ -338,12 +457,16 @@ async function verifyLogin(event) {
       body: JSON.stringify({ phone, code }),
     });
     sessionToken = payload.token;
-    sessionStorage.setItem("admin-session-token", sessionToken);
+    safeSessionStorage.set("admin-session-token", sessionToken);
     authPanel.hidden = true;
-    await loadContent();
+    await loadContent({ focusEditor: true });
     setStatus(authStatus, "");
   } catch (error) {
     setStatus(authStatus, error.message, true);
+  } finally {
+    if (verifyButton) {
+      verifyButton.disabled = false;
+    }
   }
 }
 
@@ -356,6 +479,9 @@ async function saveContent() {
   content.updatedAt = new Date().toISOString();
   syncRawJson();
   saveButton.disabled = true;
+  if (reloadButton) {
+    reloadButton.disabled = true;
+  }
   setStatus(editorStatus, "در حال ذخیره روی GitHub...");
 
   try {
@@ -369,9 +495,14 @@ async function saveContent() {
       payload.commitUrl ? `ذخیره شد. Commit: ${payload.commitUrl}` : "ذخیره شد.",
     );
   } catch (error) {
-    setStatus(editorStatus, error.message, true);
+    if (!handleUnauthorized(error)) {
+      setStatus(editorStatus, error.message, true);
+    }
   } finally {
     saveButton.disabled = false;
+    if (reloadButton) {
+      reloadButton.disabled = false;
+    }
   }
 }
 
@@ -399,9 +530,18 @@ contentForm?.addEventListener("input", (event) => {
 
 languageButtons.forEach((button) => {
   button.addEventListener("click", () => {
-    activeLanguage = button.dataset.editorLang ?? "fa";
+    const language = button.dataset.editorLang;
+    if (!languages.includes(language)) {
+      return;
+    }
+    activeLanguage = language;
     renderForm();
   });
+});
+
+// Enter inside a single-line field must not submit/reload and lose edits.
+contentForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
 });
 
 requestCodeButton?.addEventListener("click", requestLoginCode);
@@ -409,12 +549,16 @@ authForm?.addEventListener("submit", verifyLogin);
 saveButton?.addEventListener("click", saveContent);
 reloadButton?.addEventListener("click", loadContent);
 applyRawButton?.addEventListener("click", applyRawJson);
+logoutButton?.addEventListener("click", logout);
 
 async function bootDashboard() {
   if (!apiBase) {
     setupPanel.hidden = false;
     authPanel.hidden = true;
     saveButton.disabled = true;
+    if (logoutButton) {
+      logoutButton.hidden = true;
+    }
     await loadContent();
     return;
   }

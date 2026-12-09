@@ -111,7 +111,7 @@ code {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 2.6rem;
+  min-height: 2.75rem;
   padding: 0.55rem 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -130,7 +130,14 @@ code {
 .button:focus-visible {
   transform: translateY(-1px);
   border-color: var(--ink);
-  outline: none;
+}
+
+.site-link:focus-visible,
+.button:focus-visible,
+.language-tabs button:focus-visible,
+.raw-panel summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .button.primary {
@@ -187,7 +194,6 @@ textarea {
   border-radius: var(--radius);
   background: var(--paper);
   color: var(--ink);
-  outline: none;
 }
 
 input {
@@ -202,9 +208,15 @@ textarea {
   resize: vertical;
 }
 
+input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
 input:focus,
 textarea:focus {
   border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-soft) 82%, transparent);
 }
 
@@ -258,7 +270,7 @@ textarea:focus {
 
 .language-tabs button {
   flex: 1 1 8rem;
-  min-height: 2.45rem;
+  min-height: 2.75rem;
   border: 0;
   border-radius: 999px;
   background: transparent;
@@ -272,7 +284,6 @@ textarea:focus {
 .language-tabs button:focus-visible {
   background: var(--paper);
   color: var(--ink);
-  outline: none;
 }
 
 .field-group {
@@ -298,6 +309,9 @@ textarea:focus {
 }
 
 .raw-panel summary {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
   cursor: pointer;
   color: var(--accent);
   font-weight: 900;
@@ -340,5 +354,27 @@ textarea:focus {
   .site-link,
   .button {
     width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-link,
+  .button {
+    transition: none;
+  }
+
+  .site-link:hover,
+  .button:hover {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .site-link,
+  .button,
+  input,
+  textarea,
+  .language-tabs button[aria-pressed="true"] {
+    border: 1px solid ButtonText;
   }
 }
