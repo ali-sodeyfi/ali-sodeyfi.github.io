@@ -18,6 +18,19 @@ const homepagePath = join(siteRoot, "index.html");
 const stylesheetVersion = "20260924-title-wrap";
 const feedbackEmail = "Sodeyfi.ali@gmail.com";
 
+function getDictionary(data, language) {
+  return data.translations[language] ?? data.translations.fa;
+}
+
+function getDirection(language) {
+  return language === "en" ? "ltr" : "rtl";
+}
+
+function getOgLocale(language) {
+  return { fa: "fa_IR", en: "en_US", ar: "ar_EG" }[language] ?? "fa_IR";
+}
+
+// --- Escaping and URL helpers ---
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (character) => {
     const entities = {
@@ -56,6 +69,7 @@ function isFutureScheduled(data, article) {
   return data.futureScheduledSlugs?.has(data.getArticleSlug(article));
 }
 
+// --- Localized homepage rendering ---
 function renderStaticArticleLinks(data, language) {
   let cards = data.renderArticleArchiveCards(language);
   for (const slug of data.futureScheduledSlugs ?? []) {
@@ -80,10 +94,10 @@ function replaceMetaContent(html, selector, value) {
 }
 
 function renderLocalizedHomepage(source, data, language) {
-  const dictionary = data.translations[language] ?? data.translations.fa;
+  const dictionary = getDictionary(data, language);
   const canonicalUrl = getHomepageUrl(language);
-  const locale = language === "en" ? "en_US" : language === "ar" ? "ar_EG" : "fa_IR";
-  const direction = language === "en" ? "ltr" : "rtl";
+  const locale = getOgLocale(language);
+  const direction = getDirection(language);
   let html = injectStaticArticleLinks(source, data, language)
     .replace('<html lang="fa" dir="rtl">', `<html lang="${language}" dir="${direction}">`)
     .replace(/(href|src)="\.\//g, '$1="../');
@@ -152,6 +166,7 @@ function renderLocalizedHomepage(source, data, language) {
   return cleanTrailingWhitespace(html);
 }
 
+// --- Loading site data by evaluating script.js in a VM sandbox ---
 function getSiteData(source, articleEssays, articleCatalog) {
   const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + `
 articleCatalog = globalThis.__injectedCatalog;` + `
@@ -222,6 +237,7 @@ globalThis.__articlePageData = {
   return { ...context.__articlePageData, articleEssays, articleCatalog };
 }
 
+// --- Article page rendering ---
 function getEssay(data, article, language) {
   const essay =
     data.articleEssays[article.title]?.[language] ??
@@ -272,7 +288,7 @@ function renderTakeaways(takeaways, label) {
 }
 
 function renderArticleFeedback(data, article, language) {
-  const dictionary = data.translations[language] ?? data.translations.fa;
+  const dictionary = getDictionary(data, language);
   const slug = data.getArticleSlug(article);
   const feedbackUrl = getArticleUrl(slug, language);
   const feedbackKey = `article-feedback:${slug}:${language}`;
@@ -396,14 +412,14 @@ function truncateMetaDescription(value, limit = 165) {
 }
 
 function getPageHtml(data, article, language) {
-  const dictionary = data.translations[language] ?? data.translations.fa;
+  const dictionary = getDictionary(data, language);
   const essay = getEssay(data, article, language);
   const slug = data.getArticleSlug(article);
   const canonicalUrl = getArticleUrl(slug, language);
   const title = getPageTitle(article, language, dictionary);
   const description = article.seoDescription?.[language] ?? article.summary[language] ?? article.summary.en;
   const metaDescription = truncateMetaDescription(description);
-  const direction = language === "en" ? "ltr" : "rtl";
+  const direction = getDirection(language);
   const sourceLabel = dictionary.articleReadLabel ?? "Original source";
   const homeLabel =
     language === "fa"
@@ -626,6 +642,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
 `;
 }
 
+// --- Sitemap, topic pages and RSS feeds ---
 function buildSitemap(data, dates) {
   const urls = [
     `${siteUrl}/`,
@@ -673,7 +690,7 @@ function getTopicPageHtml(data, category, language) {
     en: `Ali Sodeyfi's notes on ${label}: concise, practical summaries and takeaways for building better companies and products.`,
     ar: `ملاحظات علي صديفي حول ${label}: ملخصات موجزة وعملية لبناء شركات ومنتجات أفضل.`,
   }[language];
-  const direction = language === "en" ? "ltr" : "rtl";
+  const direction = getDirection(language);
   const canonicalUrl = getTopicUrl(category.id, language);
   const alternates = ["fa", "en", "ar", "x-default"].map((l) =>
     `    <link rel="alternate" hreflang="${l}" href="${getTopicUrl(category.id, l === "x-default" ? "fa" : l)}" />`).join("\n");
@@ -755,6 +772,7 @@ ${items}
 `;
 }
 
+// --- Entry point ---
 async function main() {
   const source = await readFile(scriptPath, "utf8");
   const homepageSource = await readFile(homepagePath, "utf8");

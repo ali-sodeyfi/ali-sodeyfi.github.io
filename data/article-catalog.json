@@ -5436,5 +5436,1248 @@
   "title": "When Coffee and Kale Compete",
   "url": "https://vromansbookstore.com/book/9781534873063",
   "year": "2018"
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "fa": "سلیقه برای سازندگان؛ چرا زیبایی در کار خوب مهم است",
+   "en": "Taste for Makers: Why Beauty Matters in Good Work",
+   "ar": "الذوق للصانعين: لماذا يهم الجمال في العمل الجيد"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "fa": "سلیقه مهارتی آموختنی برای تشخیص کار خوب است؛ سادگی، دوام و حل مسئله درست نشانه‌های آن‌اند.",
+   "en": "Taste is a learnable sense for good work: simplicity, durability, and solving the right problem.",
+   "ar": "الذوق حس قابل للتعلم للعمل الجيد: البساطة والدوام وحل المشكلة الصحيحة."
+  },
+  "tags": {
+   "fa": [
+    "سلیقه",
+    "طراحی",
+    "ساختن"
+   ],
+   "en": [
+    "taste",
+    "design",
+    "making"
+   ],
+   "ar": [
+    "الذوق",
+    "التصميم",
+    "الصنع"
+   ]
+  },
+  "title": "Taste for Makers",
+  "url": "https://www.paulgraham.com/taste.html",
+  "year": 2002
+ },
+ {
+  "author": "Lenny Rachitsky",
+  "category": "growth",
+  "seoTitle": {
+   "ar": "كيف حصلت التطبيقات الكبرى على أول 1000 مستخدم؟",
+   "en": "How Big Consumer Apps Got Their First 1,000 Users",
+   "fa": "اپ‌های بزرگ اولین ۱۰۰۰ کاربر را چطور گرفتند؟"
+  },
+  "source": "Lenny's Newsletter",
+  "summary": {
+   "ar": "غالباً كسبت التطبيقات الكبرى مستخدميها الأوائل عبر مسار واحد مركز وتواصل مباشر مع جمهور ضيق.",
+   "en": "Big consumer apps usually won early users through one focused route and direct, unscalable contact with a narrow audience.",
+   "fa": "بررسی تجربه اپ‌های مصرفی بزرگ نشان می‌دهد شروع رشد معمولاً با یک مسیر متمرکز و حضور مستقیم کنار کاربر ساخته می‌شود."
+  },
+  "tags": {
+   "ar": [
+    "النمو",
+    "المستخدمون الأوائل",
+    "اكتساب المستخدمين"
+   ],
+   "en": [
+    "growth",
+    "early users",
+    "acquisition"
+   ],
+   "fa": [
+    "رشد",
+    "کاربر اولیه",
+    "جذب کاربر"
+   ]
+  },
+  "title": "How the biggest consumer apps got their first 1,000 users",
+  "url": "https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got",
+  "year": 2020
+ },
+ {
+  "author": "Reed Hastings and Patty McCord",
+  "category": "leadership",
+  "seoTitle": {
+   "fa": "سند فرهنگ نتفلیکس؛ آزادی و مسئولیت",
+   "en": "Netflix Culture Deck: Freedom and Responsibility",
+   "ar": "وثيقة ثقافة نتفليكس: الحرية والمسؤولية"
+  },
+  "source": "Netflix",
+  "summary": {
+   "fa": "فرهنگ نتفلیکس آزادی را با مسئولیت، صراحت و تراکم استعداد پیوند می‌زند و کنترل فرایندی را کم می‌کند.",
+   "en": "Netflix links freedom with responsibility, candor, and talent density while reducing process control.",
+   "ar": "تربط نتفليكس الحرية بالمسؤولية والصراحة وكثافة المواهب مع تقليل التحكم الإجرائي."
+  },
+  "tags": {
+   "fa": [
+    "فرهنگ سازمانی",
+    "رهبری",
+    "استعداد"
+   ],
+   "en": [
+    "company culture",
+    "leadership",
+    "talent"
+   ],
+   "ar": [
+    "ثقافة الشركة",
+    "القيادة",
+    "المواهب"
+   ]
+  },
+  "title": "Netflix Culture: Freedom & Responsibility",
+  "url": "https://jobs.netflix.com/culture",
+  "year": 2009
+ },
+ {
+  "author": "Aaron Harris",
+  "category": "funding",
+  "seoTitle": {
+   "fa": "جذب سرمایه بذری؛ جلسه با سرمایه‌گذار را چطور بگیریم؟",
+   "en": "Seed Fundraising: Getting Investor Meetings That Convert",
+   "ar": "جولة البذرة: كيف تحصل على اجتماعات مع المستثمرين؟"
+  },
+  "source": "Y Combinator",
+  "summary": {
+   "fa": "جذب سرمایه یک فرایند متمرکز است: آماده‌سازی، معرفی گرم، روایت روشن و بستن سریع دور.",
+   "en": "Fundraising works as a focused process: preparation, warm intros, a clear story and a fast close.",
+   "ar": "جمع التمويل عملية مركزة: تحضير وتعريفات دافئة وقصة واضحة وإغلاق سريع."
+  },
+  "tags": {
+   "fa": [
+    "جذب سرمایه",
+    "سرمایه بذری",
+    "سرمایه‌گذار"
+   ],
+   "en": [
+    "fundraising",
+    "seed round",
+    "investors"
+   ],
+   "ar": [
+    "جمع التمويل",
+    "جولة البذرة",
+    "المستثمرون"
+   ]
+  },
+  "title": "How to Get Meetings with Investors and Raise Money by Aaron Harris",
+  "url": "https://www.ycombinator.com/blog/how-to-get-meetings-with-investors-and-raise-money-by-aaron-harris/",
+  "year": 2018
+ },
+ {
+  "author": "Chip Heath and Dan Heath",
+  "bookTitle": "Made to Stick: Why Some Ideas Survive and Others Die",
+  "category": "growth",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Made to Stick: أفكار تبقى في الذاكرة",
+   "en": "Made to Stick Summary: Ideas People Remember",
+   "fa": "خلاصه کتاب Made to Stick؛ ایده‌هایی که در ذهن می‌مانند"
+  },
+  "source": "Random House",
+  "summary": {
+   "ar": "لماذا تبقى بعض الرسائل: البساطة والوضوح والعاطفة والقصة في خدمة النمو.",
+   "en": "Why some messages endure: simplicity, concreteness, emotion and story in service of growth.",
+   "fa": "چرا بعضی پیام‌ها می‌مانند و بعضی فراموش می‌شوند؛ سادگی، عینیت، احساس و داستان در خدمت رشد."
+  },
+  "tags": {
+   "ar": [
+    "الرسائل",
+    "النمو",
+    "السرد"
+   ],
+   "en": [
+    "messaging",
+    "growth",
+    "storytelling"
+   ],
+   "fa": [
+    "پیام‌رسانی",
+    "رشد",
+    "داستان‌سرایی"
+   ]
+  },
+  "title": "Made to Stick",
+  "url": "https://www.penguinrandomhouse.com/books/77687/made-to-stick-by-chip-heath-and-dan-heath/",
+  "year": 2007
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "fa": "آنچه کاش زودتر می‌دانستید؛ راهی برای انتخاب مسیر",
+   "en": "What You'll Wish You'd Known: Choosing a Direction",
+   "ar": "ما ستتمنى لو عرفته مبكرا: اختيار الاتجاه"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "fa": "لازم نیست از ابتدا مسیر زندگی معلوم باشد؛ کنجکاوی، کار واقعی و پرهیز از پرستیژ راه را روشن می‌کند.",
+   "en": "You need not know your life path early; curiosity, real work, and avoiding prestige clarify it.",
+   "ar": "لا يلزم معرفة مسار الحياة مبكرا؛ الفضول والعمل الحقيقي وتجنب المكانة يوضحانه."
+  },
+  "tags": {
+   "fa": [
+    "انتخاب مسیر",
+    "کنجکاوی",
+    "یادگیری"
+   ],
+   "en": [
+    "direction",
+    "curiosity",
+    "learning"
+   ],
+   "ar": [
+    "الاتجاه",
+    "الفضول",
+    "التعلم"
+   ]
+  },
+  "title": "What You'll Wish You'd Known",
+  "url": "https://www.paulgraham.com/hs.html",
+  "year": 2005
+ },
+ {
+  "author": "Brian Balfour",
+  "category": "growth",
+  "seoTitle": {
+   "ar": "لماذا الاحتفاظ بالمستخدم هو ملك النمو؟",
+   "en": "Why Retention Is King of Growth Strategy",
+   "fa": "چرا نگهداشت کاربر پادشاه رشد است؟"
+  },
+  "source": "OpenView",
+  "summary": {
+   "ar": "يؤثر الاحتفاظ في الاكتساب والإيراد والإحالات واسترداد التكلفة، فهو أساس النمو المستدام.",
+   "en": "Retention shapes acquisition, revenue, referrals and payback, making it the foundation of sustainable growth.",
+   "fa": "نگهداشت فقط یک شاخص نیست؛ کیفیت آن بر جذب، درآمد، ارجاع و سرعت بازگشت هزینه جذب اثر می‌گذارد."
+  },
+  "tags": {
+   "ar": [
+    "الاحتفاظ",
+    "النمو",
+    "دورة حياة المستخدم"
+   ],
+   "en": [
+    "retention",
+    "growth",
+    "user lifecycle"
+   ],
+   "fa": [
+    "نگهداشت",
+    "رشد",
+    "چرخه عمر کاربر"
+   ]
+  },
+  "title": "Why Retention is King of Growth Strategy",
+  "url": "https://openviewpartners.com/blog/retention-optimization-is-king-of-growth-strategy/",
+  "year": 2015
+ },
+ {
+  "author": "First Round Review",
+  "category": "leadership",
+  "seoTitle": {
+   "fa": "۲۵ ریزعادت مدیران اثرگذار",
+   "en": "The 25 Micro-Habits of High-Impact Managers",
+   "ar": "25 عادة صغيرة للمديرين ذوي الأثر الكبير"
+  },
+  "source": "First Round Review",
+  "summary": {
+   "fa": "مدیریت اثرگذار از عادت‌های کوچک روزانه ساخته می‌شود؛ اعتماد، گوش دادن، بازخورد و پیگیری مداوم.",
+   "en": "High-impact management grows from small daily habits: trust, listening, feedback, and steady follow-through.",
+   "ar": "تنمو الإدارة المؤثرة من عادات يومية صغيرة: الثقة والإنصات والتغذية الراجعة والمتابعة الثابتة."
+  },
+  "tags": {
+   "fa": [
+    "مدیریت",
+    "عادت",
+    "اعتماد"
+   ],
+   "en": [
+    "management",
+    "habits",
+    "trust"
+   ],
+   "ar": [
+    "الإدارة",
+    "العادات",
+    "الثقة"
+   ]
+  },
+  "title": "The 25 Micro-Habits of High-Impact Managers",
+  "url": "https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/",
+  "year": 2021
+ },
+ {
+  "author": "Jeff Jordan, Anu Hariharan, Frank Chen and Preethi Kasireddy",
+  "category": "funding",
+  "seoTitle": {
+   "fa": "۱۶ شاخص استارتاپی که سرمایه‌گذار واقعاً می‌خواند",
+   "en": "16 Startup Metrics Investors Actually Read",
+   "ar": "١٦ مقياسا للشركات الناشئة يقرأها المستثمر فعلا"
+  },
+  "source": "Andreessen Horowitz (a16z)",
+  "summary": {
+   "fa": "تعریف دقیق شاخص‌ها، از درآمد تکرارشونده تا ریزش، زبان مشترک بنیان‌گذار و سرمایه‌گذار است.",
+   "en": "Precise metric definitions, from recurring revenue to churn, create a shared founder-investor language.",
+   "ar": "تعريف المقاييس بدقة، من الإيراد المتكرر إلى التسرب، يخلق لغة مشتركة بين المؤسس والمستثمر."
+  },
+  "tags": {
+   "fa": [
+    "شاخص استارتاپی",
+    "درآمد تکرارشونده",
+    "نرخ ریزش"
+   ],
+   "en": [
+    "startup metrics",
+    "recurring revenue",
+    "churn"
+   ],
+   "ar": [
+    "مقاييس الشركات الناشئة",
+    "الإيراد المتكرر",
+    "التسرب"
+   ]
+  },
+  "title": "16 Startup Metrics",
+  "url": "https://a16z.com/16-startup-metrics/",
+  "year": 2015
+ },
+ {
+  "author": "Chip Heath and Dan Heath",
+  "bookTitle": "Switch: How to Change Things When Change Is Hard",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Switch: قيادة التغيير حين يكون صعبا",
+   "en": "Switch Summary: Leading Change When Change Is Hard",
+   "fa": "خلاصه کتاب Switch؛ رهبری تغییر وقتی تغییر سخت است"
+  },
+  "source": "Broadway Books",
+  "summary": {
+   "ar": "التغيير الدائم يحتاج اتجاها واضحا ودافعا عاطفيا ومسارا أسهل، لا أوامر فقط.",
+   "en": "Lasting change needs clear direction, emotional motivation and an easier path, not orders alone.",
+   "fa": "تغییر پایدار با جهت روشن، انگیزه عاطفی و مسیر آسان‌تر ساخته می‌شود، نه فقط با دستور."
+  },
+  "tags": {
+   "ar": [
+    "القيادة",
+    "التغيير التنظيمي",
+    "السلوك"
+   ],
+   "en": [
+    "leadership",
+    "organizational change",
+    "behavior"
+   ],
+   "fa": [
+    "رهبری",
+    "تغییر سازمانی",
+    "رفتار"
+   ]
+  },
+  "title": "Switch",
+  "url": "https://www.publishersweekly.com/9780385528757",
+  "year": 2010
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "fa": "عصر جستار؛ نوشتن برای کشف فکر، نه دفاع از موضع",
+   "en": "The Age of the Essay: Writing to Discover Thought",
+   "ar": "عصر المقال: الكتابة لاكتشاف الفكر"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "fa": "جستار واقعی تلاشی برای کشف است، نه قالب مدرسه‌ای دفاع از یک موضع از پیش تعیین‌شده.",
+   "en": "A real essay is an attempt to discover, not a school exercise defending a preset position.",
+   "ar": "المقال الحقيقي محاولة للاكتشاف، لا تمرين مدرسي للدفاع عن موقف معد سلفا."
+  },
+  "tags": {
+   "fa": [
+    "نوشتن",
+    "جستار",
+    "تفکر"
+   ],
+   "en": [
+    "writing",
+    "essay",
+    "thinking"
+   ],
+   "ar": [
+    "الكتابة",
+    "المقال",
+    "التفكير"
+   ]
+  },
+  "title": "The Age of the Essay",
+  "url": "https://www.paulgraham.com/essay.html",
+  "year": 2004
+ },
+ {
+  "author": "Sarah Tavel",
+  "category": "product",
+  "seoTitle": {
+   "ar": "التسلسل الهرمي لتفاعل المستخدم مع المنتج",
+   "en": "The Hierarchy of Engagement Explained",
+   "fa": "سلسله‌مراتب درگیری کاربر در محصول"
+  },
+  "source": "Medium",
+  "summary": {
+   "ar": "تبدأ المنتجات الباقية بفعل أساسي، وتحتفظ بالمستخدم بمنافع متراكمة، ثم تصبح ذاتية الاستمرار.",
+   "en": "Enduring products start with a core action, retain through accruing benefits, then become self-perpetuating.",
+   "fa": "محصول ماندگار از کنش اصلی شروع می‌شود، با مزیت انباشته کاربر را نگه می‌دارد و سپس به چرخه خودپایدار می‌رسد."
+  },
+  "tags": {
+   "ar": [
+    "التفاعل",
+    "الفعل الأساسي",
+    "المنتج الاستهلاكي"
+   ],
+   "en": [
+    "engagement",
+    "core action",
+    "consumer product"
+   ],
+   "fa": [
+    "درگیری کاربر",
+    "کنش اصلی",
+    "محصول مصرفی"
+   ]
+  },
+  "title": "The Hierarchy of Engagement",
+  "url": "https://sarahtavel.medium.com/the-hierarchy-of-engagement-5803bf4e6cfa",
+  "year": 2016
+ },
+ {
+  "author": "Dane Jensen and Peggy Baumgartner",
+  "category": "leadership",
+  "seoTitle": {
+   "fa": "بازخورد مؤثر بدون نرم‌کردن پیام",
+   "en": "Giving Effective Feedback Without Softening the Message",
+   "ar": "تقديم تغذية راجعة فعالة دون تخفيف الرسالة"
+  },
+  "source": "Harvard Business Review",
+  "summary": {
+   "fa": "بازخورد خوب رفتار مشخص، اثر آن و گام بعدی را روشن می‌کند؛ تعریف اضافی پیام را مبهم می‌کند.",
+   "en": "Good feedback names a specific behavior, its impact, and the next step; extra praise blurs the message.",
+   "ar": "التغذية الراجعة الجيدة تسمي سلوكا محددا وأثره والخطوة التالية، والمدح الزائد يضبب الرسالة."
+  },
+  "tags": {
+   "fa": [
+    "بازخورد",
+    "مدیریت",
+    "گفت‌وگو"
+   ],
+   "en": [
+    "feedback",
+    "management",
+    "conversation"
+   ],
+   "ar": [
+    "التغذية الراجعة",
+    "الإدارة",
+    "الحوار"
+   ]
+  },
+  "title": "Stop Softening Tough Feedback",
+  "url": "https://hbr.org/2021/02/stop-softening-tough-feedback?utm_medium=email&utm_source=newsletter_weekly&utm_campaign=ascend_activesubs&deliveryName=DM231247",
+  "year": 2021
+ },
+ {
+  "author": "Team Sequoia",
+  "category": "funding",
+  "seoTitle": {
+   "fa": "طرح کسب‌وکار در ده بخش؛ چارچوب سکویا برای ارائه",
+   "en": "A Business Plan in Ten Parts: Sequoia's Pitch Frame",
+   "ar": "خطة عمل في عشرة أقسام: إطار سيكويا للعرض"
+  },
+  "source": "Sequoia Capital",
+  "summary": {
+   "fa": "طرح خوب، هدف و مسئله و راه‌حل و بازار و تیم را در روایتی کوتاه و روشن به هم وصل می‌کند.",
+   "en": "A good plan connects purpose, problem, solution, market and team in one short, clear narrative.",
+   "ar": "الخطة الجيدة تصل الهدف والمشكلة والحل والسوق والفريق في سرد قصير وواضح."
+  },
+  "tags": {
+   "fa": [
+    "طرح کسب‌وکار",
+    "ارائه به سرمایه‌گذار",
+    "بازار هدف"
+   ],
+   "en": [
+    "business plan",
+    "pitch deck",
+    "market size"
+   ],
+   "ar": [
+    "خطة العمل",
+    "عرض المستثمرين",
+    "حجم السوق"
+   ]
+  },
+  "title": "Writing a Business Plan",
+  "url": "https://sequoiacap.com/article/writing-a-business-plan",
+  "year": 2019
+ },
+ {
+  "author": "Al Ries and Jack Trout",
+  "bookTitle": "Positioning: The Battle for Your Mind",
+  "category": "growth",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Positioning: المعركة على ذهن العميل",
+   "en": "Positioning Summary: The Battle for the Customer Mind",
+   "fa": "خلاصه کتاب Positioning؛ نبرد بر سر ذهن مشتری"
+  },
+  "source": "McGraw Hill",
+  "summary": {
+   "ar": "التموضع يعني امتلاك مكان واضح ومميز في ذهن العميل، لا الصراخ بكل المزايا.",
+   "en": "Positioning means owning a clear, distinct place in the customer mind, not shouting every benefit.",
+   "fa": "جایگاه‌یابی یعنی اشغال جای روشن و متمایز در ذهن مشتری، نه گفتن همه مزیت‌ها با صدای بلندتر."
+  },
+  "tags": {
+   "ar": [
+    "التموضع",
+    "العلامة",
+    "التسويق"
+   ],
+   "en": [
+    "positioning",
+    "brand",
+    "marketing"
+   ],
+   "fa": [
+    "جایگاه‌یابی",
+    "برند",
+    "بازاریابی"
+   ]
+  },
+  "title": "Positioning: The Battle for Your Mind",
+  "url": "https://books.google.com/books?id=QupddZiRKkUC",
+  "year": 2001
+ },
+ {
+  "author": "Paul Graham",
+  "category": "leadership",
+  "seoTitle": {
+   "fa": "کنترل بنیان‌گذار؛ هیئت‌مدیره پس از جذب سرمایه",
+   "en": "Founder Control: The Board After Fundraising",
+   "ar": "سيطرة المؤسس: مجلس الإدارة بعد التمويل"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "fa": "حفظ اکثریت هیئت‌مدیره برای بنیان‌گذاران ممکن‌تر شده، اما کنترل واقعی پیچیده‌تر از رأی است.",
+   "en": "Founders can more often keep board majority after Series A, but real control is subtler than votes.",
+   "ar": "صار بإمكان المؤسسين الاحتفاظ بأغلبية المجلس غالبا، لكن السيطرة الحقيقية أدق من الأصوات."
+  },
+  "tags": {
+   "fa": [
+    "بنیان‌گذار",
+    "هیئت‌مدیره",
+    "سرمایه‌گذاری"
+   ],
+   "en": [
+    "founders",
+    "board",
+    "fundraising"
+   ],
+   "ar": [
+    "المؤسسون",
+    "مجلس الإدارة",
+    "التمويل"
+   ]
+  },
+  "title": "Founder Control",
+  "url": "https://www.paulgraham.com/control.html",
+  "year": 2010
+ },
+ {
+  "author": "Andrew Chen",
+  "category": "product",
+  "seoTitle": {
+   "ar": "مغالطة الميزة التالية في المنتج",
+   "en": "The Next Feature Fallacy in Product",
+   "fa": "مغالطه قابلیت بعدی؛ چرا ویژگی تازه محصول را نجات نمی‌دهد؟"
+  },
+  "source": "andrewchen.com",
+  "summary": {
+   "ar": "لا تنفع الميزة الجديدة إلا إذا وصلت إلى مستخدمين كثيرين، خصوصاً الجدد، واستفادوا منها.",
+   "en": "A new feature matters only if many users, especially newcomers, actually reach and benefit from it.",
+   "fa": "قابلیت تازه وقتی اثر دارد که به کاربران زیاد و در ابتدای مسیر برسد، نه فقط به اقلیت وفادار محصول."
+  },
+  "tags": {
+   "ar": [
+    "المزايا",
+    "التفعيل",
+    "الاحتفاظ"
+   ],
+   "en": [
+    "features",
+    "activation",
+    "retention"
+   ],
+   "fa": [
+    "قابلیت محصول",
+    "فعال‌سازی",
+    "نگهداشت"
+   ]
+  },
+  "title": "The Next Feature Fallacy: The fallacy that the next new feature will suddenly make people use your product",
+  "url": "http://andrewchen.co/the-next-feature-fallacy-the-fallacy-that-the-next-new-feature-will-suddenly-make-people-use-your-product/",
+  "year": 2015
+ },
+ {
+  "author": "Liz Wiseman and Greg McKeown",
+  "category": "leadership",
+  "seoTitle": {
+   "fa": "خلاصه کتاب چندبرابرکننده‌ها",
+   "en": "Multipliers by Liz Wiseman: Book Summary",
+   "ar": "ملخص كتاب المضاعفون لليز وايزمان"
+  },
+  "source": "HarperCollins",
+  "summary": {
+   "fa": "سنتز بر اساس معرفی ناشر است، نه خوانش کامل؛ رهبرانی که توان دیگران را می‌افزایند.",
+   "en": "Synthesis from the publisher description, not a full reading: leaders who amplify others.",
+   "ar": "تركيب من وصف الناشر لا قراءة كاملة: قادة يضاعفون قدرات الآخرين."
+  },
+  "tags": {
+   "fa": [
+    "کتاب",
+    "رهبری",
+    "تیم"
+   ],
+   "en": [
+    "book",
+    "leadership",
+    "team"
+   ],
+   "ar": [
+    "كتاب",
+    "القيادة",
+    "الفريق"
+   ]
+  },
+  "title": "Multipliers: How the Best Leaders Make Everyone Smarter",
+  "url": "https://en.wikipedia.org/wiki/Multipliers:_How_the_Best_Leaders_Make_Everyone_Smarter",
+  "year": 2010,
+  "contentType": "book-summary",
+  "bookTitle": "Multipliers: How the Best Leaders Make Everyone Smarter"
+ },
+ {
+  "author": "Fred Wilson",
+  "category": "funding",
+  "seoTitle": {
+   "fa": "هیئت‌مدیره استارتاپ؛ کوچک، مستقل و مفید",
+   "en": "Startup Boards: Small, Independent and Useful",
+   "ar": "مجلس إدارة الشركة الناشئة: صغير ومستقل ومفيد"
+  },
+  "source": "AVC",
+  "summary": {
+   "fa": "هیئت‌مدیره خوب از بنیان‌گذار، چند سرمایه‌گذار و اعضای مستقل باتجربه ساخته می‌شود.",
+   "en": "A good board combines founders, a few investors and experienced independent directors.",
+   "ar": "المجلس الجيد يجمع المؤسسين وبعض المستثمرين وأعضاء مستقلين ذوي خبرة."
+  },
+  "tags": {
+   "fa": [
+    "هیئت‌مدیره",
+    "حاکمیت شرکتی",
+    "عضو مستقل"
+   ],
+   "en": [
+    "board of directors",
+    "governance",
+    "independent director"
+   ],
+   "ar": [
+    "مجلس الإدارة",
+    "الحوكمة",
+    "العضو المستقل"
+   ]
+  },
+  "title": "How To Build A Good Board",
+  "url": "https://avc.com/2006/11/how_to_build_a_/",
+  "year": 2006
+ },
+ {
+  "author": "Gabriel Weinberg and Justin Mares",
+  "category": "growth",
+  "seoTitle": {
+   "ar": "إطار Bullseye: إيجاد قناة النمو الصحيحة",
+   "en": "The Bullseye Framework: Finding Your Growth Channel",
+   "fa": "چارچوب Bullseye؛ پیدا کردن کانال رشد درست"
+  },
+  "source": "Portfolio / Penguin Random House",
+  "summary": {
+   "ar": "فكّر في تسع عشرة قناة جذب، اختبر بعضها بكلفة منخفضة، ثم ركّز على ما يعمل فعلا.",
+   "en": "Brainstorm nineteen traction channels, test a few cheaply, then focus on the one that truly works.",
+   "fa": "از میان نوزده کانال جذب، چند گزینه را ارزان بیازمایید و روی کانالی تمرکز کنید که واقعا جواب می‌دهد."
+  },
+  "tags": {
+   "ar": [
+    "قنوات النمو",
+    "اكتساب العملاء",
+    "التجارب"
+   ],
+   "en": [
+    "growth channels",
+    "customer acquisition",
+    "experiments"
+   ],
+   "fa": [
+    "کانال رشد",
+    "جذب مشتری",
+    "آزمایش"
+   ]
+  },
+  "title": "The Bullseye Framework",
+  "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781591848363",
+  "year": 2015
+ },
+ {
+  "author": "Paul Graham",
+  "category": "building",
+  "seoTitle": {
+   "fa": "هکرها و نقاشان؛ برنامه‌نویسی به‌مثابه ساختن",
+   "en": "Hackers and Painters: Programming as Making",
+   "ar": "المخترقون والرسامون: البرمجة بوصفها صنعا"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "fa": "برنامه‌نویس خوب سازنده است؛ مانند نقاش با ساختن، بازبینی و اصلاح پیوسته یاد می‌گیرد.",
+   "en": "Good programmers are makers, like painters learning by building, reviewing, and revising.",
+   "ar": "المبرمج الجيد صانع، كالرسام يتعلم بالبناء والمراجعة والتعديل المستمر."
+  },
+  "tags": {
+   "fa": [
+    "برنامه‌نویسی",
+    "ساختن",
+    "خلاقیت"
+   ],
+   "en": [
+    "programming",
+    "making",
+    "creativity"
+   ],
+   "ar": [
+    "البرمجة",
+    "الصنع",
+    "الإبداع"
+   ]
+  },
+  "title": "Hackers and Painters",
+  "url": "https://www.paulgraham.com/hp.html",
+  "year": 2003
+ },
+ {
+  "author": "Andrew Chen",
+  "category": "growth",
+  "seoTitle": {
+   "ar": "قانون تآكل قنوات التسويق",
+   "en": "The Law of Shitty Clickthroughs",
+   "fa": "قانون فرسودگی کانال‌های بازاریابی"
+  },
+  "source": "andrewchen.com",
+  "summary": {
+   "ar": "تتآكل القنوات الناجحة مع تقليد المنافسين واعتياد الجمهور واتساعها لمستخدمين أقل ملاءمة.",
+   "en": "Successful channels decay as competitors copy them, audiences habituate and scale reaches less qualified users.",
+   "fa": "هر کانال موفق با تقلید رقبا، عادت مخاطب و گسترش به کاربران کم‌تناسب، به‌تدریج اثربخشی خود را از دست می‌دهد."
+  },
+  "tags": {
+   "ar": [
+    "قنوات النمو",
+    "التسويق",
+    "نسبة النقر"
+   ],
+   "en": [
+    "growth channels",
+    "marketing",
+    "clickthrough"
+   ],
+   "fa": [
+    "کانال رشد",
+    "بازاریابی",
+    "نرخ کلیک"
+   ]
+  },
+  "title": "The Law of Shitty Clickthroughs",
+  "url": "https://andrewchen.com/the-law-of-shitty-clickthroughs/",
+  "year": 2012
+ },
+ {
+  "author": "L. David Marquet",
+  "category": "leadership",
+  "seoTitle": {
+   "fa": "خلاصه کتاب کشتی را برگردان",
+   "en": "Turn the Ship Around by L. David Marquet: Book Summary",
+   "ar": "ملخص كتاب أدر السفينة لديفيد ماركيه"
+  },
+  "source": "Portfolio",
+  "summary": {
+   "fa": "سنتز بر اساس معرفی ناشر است، نه خوانش کامل؛ از پیرو ساختن به رهبر ساختن.",
+   "en": "Synthesis from the publisher description, not a full reading: from followers to leaders.",
+   "ar": "تركيب من وصف الناشر لا قراءة كاملة: من أتباع إلى قادة."
+  },
+  "tags": {
+   "fa": [
+    "کتاب",
+    "رهبری",
+    "اختیار"
+   ],
+   "en": [
+    "book",
+    "leadership",
+    "ownership"
+   ],
+   "ar": [
+    "كتاب",
+    "القيادة",
+    "الملكية"
+   ]
+  },
+  "title": "Turn the Ship Around!: A True Story of Turning Followers into Leaders",
+  "url": "https://www.penguinrandomhouse.com/books/314163/turn-the-ship-around-by-l-david-marquet/",
+  "year": 2013,
+  "contentType": "book-summary",
+  "bookTitle": "Turn the Ship Around!: A True Story of Turning Followers into Leaders"
+ },
+ {
+  "author": "Stripe",
+  "category": "funding",
+  "seoTitle": {
+   "fa": "اقتصاد واحد؛ هزینه جذب مشتری در برابر ارزش طول عمر",
+   "en": "Unit Economics: CAC Against Lifetime Value",
+   "ar": "اقتصاد الوحدة: تكلفة الاستحواذ مقابل قيمة العمر"
+  },
+  "source": "Stripe",
+  "summary": {
+   "fa": "اگر هزینه جذب از ارزش طول عمر مشتری بیشتر باشد، رشد فقط زیان را بزرگ‌تر می‌کند.",
+   "en": "If acquisition cost exceeds customer lifetime value, growth only scales the loss.",
+   "ar": "إن تجاوزت تكلفة الاستحواذ قيمة عمر العميل، فالنمو يكبّر الخسارة فقط."
+  },
+  "tags": {
+   "fa": [
+    "اقتصاد واحد",
+    "هزینه جذب مشتری",
+    "ارزش طول عمر"
+   ],
+   "en": [
+    "unit economics",
+    "customer acquisition cost",
+    "lifetime value"
+   ],
+   "ar": [
+    "اقتصاد الوحدة",
+    "تكلفة استحواذ العميل",
+    "قيمة العمر"
+   ]
+  },
+  "title": "CAC SaaS: A guide for businesses",
+  "url": "https://stripe.com/en-jp/resources/more/cac-in-saas",
+  "year": 2024
+ },
+ {
+  "author": "Steve Blank",
+  "category": "product",
+  "seoTitle": {
+   "ar": "تطوير العملاء عند ستيف بلانك: من التخمين إلى نموذج قابل للتكرار",
+   "en": "Customer Development by Steve Blank: From Guesses to a Repeatable Model",
+   "fa": "توسعه مشتری استیو بلنک؛ از حدس تا مدل تکرارپذیر"
+  },
+  "source": "Steve Blank",
+  "summary": {
+   "ar": "خطوات بلانك الأربع لاختبار الفرضيات لدى عملاء حقيقيين قبل البناء والتوسع المكلف.",
+   "en": "Blank's four steps for testing hypotheses with real customers before costly building and scaling.",
+   "fa": "چهار گام بلنک برای آزمودن فرضیه‌ها نزد مشتری واقعی، پیش از ساختن و مقیاس‌دادن پرهزینه."
+  },
+  "tags": {
+   "ar": [
+    "تطوير العملاء",
+    "المنتج",
+    "التحقق"
+   ],
+   "en": [
+    "customer development",
+    "product",
+    "validation"
+   ],
+   "fa": [
+    "توسعه مشتری",
+    "محصول",
+    "اعتبارسنجی"
+   ]
+  },
+  "title": "Customer Development",
+  "url": "https://steveblank.com/2009/09/17/the-path-of-warriors-and-winners/amp/",
+  "year": 2009
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "fa": "چرا نردها محبوب نیستند؛ هزینه توجه و محبوبیت",
+   "en": "Why Nerds Are Unpopular: Attention and Popularity",
+   "ar": "لماذا لا يحظى المهووسون بالشعبية: الانتباه والشعبية"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "fa": "محبوبیت در مدرسه کاری تمام‌وقت است و با توجه عمیق به یادگیری و ساختن رقابت می‌کند.",
+   "en": "School popularity is full-time work that competes with deep attention to learning and making.",
+   "ar": "الشعبية في المدرسة عمل كامل الوقت ينافس الانتباه العميق للتعلم والصنع."
+  },
+  "tags": {
+   "fa": [
+    "مدرسه",
+    "محبوبیت",
+    "توجه"
+   ],
+   "en": [
+    "school",
+    "popularity",
+    "attention"
+   ],
+   "ar": [
+    "المدرسة",
+    "الشعبية",
+    "الانتباه"
+   ]
+  },
+  "title": "Why Nerds are Unpopular",
+  "url": "https://www.paulgraham.com/nerds.html",
+  "year": 2003
+ },
+ {
+  "author": "Des Traynor",
+  "category": "product",
+  "seoTitle": {
+   "ar": "استراتيجية المنتج تعني قول لا",
+   "en": "Product Strategy Means Saying No",
+   "fa": "استراتژی محصول یعنی نه گفتن"
+  },
+  "source": "Intercom Blog",
+  "summary": {
+   "ar": "يُبنى المنتج المتماسك برفض الأفكار الجيدة غير المنسجمة، لا بجمع كل الطلبات.",
+   "en": "A coherent product is built by rejecting good but off-strategy ideas, not by collecting every request.",
+   "fa": "محصول منسجم با رد کردن ایده‌های خوبِ ناسازگار ساخته می‌شود، نه با جمع کردن همه درخواست‌های ممکن."
+  },
+  "tags": {
+   "ar": [
+    "استراتيجية المنتج",
+    "الأولويات",
+    "التركيز"
+   ],
+   "en": [
+    "product strategy",
+    "prioritisation",
+    "focus"
+   ],
+   "fa": [
+    "استراتژی محصول",
+    "اولویت‌بندی",
+    "تمرکز"
+   ]
+  },
+  "title": "Product strategy means saying no",
+  "url": "https://www.intercom.com/blog/product-strategy-means-saying-no",
+  "year": 2013
+ },
+ {
+  "author": "Amy Gallo",
+  "category": "leadership",
+  "seoTitle": {
+   "fa": "چگونه جلسه را اداره کنیم",
+   "en": "How to Run a Meeting: An HBR Guide",
+   "ar": "كيف تدير اجتماعا: دليل هارفارد بزنس ريفيو"
+  },
+  "source": "Harvard Business Review",
+  "summary": {
+   "fa": "جلسه خوب کوچک، کوتاه و هدفمند است و با دستور جلسه روشن و گام‌های بعدی تمام می‌شود.",
+   "en": "A good meeting is small, short, and purposeful, ending with clear next steps and owners.",
+   "ar": "الاجتماع الجيد صغير وقصير وهادف، وينتهي بخطوات تالية ومسؤولين واضحين."
+  },
+  "tags": {
+   "fa": [
+    "جلسه",
+    "مدیریت",
+    "تصمیم"
+   ],
+   "en": [
+    "meetings",
+    "management",
+    "decisions"
+   ],
+   "ar": [
+    "الاجتماعات",
+    "الإدارة",
+    "القرارات"
+   ]
+  },
+  "title": "The Condensed Guide to Running Meetings",
+  "url": "https://hbr.org/2015/07/the-condensed-guide-to-running-meetings",
+  "year": 2015
+ },
+ {
+  "author": "Alistair Croll and Benjamin Yoskovitz",
+  "category": "growth",
+  "seoTitle": {
+   "fa": "تحلیل ناب؛ شاخص درست برای مرحله درست استارتاپ",
+   "en": "Lean Analytics: The Right Metric for Each Stage",
+   "ar": "التحليلات الرشيقة: المقياس الصحيح لكل مرحلة"
+  },
+  "source": "O'Reilly Media",
+  "summary": {
+   "fa": "این سنتز بر اساس معرفی ناشر است، نه خوانش کامل کتاب؛ پیامش انتخاب یک شاخص کلیدی است.",
+   "en": "A synthesis based on the publisher's description, not a full reading; its message is one key metric.",
+   "ar": "تركيب مبني على وصف الناشر لا قراءة كاملة؛ رسالته اختيار مقياس رئيسي واحد."
+  },
+  "tags": {
+   "fa": [
+    "تحلیل داده",
+    "شاخص کلیدی",
+    "تناسب محصول و بازار"
+   ],
+   "en": [
+    "analytics",
+    "key metric",
+    "product-market fit"
+   ],
+   "ar": [
+    "التحليلات",
+    "المقياس الرئيسي",
+    "ملاءمة المنتج للسوق"
+   ]
+  },
+  "title": "Lean Analytics: Use Data to Build a Better Startup Faster",
+  "url": "https://www.oreilly.com/library/view/lean-analytics/9781449335687/copyright.html",
+  "year": 2013,
+  "contentType": "book-summary",
+  "bookTitle": "Lean Analytics: Use Data to Build a Better Startup Faster"
+ },
+ {
+  "author": "Clayton M. Christensen and Michael E. Raynor",
+  "bookTitle": "The Innovator's Solution: Creating and Sustaining Successful Growth",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب حل المبتكر: بناء نمو مستدام",
+   "en": "The Innovator's Solution Summary: Building Sustainable Growth",
+   "fa": "خلاصه کتاب راه‌حل نوآور؛ ساختن رشد پایدار"
+  },
+  "source": "Harvard Business School Press",
+  "summary": {
+   "ar": "كيف تبني الشركات الناجحة أعمال نمو جديدة بدل الوقوع في منطق اليوم.",
+   "en": "How successful firms build new growth businesses instead of being trapped by today's logic.",
+   "fa": "چگونه شرکت‌های موفق، به‌جای اسیرشدن در منطق امروز، کسب‌وکارهای رشد تازه می‌سازند."
+  },
+  "tags": {
+   "ar": [
+    "الابتكار",
+    "النمو",
+    "الاستراتيجية"
+   ],
+   "en": [
+    "innovation",
+    "growth",
+    "strategy"
+   ],
+   "fa": [
+    "نوآوری",
+    "رشد",
+    "استراتژی"
+   ]
+  },
+  "title": "The Innovator's Solution",
+  "url": "https://www.publishersweekly.com/9781578518524",
+  "year": 2003
+ },
+ {
+  "author": "Paul Graham",
+  "category": "building",
+  "seoTitle": {
+   "fa": "کسب‌وکار از متن‌باز چه می‌آموزد؛ انگیزه و ساختار",
+   "en": "What Business Can Learn from Open Source",
+   "ar": "ما يمكن أن تتعلمه الأعمال من المصدر المفتوح"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "fa": "درس اصلی متن‌باز انگیزه درونی، محیط کاری بهتر و رشد ایده‌ها از پایین به بالاست.",
+   "en": "Open source teaches intrinsic motivation, better work settings, and bottom-up ideas.",
+   "ar": "يعلم المصدر المفتوح الدافع الداخلي وبيئة عمل أفضل وأفكارا من الأسفل إلى الأعلى."
+  },
+  "tags": {
+   "fa": [
+    "متن‌باز",
+    "انگیزه",
+    "کسب‌وکار"
+   ],
+   "en": [
+    "open source",
+    "motivation",
+    "business"
+   ],
+   "ar": [
+    "المصدر المفتوح",
+    "الدافع",
+    "الأعمال"
+   ]
+  },
+  "title": "What Business Can Learn from Open Source",
+  "url": "https://www.paulgraham.com/opensource.html",
+  "year": 2005
+ },
+ {
+  "author": "Lenny Rachitsky",
+  "category": "product",
+  "seoTitle": {
+   "ar": "كيف تعرف أنك حققت ملاءمة المنتج للسوق؟",
+   "en": "How to Know If You've Got Product-Market Fit",
+   "fa": "چطور بفهمیم به تناسب محصول و بازار رسیده‌ایم؟"
+  },
+  "source": "Lenny's Newsletter",
+  "summary": {
+   "ar": "علامات عملية لملاءمة المنتج للسوق، من احتفاظ الأفواج والدفع المبكر إلى النمو العضوي وجذب السوق.",
+   "en": "Practical signs of product-market fit, from cohort retention and early payment to organic growth and market pull.",
+   "fa": "نشانه‌های عملی تناسب محصول و بازار؛ از ماندگاری هم‌گروهی و پرداخت زودهنگام تا رشد ارگانیک و کشش بازار."
+  },
+  "tags": {
+   "ar": [
+    "ملاءمة المنتج للسوق",
+    "الاحتفاظ بالمستخدمين",
+    "نمو المنتج"
+   ],
+   "en": [
+    "product-market fit",
+    "user retention",
+    "product growth"
+   ],
+   "fa": [
+    "تناسب محصول و بازار",
+    "ماندگاری کاربر",
+    "رشد محصول"
+   ]
+  },
+  "title": "How to know if you've got product-market fit",
+  "url": "https://www.lennysnewsletter.com/p/how-to-know-if-youve-got-productmarket",
+  "year": 2020
+ },
+ {
+  "author": "Andy Jassy",
+  "category": "building",
+  "seoTitle": {
+   "fa": "نامه ۲۰۲۳ آمازون به سهامداران",
+   "en": "Amazon 2023 Letter to Shareholders by Andy Jassy",
+   "ar": "رسالة أمازون 2023 إلى المساهمين من آندي جاسي"
+  },
+  "source": "Amazon",
+  "summary": {
+   "fa": "نامه ۲۰۲۳ آمازون بر مشتری، کاهش هزینه خدمت، سرعت تحویل و سرمایه‌گذاری در هوش مصنوعی تکیه دارد.",
+   "en": "Amazon 2023 letter stresses customers, lower cost to serve, delivery speed, and AI investment.",
+   "ar": "تركز رسالة أمازون 2023 على العملاء وخفض كلفة الخدمة وسرعة التسليم والاستثمار في الذكاء الاصطناعي."
+  },
+  "tags": {
+   "fa": [
+    "آمازون",
+    "ساختن شرکت",
+    "مشتری"
+   ],
+   "en": [
+    "Amazon",
+    "company building",
+    "customers"
+   ],
+   "ar": [
+    "أمازون",
+    "بناء الشركة",
+    "العملاء"
+   ]
+  },
+  "title": "Amazon 2023 Letter to Shareholders",
+  "url": "http://ir.aboutamazon.com/files/doc_financials/2024/ar/Amazon-com-Inc-2023-Shareholder-Letter.pdf",
+  "year": 2023
+ },
+ {
+  "author": "Ash Maurya",
+  "category": "building",
+  "seoTitle": {
+   "fa": "اجرای ناب؛ از برنامه الف تا برنامه‌ای که کار می‌کند",
+   "en": "Running Lean: From Plan A to a Plan That Works",
+   "ar": "التشغيل الرشيق: من الخطة أ إلى خطة تعمل"
+  },
+  "source": "O'Reilly Media",
+  "summary": {
+   "fa": "این سنتز بر اساس معرفی ناشر است، نه خوانش کامل کتاب؛ پیامش آزمودن سریع ایده‌هاست.",
+   "en": "A synthesis based on the publisher's description, not a full reading; test ideas quickly.",
+   "ar": "تركيب مبني على وصف الناشر لا قراءة كاملة؛ رسالته اختبار الأفكار بسرعة."
+  },
+  "tags": {
+   "fa": [
+    "استارتاپ ناب",
+    "اعتبارسنجی ایده",
+    "تناسب محصول و بازار"
+   ],
+   "en": [
+    "lean startup",
+    "idea validation",
+    "product-market fit"
+   ],
+   "ar": [
+    "الشركة الرشيقة",
+    "التحقق من الفكرة",
+    "ملاءمة المنتج للسوق"
+   ]
+  },
+  "title": "Running Lean: Iterate from Plan A to a Plan That Works",
+  "url": "https://www.oreilly.com/library/view/running-lean-2nd/9781449321529/",
+  "year": 2012,
+  "contentType": "book-summary",
+  "bookTitle": "Running Lean: Iterate from Plan A to a Plan That Works"
+ },
+ {
+  "author": "Geoffrey G. Parker, Marshall W. Van Alstyne and Sangeet Paul Choudary",
+  "bookTitle": "Platform Revolution: How Networked Markets Are Transforming the Economy and How to Make Them Work for You",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب ثورة المنصات: بناء سوق شبكي",
+   "en": "Platform Revolution Summary: Building a Networked Market",
+   "fa": "خلاصه کتاب انقلاب پلتفرم؛ ساختن بازار شبکه‌ای"
+  },
+  "source": "W. W. Norton & Company",
+  "summary": {
+   "ar": "المنصات تغير المنافسة بربط المنتجين والمستهلكين وإدارة آثار الشبكة.",
+   "en": "Platforms change competition by connecting producers and consumers and managing network effects.",
+   "fa": "پلتفرم‌ها با وصل‌کردن تولیدکننده و مصرف‌کننده و مدیریت اثر شبکه‌ای، منطق رقابت را عوض می‌کنند."
+  },
+  "tags": {
+   "ar": [
+    "المنصات",
+    "آثار الشبكة",
+    "الأسواق"
+   ],
+   "en": [
+    "platforms",
+    "network effects",
+    "marketplaces"
+   ],
+   "fa": [
+    "پلتفرم",
+    "اثر شبکه‌ای",
+    "بازار"
+   ]
+  },
+  "title": "Platform Revolution",
+  "url": "https://mitpressbookstore.mit.edu/book/9780393354355",
+  "year": 2016
  }
 ]

@@ -26,11 +26,11 @@ let selectedArticleCategory = "all";
 let articleSearchQuery = "";
 
 function getDictionary(language) {
-  return getDictionary(language);
+  return translations[language] ?? translations.fa;
 }
 
 function getCurrentLanguage() {
-  return getCurrentLanguage();
+  return html.lang || "fa";
 }
 
 /* ------------------------------------------------------------------

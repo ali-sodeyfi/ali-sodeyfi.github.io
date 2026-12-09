@@ -8812,5 +8812,1650 @@
     "يجب أن تكون الوظيفة محددة بما يكفي لإرشاد قرارات المنتج."
    ]
   }
+ },
+ "Taste for Makers": {
+  "fa": {
+   "paragraphs": [
+    "این یادداشت سلیقه را از سلیقه شخصی و مد روز جدا می‌کند و آن را توانایی تشخیص کیفیت در چیزهای ساخته‌شده می‌داند. سازنده خوب فقط فن بلد نیست؛ می‌فهمد چه چیزی اضافی است، چه چیزی ناهماهنگ است و کدام انتخاب، کار را روشن‌تر و ماندگارتر می‌کند. از این نگاه، زیبایی تزئین پایانی نیست، بلکه نشانه‌ای از درست کار کردن اجزا در کنار هم است.",
+    "سادگی در این چارچوب به معنای کم‌کاری نیست. کار ساده معمولاً حاصل حذف‌های دشوار و فهم عمیق مسئله است؛ وقتی ساختار درست پیدا شود، بسیاری از پیچیدگی‌های ظاهری خودبه‌خود کنار می‌روند. به همین دلیل، راه‌حل‌های خوب در ریاضی، هنر و مهندسی اغلب حس اجتناب‌ناپذیری دارند، گویی شکل دیگری برایشان سخت تصور می‌شود.",
+    "دوام نیز آزمون مهمی است. چیزی که فقط برای تحسین لحظه‌ای ساخته شده باشد، با تغییر مد رنگ می‌بازد؛ اما کاری که بر نیاز واقعی و تناسب درونی تکیه دارد، سال‌ها بعد هم قابل فهم می‌ماند. البته دوام به معنای بی‌توجهی به زمانه نیست؛ یعنی هسته کار آن‌قدر محکم باشد که از موج‌های سطحی عبور کند.",
+    "برداشت تحریریه: برای تیم‌های محصول، سلیقه را می‌توان به فرایند تبدیل کرد؛ نمونه‌های خوب را کنار هم بگذارید، دلیل خوب بودنشان را نام ببرید و در بازبینی‌ها فقط از کارکرد نپرسید، از وضوح و تناسب هم بپرسید. این برداشت، کاربرد امروزی ماست و نباید با ادعای مستقیم نویسنده یکی گرفته شود.",
+    "در نهایت، سلیقه با تمرین و مواجهه با کارهای درجه‌یک رشد می‌کند. کسی که مرتب آثار خوب را مطالعه و بازسازی می‌کند، به‌تدریج استاندارد درونی بالاتری پیدا می‌کند و نارضایتی سازنده‌اش بیشتر می‌شود. همین نارضایتی دقیق، اگر با توان اجرا همراه شود، موتور اصلی بهتر شدن کار است."
+   ],
+   "takeaways": [
+    "سلیقه یعنی تشخیص کیفیت، نه پیروی از مد.",
+    "سادگی خوب حاصل فهم و حذف آگاهانه است.",
+    "کار ماندگار مسئله درست را حل می‌کند.",
+    "استاندارد بالا با دیدن و ساختن مکرر شکل می‌گیرد."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "The essay treats taste not as fashion or private preference, but as a trained ability to recognize quality in made things. A good maker senses what is extraneous, what clashes, and which choice makes the whole clearer and more durable.",
+    "Simplicity here is not doing less work. It usually comes from hard deletions and a deep grasp of the problem, until the solution feels almost inevitable.",
+    "Durability is another test. Work built only for momentary applause fades with fashion, while work grounded in real need and inner fit remains intelligible years later.",
+    "Editorial note: product teams can turn taste into process by studying strong examples, naming why they work, and reviewing for clarity and proportion, not function alone. This application is ours, separate from the author's claim.",
+    "Taste grows through repeated contact with excellent work and through making. The resulting exacting dissatisfaction, paired with skill, becomes an engine for improvement."
+   ],
+   "takeaways": [
+    "Taste is recognizing quality, not following fashion.",
+    "Good simplicity comes from understanding and deletion.",
+    "Lasting work solves the right problem.",
+    "High standards grow by studying and making."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يعالج المقال الذوق لا بوصفه موضة أو تفضيلا شخصيا، بل قدرة مدربة على تمييز الجودة في الأشياء المصنوعة. الصانع الجيد يحس بما هو زائد وما يتنافر وما يجعل الكل أوضح وأبقى.",
+    "البساطة هنا ليست عملا أقل، بل ثمرة حذف صعب وفهم عميق للمشكلة حتى يبدو الحل شبه حتمي.",
+    "الدوام اختبار آخر؛ فالعمل المصنوع لإعجاب لحظي يذبل مع الموضة، أما القائم على حاجة حقيقية وتناسب داخلي فيبقى مفهوما بعد سنوات.",
+    "ملاحظة تحريرية: يمكن لفرق المنتج تحويل الذوق إلى عملية بدراسة الأمثلة القوية وتسمية أسباب نجاحها والمراجعة من أجل الوضوح والتناسب لا الوظيفة فقط. هذا تطبيقنا، منفصل عن ادعاء الكاتب.",
+    "ينمو الذوق بملامسة العمل الممتاز مرارا وبالممارسة، فيصبح عدم الرضا الدقيق، مقترنا بالمهارة، محركا للتحسين."
+   ],
+   "takeaways": [
+    "الذوق تمييز للجودة لا اتباع للموضة.",
+    "البساطة الجيدة تأتي من الفهم والحذف.",
+    "العمل الباقي يحل المشكلة الصحيحة.",
+    "المعايير العالية تنمو بالدراسة والصنع."
+   ]
+  }
+ },
+ "How the biggest consumer apps got their first 1,000 users": {
+  "ar": {
+   "paragraphs": [
+    "نادراً بدأ نمو التطبيقات الاستهلاكية الكبرى بحملة ضخمة. تُظهر روايات المؤسسين التي جمعها ليني راتشيتسكي أن المسارات الناجحة محدودة، وأن معظم الشركات اعتمدت أساساً على مسار واحد.",
+    "القاسم المشترك هو القرب من المستخدم: لقاؤه حيث يجتمع أصلاً، أو دعوة الشبكة الشخصية، أو بناء مجتمع قبل الإطلاق. القناة الصحيحة تنبع من معرفة دقيقة بمن صُنع المنتج له.",
+    "التركيز مهم لأن التجارب المشتتة لا تصل إلى عمق يعلّم الفريق شيئاً حقيقياً. المسار الواحد يشحذ الرسالة ويكشف السلوك الذي يدل على جاذبية فعلية.",
+    "العمل اليدوي وسيلة للتعلم لا للنمو الدائم، فطريقة كسب أول ألف مستخدم تختلف عادة عن نظام العشرة آلاف التالية.",
+    "رأي تحريري: قبل شراء الزيارات، ينبغي أن يعرف الفريق أول مئة مستخدم ولماذا بقوا. إن لم يستطع، فالمشكلة غالباً في التعريف لا في التوزيع."
+   ],
+   "takeaways": [
+    "عرّف المستخدم المستهدف بدقة تسمح بالوصول إليه.",
+    "تعمّق في مسار اكتساب واحد في البداية.",
+    "عامل التواصل اليدوي كأداة تعلم.",
+    "توقّع تغيّر الأساليب مع النمو."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Early growth in major consumer apps rarely began with a grand campaign. Lenny Rachitsky's collection of founder accounts points to a small set of routes, with most companies relying mainly on one.",
+    "The common thread is proximity: meeting a narrowly defined user where they already gather, inviting personal networks, or building a community before launch. The right channel follows from knowing exactly who the product is for.",
+    "Focus matters because scattered experiments rarely go deep enough to teach anything. A single route sharpens the message and reveals which user behaviour signals real pull.",
+    "Manual work is for learning, not permanent scale. The method that wins the first thousand usually differs from the system needed for the next ten thousand.",
+    "Editorial take: before buying traffic, a team should be able to name its first hundred users and explain why they stayed. If it cannot, the problem is probably definition, not distribution."
+   ],
+   "takeaways": [
+    "Define the target user narrowly enough to locate them.",
+    "Go deep on one early acquisition route.",
+    "Treat manual outreach as learning.",
+    "Expect tactics to change with scale."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "پرسش آغازین بسیاری از تیم‌ها این است که نخستین کاربران از کجا می‌آیند، اما پاسخ تجربه اپ‌های مصرفی بزرگ کمتر شبیه یک کمپین باشکوه و بیشتر شبیه کار دستی و خسته‌کننده است. لنی راچیتسکی با گردآوری روایت بنیان‌گذاران و شاهدان اولیه نشان می‌دهد که مسیرهای موفق محدودند و بیشتر شرکت‌ها عملاً روی یک مسیر اصلی تکیه کرده‌اند، نه روی مجموعه‌ای پراکنده از کانال‌ها.",
+    "نقطه مشترک این روایت‌ها نزدیکی به کاربر است: حضور در جایی که مخاطب از قبل جمع شده، گفت‌وگوی مستقیم، دعوت از شبکه شخصی، یا ساختن اجتماع پیش از عرضه. در محصول‌های محلی و اجتماعی، مکان و رابطه اهمیت بیشتری دارد؛ در ابزارهای آنلاین، انجمن‌ها و فضای گفت‌وگوی تخصصی همان نقش را بازی می‌کنند. کانال درست از تعریف دقیق کاربر بیرون می‌آید، نه از فهرست آماده تاکتیک‌ها.",
+    "درس مهم‌تر، تمرکز است. وقتی تیم هم‌زمان رسانه، تبلیغ، ارجاع، رویداد و شبکه اجتماعی را امتحان می‌کند، معمولاً هیچ‌کدام به اندازه کافی عمیق نمی‌شود تا یادگیری واقعی بسازد. تجربه‌های بررسی‌شده نشان می‌دهد حتی شرکت‌های موفق نیز از چند مسیر محدود فراتر نرفته‌اند. تمرکز، هم پیام را تیزتر می‌کند و هم معلوم می‌کند کدام رفتار کاربر واقعاً نشانه کشش محصول است.",
+    "البته روش هزار کاربر اول قرار نیست روش ده‌هزار کاربر بعدی باشد. کار دستی برای شناخت مسئله، زبان کاربر و لحظه ارزشمند شدن محصول عالی است، اما برای مقیاس باید به سازوکار تکرارپذیر تبدیل شود. خطای رایج این است که تیم یا خیلی زود سراغ مقیاس می‌رود، یا آن‌قدر در کار دستی می‌ماند که رشد به حضور بنیان‌گذار گره می‌خورد.",
+    "برداشت تحریریه: برای بازار ایران، این مقاله دعوت به بازگشت به میدان است؛ دانشگاه، صنف، گروه تخصصی، فروشگاه یا اجتماع محلی‌ای که کاربر واقعی آنجا زندگی می‌کند. پیش از خرید ترافیک، باید بتوان نام صد کاربر اول و دلیل ماندنشان را توضیح داد. اگر این توضیح روشن نیست، مسئله احتمالاً کانال نیست؛ تعریف کاربر و ارزش محصول هنوز روشن نشده است."
+   ],
+   "takeaways": [
+    "کاربر هدف را آن‌قدر باریک تعریف کنید که محل حضورش معلوم شود.",
+    "در شروع، یک مسیر اصلی جذب را عمیق اجرا کنید، نه چند کانال سطحی.",
+    "کار دستی و گفت‌وگوی مستقیم ابزار یادگیری است، نه نشانه ضعف.",
+    "روش هزار کاربر اول را با روش مقیاس یکی نگیرید."
+   ]
+  }
+ },
+ "Netflix Culture: Freedom & Responsibility": {
+  "fa": {
+   "paragraphs": [
+    "سند فرهنگ نتفلیکس که نخست در سال ۲۰۰۹ منتشر شد، تلاشی بود برای نوشتن قواعد نانوشته یک شرکت در حال رشد. پیام مرکزی آن ساده است: اگر افراد توانمند و مسئول در کنار هم باشند، سازمان به لایه‌های سنگین کنترل نیاز ندارد. آزادی در این نگاه پاداش نیست، ابزار سرعت و کیفیت تصمیم است.",
+    "نخستین تمایز سند میان ارزش‌های واقعی و شعارهای زیباست. ارزش واقعی در استخدام، ارتقا و جدایی دیده می‌شود، نه در پوستر دیوار. وقتی رفتار پاداش‌گرفته با ارزش اعلام‌شده ناسازگار باشد، کارکنان به‌سرعت می‌فهمند کدام‌یک جدی است و اعتماد به مدیریت فرسوده می‌شود.",
+    "مفهوم زمینه به جای کنترل، نقش مدیر را تغییر می‌دهد. مدیر خوب هدف، محدودیت، داده و دلیل تصمیم را روشن می‌کند تا فرد نزدیک به مسئله بتواند انتخاب کند. این روش فقط وقتی کار می‌کند که اطلاعات گسترده به اشتراک گذاشته شود و صراحت، حتی در برابر مدیر ارشد، هزینه شخصی نداشته باشد.",
+    "هم‌سویی بالا و اتصال سست نیز همین منطق را در سطح تیم‌ها ادامه می‌دهد. تیم‌ها بر سر مقصد و اولویت توافق دارند، اما برای هر گام منتظر تأیید مرکز نمی‌مانند. نتیجه مطلوب، هماهنگی بدون بوروکراسی است؛ البته اگر هم‌سویی واقعی نباشد، استقلال به پراکندگی و دوباره‌کاری تبدیل می‌شود.",
+    "خواندن این سند بدون دیدن بهای آن گمراه‌کننده است. استاندارد بالا، بازخورد مستقیم و جدایی سریع برای عملکرد متوسط می‌تواند فشار و ناامنی بسازد. درس ماندگار آن تقلید از همه سیاست‌های نتفلیکس نیست؛ این است که فرهنگ باید آگاهانه طراحی شود و هزینه‌هایش صادقانه پذیرفته شود."
+   ],
+   "takeaways": [
+    "ارزش واقعی در تصمیم‌های استخدام و ارتقا دیده می‌شود.",
+    "زمینه روشن، جای کنترل ریز را می‌گیرد.",
+    "هم‌سویی بر سر هدف، استقلال تیم را ممکن می‌کند.",
+    "آزادی بدون استاندارد و صراحت به آشفتگی می‌رسد."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "The Netflix culture document, first shared in 2009, tried to write down the unwritten rules of a growing company. Its central claim is simple: capable and responsible people need fewer layers of control. Freedom is not a perk in this view; it is a tool for speed and better decisions.",
+    "The document separates real values from attractive slogans. Real values appear in hiring, promotion, and departure decisions, not on a wall poster. When rewarded behavior conflicts with declared values, employees quickly learn which one matters, and trust in leadership erodes.",
+    "Context instead of control changes the manager role. A good manager clarifies goals, constraints, data, and reasoning so the person closest to the problem can decide. This works only when information is shared broadly and candor, even toward senior leaders, carries no personal penalty.",
+    "High alignment with loose coupling extends the same logic to teams. Teams agree on destination and priorities but do not wait for central approval at every step. The desired result is coordination without bureaucracy, although weak alignment turns independence into fragmentation and duplicated work.",
+    "Reading the deck without its costs is misleading. High standards, direct feedback, and quick separation for average performance can create pressure and insecurity. Its lasting lesson is not to copy every Netflix policy; it is to design culture deliberately and accept its costs honestly."
+   ],
+   "takeaways": [
+    "Real values show up in hiring and promotion decisions.",
+    "Clear context replaces detailed control.",
+    "Alignment on goals makes team independence possible.",
+    "Freedom without standards and candor becomes disorder."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "حاولت وثيقة ثقافة نتفليكس، التي نشرت أول مرة عام 2009، كتابة القواعد غير المكتوبة لشركة نامية. فكرتها المركزية بسيطة: الأشخاص القادرون والمسؤولون يحتاجون إلى طبقات أقل من التحكم. الحرية هنا ليست مكافأة، بل أداة للسرعة وجودة القرار.",
+    "تميز الوثيقة بين القيم الحقيقية والشعارات الجميلة. تظهر القيم الحقيقية في قرارات التوظيف والترقية والمغادرة، لا في ملصق على الجدار. عندما يتعارض السلوك المكافأ مع القيم المعلنة، يدرك الموظفون سريعا ما هو الجاد وتتآكل الثقة بالإدارة.",
+    "يغير مفهوم السياق بدل التحكم دور المدير. يوضح المدير الجيد الأهداف والقيود والبيانات وأسباب القرار حتى يختار الأقرب إلى المشكلة. لا ينجح هذا إلا عندما تنشر المعلومات على نطاق واسع ولا تكلف الصراحة صاحبها ثمنا شخصيا.",
+    "يمتد المنطق نفسه إلى الفرق عبر التوافق العالي والارتباط المرن. تتفق الفرق على الوجهة والأولويات لكنها لا تنتظر موافقة مركزية في كل خطوة. النتيجة المطلوبة تنسيق بلا بيروقراطية، غير أن ضعف التوافق يحول الاستقلال إلى تشتت وتكرار.",
+    "قراءة الوثيقة دون رؤية كلفتها مضللة. المعايير العالية والتغذية الراجعة المباشرة والانفصال السريع عند الأداء المتوسط قد تصنع ضغطا وعدم أمان. الدرس الباقي ليس نسخ كل سياسات نتفليكس، بل تصميم الثقافة بوعي وقبول كلفتها بصدق."
+   ],
+   "takeaways": [
+    "تظهر القيم الحقيقية في قرارات التوظيف والترقية.",
+    "السياق الواضح يحل محل التحكم التفصيلي.",
+    "التوافق على الأهداف يجعل استقلال الفرق ممكنا.",
+    "الحرية بلا معايير وصراحة تتحول إلى فوضى."
+   ]
+  }
+ },
+ "How to Get Meetings with Investors and Raise Money by Aaron Harris": {
+  "fa": {
+   "paragraphs": [
+    "بسیاری از بنیان‌گذاران جذب سرمایه را کاری پراکنده می‌بینند که میان توسعه محصول انجام می‌شود، اما تجربه عملی نشان می‌دهد این کار وقتی نتیجه می‌دهد که برای مدتی کوتاه به اولویت اصلی تیم تبدیل شود. تمرکز، هم پیام را شفاف‌تر می‌کند و هم به سرمایه‌گذار حس جدیت و فوریت می‌دهد.",
+    "پیش از شروع گفت‌وگوها باید بدانید دقیقاً چه می‌خواهید: چقدر سرمایه، برای رسیدن به کدام نقطه عطف و در چه بازه زمانی. عددی که به برنامه‌ای باورپذیر وصل نباشد، حتی اگر کوچک باشد، تردید می‌سازد؛ عددی که مسیر مصرفش روشن است، اعتماد می‌آورد.",
+    "دسترسی به سرمایه‌گذار معمولاً از معرفی‌های گرم می‌گذرد، نه پیام‌های سرد انبوه. شبکه بنیان‌گذاران، مشتریان اولیه و مشاوران می‌توانند پل بسازند، به شرطی که درخواست معرفی کوتاه، مشخص و قابل ارسال باشد و طرف مقابل بداند چرا این جلسه برای هر دو طرف ارزش دارد.",
+    "در خود جلسه، روایت باید ساده باشد: مسئله چیست، چرا حالا، چه کششی دارید و چرا تیم شما برای این بازار مناسب است. اغراق در اعداد یا پنهان کردن ضعف‌ها شاید یک جلسه دوم بسازد، اما در بررسی دقیق‌تر فرو می‌ریزد و اعتبار بنیان‌گذار را خرج می‌کند.",
+    "سرانجام، سرعت بستن دور به اندازه کیفیت آن مهم است. فرایند طولانی انرژی تیم را می‌خورد و سیگنال منفی می‌فرستد. با آماده‌سازی اسناد، پاسخ سریع و مهلت‌های روشن می‌توان دور را جمع کرد و زودتر به کار اصلی، یعنی ساختن شرکت، برگشت."
+   ],
+   "takeaways": [
+    "جذب سرمایه را یک پروژه متمرکز و زمان‌دار ببینید، نه کاری حاشیه‌ای.",
+    "مبلغ درخواستی را به نقطه عطف و برنامه مصرف مشخص وصل کنید.",
+    "معرفی گرم و درخواست کوتاه، از پیام سرد انبوه مؤثرتر است.",
+    "روایت ساده و صادقانه در بررسی دقیق سرمایه‌گذار دوام می‌آورد."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Many founders treat fundraising as something squeezed between product work, yet in practice it succeeds when it becomes the team's main focus for a short, defined period. Concentration sharpens the message and signals seriousness and urgency to investors.",
+    "Before outreach begins, know exactly what you want: how much capital, to reach which milestone, and over what period. A number detached from a credible plan creates doubt even when it is small; a number with a clear use builds confidence.",
+    "Access to investors usually comes through warm introductions rather than mass cold messages. Fellow founders, early customers and advisors can bridge the gap, provided the request is short, specific and easy to forward, and the other side sees why the meeting is worthwhile.",
+    "In the meeting itself the story should stay simple: the problem, why now, what traction exists, and why this team fits this market. Inflated numbers or hidden weaknesses may win a second meeting, but they collapse under diligence and spend the founder's credibility.",
+    "Finally, closing speed matters as much as round quality. A long process drains the team and sends a negative signal. Prepared documents, fast replies and clear deadlines help wrap up the round and return to the real work of building the company."
+   ],
+   "takeaways": [
+    "Treat fundraising as a focused, time-boxed project, not a side task.",
+    "Tie the amount requested to a milestone and a clear use of funds.",
+    "Warm introductions with a short ask beat mass cold outreach.",
+    "A simple, honest story survives investor diligence."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يتعامل كثير من المؤسسين مع جمع التمويل بوصفه عملا يُحشر بين تطوير المنتج، لكنه ينجح عمليا حين يصبح التركيز الرئيسي للفريق لفترة قصيرة ومحددة. التركيز يجعل الرسالة أوضح ويمنح المستثمر شعورا بالجدية والإلحاح.",
+    "قبل بدء التواصل، اعرف بالضبط ما تريده: كم رأس المال، ولبلوغ أي محطة، وخلال أي فترة. الرقم المنفصل عن خطة مقنعة يثير الشك حتى لو كان صغيرا، أما الرقم ذو الاستخدام الواضح فيبني الثقة.",
+    "الوصول إلى المستثمرين يمر غالبا عبر تعريفات دافئة لا عبر رسائل باردة جماعية. يمكن للمؤسسين والعملاء الأوائل والمستشارين بناء الجسر، بشرط أن يكون طلب التعريف قصيرا ومحددا وسهل الإرسال، وأن يرى الطرف الآخر قيمة الاجتماع.",
+    "في الاجتماع نفسه يجب أن تبقى القصة بسيطة: المشكلة، ولماذا الآن، وما الزخم المحقق، ولماذا يناسب هذا الفريق هذا السوق. تضخيم الأرقام أو إخفاء نقاط الضعف قد يكسب اجتماعا ثانيا، لكنه ينهار عند الفحص الدقيق ويستهلك مصداقية المؤسس.",
+    "أخيرا، سرعة الإغلاق لا تقل أهمية عن جودة الجولة. العملية الطويلة تستنزف الفريق وترسل إشارة سلبية. تجهيز المستندات والرد السريع والمهل الواضحة تساعد على إنهاء الجولة والعودة إلى العمل الحقيقي: بناء الشركة."
+   ],
+   "takeaways": [
+    "عامل جمع التمويل كمشروع مركز ومحدد زمنيا، لا كمهمة جانبية.",
+    "اربط المبلغ المطلوب بمحطة واستخدام واضح للأموال.",
+    "التعريفات الدافئة مع طلب قصير تتفوق على التواصل البارد الجماعي.",
+    "القصة البسيطة الصادقة تصمد أمام فحص المستثمر الدقيق."
+   ]
+  }
+ },
+ "Made to Stick": {
+  "ar": {
+   "paragraphs": [
+    "هذا تركيب يستند إلى تقديم الناشر، لا إلى قراءة كاملة للكتاب، فاعتبره خريطة بداية لا بديلا عن العمل نفسه. السؤال المركزي بسيط: لماذا تبقى فكرة في أذهان الناس بينما تختفي فكرة مساوية لها في القيمة رغم ميزانية أكبر؟",
+    "تبدأ الإجابة بالبساطة، لكن البساطة ليست سطحية. للرسالة التي تبقى نواة واضحة يستطيع الجمهور تكرارها في جملة واحدة. وحين يعجز الفريق عن اختيار أولويته الرئيسة، لا يجد الجمهور شيئا ثابتا يتذكره.",
+    "المفاجأة تشتري الانتباه، أما الوضوح الملموس فيحفظه. بدلا من ادعاءات عامة عن الجودة أو الابتكار، اعرض مثالا أو رقما محسوسا أو مشهدا محددا. فالذاكرة البشرية تحفظ الصور والتجارب أسهل من الصفات المجردة.",
+    "المصداقية والعاطفة تكملان الآلية. مصدر موثوق أو اختبار ظاهر أو تفصيل صادق يبني الاعتقاد، والعاطفة تمنح سببا للاهتمام. وفي النمو، يجب أن تبدو رسالة المنتج صادقة وأن تتصل بحياة الجمهور الحقيقية.",
+    "عمليا، اختبر كل رسالة مهمة بسؤال: هل يستطيع شخص إعادة روايتها بدقة وبمثال بعد سماعها مرة واحدة؟ إن لم يستطع، اجعل الرسالة أقصر وأكثر ملموسية وقصصية قبل إنفاق المزيد على التوزيع."
+   ],
+   "takeaways": [
+    "اختر نواة واضحة واحدة لكل رسالة.",
+    "حوّل الادعاءات العامة إلى أمثلة وأرقام ملموسة.",
+    "ابن المصداقية بأدلة ظاهرة.",
+    "اختبر قابلية إعادة الرواية قبل توسيع التوزيع."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This is a synthesis based on the publisher introduction, not a full reading of the book, so treat it as a starting map rather than a substitute. The central question is simple: why does one idea stay in people's minds while an equally worthy idea fades despite a larger budget?",
+    "The answer begins with simplicity, but simplicity is not shallowness. A memorable message has a clear core that an audience can repeat in one sentence. When a team cannot choose its main priority, the audience finds nothing firm to remember.",
+    "Surprise buys attention, while concreteness keeps it. Instead of broad claims about quality or innovation, show an example, a tangible number, or a specific scene. Human memory stores images and experiences more easily than abstract adjectives.",
+    "Credibility and emotion complete the mechanism. A trusted source, a visible test, or honest detail creates belief; emotion supplies a reason to care. For growth, a product message must both seem true and connect to the audience real life.",
+    "In practice, test every important message by asking whether someone can retell it accurately, with an example, after hearing it once. If not, make the message shorter, more concrete, and more story-like before spending more on distribution."
+   ],
+   "takeaways": [
+    "Choose one clear core for each message.",
+    "Turn broad claims into examples and tangible numbers.",
+    "Build credibility with visible evidence.",
+    "Test retellability before scaling distribution."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "این متن سنتزی بر اساس معرفی ناشر است، نه خوانش کامل کتاب؛ پس آن را نقشه‌ای برای شروع بدانید، نه جایگزین خود اثر. پرسش مرکزی ساده است: چرا یک ایده در ذهن مردم می‌ماند و ایده‌ای هم‌ارزش، حتی با بودجه بیشتر، بی‌صدا محو می‌شود؟",
+    "پاسخ از سادگی آغاز می‌شود، اما سادگی به معنای سطحی‌کردن نیست. پیام ماندگار یک هسته روشن دارد که مخاطب بتواند آن را در یک جمله بازگو کند. وقتی تیم نتواند اولویت اصلی را انتخاب کند، مخاطب هم چیزی برای به‌یادسپردن پیدا نمی‌کند.",
+    "غافلگیری توجه را می‌خرد، ولی عینیت آن را نگه می‌دارد. به‌جای ادعاهای کلی درباره کیفیت یا نوآوری، مثال، عدد قابل لمس و صحنه‌ای مشخص نشان دهید. ذهن انسان تصویر و تجربه را آسان‌تر از صفت‌های انتزاعی ذخیره می‌کند.",
+    "اعتبار و احساس دو بال دیگرند. منبع معتبر، آزمون قابل مشاهده یا جزئیات صادقانه باور می‌سازد؛ احساس نیز دلیل اهمیت‌دادن را فراهم می‌کند. برای رشد، این یعنی پیام محصول باید هم درست به نظر برسد و هم به زندگی واقعی مخاطب وصل شود.",
+    "در عمل، هر پیام مهم را با یک آزمون ساده بسنجید: آیا یک نفر پس از شنیدن، می‌تواند آن را دقیق و با مثال برای دیگری تعریف کند؟ اگر نه، پیش از افزایش هزینه تبلیغ، خود پیام را کوتاه‌تر، ملموس‌تر و داستانی‌تر کنید."
+   ],
+   "takeaways": [
+    "یک هسته روشن برای هر پیام انتخاب کنید.",
+    "ادعای کلی را به مثال و عدد ملموس تبدیل کنید.",
+    "اعتبار را با شواهد قابل مشاهده بسازید.",
+    "بازگوپذیری پیام را پیش از مقیاس‌دادن بیازمایید."
+   ]
+  }
+ },
+ "What You'll Wish You'd Known": {
+  "fa": {
+   "paragraphs": [
+    "پیام اصلی این نوشته برای جوانان این است که ندانستن مقصد نهایی، شکست نیست. فشار برای انتخاب زودهنگام شغل یا رشته اغلب از نگرانی بزرگ‌ترها و قالب‌های آموزشی می‌آید، نه از واقعیت رشد انسان. مسیر واقعی معمولاً در حین حرکت و با تجربه‌های پی‌درپی آشکار می‌شود، نه با یک تصمیم نمایشی در نوجوانی.",
+    "به جای نقشه کامل، جهت‌گیری مفیدتر است: به سمت مسئله‌هایی بروید که واقعاً کنجکاوتان می‌کنند و مهارت‌هایی بسازید که در چند مسیر به کار می‌آیند. کار کردن روی پروژه‌های واقعی، حتی کوچک، اطلاعاتی می‌دهد که هیچ تست استعداد یا توصیه کلی نمی‌تواند جای آن را بگیرد؛ می‌فهمید از چه نوع دشواری لذت می‌برید و کجا خسته می‌شوید.",
+    "پرستیژ دام مهمی است. انتخابی که فقط برای تحسین دیگران انجام شود، ممکن است سال‌ها شما را در کاری نگه دارد که به آن علاقه ندارید. معیار سالم‌تر این است که خود کار، آدم‌های آن حوزه و مسئله‌های روزانه‌اش برایتان جذاب باشد، نه عنوانی که روی کارت ویزیت می‌نشیند.",
+    "برداشت تحریریه: این نگاه برای بزرگسالان هم کاربرد دارد؛ هر چند سال یک بار می‌توان پرسید آیا هنوز در جهت کنجکاوی حرکت می‌کنیم یا فقط از روی عادت و اعتبار گذشته ادامه می‌دهیم. این تعمیم تحریریه است و متن اصلی عمدتاً خطاب به دانش‌آموزان نوشته شده است.",
+    "مسئولیت‌پذیری از سن خاصی شروع نمی‌شود؛ از لحظه‌ای شروع می‌شود که فرد انتخاب‌هایش را جدی می‌گیرد. مدرسه و دانشگاه را باید جدی گرفت، اما نه آن‌قدر که جای زندگی واقعی را بگیرند. ترکیب کنجکاوی، تلاش پیوسته و بازبینی صادقانه، قطب‌نمای بهتری از برنامه‌ای خشک و زودهنگام است."
+   ],
+   "takeaways": [
+    "مقصد کامل لازم نیست؛ جهت درست کافی است.",
+    "پروژه واقعی بهتر از توصیه کلی راهنماست.",
+    "پرستیژ معیار خطرناکی برای انتخاب است.",
+    "مسئولیت با تصمیم فرد شروع می‌شود، نه با سن."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Written for students, the essay argues that not knowing your final destination is not failure. Pressure to choose a career early often reflects adult anxiety and school formats more than how people actually grow.",
+    "Direction beats a complete map. Move toward problems that genuinely interest you and build skills that transfer across paths; small real projects teach what aptitude tests cannot.",
+    "Prestige is a trap. A choice made mainly for admiration can trap you for years in work you do not enjoy; the daily problems and people matter more than the title.",
+    "Editorial note: adults can use the same test periodically, asking whether they still follow curiosity or merely habit and past status. This extension is ours; the original addresses school students.",
+    "Adulthood begins less at a fixed age than when someone takes responsibility for their choices. Curiosity, sustained effort, and honest review make a better compass than a rigid early plan."
+   ],
+   "takeaways": [
+    "A direction matters more than a full map.",
+    "Real projects teach more than generic advice.",
+    "Prestige is a dangerous selection criterion.",
+    "Responsibility starts with a decision, not an age."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "كتب المقال للطلاب ويقول إن عدم معرفة الوجهة النهائية ليس فشلا. ضغط اختيار المهنة مبكرا يعكس غالبا قلق الكبار وقوالب المدرسة أكثر مما يعكس نمو الإنسان الحقيقي.",
+    "الاتجاه أفضل من خريطة كاملة. تحرك نحو مشكلات تهمك فعلا وابن مهارات تنتقل بين المسارات؛ المشاريع الحقيقية الصغيرة تعلم ما لا تعلمه الاختبارات.",
+    "المكانة فخ؛ فاختيار يصنع للإعجاب قد يحبسك سنوات في عمل لا تحبه، بينما تهم المشكلات اليومية والناس أكثر من اللقب.",
+    "ملاحظة تحريرية: يمكن للكبار استعمال الاختبار نفسه دوريا، بسؤال هل ما زالوا يتبعون الفضول أم العادة والمكانة السابقة. هذا امتدادنا؛ الأصل يخاطب طلاب المدارس.",
+    "تبدأ الرشد لا عند عمر ثابت بل حين يتحمل المرء مسؤولية اختياراته. الفضول والجهد المستمر والمراجعة الصادقة بوصلة أفضل من خطة مبكرة جامدة."
+   ],
+   "takeaways": [
+    "الاتجاه أهم من خريطة كاملة.",
+    "المشاريع الحقيقية تعلم أكثر من النصائح العامة.",
+    "المكانة معيار اختيار خطير.",
+    "المسؤولية تبدأ بقرار لا بعمر."
+   ]
+  }
+ },
+ "Why Retention is King of Growth Strategy": {
+  "ar": {
+   "paragraphs": [
+    "يرى برايان بالفور أن الاحتفاظ هو مركز نظام النمو لا مؤشر ثانوي. فالمستخدم الباقي يدفع ويحيل غيره ويخلق قيمة، بينما يجعل المغادر السريع الاكتساب دلواً مثقوباً.",
+    "الاحتفاظ الأفضل يرفع قيمة المستخدم عبر عمره، ويبرر إنفاقاً أكبر على الاكتساب، ويزيد الإحالات، ويسرّع استرداد التكلفة، فيحرّك عدة روافع معاً.",
+    "للاحتفاظ مراحل أيضاً: بلوغ القيمة الأساسية سريعاً، ثم تحوّل الاستخدام إلى عادة، ثم أسباب متجددة للعودة على المدى الطويل، ولكل مرحلة أسباب تسرّب مختلفة.",
+    "الاحتفاظ نتيجة لا مدخل مباشر؛ فالخصومات والتذكيرات لا تنقذ منتجاً لم تتضح قيمته، بل يجب إصلاح التفعيل والملاءمة والاحتكاك.",
+    "رأي تحريري: قِس النمو بمجموعات تؤدي الفعل الأساسي بعد أسبوع وشهر وربع سنة. قبل صحة هذا المنحنى، شراء مزيد من الاكتساب شراء للأرقام غالباً."
+   ],
+   "takeaways": [
+    "يؤثر الاحتفاظ في الاكتساب والإيراد والإحالات معاً.",
+    "يختلف التسرّب المبكر والمتوسط والطويل.",
+    "أصلح التفعيل والقيمة لا التذكيرات فقط.",
+    "وسّع الاكتساب بعد ثبات المجموعات."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Brian Balfour treats retention as the centre of the growth system, not a secondary metric. Users who stay can pay, refer others and create value; users who leave quickly turn acquisition into a leaking bucket.",
+    "Better retention raises lifetime value, supports higher acquisition spend, creates more referral opportunities and shortens payback. One improvement can therefore move several growth levers at once.",
+    "Retention also has stages. Early users must reach core value quickly, mid-term use must become habitual, and long-term users need continuing reasons to return. Each stage has different causes of churn.",
+    "Retention is an output. Discounts and reminders cannot rescue a product whose value never became clear; teams must fix activation, fit and friction instead.",
+    "Editorial take: report growth by cohorts doing the core action after a week, a month and a quarter. Until that curve is healthy, more acquisition spend mostly buys numbers."
+   ],
+   "takeaways": [
+    "Retention affects acquisition, revenue and referrals together.",
+    "Early, mid-term and long-term churn differ.",
+    "Fix activation and value, not just reminders.",
+    "Scale acquisition only after cohorts hold."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "بسیاری از تیم‌ها رشد را با ورود کاربر تازه یکی می‌دانند، در حالی که برایان بالفور نگهداشت را مرکز نظام رشد می‌داند. دلیلش ساده است: کاربری که می‌ماند فرصت بیشتری برای پرداخت، دعوت دیگران و تولید محتوا یا داده دارد؛ کاربری که سریع می‌رود، حتی بهترین کانال جذب را هم به سطل سوراخ تبدیل می‌کند.",
+    "اثر نگهداشت فقط در خودِ شاخص ماندگاری دیده نمی‌شود. وقتی عمر کاربر بیشتر شود، ارزش اقتصادی او بالا می‌رود و شرکت می‌تواند برای جذب، هزینه بیشتری را توجیه کند. هم‌زمان، کاربران ماندگار ارجاع و اعتماد بیشتری می‌سازند و بازگشت هزینه جذب سریع‌تر می‌شود. به همین دلیل بهبود نگهداشت می‌تواند چند اهرم رشد را هم‌زمان حرکت دهد.",
+    "بالفور نگهداشت را یک مسئله واحد نمی‌بیند. در آغاز، کاربر باید ارزش اصلی را سریع تجربه کند؛ در مرحله میانی، استفاده باید به عادت و رفتار تکرارشونده تبدیل شود؛ و در بلندمدت، محصول باید همچنان دلیل تازه‌ای برای بازگشت داشته باشد. هر مرحله علت ریزش و راه‌حل متفاوتی دارد و قاطی کردن آن‌ها تیم را به نسخه‌های کلی و بی‌اثر می‌رساند.",
+    "نکته عملی این است که نگهداشت خروجی است، نه ورودی مستقیم. با پیام و تخفیف نمی‌توان محصولی را که ارزشش در تجربه اول روشن نشده نجات داد. باید ورودی درست را پیدا کرد: فعال‌سازی بهتر، رسیدن سریع‌تر به نتیجه، تناسب دقیق‌تر با یک بخش کاربری، یا حذف اصطکاکی که پیش از شکل‌گیری عادت کاربر را خسته می‌کند.",
+    "برداشت تحریریه: در بسیاری از کسب‌وکارهای ایرانی، گزارش رشد هنوز با نصب و ثبت‌نام شروع می‌شود. پرسش بالغ‌تر این است که از هر گروه ورودی، چه سهمی پس از یک هفته، یک ماه و سه ماه هنوز رفتار اصلی محصول را انجام می‌دهد. تا این منحنی روشن نشود، افزایش بودجه جذب بیشتر شبیه خریدن عدد است تا ساختن رشد."
+   ],
+   "takeaways": [
+    "نگهداشت بر جذب، درآمد و ارجاع هم‌زمان اثر می‌گذارد.",
+    "ریزش آغازین، میانی و بلندمدت علت‌های متفاوت دارد.",
+    "نگهداشت خروجی است؛ ورودی آن فعال‌سازی و ارزش واقعی است.",
+    "پیش از مقیاس جذب، منحنی ماندگاری گروه‌های کاربری را ببینید."
+   ]
+  }
+ },
+ "The 25 Micro-Habits of High-Impact Managers": {
+  "fa": {
+   "paragraphs": [
+    "این مقاله از فرست راوند ریویو مدیریت خوب را نه در تصمیم‌های بزرگ، بلکه در رفتارهای کوچک و تکرارشونده می‌بیند. مدیر اثرگذار هر روز با انتخاب‌های ظاهراً جزئی نشان می‌دهد به تیم اعتماد دارد یا همه‌چیز را نزد خود نگه می‌دارد. همین ریزعادت‌ها در طول زمان فرهنگ واقعی تیم را می‌سازند.",
+    "نخستین دسته عادت‌ها به مالکیت دادن به افراد مربوط است. مدیر بحث دشوار را دور نمی‌زند، ایده‌هایش را سخاوتمندانه واگذار می‌کند و پس از چالش جدی، اجازه می‌دهد صاحب کار تصمیم بگیرد. وقتی مدیر همیشه پاسخ نهایی را تحمیل کند، تیم به‌تدریج از فکر کردن و مسئولیت‌پذیری دست می‌کشد.",
+    "دسته دوم خودآگاهی و آسیب‌پذیری است. نوشتن شیوه کار مدیر، اعتراف به شکست و نشان دادن بخش انسانی زندگی، حدس و سوءتفاهم را کم می‌کند. این شفافیت به معنای بی‌مرزی نیست؛ یعنی افراد بدانند مدیر چگونه تصمیم می‌گیرد، کجا ضعف دارد و بازخورد را چگونه می‌خواهد دریافت کند.",
+    "مدیر خوب همچنین شریک فکری تیم است. او برای تأمل ماهانه وقت می‌گذارد، کار هر فرد را به تصویر بزرگ‌تر وصل می‌کند، در جلسه یک‌به‌یک واقعاً گوش می‌دهد و قول‌هایش را پیگیری می‌کند. بسیاری از این کارها ساده‌اند، اما انجام مداوم آن‌ها کمیاب است و دقیقاً به همین دلیل اثرگذار می‌شود.",
+    "پیام مقاله برای مدیر تازه‌کار دلگرم‌کننده است: لازم نیست از روز نخست کامل باشد. کافی است چند عادت کوچک را انتخاب کند، هر هفته تمرین کند و اثرش را از تیم بپرسد. مدیریت، مهارتی انباشتی است و اعتماد نیز با همین گام‌های کوچک ساخته یا خراب می‌شود."
+   ],
+   "takeaways": [
+    "اعتماد با واگذاری واقعی تصمیم ساخته می‌شود.",
+    "خودآگاهی مدیر، سوءتفاهم تیم را کم می‌کند.",
+    "گوش دادن و پیگیری، عادت‌های ساده اما کمیاب‌اند.",
+    "چند عادت کوچک مداوم از برنامه بزرگ ناتمام بهتر است."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This First Round Review article locates good management not in grand decisions but in small repeated behaviors. Every day, through seemingly minor choices, a manager shows whether the team is trusted or everything must return to one desk. Over time, these micro-habits become the real culture of the team.",
+    "The first group of habits concerns ownership. The manager does not dodge hard debate, shares ideas generously, and after serious challenge lets the owner of the work decide. When a manager always imposes the final answer, the team gradually stops thinking independently and taking responsibility.",
+    "The second group is self-awareness and vulnerability. Writing down how the manager works, admitting failure, and showing a human side reduce guessing and misunderstanding. This transparency is not boundarylessness; it means people know how decisions are made, where weaknesses lie, and how feedback is welcomed.",
+    "A strong manager is also a thought partner. Monthly reflection, connecting individual work to the larger picture, truly listening in one-to-one meetings, and following through on promises all matter. Many of these acts are simple, but doing them consistently is rare, which is exactly why they have impact.",
+    "The message for a new manager is encouraging: perfection on day one is unnecessary. Choose a few small habits, practice them weekly, and ask the team about their effect. Management is a compounding skill, and trust is built or damaged through the same small steps."
+   ],
+   "takeaways": [
+    "Trust grows when decision rights are genuinely handed over.",
+    "Manager self-awareness reduces team misunderstanding.",
+    "Listening and follow-through are simple but rare habits.",
+    "A few steady habits beat a grand unfinished program."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يرى هذا المقال من فرست راوند ريفيو أن الإدارة الجيدة لا تصنعها القرارات الكبرى بل السلوكيات الصغيرة المتكررة. يظهر المدير كل يوم، عبر خيارات تبدو بسيطة، هل يثق بالفريق أم يعيد كل شيء إلى مكتبه. ومع الوقت تصبح هذه العادات الصغيرة ثقافة الفريق الحقيقية.",
+    "تتعلق المجموعة الأولى بمنح الملكية للأفراد. لا يتجنب المدير النقاش الصعب، ويشارك أفكاره بسخاء، وبعد تحد جدي يترك صاحب العمل يقرر. عندما يفرض المدير دائما الجواب النهائي، يتوقف الفريق تدريجيا عن التفكير المستقل وتحمل المسؤولية.",
+    "المجموعة الثانية هي الوعي الذاتي وإظهار الضعف الإنساني. كتابة أسلوب عمل المدير والاعتراف بالفشل وإظهار الجانب الإنساني تقلل التخمين وسوء الفهم. هذه الشفافية ليست غيابا للحدود، بل تعني أن يعرف الناس كيف تتخذ القرارات وأين نقاط الضعف وكيف تستقبل الملاحظات.",
+    "المدير القوي شريك فكري أيضا. التأمل الشهري وربط عمل الفرد بالصورة الأكبر والإنصات الحقيقي في اللقاءات الفردية والوفاء بالوعود كلها مهمة. كثير من هذه الأفعال بسيط، لكن الاستمرار عليها نادر، ولهذا بالذات تصنع الأثر.",
+    "رسالة المقال للمدير الجديد مشجعة: لا حاجة إلى الكمال منذ اليوم الأول. اختر عادات صغيرة قليلة، مارسها أسبوعيا، واسأل الفريق عن أثرها. الإدارة مهارة تتراكم، والثقة تبنى أو تهدم بالخطوات الصغيرة نفسها."
+   ],
+   "takeaways": [
+    "تنمو الثقة عندما تمنح حقوق القرار فعلا.",
+    "وعي المدير بذاته يقلل سوء فهم الفريق.",
+    "الإنصات والمتابعة عادتان بسيطتان ونادرتان.",
+    "عادات ثابتة قليلة أفضل من برنامج كبير غير مكتمل."
+   ]
+  }
+ },
+ "16 Startup Metrics": {
+  "fa": {
+   "paragraphs": [
+    "اختلاف بر سر اعداد، اغلب اختلاف بر سر تعریف‌هاست. وقتی بنیان‌گذار از درآمد حرف می‌زند و سرمایه‌گذار معنای دیگری در ذهن دارد، گفت‌وگو از همان ابتدا منحرف می‌شود. به همین دلیل فهرست شاخص‌های رایج استارتاپی، پیش از آنکه ابزار ارائه باشد، ابزار هم‌زبانی است.",
+    "نخستین تمایز مهم میان مبلغ قرارداد و درآمد شناسایی‌شده است؛ اولی تعهد مشتری است و دومی ارزشی که در طول زمان تحویل داده می‌شود. همین‌طور درآمد تکرارشونده باید از هزینه‌های یک‌باره و خدمات حرفه‌ای جدا شود تا تصویر واقعی سلامت کسب‌وکار دیده شود.",
+    "در سمت مشتری، هزینه جذب و ارزش طول عمر باید کنار هم خوانده شوند، نه جدا. جذب ارزان با ریزش بالا می‌تواند از جذب گران با ماندگاری طولانی بدتر باشد. سود ناخالص هم نشان می‌دهد رشد چقدر سودآور است، نه فقط چقدر سریع.",
+    "شاخص‌های کاربر نیز به تعریف نیاز دارند: کاربر فعال یعنی چه، دانلود با استفاده واقعی چه فرقی دارد و رشد ماهانه چگونه محاسبه می‌شود. نمودار تجمعی تقریباً همیشه صعودی است و به همین دلیل برای قضاوت درباره شتاب رشد گمراه‌کننده است.",
+    "در نهایت، نرخ سوخت نقدینگی و ریزش، دو شاخص بقا هستند. شرکتی که تعریف‌هایش شفاف، روندش قابل مقایسه و اعدادش قابل دفاع باشد، هم بهتر اداره می‌شود و هم در جذب سرمایه کمتر به توضیح و توجیه نیاز دارد."
+   ],
+   "takeaways": [
+    "پیش از ارائه عدد، تعریف آن را شفاف و ثابت نگه دارید.",
+    "مبلغ قرارداد، درآمد و درآمد تکرارشونده سه چیز متفاوت‌اند.",
+    "هزینه جذب را همیشه کنار ارزش طول عمر و ریزش بخوانید.",
+    "نمودار تجمعی شتاب رشد را نشان نمی‌دهد؛ نرخ رشد را نشان دهید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Disagreements about numbers are usually disagreements about definitions. When a founder says revenue and an investor hears something else, the conversation derails from the start. A shared list of startup metrics is therefore a common language before it is a presentation tool.",
+    "The first key distinction is between contract value and recognized revenue: one is the customer's commitment, the other is value delivered over time. Recurring revenue likewise must be separated from one-off fees and professional services to reveal the business's real health.",
+    "On the customer side, acquisition cost and lifetime value must be read together, not apart. Cheap acquisition with high churn can be worse than expensive acquisition with long retention. Gross profit, meanwhile, shows how profitable growth is, not merely how fast.",
+    "User metrics also need definitions: what counts as active, how downloads differ from real usage, and how monthly growth is calculated. Cumulative charts almost always rise, which makes them misleading for judging growth momentum.",
+    "Finally, burn rate and churn are survival metrics. A company whose definitions are transparent, whose trends are comparable and whose numbers are defensible is both better run and easier to finance, because it needs less explaining and justifying."
+   ],
+   "takeaways": [
+    "Define each metric transparently and keep the definition fixed.",
+    "Bookings, revenue and recurring revenue are three different things.",
+    "Always read acquisition cost beside lifetime value and churn.",
+    "Cumulative charts hide momentum; show the growth rate instead."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "الخلاف حول الأرقام هو غالبا خلاف حول التعريفات. حين يقول المؤسس إيرادا ويفهم المستثمر شيئا آخر، ينحرف الحوار من البداية. لذلك قائمة مقاييس الشركات الناشئة هي لغة مشتركة قبل أن تكون أداة عرض.",
+    "التمييز الأول المهم بين قيمة العقد والإيراد المعترف به: الأولى التزام العميل، والثانية قيمة تُسلَّم عبر الزمن. وبالمثل يجب فصل الإيراد المتكرر عن الرسوم لمرة واحدة والخدمات المهنية لتظهر صحة العمل الحقيقية.",
+    "في جانب العميل، يجب قراءة تكلفة الاستحواذ وقيمة العمر معا لا منفصلين. الاستحواذ الرخيص مع تسرب عال قد يكون أسوأ من الاستحواذ الغالي مع احتفاظ طويل. والربح الإجمالي يبين مدى ربحية النمو لا سرعته فقط.",
+    "مقاييس المستخدم تحتاج تعريفا أيضا: ما النشط، وكيف يختلف التنزيل عن الاستخدام الحقيقي، وكيف يُحسب النمو الشهري. الرسوم التراكمية تصعد دائما تقريبا، ما يجعلها مضللة للحكم على زخم النمو.",
+    "أخيرا، معدل الحرق والتسرب مقياسا بقاء. الشركة ذات التعريفات الشفافة والاتجاهات القابلة للمقارنة والأرقام القابلة للدفاع تُدار أفضل ويُموَّل أسهل، لأنها تحتاج شرحا وتبريرا أقل."
+   ],
+   "takeaways": [
+    "عرّف كل مقياس بشفافية وحافظ على التعريف ثابتا.",
+    "قيمة العقود والإيراد والإيراد المتكرر ثلاثة أشياء مختلفة.",
+    "اقرأ تكلفة الاستحواذ دائما بجانب قيمة العمر والتسرب.",
+    "الرسوم التراكمية تخفي الزخم؛ اعرض معدل النمو بدلا منها."
+   ]
+  }
+ },
+ "Switch": {
+  "ar": {
+   "paragraphs": [
+    "هذا تركيب يستند إلى تقديم الناشر، لا إلى قراءة كاملة للكتاب. المشكلة مألوفة: يعرف القائد ما يجب تغييره، ويوافق الفريق في الاجتماع، ثم يعود السلوك القديم بعد أسابيع ويتحدث الجميع عن مقاومة التغيير.",
+    "يقسم الإطار العقل إلى جانبين متكاملين: جانب عقلاني يحتاج إلى اتجاه، وجانب عاطفي يمنح طاقة الحركة. التحليل وحده ينفد وقوده، والحماس وحده يضل الطريق. قيادة التغيير تحتاج الاثنين معا.",
+    "للجانب العقلاني، ابحث عن النقاط المضيئة حيث يعمل السلوك المطلوب فعلا ولو على نطاق صغير. ثم حدد الحركات الحاسمة بدقة، ليعرف الناس ما سيفعلونه اليوم بشكل مختلف بدل تفسير هدف عام وحدهم.",
+    "للجانب العاطفي، صغّر التغيير واجعل التقدم ظاهرا. الهدف البعيد الثقيل يرهق الناس، أما الخطوة الأولى الواضحة والنجاح المبكر فيبنيان هوية جديدة: نحن فريق يفعل هذا.",
+    "أخيرا، شكّل المسار. الإعدادات الافتراضية والتذكيرات والأدوات وعادات البيئة قد تفوق الخطب أثرا. حين يصبح السلوك الصحيح هو الأسهل، يعتمد التغيير أقل على الإرادة اليومية."
+   ],
+   "takeaways": [
+    "صمم الاتجاه العقلاني والطاقة العاطفية معا.",
+    "ابدأ من النقاط المضيئة الموجودة.",
+    "قسّم التغيير الكبير إلى خطوة أولى صغيرة.",
+    "رتّب البيئة ليصبح السلوك الصحيح سهلا."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This is a synthesis based on the publisher introduction, not a full reading of the book. The problem is familiar: a leader knows what must change, the team agrees in the meeting, yet weeks later old behavior returns and everyone blames resistance to change.",
+    "The framework divides the mind into two complementary parts: a rational side that needs direction and an emotional side that supplies energy. Analysis alone runs out of fuel; enthusiasm alone loses the route. Leading change requires both at once.",
+    "For the rational side, find bright spots where the desired behavior already works, even at small scale. Then script the critical moves precisely, so people know what to do differently today instead of interpreting a broad goal on their own.",
+    "For the emotional side, shrink the change and make progress visible. A distant, heavy target exhausts people, while a clear first step and early success build a new identity: we are a team that does this.",
+    "Finally, shape the path. Defaults, reminders, tools, and environmental habits can matter more than speeches. When the right behavior becomes the easiest behavior, change depends less on daily willpower."
+   ],
+   "takeaways": [
+    "Design rational direction and emotional energy together.",
+    "Start from bright spots already present.",
+    "Break a large change into a small first step.",
+    "Arrange the environment so right behavior is easy."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "این متن سنتزی بر اساس معرفی ناشر است، نه خوانش کامل کتاب. مسئله آشناست: رهبر می‌داند چه چیزی باید عوض شود، تیم هم در جلسه موافق است، اما چند هفته بعد رفتار قدیمی برمی‌گردد و همه از مقاومت در برابر تغییر سخن می‌گویند.",
+    "چارچوب کتاب ذهن را به دو بخش مکمل تقسیم می‌کند: بخش منطقی که جهت می‌خواهد و بخش عاطفی که انرژی حرکت را تأمین می‌کند. اگر فقط تحلیل ارائه شود، انرژی کم می‌آید؛ اگر فقط شور ساخته شود، مسیر گم می‌شود. رهبری تغییر هر دو را هم‌زمان لازم دارد.",
+    "برای بخش منطقی، نقاط روشن را پیدا کنید: جاهایی که رفتار مطلوب همین حالا، حتی در مقیاس کوچک، نتیجه داده است. سپس حرکت‌های حیاتی را دقیق مشخص کنید تا افراد به‌جای تفسیر کلی هدف، بدانند امروز چه کار متفاوتی انجام دهند.",
+    "برای بخش عاطفی، تغییر را کوچک کنید و پیشرفت را قابل دیدن سازید. هدف دور و سنگین خسته‌کننده است، اما گام نخست روشن و موفقیت زودهنگام، هویت تازه‌ای می‌سازد: ما تیمی هستیم که این کار را انجام می‌دهد.",
+    "سرانجام مسیر را هموار کنید. قالب پیش‌فرض، یادآوری، ابزار و عادت‌های محیطی گاهی از سخنرانی اثرگذارترند. وقتی رفتار درست آسان‌ترین رفتار شود، تغییر کمتر به اراده روزانه وابسته می‌ماند."
+   ],
+   "takeaways": [
+    "جهت منطقی و انرژی عاطفی را با هم طراحی کنید.",
+    "از نقاط روشن موجود در سازمان شروع کنید.",
+    "تغییر بزرگ را به گام نخست کوچک بشکنید.",
+    "محیط را طوری بچینید که رفتار درست آسان شود."
+   ]
+  }
+ },
+ "The Age of the Essay": {
+  "fa": {
+   "paragraphs": [
+    "این مقاله میان جستار واقعی و تمرین مدرسه‌ای تمایز می‌گذارد. در مدرسه معمولاً از دانش‌آموز می‌خواهند موضعی بگیرد و با چند بند از آن دفاع کند؛ اما جستار در معنای اصیلش تلاشی برای فهمیدن است. نویسنده با پرسش شروع می‌کند، مسیر را در حین نوشتن پیدا می‌کند و ممکن است در پایان به جایی برسد که در آغاز پیش‌بینی نمی‌کرد.",
+    "ریشه این قالب خشک را می‌توان در تاریخ آموزش جست؛ جایی که آموزش نوشتن با مطالعه ادبیات درهم آمیخت و نوشتن به تقلید از پژوهشگران بدل شد. نتیجه، متن‌هایی است که نه برای خواننده واقعی نوشته می‌شوند و نه فکر تازه‌ای تولید می‌کنند، بلکه فقط نشانه‌های ظاهری استدلال را تکرار می‌کنند.",
+    "جستار خوب به موضوعی نیاز دارد که نویسنده واقعاً به آن فکر کرده باشد و به شگفتی‌هایی که در مسیر کشف می‌شود. اگر همه نتیجه‌ها از ابتدا معلوم باشند، نوشتن فقط بسته‌بندی است؛ اما وقتی نویسنده اجازه دهد پرسش‌ها او را جلو ببرند، متن به ابزار فکر کردن تبدیل می‌شود، نه گزارش فکر تمام‌شده.",
+    "برداشت تحریریه: برای وبلاگ و یادداشت‌های کاری امروز، همین معیار کاربردی است؛ پیش از انتشار بپرسیم آیا در این متن چیزی کشف کرده‌ایم یا فقط موضع قبلی را آراسته‌ایم. این کاربرد معاصر، برداشت ماست و فراتر از مثال‌های تاریخی نویسنده است.",
+    "وب امکان انتشار مستقیم و یافتن خواننده را برای نویسنده مستقل فراهم کرده و از این جهت می‌تواند دوره تازه‌ای برای جستار بسازد. البته آزادی انتشار به‌تنهایی کیفیت نمی‌سازد؛ بازنویسی، حذف و صداقت با پرسش همچنان شرط اصلی است. جستار زنده، رد حرکت ذهن را نشان می‌دهد."
+   ],
+   "takeaways": [
+    "جستار کشف است، نه دفاع از موضع آماده.",
+    "قالب مدرسه‌ای نوشتن را از فکر جدا می‌کند.",
+    "شگفتی در مسیر، نشانه فکر واقعی است.",
+    "بازنویسی و حذف بخش اصلی نوشتن‌اند."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "The essay distinguishes a real essay from the school exercise. School often asks for a position defended in set paragraphs; an essay in its original sense is an attempt to understand, whose destination may change while writing.",
+    "That rigid format grew from historical accidents in education, where teaching writing merged with literary study. The result imitates scholarship without producing new thought or addressing a real reader.",
+    "A good essay needs a subject the writer has genuinely pondered and room for surprise along the way. If every conclusion is known in advance, writing is mere packaging.",
+    "Editorial note: for today's blogs and work notes, a useful test is whether we discovered something or only decorated an old position. This contemporary use is our reading, أبعد من the author's historical examples.",
+    "The web lets independent writers publish directly and find readers, potentially opening a new age for the essay. Freedom alone does not create quality; rewriting, cutting, and honesty toward the question still matter."
+   ],
+   "takeaways": [
+    "An essay discovers; it does not defend a preset view.",
+    "School formats can separate writing from thinking.",
+    "Surprise signals genuine thought.",
+    "Rewriting and cutting are central to writing."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يميز المقال بين المقال الحقيقي والتمرين المدرسي. المدرسة تطلب غالبا موقفا يدافع عنه بفقرات ثابتة، أما المقال بمعناه الأصلي فمحاولة للفهم قد تتغير وجهتها أثناء الكتابة.",
+    "نشأ هذا القالب الجامد من حوادث تاريخية في التعليم حيث اختلط تعليم الكتابة بدراسة الأدب، فصارت النتيجة تقليدا للبحث دون فكر جديد أو قارئ حقيقي.",
+    "يحتاج المقال الجيد موضوعا فكر فيه الكاتب فعلا ومساحة للمفاجأة في الطريق؛ فإذا عرفت كل النتائج سلفا صارت الكتابة تغليفا فقط.",
+    "ملاحظة تحريرية: في مدونات اليوم ومذكرات العمل، اختبار مفيد هو هل اكتشفنا شيئا أم زينا موقفا قديما فقط. هذا الاستعمال المعاصر قراءتنا، أبعد من أمثلة الكاتب التاريخية.",
+    "تتيح الشبكة للناشر المستقل أن ينشر مباشرة ويجد قراء، ما قد يفتح عصرا جديدا للمقال. الحرية وحدها لا تصنع الجودة؛ إعادة الكتابة والحذف والصدق مع السؤال ما تزال مهمة."
+   ],
+   "takeaways": [
+    "المقال يكتشف ولا يدافع عن رأي معد.",
+    "قوالب المدرسة قد تفصل الكتابة عن التفكير.",
+    "المفاجأة علامة فكر حقيقي.",
+    "إعادة الكتابة والحذف في قلب الكتابة."
+   ]
+  }
+ },
+ "The Hierarchy of Engagement": {
+  "ar": {
+   "paragraphs": [
+    "يبدأ إطار سارة تافل بسؤال واحد: ما الفعل الأساسي الذي يدل على فهم المستخدم للمنتج واحتمال عودته؟ التنزيلات والزيارات وحدها تدل غالباً على الفضول.",
+    "المستوى الأول هو نمو المستخدمين المتفاعلين، أي زيادة من يؤدون ذلك الفعل. وينبغي تصميم البداية حول بلوغه لا حول عرض كل المزايا.",
+    "المستوى الثاني هو الاحتفاظ عبر منافع متراكمة وخسارة متزايدة عند المغادرة، بحيث يجعل الاستخدام المتكرر المنتج أكثر قيمة وشخصية.",
+    "المستوى الثالث هو الاستمرار الذاتي، حيث يغذي نشاط المستخدمين الاكتساب والعودة. والترتيب مهم: حلقات النمو بلا احتفاظ تسرّع التسرّب فقط.",
+    "رأي تحريري: قبل نقاش الانتشار، اذكر الفعل الأساسي في جملة وبين ما يتراكم مع الاستخدام. إن غاب الوضوح، فقد تخطت الخارطة المستوى الأول."
+   ],
+   "takeaways": [
+    "عرّف فعلاً أساسياً واحداً قابلاً للقياس.",
+    "نمِّ المستخدمين المتفاعلين لا التسجيلات فقط.",
+    "اجعل الاستخدام المتكرر يراكم قيمة.",
+    "لا تطارد الحلقات قبل الاحتفاظ."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Sarah Tavel's framework begins with one question: what core action shows a user understands the product and is likely to return? Downloads and visits alone mostly signal curiosity.",
+    "Level one is growing engaged users, meaning more people completing that core action. Onboarding should be designed around reaching it, not around exposing every feature.",
+    "Level two is retention through accruing benefits and mounting loss. Repeated use should make the product more personal or valuable, so leaving costs more over time.",
+    "Level three is self-perpetuation, where user activity fuels acquisition and re-engagement. The order matters: growth loops on a product without retention only accelerate churn.",
+    "Editorial take: before debating virality, state the core action in one sentence and show what repeated use accumulates. If that is unclear, the roadmap has skipped level one."
+   ],
+   "takeaways": [
+    "Define one measurable core action.",
+    "Grow engaged users, not just signups.",
+    "Make repeated use accumulate value.",
+    "Do not chase loops before retention."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "سارا تاول برای ارزیابی محصول‌های مصرفی چارچوبی سه‌سطحی پیشنهاد می‌کند که از یک پرسش ساده شروع می‌شود: کاربر دقیقاً چه کنش اصلی‌ای انجام می‌دهد که نشان می‌دهد محصول را فهمیده و احتمال بازگشتش بالاست؟ دانلود، ثبت‌نام و حتی بازدید، بدون این کنش، بیشتر نشانه کنجکاوی‌اند تا درگیری واقعی.",
+    "سطح اول، رشد کاربران درگیر است؛ یعنی افزایش کسانی که کنش اصلی را انجام می‌دهند، نه فقط افزایش حجم ورودی. این تمایز تیم را وادار می‌کند تجربه آغازین را حول همان رفتار طراحی کند. اگر کاربر در نخستین برخورد به ارزش مرکزی نرسد، افزودن امکانات جانبی معمولاً مسئله را حل نمی‌کند.",
+    "سطح دوم نگهداشت است و سازوکارش مزیت انباشته و زیان فزاینده ترک محصول است. هرچه کاربر بیشتر استفاده می‌کند، محصول برای او بهتر، شخصی‌تر یا ارزشمندتر می‌شود و ترک آن هزینه بیشتری پیدا می‌کند؛ مانند داده، سابقه، شبکه روابط یا محتوایی که در طول زمان ساخته شده است. نکته کلیدی این است که خودِ کنش اصلی باید این انباشت را بسازد.",
+    "سطح سوم خودپایداری است: انرژی کاربران به رشد و بازگشت کاربران دیگر تبدیل می‌شود. اثر شبکه‌ای، چرخه ارجاع و سازوکارهای بازگشت در این سطح قرار می‌گیرند. اما ترتیب مهم است؛ چرخه رشد روی محصولی که کنش اصلی و نگهداشت ندارد، فقط ریزش را سریع‌تر می‌کند.",
+    "برداشت تحریریه: ارزش این چارچوب در نظم تصمیم‌گیری آن است. پیش از بحث درباره وایرال شدن، تیم باید بتواند کنش اصلی را در یک جمله بگوید و نشان دهد استفاده مکرر چه چیزی را برای کاربر انباشته می‌کند. اگر پاسخ مبهم است، نقشه راه احتمالاً از سطح سوم شروع شده، در حالی که سطح اول هنوز ساخته نشده است."
+   ],
+   "takeaways": [
+    "کنش اصلی را یک رفتار مشخص و قابل اندازه‌گیری تعریف کنید.",
+    "رشد کاربر درگیر مهم‌تر از رشد ثبت‌نام است.",
+    "استفاده مکرر باید مزیت انباشته و هزینه ترک بسازد.",
+    "چرخه رشد را پیش از نگهداشت تعقیب نکنید."
+   ]
+  }
+ },
+ "Stop Softening Tough Feedback": {
+  "fa": {
+   "paragraphs": [
+    "بسیاری از مدیران برای گفتن حرف دشوار، انتقاد را میان دو تعریف پنهان می‌کنند. نیت آن‌ها مهربانی است، اما نتیجه اغلب سردرگمی است. فرد نمی‌داند کدام بخش جدی است، چه چیزی باید تغییر کند و آیا اصلاً مسئله‌ای وجود دارد یا نه. مقاله هاروارد بیزنس ریویو این روش را برای هر دو طرف زیان‌بار می‌داند.",
+    "جایگزین پیشنهادی ساختاری سه‌بخشی دارد: رفتار مشاهده‌شده، اثر آن و رفتار مطلوب آینده. به جای برچسب‌هایی مانند بی‌نظم یا بی‌ادب، مدیر نمونه مشخص می‌آورد؛ مثلاً قطع کردن سخن مشتری در جلسه. توصیف دقیق، بحث را از شخصیت فرد به واقعیتی قابل بررسی منتقل می‌کند.",
+    "بخش اثر توضیح می‌دهد چرا موضوع مهم است. اثر باید به کار، مشتری، تیم یا رابطه کاری مربوط باشد، نه فقط ناراحتی مدیر. وقتی فرد ببیند رفتارش چه فرصتی را از بین برده یا چه هزینه‌ای ساخته است، انگیزه تغییر از دفاع از خود به حل مسئله منتقل می‌شود.",
+    "گام پایانی باید رو به آینده باشد. مدیر یا رفتار جایگزین را روشن می‌گوید یا اگر پاسخ را نمی‌داند، از فرد می‌خواهد راه‌حل پیشنهاد کند. پرسش‌های سرزنش‌آمیز درباره گذشته کمکی نمی‌کند؛ هدف گفت‌وگو ساختن رفتار بعدی است، نه گرفتن اعتراف.",
+    "همین ساختار برای بازخورد مثبت هم کار می‌کند. تعریف کلی حس خوبی می‌سازد اما رفتار را تثبیت نمی‌کند. اگر مدیر دقیقاً بگوید چه کاری، با چه اثری و با چه تکرار مطلوبی انجام شده است، فرد می‌تواند همان کیفیت را دوباره بسازد. وضوح، مهربانی واقعی است."
+   ],
+   "takeaways": [
+    "انتقاد پنهان میان تعریف‌ها پیام را مبهم می‌کند.",
+    "رفتار مشخص را توصیف کنید، نه شخصیت فرد را.",
+    "اثر رفتار دلیل اهمیت بازخورد است.",
+    "گفت‌وگو را با گام روشن آینده تمام کنید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Many managers hide criticism between two compliments when they must say something hard. The intention is kindness, but the result is often confusion. The person cannot tell which part is serious, what must change, or whether a real problem exists. This Harvard Business Review article argues that the method harms both sides.",
+    "The proposed alternative has three parts: the observed behavior, its impact, and the desired future behavior. Instead of labels such as careless or rude, the manager gives a concrete example, such as interrupting a client in a meeting. Precise description moves the discussion from character to a checkable fact.",
+    "The impact section explains why the issue matters. It should connect to the work, the client, the team, or the working relationship, not only to manager discomfort. When a person sees what opportunity was lost or what cost was created, motivation shifts from self-defense to problem solving.",
+    "The final step must face forward. The manager either states the replacement behavior clearly or, if the answer is genuinely open, asks the person to propose one. Blaming questions about the past do not help; the goal is to build the next behavior, not extract a confession.",
+    "The same structure works for positive feedback. General praise feels good but does not lock in behavior. If a manager names exactly what was done, what effect it had, and how it should be repeated, the person can reproduce that quality. Clarity is the real kindness."
+   ],
+   "takeaways": [
+    "Criticism hidden between compliments blurs the message.",
+    "Describe specific behavior, not personal character.",
+    "Impact explains why the feedback matters.",
+    "End the conversation with a clear future step."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يخفي كثير من المديرين النقد بين مدحين عندما يحتاجون إلى قول أمر صعب. النية هي اللطف، لكن النتيجة غالبا ارتباك. لا يعرف الشخص أي جزء جاد، وما الذي يجب أن يتغير، وهل توجد مشكلة حقيقية أصلا. يرى مقال هارفارد بزنس ريفيو أن هذه الطريقة تضر الطرفين.",
+    "البديل المقترح ثلاثي: السلوك المشاهد، وأثره، والسلوك المطلوب مستقبلا. بدل ألقاب مثل مهمل أو فظ، يقدم المدير مثالا محددا كقطع كلام عميل في اجتماع. الوصف الدقيق ينقل النقاش من شخصية الفرد إلى واقعة يمكن التحقق منها.",
+    "يشرح جزء الأثر لماذا يهم الموضوع. ينبغي أن يرتبط بالعمل أو العميل أو الفريق أو علاقة العمل، لا بانزعاج المدير فقط. عندما يرى الشخص الفرصة الضائعة أو الكلفة الناتجة، ينتقل الدافع من الدفاع عن النفس إلى حل المشكلة.",
+    "يجب أن تتجه الخطوة الأخيرة إلى المستقبل. إما أن يذكر المدير السلوك البديل بوضوح، أو يطلب من الشخص اقتراح حل إذا كان الجواب مفتوحا فعلا. أسئلة اللوم عن الماضي لا تساعد؛ الهدف بناء السلوك التالي لا انتزاع اعتراف.",
+    "تعمل البنية نفسها مع التغذية الراجعة الإيجابية. المدح العام يمنح شعورا طيبا لكنه لا يثبت السلوك. إذا سمى المدير بدقة ما فعل وأثره وكيف يكرر، يستطيع الشخص إعادة إنتاج تلك الجودة. الوضوح هو اللطف الحقيقي."
+   ],
+   "takeaways": [
+    "النقد المخفي بين المدح يضبب الرسالة.",
+    "صف سلوكا محددا لا شخصية الفرد.",
+    "الأثر يشرح أهمية التغذية الراجعة.",
+    "اختم الحوار بخطوة مستقبلية واضحة."
+   ]
+  }
+ },
+ "Writing a Business Plan": {
+  "fa": {
+   "paragraphs": [
+    "طرح کسب‌وکار خوب قرار نیست همه چیز را بگوید؛ قرار است فکر بنیان‌گذار را روشن کند. وقتی هدف شرکت در یک جمله گفته نمی‌شود، معمولاً خود تیم هم هنوز نمی‌داند دقیقاً چه می‌سازد و برای چه کسی. سادگی در آغاز، نشانه سطحی بودن نیست، نشانه تسلط است.",
+    "بعد از هدف، نوبت درد مشتری است: امروز این مسئله چگونه حل می‌شود و کجای راه‌حل فعلی کم می‌آورد؟ سپس راه‌حل شما باید نشان دهد چرا بهتر است و چرا این برتری می‌تواند ماندگار شود، نه اینکه فقط فهرستی از قابلیت‌ها باشد.",
+    "پرسش «چرا حالا» قلب روایت است. بازارها به دلیل تغییر فناوری، رفتار یا مقررات باز می‌شوند و سرمایه‌گذار می‌خواهد بداند پنجره فرصت چرا همین امروز باز است. بدون پاسخ قانع‌کننده، حتی محصول خوب هم می‌تواند زود یا دیر به نظر برسد.",
+    "اندازه بازار، رقابت و مدل کسب‌وکار باید به هم وصل باشند: مشتری کیست، چقدر می‌پردازد، رقیب مستقیم و جایگزین غیرمستقیم چیست و شرکت چگونه در این میدان برنده می‌شود. اعداد بزرگ بدون مسیر رسیدن، بیشتر از آنکه قانع کنند، سؤال می‌سازند.",
+    "در پایان، تیم و مالی و چشم‌انداز روایت را کامل می‌کنند. سرمایه‌گذار در نهایت روی آدم‌هایی شرط می‌بندد که قرار است این طرح را اجرا کنند؛ پس نشان دهید چرا این تیم، و اگر همه چیز خوب پیش برود پنج سال دیگر چه ساخته‌اید."
+   ],
+   "takeaways": [
+    "هدف شرکت را در یک جمله روشن بنویسید.",
+    "درد مشتری و کاستی راه‌حل امروز را دقیق توصیف کنید.",
+    "به پرسش چرا حالا پاسخ مشخص و زمان‌مند بدهید.",
+    "بازار، رقابت و مدل درآمدی را به یک مسیر واحد وصل کنید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "A good business plan is not meant to say everything; it is meant to make the founder's thinking clear. When the company's purpose cannot fit in one sentence, the team usually does not yet know exactly what it is building or for whom. Simplicity at the start signals mastery, not shallowness.",
+    "After purpose comes the customer's pain: how is this problem solved today, and where does the current solution fall short? Your solution must then show why it is better and why that advantage can endure, rather than listing features.",
+    "The question of why now is the heart of the narrative. Markets open because technology, behavior or regulation shifts, and investors want to know why the window is open today. Without a convincing answer, even a good product can look too early or too late.",
+    "Market size, competition and business model must connect: who the customer is, what they pay, who the direct rivals and indirect alternatives are, and how the company wins in that field. Big numbers without a path to reach them raise more questions than they answer.",
+    "Finally, team, financials and vision complete the story. Investors ultimately bet on the people who will execute the plan, so show why this team, and what you will have built in five years if things go well."
+   ],
+   "takeaways": [
+    "State the company's purpose in one clear sentence.",
+    "Describe the customer's pain and today's shortcomings precisely.",
+    "Give a specific, time-bound answer to why now.",
+    "Connect market, competition and revenue model into one path."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "خطة العمل الجيدة لا تهدف إلى قول كل شيء، بل إلى توضيح تفكير المؤسس. حين لا يتسع هدف الشركة في جملة واحدة، فالفريق غالبا لا يعرف بعد ما يبنيه بالضبط ولمن. البساطة في البداية علامة إتقان لا سطحية.",
+    "بعد الهدف يأتي ألم العميل: كيف تُحل هذه المشكلة اليوم، وأين يقصر الحل الحالي؟ ثم يجب أن يبين حلك لماذا هو أفضل ولماذا يمكن أن تدوم هذه الميزة، لا أن يسرد المزايا فقط.",
+    "سؤال لماذا الآن هو قلب السرد. الأسواق تنفتح بسبب تغير التقنية أو السلوك أو التنظيم، والمستثمر يريد معرفة لماذا النافذة مفتوحة اليوم. دون إجابة مقنعة، قد يبدو حتى المنتج الجيد مبكرا جدا أو متأخرا.",
+    "حجم السوق والمنافسة ونموذج العمل يجب أن تتصل: من العميل، وكم يدفع، ومن المنافسون المباشرون والبدائل غير المباشرة، وكيف تفوز الشركة في هذا الميدان. الأرقام الكبيرة دون طريق للوصول تثير أسئلة أكثر مما تجيب.",
+    "أخيرا، الفريق والماليات والرؤية تكمل القصة. المستثمر يراهن في النهاية على الأشخاص الذين سينفذون الخطة، فبين لماذا هذا الفريق، وما الذي ستبنيه بعد خمس سنوات إن سارت الأمور جيدا."
+   ],
+   "takeaways": [
+    "اكتب هدف الشركة في جملة واحدة واضحة.",
+    "صِف ألم العميل وقصور حل اليوم بدقة.",
+    "قدّم إجابة محددة ومؤقتة عن لماذا الآن.",
+    "صِل السوق والمنافسة ونموذج الإيراد في مسار واحد."
+   ]
+  }
+ },
+ "Positioning: The Battle for Your Mind": {
+  "ar": {
+   "paragraphs": [
+    "هذا تركيب يستند إلى تقديم الناشر، لا إلى قراءة كاملة للكتاب؛ والسنة المذكورة تخص طبعة ماكغرو هيل في المصدر. الفكرة الأساسية أن معارك التسويق لا تحدث في السوق فقط، بل في ذهن العميل حيث المساحة محدودة والذاكرة انتقائية.",
+    "يحتفظ العملاء بأسماء قليلة فقط في كل فئة. إن لم ترتبط علامتك بمفهوم واضح واحد، فقد لا يخطر حتى المنتج الجيد في لحظة الاختيار. التموضع هو اختيار ذلك الارتباط عمدا قبل أن يحتله منافس.",
+    "يجب أن يكون التميز مفهوما من زاوية الجمهور، لا من قائمة مزايا داخلية فقط. الأسرع أو الأبسط أو الأكثر تخصصا أو الأنسب لفئة محددة، حين يكون موثوقا وقابلا للإثبات، أقوى من ادعاء الأفضلية في كل شيء.",
+    "لا يعني الدخول دائما مواجهة قائد السوق مباشرة؛ يمكن تعريف فئة جديدة أو تحويل ضعف ذهني لدى المنافس إلى فرصة. لكن إعادة التعريف يجب أن تبدو طبيعية للعملاء، وإلا بدت لعبا بالكلمات.",
+    "لفريق النمو، الاختبار العملي واضح: دون توجيه، ما الكلمة التي يستخدمها العميل المستهدف لوصف علامتك، ومقابل أي بديل؟ إن تشتتت الإجابات، فالمشكلة ليست الإعلان فقط؛ التموضع لم يبن بعد."
+   ],
+   "takeaways": [
+    "امتلك مفهوما واضحا واحدا في ذهن العميل.",
+    "عرّف التميز من زاوية الجمهور.",
+    "فكّر في فئة جديدة بدل المواجهة المباشرة.",
+    "اجعل وصف العميل دون توجيه هو الاختبار."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This is a synthesis based on the publisher introduction, not a full reading of the book; the year refers to the McGraw Hill edition in the source. The core idea is that marketing battles happen not only in the market but in the customer mind, where space is limited and memory is selective.",
+    "Customers retain only a few names in each category. If your brand is not linked to one clear concept, even a good product may not come to mind at the moment of choice. Positioning is choosing that link deliberately before a rival occupies it.",
+    "Differentiation must make sense from the audience viewpoint, not merely from an internal feature list. Fastest, simplest, most specialized, or best suited to a specific group, when credible and provable, beats claiming to be best at everything.",
+    "Entry does not always mean confronting the market leader head-on; a team can define a new category or turn a rival mental weakness into an opening. The redefinition must feel natural to customers, or it reads as wordplay.",
+    "For a growth team, the practical test is clear: without prompting, what word does the target customer use for your brand, and against which alternative? If answers scatter, the problem is not only advertising; the position is not yet built."
+   ],
+   "takeaways": [
+    "Own one clear concept in the customer mind.",
+    "Define difference from the audience viewpoint.",
+    "Consider a new category instead of a head-on fight.",
+    "Use unprompted customer description as the test."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "این متن سنتزی بر اساس معرفی ناشر است، نه خوانش کامل کتاب؛ سال ذکرشده مربوط به ویراست مک‌گرا هیل در منبع است. ایده اصلی این است که نبرد بازاریابی فقط در بازار رخ نمی‌دهد؛ در ذهن مشتری رخ می‌دهد، جایی که فضا محدود و حافظه گزینش‌گر است.",
+    "مشتری برای هر دسته‌بندی چند نام بیشتر نگه نمی‌دارد. اگر برند شما با یک مفهوم روشن پیوند نخورد، حتی محصول خوب هم در لحظه انتخاب به یاد نمی‌آید. جایگاه‌یابی یعنی انتخاب آگاهانه همان پیوند، پیش از آنکه رقیب آن را اشغال کند.",
+    "تمایز باید از زاویه ذهن مخاطب معنا داشته باشد، نه فقط از فهرست امکانات داخلی. سریع‌ترین، ساده‌ترین، تخصصی‌ترین یا مناسب‌ترین برای یک گروه خاص، وقتی معتبر و قابل اثبات باشد، از ادعای بهترین در همه‌چیز قوی‌تر است.",
+    "گاهی راه ورود، روبه‌رو شدن مستقیم با رهبر بازار نیست؛ می‌توان دسته‌ای تازه تعریف کرد یا ضعف ذهنی رقیب را به فرصت تبدیل کرد. اما بازتعریف باید برای مشتری طبیعی باشد، وگرنه فقط بازی با کلمات به نظر می‌رسد.",
+    "برای تیم رشد، آزمون عملی روشن است: مشتری هدف، بدون راهنمایی، برند شما را با چه واژه‌ای توصیف می‌کند و در برابر کدام گزینه قرار می‌دهد؟ اگر پاسخ پراکنده است، مسئله فقط تبلیغ نیست؛ جایگاه هنوز ساخته نشده است."
+   ],
+   "takeaways": [
+    "یک مفهوم روشن را در ذهن مشتری اشغال کنید.",
+    "تمایز را از زاویه مخاطب تعریف کنید، نه فهرست امکانات.",
+    "با رهبر بازار همیشه روبه‌رو نشوید؛ دسته تازه بسازید.",
+    "توصیف بی‌راهنمای مشتری را معیار جایگاه بدانید."
+   ]
+  }
+ },
+ "Founder Control": {
+  "fa": {
+   "paragraphs": [
+    "این یادداشت از یک پرسش عملی شروع می‌شود: پس از دور سرمایه‌گذاری سری A، بنیان‌گذاران چقدر شانس دارند اکثریت هیئت‌مدیره را حفظ کنند؟ پاسخ سنتی این بود که تقریباً هیچ‌وقت؛ اما تجربه شرکت‌های آن دوره نشان می‌داد این قاعده در حال تغییر است و نمونه‌های حفظ کنترل دیگر استثنای نادر نیستند.",
+    "ترکیب هیئت‌مدیره مهم است، چون تصمیم‌های سرنوشت‌ساز مانند تغییر مدیرعامل، فروش شرکت یا جهت‌گیری کلان در آنجا نهایی می‌شود. با این حال، اکثریت کرسی‌ها به معنای اختیار نامحدود نیست؛ هیئت‌مدیره باید در جهت منافع سهام‌داران عمل کند و بنیان‌گذار هم نمی‌تواند صرفاً بر اساس سلیقه شخصی تصمیم بگیرد.",
+    "کنترل واقعی از چند لایه ساخته می‌شود: رأی در هیئت‌مدیره، اعتماد سرمایه‌گذاران، عملکرد شرکت و توان اقناع. بنیان‌گذاری که نتیجه خوب می‌سازد، حتی بدون اکثریت رسمی هم نفوذ زیادی دارد؛ برعکس، اکثریت صوری در شرایط بحرانی مالی ممکن است به‌سرعت بی‌اثر شود، چون شرکت به سرمایه تازه وابسته می‌شود.",
+    "برداشت تحریریه: هنگام مذاکره سرمایه‌گذاری، فقط درصد سهام را نبینید؛ ترکیب هیئت‌مدیره، حق وتو و شرایط دور بعدی را هم روی یک صفحه کنار هم بگذارید. این توصیه اجرایی برداشت ماست و متن اصلی بیشتر گزارش روند و معنای کنترل است.",
+    "روند کلی به سود بنیان‌گذارانِ موفق حرکت می‌کرد، زیرا سرمایه‌گذاران فهمیده بودند کنترل بیش از حد می‌تواند انگیزه و سرعت تصمیم‌گیری را کم کند. پیام ماندگار متن این است که کنترل را باید دقیق و چندلایه فهمید، نه با یک عدد ساده در جدول سهام."
+   ],
+   "takeaways": [
+    "حفظ اکثریت هیئت‌مدیره ممکن‌تر شده است.",
+    "اکثریت کرسی اختیار نامحدود نیست.",
+    "عملکرد خوب نفوذ واقعی می‌سازد.",
+    "کنترل را چندلایه ببینید، نه فقط با درصد سهام."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "The note starts from a practical question: after a Series A, how often can founders keep a board majority? The traditional answer was almost never, but experience then suggested the pattern was changing.",
+    "Board composition matters because fateful choices, such as replacing the CEO or selling the company, are settled there. Yet a majority is not unlimited power; directors must act for shareholders.",
+    "Real control has several layers: board votes, investor trust, company performance, and persuasion. Strong results create influence even without formal majority, while formal control can evaporate in a cash crisis.",
+    "Editorial note: in fundraising talks, put board seats, veto rights, and next-round conditions on one page beside ownership percentage. This practical advice is ours; the essay mainly reports a trend and clarifies control.",
+    "Investors were learning that excessive control can dull founder motivation and speed. The lasting point is to understand control in layers, not as one simple number in a cap table."
+   ],
+   "takeaways": [
+    "Keeping a board majority became more feasible.",
+    "A seat majority is not unlimited authority.",
+    "Strong performance creates real influence.",
+    "View control in layers, not only ownership."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يبدأ المقال من سؤال عملي: بعد جولة التمويل الأولى، كم مرة يستطيع المؤسسون الاحتفاظ بأغلبية المجلس؟ الجواب التقليدي كان نادرا جدا، لكن تجربة ذلك الوقت أظهرت تغير النمط.",
+    "تركيب المجلس مهم لأن قرارات مصيرية كتغيير الرئيس التنفيذي أو بيع الشركة تحسم هناك، لكن الأغلبية ليست سلطة بلا حد؛ على الأعضاء العمل لمصلحة المساهمين.",
+    "للسيطرة الحقيقية طبقات: أصوات المجلس وثقة المستثمرين وأداء الشركة والإقناع. النتائج القوية تصنع نفوذا حتى دون أغلبية رسمية، بينما قد تتبخر السيطرة الشكلية في أزمة نقدية.",
+    "ملاحظة تحريرية: في مفاوضات التمويل ضع مقاعد المجلس وحقوق النقض وشروط الجولة التالية في صفحة واحدة بجانب نسبة الملكية. هذه نصيحتنا العملية؛ المقال يرصد اتجاها ويوضح السيطرة أساسا.",
+    "كان المستثمرون يتعلمون أن السيطرة المفرطة تضعف دافع المؤسس وسرعته. النقطة الباقية فهم السيطرة بطبقات لا برقم واحد في جدول الملكية."
+   ],
+   "takeaways": [
+    "الاحتفاظ بأغلبية المجلس صار أيسر.",
+    "أغلبية المقاعد ليست سلطة مطلقة.",
+    "الأداء القوي يصنع نفوذا حقيقيا.",
+    "انظر إلى السيطرة بطبقات لا بالملكية فقط."
+   ]
+  }
+ },
+ "The Next Feature Fallacy: The fallacy that the next new feature will suddenly make people use your product": {
+  "ar": {
+   "paragraphs": [
+    "حين يتعثر المنتج يبدو بناء شيء جديد تقدماً. يسمي أندرو تشين هذا الأمل مغالطة الميزة التالية: الاعتقاد بأن الإضافة القادمة ستجعل الناس يستخدمون المنتج كله فجأة.",
+    "منحنيات الاستخدام تهبط بشدة، لذا لا تستطيع ميزة لا يراها إلا أوفياء اليوم السابع أن تحرك الاحتفاظ العام مهما كانت متقنة.",
+    "يتكرر خطآن: البناء للمستخدمين المتفاعلين بدل الجدد الأكثر عدداً، وتقديم القيمة المهمة كخيار جانبي خارج مسار البداية.",
+    "الاختيار الأفضل يبدأ من دورة حياة المستخدم: اعثر على التسرب الأكبر وضع القيمة حيث يصل إليها أكثر المستخدمين مبكراً.",
+    "رأي تحريري: اسأل عن نسبة من سيرون المقترح وفي أي يوم وما السلوك الذي سيغيره. الوصول الصغير المتأخر لا يُباع كإنقاذ للنمو."
+   ],
+   "takeaways": [
+    "المزايا وحدها لا تصلح منحنى التسرّب.",
+    "الوصول والتوقيت يحددان الأثر.",
+    "صمّم للجدد لا للأوفياء فقط.",
+    "اعثر على التسرب الرئيسي قبل توسيع النطاق."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "When a product struggles, building something new feels like progress. Andrew Chen calls the hope behind it the Next Feature Fallacy: believing the next addition will suddenly make people use the whole product.",
+    "Usage curves fall steeply, so a feature only loyal day-seven users see cannot mathematically move overall retention, however polished it is.",
+    "Two mistakes recur: building for engaged users instead of the far larger group of newcomers, and presenting important value as an optional extra outside onboarding.",
+    "Better choices start from the user lifecycle. Find the biggest leak and put value where the most users reach it earliest; sometimes that means simpler setup, not a new screen.",
+    "Editorial take: ask what share of users will see a proposal, on which day, and what core behaviour it changes. Small, late reach should not be sold as a growth rescue."
+   ],
+   "takeaways": [
+    "Features alone do not fix churn curves.",
+    "Reach and timing determine impact.",
+    "Design for newcomers, not only loyalists.",
+    "Find the main leak before adding scope."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "وقتی محصول خوب کار نمی‌کند، وسوسه طبیعی تیم ساختن چیز تازه است. اندرو چن این امید را مغالطه قابلیت بعدی می‌نامد: باور به اینکه ویژگی بعدی ناگهان مردم را به استفاده از کل محصول وادار می‌کند. مسئله این نیست که قابلیت‌ها بی‌ارزش‌اند؛ مسئله این است که بیشترشان به جایی از مسیر نمی‌رسند که رفتار کلی را تغییر دهند.",
+    "منحنی استفاده معمولاً تند سقوط می‌کند. از میان بازدیدکنندگان، بخشی ثبت‌نام می‌کنند، بخشی تجربه آغازین را تمام می‌کنند و پس از چند هفته اقلیت کوچکی باقی می‌ماند. در چنین وضعی، قابلیتی که فقط کاربر وفادار روز هفتم آن را می‌بیند، هرقدر هم خوب باشد، از نظر ریاضی نمی‌تواند منحنی کلی را جابه‌جا کند.",
+    "دو خطای تکرارشونده دیده می‌شود: نخست، قابلیت برای کاربران درگیر ساخته می‌شود، نه برای تازه‌واردان و کاربران عادی که تعدادشان بسیار بیشتر است. دوم، قابلیت مهم به صورت گزینه‌ای فرعی عرضه می‌شود، نه بخشی از مسیر اصلی آشنایی و فعال‌سازی. نتیجه، محصولی پرامکان اما کم‌اثر است.",
+    "راه بهتر از فهم چرخه عمر کاربر شروع می‌شود. تیم باید بداند نشت اصلی کجاست و قابلیت تازه چطور به بیشترین تعداد کاربر، در زودترین لحظه معنادار، می‌رسد. گاهی بهترین «قابلیت» اصلاً صفحه تازه نیست؛ ساده‌سازی شروع، انتخاب پیش‌فرض هوشمندانه، یا رساندن کاربر به نخستین نتیجه واقعی است.",
+    "برداشت تحریریه: در جلسه نقشه راه، برای هر پیشنهاد باید سه عدد خواست: چند درصد کاربران آن را خواهند دید، در چه روزی از عمرشان، و چه تغییری در رفتار اصلی ایجاد می‌کند. اگر پاسخ‌ها کوچک و دیرهنگام‌اند، آن قابلیت شاید برای اقلیت فعلی دلنشین باشد، اما نباید به نام نجات رشد فروخته شود."
+   ],
+   "takeaways": [
+    "قابلیت تازه به‌تنهایی منحنی ریزش را عوض نمی‌کند.",
+    "دسترسی و زمان رسیدن قابلیت به کاربر تعیین‌کننده است.",
+    "برای تازه‌واردان و کاربران عادی طراحی کنید، نه فقط وفاداران.",
+    "نشت اصلی مسیر را پیش از افزودن امکانات پیدا کنید."
+   ]
+  }
+ },
+ "Multipliers: How the Best Leaders Make Everyone Smarter": {
+  "fa": {
+   "paragraphs": [
+    "این نوشته سنتزی بر اساس معرفی ناشر است، نه خوانش کامل کتاب. کتاب چندبرابرکننده‌ها اثر لیز وایزمن و گرگ مک‌کیون در سال ۲۰۱۰ منتشر شد و دو سبک رهبری را روبه‌روی هم می‌گذارد: رهبرانی که هوش و انرژی تیم را کم می‌کنند و رهبرانی که آن را چندبرابر می‌سازند.",
+    "کاهنده معمولاً باهوش‌ترین فرد اتاق است و ناخواسته دیگران را خاموش می‌کند. او پاسخ‌ها را زود می‌دهد، تصمیم‌ها را متمرکز می‌کند و اشتباه را به‌سرعت تنبیه می‌کند. نتیجه تیمی است که منتظر اجازه می‌ماند و بخشی از توانش هرگز وارد کار نمی‌شود.",
+    "چندبرابرکننده برعکس، استعداد افراد را پیدا و به کار می‌گیرد، فضای امن برای فکر کردن می‌سازد و چالش‌های واقعی پیش پای تیم می‌گذارد. او به جای نمایش هوش خود، پرسش‌های سخت می‌پرسد و مالکیت نتیجه را به دیگران می‌سپارد تا رشد در خود کار اتفاق بیفتد.",
+    "معرفی ناشر از پنج انضباط برای این سبک سخن می‌گوید و پژوهش روی بیش از ۱۵۰ رهبر را پشتوانه آن می‌داند. پیام عملی برای مدیر این است که پیش از پاسخ دادن مکث کند، نظر مخالف را دعوت کند و موفقیت را با رشد افراد بسنجد، نه فقط با خروجی کوتاه‌مدت.",
+    "ارزش این چارچوب در سادگی آن است: هر مدیر می‌تواند از خود بپرسد حضورش افراد را باهوش‌تر و جسورتر می‌کند یا محتاط‌تر و وابسته‌تر. همین پرسش، اگر صادقانه و منظم تکرار شود، می‌تواند شیوه جلسه، واگذاری و بازخورد را تغییر دهد."
+   ],
+   "takeaways": [
+    "این سنتز بر معرفی ناشر تکیه دارد، نه خوانش کامل.",
+    "کاهنده توان تیم را خاموش می‌کند.",
+    "چندبرابرکننده مالکیت و چالش واقعی می‌دهد.",
+    "حضور مدیر باید افراد را جسورتر کند."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This piece is a synthesis based on the publisher description, not a full reading of the book. Multipliers, by Liz Wiseman and Greg McKeown, was published in 2010 and contrasts two leadership styles: leaders who drain the intelligence and energy of a team, and leaders who amplify both.",
+    "A diminisher is usually the smartest person in the room and unintentionally silences others. Answers come too quickly, decisions stay centralized, and mistakes are punished fast. The result is a team that waits for permission and never brings part of its capability into the work.",
+    "A multiplier does the opposite: finding and using individual talent, creating safety for thinking, and setting real challenges. Instead of displaying personal intelligence, this leader asks hard questions and hands ownership of outcomes to others so growth happens inside the work itself.",
+    "The publisher description points to five disciplines behind this style and research on more than 150 leaders. The practical message for a manager is to pause before answering, invite dissent, and measure success by the growth of people, not only short-term output.",
+    "The value of the framework is its simplicity: every manager can ask whether their presence makes people smarter and braver, or more cautious and dependent. Asked honestly and regularly, that question can change meetings, delegation, and feedback."
+   ],
+   "takeaways": [
+    "This synthesis rests on the publisher description, not a full reading.",
+    "Diminishers silence team capability.",
+    "Multipliers give ownership and real challenge.",
+    "A manager presence should make people braver."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "هذا النص تركيب يستند إلى وصف الناشر، لا قراءة كاملة للكتاب. نشر كتاب المضاعفون لليز وايزمان وغريغ مك كيون عام 2010، ويقابل بين أسلوبين في القيادة: قادة يستنزفون ذكاء الفريق وطاقته، وقادة يضاعفون كليهما.",
+    "المقلل عادة أذكى شخص في الغرفة ويسكت الآخرين دون قصد. تأتي الإجابات بسرعة زائدة، وتبقى القرارات مركزية، وتعاقب الأخطاء سريعا. النتيجة فريق ينتظر الإذن ولا يدخل جزءا من قدرته في العمل أبدا.",
+    "المضاعف يفعل العكس: يكتشف موهبة الأفراد ويستخدمها، ويصنع أمانا للتفكير، ويضع تحديات حقيقية. بدل استعراض ذكائه الشخصي، يطرح أسئلة صعبة ويسلم ملكية النتائج للآخرين حتى يحدث النمو داخل العمل نفسه.",
+    "يشير وصف الناشر إلى خمسة انضباطات وراء هذا الأسلوب وبحث شمل أكثر من 150 قائدا. الرسالة العملية للمدير أن يتوقف قبل الإجابة، ويدعو إلى الاختلاف، ويقيس النجاح بنمو الناس لا بالمخرجات قصيرة الأجل فقط.",
+    "قيمة الإطار في بساطته: يستطيع كل مدير أن يسأل هل يجعل حضوره الناس أذكى وأشجع أم أكثر حذرا واعتمادا. إذا طرح هذا السؤال بصدق وانتظام، فقد يغير الاجتماعات والتفويض والتغذية الراجعة."
+   ],
+   "takeaways": [
+    "هذا التركيب يستند إلى وصف الناشر لا قراءة كاملة.",
+    "المقللون يسكتون قدرة الفريق.",
+    "المضاعفون يمنحون الملكية والتحدي الحقيقي.",
+    "حضور المدير ينبغي أن يجعل الناس أشجع."
+   ]
+  }
+ },
+ "How To Build A Good Board": {
+  "fa": {
+   "paragraphs": [
+    "هیئت‌مدیره برای استارتاپ هم‌زمان یک الزام حقوقی و یک دارایی راهبردی است. اگر درست چیده شود، در تصمیم‌های بزرگ مثل جذب سرمایه، تغییر مدیرعامل یا فروش شرکت، هم نظارت می‌کند و هم تجربه‌ای می‌آورد که تیم اجرایی ندارد.",
+    "ترکیب سالم معمولاً کوچک است: دست‌کم یک بنیان‌گذار، تعداد محدودی سرمایه‌گذار و یک یا دو عضو مستقل از صنعت. هیئت بزرگ و پر از سرمایه‌گذار، جلسه را به گزارش‌دهی تبدیل می‌کند و صدای عملیات و مشتری را کم‌رنگ می‌کند.",
+    "عضو مستقل خوب کسی است که هم صنعت را می‌شناسد، هم آن‌قدر به بنیان‌گذار نزدیک نیست که نتواند نه بگوید. استقلال واقعی یعنی در تعارض منافع، طرف شرکت را بگیرد، نه طرف کسی که او را معرفی کرده است.",
+    "کیفیت جلسه به آماده‌سازی بستگی دارد: دستور جلسه روشن، مواد خواندنی پیشاپیش و تمرکز بر چند تصمیم مهم به جای مرور همه اعداد. هیئتی که فقط گذشته را گزارش می‌گیرد، برای آینده کمکی نمی‌کند.",
+    "در نهایت، اعتماد میان مدیرعامل و هیئت‌مدیره سرمایه اصلی این رابطه است. خبر بد را زود گفتن، اختلاف را صریح مطرح کردن و از اعضا کمک مشخص خواستن، هیئت را از ناظر منفعل به شریک واقعی تبدیل می‌کند."
+   ],
+   "takeaways": [
+    "هیئت را کوچک نگه دارید و برای هر صندلی دلیل داشته باشید.",
+    "عضو مستقل باتجربه و واقعاً مستقل انتخاب کنید.",
+    "جلسه را بر تصمیم‌های مهم متمرکز کنید، نه گزارش همه اعداد.",
+    "خبر بد را زود و صریح با هیئت در میان بگذارید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "For a startup, the board is both a legal requirement and a strategic asset. Built well, it oversees major decisions such as fundraising, changing the CEO or selling the company, while bringing experience the executive team lacks.",
+    "A healthy composition is usually small: at least one founder, a limited number of investors, and one or two independent directors from the industry. A large, investor-heavy board turns meetings into reporting sessions and mutes the voice of operations and customers.",
+    "A good independent director knows the industry yet is not so close to the founder that they cannot say no. Real independence means siding with the company in a conflict of interest, not with whoever introduced them.",
+    "Meeting quality depends on preparation: a clear agenda, materials sent in advance, and focus on a few important decisions rather than reviewing every number. A board that only hears reports about the past does little for the future.",
+    "Ultimately, trust between the CEO and the board is the core capital of the relationship. Sharing bad news early, raising disagreements openly and asking members for specific help turns the board from passive overseer into a real partner."
+   ],
+   "takeaways": [
+    "Keep the board small and have a reason for every seat.",
+    "Choose independent directors who are experienced and truly independent.",
+    "Focus meetings on major decisions, not every number.",
+    "Share bad news with the board early and openly."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "مجلس الإدارة للشركة الناشئة التزام قانوني وأصل استراتيجي في آن. إن بُني جيدا، يشرف على قرارات كبرى كجمع التمويل أو تغيير المدير التنفيذي أو بيع الشركة، ويجلب خبرة يفتقرها الفريق التنفيذي.",
+    "التكوين الصحي صغير عادة: مؤسس واحد على الأقل، وعدد محدود من المستثمرين، وعضو أو عضوان مستقلان من الصناعة. المجلس الكبير المثقل بالمستثمرين يحول الاجتماعات إلى جلسات تقارير ويخفت صوت العمليات والعملاء.",
+    "العضو المستقل الجيد يعرف الصناعة لكنه ليس قريبا من المؤسس لدرجة العجز عن قول لا. الاستقلال الحقيقي يعني الوقوف مع الشركة عند تعارض المصالح، لا مع من قدّمه.",
+    "جودة الاجتماع تعتمد على التحضير: جدول أعمال واضح، ومواد تُرسل مسبقا، وتركيز على قرارات مهمة قليلة بدل مراجعة كل رقم. المجلس الذي يسمع تقارير الماضي فقط لا يفيد المستقبل كثيرا.",
+    "في النهاية، الثقة بين المدير التنفيذي والمجلس هي رأس مال العلاقة الأساسي. مشاركة الأخبار السيئة مبكرا وطرح الخلاف بصراحة وطلب مساعدة محددة من الأعضاء يحول المجلس من مراقب سلبي إلى شريك حقيقي."
+   ],
+   "takeaways": [
+    "أبقِ المجلس صغيرا وليكن لكل مقعد سبب.",
+    "اختر أعضاء مستقلين ذوي خبرة ومستقلين فعلا.",
+    "ركّز الاجتماعات على القرارات الكبرى لا كل الأرقام.",
+    "شارك الأخبار السيئة مع المجلس مبكرا وبصراحة."
+   ]
+  }
+ },
+ "The Bullseye Framework": {
+  "ar": {
+   "paragraphs": [
+    "تختار فرق كثيرة قناة النمو بالعادة: لأن مؤسسا يعرفها، أو لأن منافسا موجود هناك، أو لأن القناة رائجة. إطار بولزآي، من كتاب Traction، يحول هذا الاختيار إلى عملية منهجية ترفع فرصة اكتشاف قناة غير متوقعة.",
+    "الحلقة الخارجية تعني كتابة فكرة محددة واحدة على الأقل لكل قناة من قنوات الجذب التسع عشرة، من العلاقات العامة والمحتوى إلى المبيعات المباشرة وبناء المجتمع وتطوير الأعمال. الهدف ليس الحكم، بل توسيع المجال، فالقناة الفائزة غالبا هي التي استبعدها الفريق أولا.",
+    "في الحلقة الوسطى، اختبر القنوات الثلاث الأكثر وعدا بتجارب رخيصة وسريعة. يجب أن يوضح كل اختبار ثلاثة أمور: كلفة العميل عبر القناة، وعدد العملاء الذين يمكن أن تأتي بهم، وهل هم العملاء الذين تريدهم فعلا.",
+    "الحلقة المركزية للتركيز. حين تنجح قناة في الاختبار، ضع الموارد الرئيسة خلفها وعمّقها حتى التشبع أو تراجع العائد. توزيع الطاقة على قنوات متوسطة نادرا ما يحول أي منها إلى محرك نمو.",
+    "الدورة ليست مرة واحدة. القنوات تتشبع، والكلف ترتفع، وسلوك الجمهور يتغير. كلما تباطأ المحرك الحالي، ينبغي لفريق النمو العودة إلى الحلقة الخارجية والاختيار مجددا ببيانات جديدة."
+   ],
+   "takeaways": [
+    "اكتب فكرة محددة لكل القنوات التسع عشرة.",
+    "اختبر أفضل ثلاث قنوات بكلفة منخفضة وسرعة.",
+    "احكم على الكلفة والحجم وجودة العميل معا.",
+    "ركّز على القناة الفائزة وكرر الدورة."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Many teams choose a growth channel by habit: because a founder knows it, because a rival is there, or because the channel is fashionable. The Bullseye Framework, from the book Traction, turns that choice into a systematic process that raises the chance of discovering an unexpected channel.",
+    "The outer ring means writing at least one concrete idea for each of nineteen traction channels, from publicity and content to direct sales, community building, and business development. The goal is not judgment; it is widening the field, since the winning channel is often one the team first dismissed.",
+    "In the middle ring, test the three most promising channels with cheap, fast experiments. Each test should clarify three things: what a customer costs through the channel, how many customers it can supply, and whether they are the customers you actually want.",
+    "The center ring is for focus. When a channel works in testing, put the main resources behind it and deepen it until saturation or declining returns. Spreading energy across mediocre channels rarely turns any of them into a growth engine.",
+    "The cycle is not one-time. Channels saturate, costs rise, and audience behavior changes. Whenever the current engine slows, a growth team should return to the outer ring and choose again with fresh data."
+   ],
+   "takeaways": [
+    "Write one concrete idea for all nineteen channels.",
+    "Test the top three channels cheaply and quickly.",
+    "Judge cost, volume, and customer quality together.",
+    "Focus on the winning channel and repeat the cycle."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "بسیاری از تیم‌ها کانال رشد را از روی عادت انتخاب می‌کنند: چون بنیان‌گذار آن را بلد است، چون رقیب آنجاست، یا چون آن کانال مد روز است. چارچوب بولزآی، برگرفته از کتاب Traction، این انتخاب را به فرایندی نظام‌مند تبدیل می‌کند تا شانس کشف کانال غیرمنتظره بالا برود.",
+    "حلقه بیرونی یعنی برای هر یک از نوزده کانال جذب، دست‌کم یک ایده مشخص بنویسید؛ از روابط عمومی و محتوا تا فروش مستقیم، اجتماع‌سازی و همکاری تجاری. هدف این مرحله قضاوت نیست؛ گسترش میدان دید است، چون کانال برنده گاهی همان است که تیم ابتدا کنار می‌گذاشت.",
+    "در حلقه میانی، سه کانال امیدوارکننده‌تر را با آزمایش‌های ارزان و سریع می‌آزمایید. هر آزمون باید سه چیز را روشن کند: هزینه جذب هر مشتری چقدر است، چه تعداد مشتری از این مسیر می‌آید، و آیا این مشتریان همان کسانی هستند که می‌خواهید.",
+    "حلقه مرکزی جای تمرکز است. وقتی کانالی در آزمون جواب داد، منابع اصلی را روی همان بگذارید و تا اشباع یا افت بازده، آن را عمیق کنید. پخش‌کردن انرژی میان کانال‌های متوسط، معمولا هیچ‌کدام را به موتور رشد تبدیل نمی‌کند.",
+    "این چرخه یک‌باره نیست. کانال‌ها اشباع می‌شوند، هزینه‌ها بالا می‌روند و رفتار مخاطب عوض می‌شود. تیم رشد باید هر بار که موتور فعلی کند شد، دوباره به حلقه بیرونی برگردد و با داده تازه انتخاب کند."
+   ],
+   "takeaways": [
+    "برای هر نوزده کانال یک ایده مشخص بنویسید.",
+    "سه کانال برتر را ارزان و سریع بیازمایید.",
+    "هزینه، حجم و کیفیت مشتری را با هم بسنجید.",
+    "روی کانال برنده تمرکز کنید و چرخه را تکرار کنید."
+   ]
+  }
+ },
+ "Hackers and Painters": {
+  "fa": {
+   "paragraphs": [
+    "این مقاله برنامه‌نویسی را در کنار نقاشی و نویسندگی می‌نشاند، نه صرفاً در کنار مهندسی محاسباتی. وجه مشترک، ساختن چیزی است که پیش از ساخته شدن کاملاً معلوم نیست؛ سازنده در حین کار می‌فهمد چه می‌خواهد و با دیدن نسخه‌های میانی، قضاوتش دقیق‌تر می‌شود.",
+    "از این منظر، برنامه خوب مانند تابلوی خوب با طرح اولیه خشک و نهایی ساخته نمی‌شود. نمونه اولیه، بازنویسی و حذف بخش‌های اضافی جزء طبیعی کار است. کسی که فقط مشخصات از پیش نوشته را اجرا می‌کند، بخش خلاقانه برنامه‌نویسی را از دست می‌دهد؛ طراحی در خود کد اتفاق می‌افتد.",
+    "ابزار و زبان هم فقط وسیله اجرا نیستند؛ بر شیوه فکر کردن اثر می‌گذارند. زبان قدرتمند اجازه می‌دهد ایده‌ها کوتاه‌تر و مستقیم‌تر بیان شوند و سازنده به جای درگیر شدن با جزئیات تکراری، روی مسئله اصلی تمرکز کند. انتخاب ابزار، انتخاب نوع فکرهای ممکن است.",
+    "برداشت تحریریه: برای تیم‌های نرم‌افزاری امروز، این نگاه یعنی نمونه‌سازی سریع و بازبینی مداوم را ضعف برنامه‌ریزی ندانیم؛ آن‌ها روش کشف طراحی درست‌اند. این نتیجه‌گیری مدیریتی برداشت ماست و متن اصلی بیشتر درباره ماهیت کار سازنده است.",
+    "در پایان، معیار اصلی کیفیت ساخته‌شده است، نه عنوان شغلی یا مدرک. هکر و نقاش هر دو با ساختن یاد می‌گیرند و سلیقه‌شان در عمل تربیت می‌شود. هر جا ساختن، دیدن نتیجه و اصلاح صادقانه کنار هم باشند، کار از اجرای مکانیکی به آفرینش نزدیک می‌شود."
+   ],
+   "takeaways": [
+    "برنامه‌نویسی ساختن است، نه فقط اجرا.",
+    "نمونه و بازنویسی راه کشف طراحی‌اند.",
+    "ابزار بر شیوه فکر اثر می‌گذارد.",
+    "کیفیت ساخته‌شده معیار اصلی است."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "The essay places programming beside painting and writing rather than only calculation-based engineering. The shared trait is making something not fully known in advance; judgment sharpens by seeing intermediate versions.",
+    "Good software, like a good painting, rarely comes from a fixed initial blueprint. Prototypes, rewriting, and deleting excess are natural parts of the work, and design happens in the code itself.",
+    "Tools and languages are not neutral delivery devices; they shape thought. A powerful language lets ideas be expressed directly, freeing the maker from repetitive detail to focus on the real problem.",
+    "Editorial note: modern software teams should treat rapid prototyping and continual revision not as weak planning but as methods for discovering the right design. This management conclusion is ours.",
+    "Ultimately the made thing is the measure, not title or credential. Hackers and painters learn by making, and taste is trained in practice."
+   ],
+   "takeaways": [
+    "Programming is making, not mere execution.",
+    "Prototypes and rewriting discover design.",
+    "Tools shape how we think.",
+    "The made work is the main measure."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يضع المقال البرمجة بجانب الرسم والكتابة لا بجانب الهندسة الحسابية فقط. القاسم المشترك صنع شيء غير معروف تماما سلفا؛ ويصقل الحكم برؤية نسخ وسيطة.",
+    "البرنامج الجيد، كاللوحة الجيدة، نادرا ما يأتي من مخطط أولي ثابت. النماذج وإعادة الكتابة وحذف الزائد أجزاء طبيعية، والتصميم يحدث في الشيفرة نفسها.",
+    "الأدوات واللغات ليست وسائل محايدة؛ إنها تشكل الفكر. اللغة القوية تعبر عن الأفكار مباشرة وتحرر الصانع من التفاصيل المتكررة للتركيز على المشكلة الحقيقية.",
+    "ملاحظة تحريرية: على فرق البرمجيات اليوم اعتبار النماذج السريعة والتعديل المستمر لا ضعف تخطيط بل طريقة لاكتشاف التصميم الصحيح. هذا الاستنتاج الإداري لنا.",
+    "في النهاية الشيء المصنوع هو المقياس لا اللقب أو الشهادة. يتعلم المخترق والرسام بالصنع، ويتدرب الذوق في الممارسة."
+   ],
+   "takeaways": [
+    "البرمجة صنع لا تنفيذ فقط.",
+    "النماذج وإعادة الكتابة تكتشف التصميم.",
+    "الأدوات تشكل طريقة التفكير.",
+    "العمل المصنوع هو المقياس الرئيسي."
+   ]
+  }
+ },
+ "The Law of Shitty Clickthroughs": {
+  "ar": {
+   "paragraphs": [
+    "يقول قانون أندرو تشين الصريح إن كل أسلوب تسويقي ناجح يحصل مع الوقت على استجابة أضعف، والآلية أهم من الأرقام التاريخية.",
+    "تزول الجدة إذ يتعلم الجمهور تجاهل الصيغة، ويقلد المنافسون ما ينجح، ويدفع الاتساع الرسائل نحو مستخدمين أقل ملاءمة، فينخفض العائد المتوسط.",
+    "لا ينبغي معاملة أداء القناة المبكر كأنه دائم، فالفرق التي تبني توقعاتها على الأشهر الأولى تفاجأ بارتفاع كلفة الاكتساب.",
+    "الإبداع الجديد والاختبار يطيلان عمر القناة، لكن القفزات تأتي غالباً من سطح غير مزدحم تصل إليه الشركات الصغيرة قبل الكبيرة.",
+    "رأي تحريري: اسأل عما يبقى بعد تآكل القناة: علامة أو مجتمع أو بيانات أو احتفاظ أو توزيع. إن لم يبق شيء، فالنمو الحالي مستأجر."
+   ],
+   "takeaways": [
+    "القنوات الناجحة تدعو إلى التقليد والتآكل.",
+    "الاتساع يخفض متوسط ملاءمة الجمهور.",
+    "لا تبنِ توقعاً دائماً على النتائج المبكرة.",
+    "ابنِ أصلاً باقياً أثناء عمل القناة."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Andrew Chen's blunt law says every successful marketing method eventually earns weaker responses. His historical banner-ad contrast matters less than the mechanism behind it.",
+    "Novelty fades as audiences learn to ignore a format, competitors copy what works, and scale pushes messages toward less qualified users. Even good execution then yields lower average returns.",
+    "Early channel performance should never be treated as permanent. Teams that forecast from the first months will be surprised by rising acquisition costs.",
+    "Fresh creative and testing extend a channel's life, but step changes usually come from finding an uncrowded surface. Small companies can win where incumbents arrive late.",
+    "Editorial take: ask what remains when a channel decays: brand, community, data, retention or distribution. If the answer is nothing, current growth is rented."
+   ],
+   "takeaways": [
+    "Successful channels invite imitation and decay.",
+    "Scale lowers average audience fit.",
+    "Do not forecast forever from early results.",
+    "Build a durable asset while a channel works."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "اندرو چن الگویی آشنا در بازاریابی دیجیتال را به زبان تند خودش قانون فرسودگی نرخ کلیک می‌نامد: هر روش موفق، با گذشت زمان پاسخ ضعیف‌تری می‌گیرد. نمونه تاریخی او فاصله عظیم میان نخستین بنرهای وب و تبلیغات بالغ شبکه‌های اجتماعی است؛ عددها مهم‌اند، اما سازوکار پشت آن‌ها مهم‌تر است.",
+    "سه نیرو این فرسودگی را می‌سازند. نخست، تازگی از بین می‌رود و مخاطب یاد می‌گیرد پیام را نادیده بگیرد. دوم، رقبا روش موفق را تقلید می‌کنند و مزیت پیشگامی کوتاه می‌شود. سوم، با بزرگ شدن مقیاس، پیام به افرادی می‌رسد که تناسب کمتری با محصول دارند؛ پس حتی اجرای خوب هم بازده متوسط را پایین می‌آورد.",
+    "پیامد عملی این قانون آن است که عملکرد اولیه یک کانال را نباید برای همیشه ثابت فرض کرد. تیمی که بودجه و پیش‌بینی رشد را روی نرخ پاسخ ماه‌های اول می‌بندد، دیر یا زود با افزایش هزینه جذب غافلگیر می‌شود. کانال موفق دارایی دائمی نیست؛ فرصتی است که باید در مدت عمرش، کاربر ماندگار و مزیت دیگری ساخت.",
+    "مقابله با فرسودگی دو سطح دارد. در سطح روزمره، خلاقیت تازه، مخاطب‌بندی دقیق‌تر و آزمون مداوم عمر کانال را بیشتر می‌کند. اما جهش واقعی معمولاً از کشف سطح یا کانال تازه‌ای می‌آید که هنوز شلوغ نشده است. شرکت‌های کوچک دقیقاً در همین جاهای به‌ظاهر کوچک مزیت دارند، چون شرکت‌های بزرگ آن‌ها را دیر جدی می‌گیرند.",
+    "برداشت تحریریه: پرسش درست فقط این نیست که امروز کدام کانال ارزان‌تر است؛ این است که وقتی این کانال فرسوده شد، چه چیزی برای ما می‌ماند: برند، اجتماع، داده، محصول ماندگار یا شبکه توزیع؟ اگر پاسخ هیچ است، رشد فعلی اجاره‌ای است و باید پیش از گران شدن اجاره، برای خانه بعدی فکر کرد."
+   ],
+   "takeaways": [
+    "موفقیت کانال، تقلید و فرسودگی خودش را دعوت می‌کند.",
+    "مقیاس، تناسب متوسط مخاطب را پایین می‌آورد.",
+    "عملکرد اولیه کانال را مبنای پیش‌بینی دائمی نکنید.",
+    "در عمر کانال، مزیت ماندگار بسازید."
+   ]
+  }
+ },
+ "Turn the Ship Around!: A True Story of Turning Followers into Leaders": {
+  "fa": {
+   "paragraphs": [
+    "این نوشته سنتزی بر اساس معرفی ناشر است، نه خوانش کامل کتاب. کتاب کشتی را برگردان اثر ال. دیوید مارکه در سال ۲۰۱۳ منتشر شد و داستان فرماندهی او بر زیردریایی سانتافه را روایت می‌کند؛ واحدی که از ضعیف‌ترین‌ها به بهترین‌های ناوگان رسید.",
+    "نقطه شروع تغییر، کنار گذاشتن مدل رهبر و پیرو بود. در مدل سنتی، فرمانده فکر می‌کند و بقیه اجرا می‌کنند؛ در نتیجه اطلاعات دیر بالا می‌رود و مسئولیت در یک نقطه جمع می‌شود. مارکه به جای دستور دادن مداوم، اختیار تصمیم را به نزدیک‌ترین فرد به مسئله سپرد.",
+    "سازوکار عملی این تغییر، بیان نیت به جای گرفتن اجازه بود. فرد به جای پرسیدن چه کار کنم، می‌گفت قصد دارم چه کاری انجام دهم و چرا. این جمله ساده هم فکر کردن را به گوینده برمی‌گرداند و هم به فرمانده فرصت می‌داد پیش از اجرا، خطای احتمالی را ببیند.",
+    "چنین اختیاری بدون صلاحیت فنی و وضوح هدف خطرناک است. معرفی کتاب بر سه پایه تأکید دارد: کنترل را پایین ببر، اما صلاحیت و وضوح را بالا ببر. یعنی آموزش، استاندارد روشن و فهم مشترک از مأموریت باید پیش از واگذاری یا هم‌زمان با آن ساخته شود.",
+    "درس کتاب برای سازمان‌های غیرنظامی نیز روشن است: رهبر لازم نیست همه پاسخ‌ها را داشته باشد. اگر افراد نزدیک به کار، هدف را بفهمند و مهارت کافی داشته باشند، سرعت و کیفیت تصمیم بالا می‌رود. رهبری در این نگاه ساختن رهبرهای بیشتر است، نه پیروهای مطیع‌تر."
+   ],
+   "takeaways": [
+    "این سنتز بر معرفی ناشر تکیه دارد، نه خوانش کامل.",
+    "اختیار باید به نزدیک‌ترین فرد به مسئله برسد.",
+    "بیان نیت جای گرفتن اجازه را می‌گیرد.",
+    "واگذاری بدون صلاحیت و وضوح خطرناک است."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This piece is a synthesis based on the publisher description, not a full reading of the book. Turn the Ship Around, by L. David Marquet, was published in 2013 and tells the story of his command of the submarine Santa Fe, a unit that moved from among the weakest to among the best in the fleet.",
+    "The change began by abandoning the leader-follower model. In the traditional model, the commander thinks and everyone else executes, so information travels slowly and responsibility collects at one point. Instead of constant orders, Marquet pushed decision authority to the person closest to the problem.",
+    "The practical mechanism was stating intent instead of asking permission. Rather than asking what to do, a person declared what they intended to do and why. That simple shift returned thinking to the speaker while still giving the commander a chance to spot likely error before execution.",
+    "Such authority is dangerous without technical competence and clarity of purpose. The book description stresses three supports: push control down, but raise competence and clarity. Training, clear standards, and shared understanding of the mission must be built before or alongside delegation.",
+    "The lesson travels beyond the military: a leader does not need every answer. When people close to the work understand the goal and have enough skill, decision speed and quality rise. Leadership, in this view, means building more leaders rather than more obedient followers."
+   ],
+   "takeaways": [
+    "This synthesis rests on the publisher description, not a full reading.",
+    "Authority belongs near the problem.",
+    "Stating intent replaces asking permission.",
+    "Delegation without competence and clarity is dangerous."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "هذا النص تركيب يستند إلى وصف الناشر، لا قراءة كاملة للكتاب. نشر كتاب أدر السفينة لإل. ديفيد ماركيه عام 2013، ويروي قصة قيادته للغواصة سانتا فيه، وهي وحدة انتقلت من بين الأضعف إلى بين الأفضل في الأسطول.",
+    "بدأ التغيير بترك نموذج القائد والأتباع. في النموذج التقليدي يفكر القائد وينفذ الجميع، فتسافر المعلومات ببطء وتتجمع المسؤولية في نقطة واحدة. بدل الأوامر المستمرة، دفع ماركيه سلطة القرار إلى الأقرب إلى المشكلة.",
+    "كانت الآلية العملية إعلان النية بدل طلب الإذن. بدل السؤال عما يجب فعله، يعلن الشخص ما ينوي فعله ولماذا. هذا التحول البسيط يعيد التفكير إلى المتحدث ويمنح القائد فرصة لرؤية الخطأ المحتمل قبل التنفيذ.",
+    "هذه السلطة خطرة دون كفاءة فنية ووضوح في الهدف. يؤكد وصف الكتاب ثلاثة دعائم: أنزل التحكم، لكن ارفع الكفاءة والوضوح. يجب بناء التدريب والمعايير الواضحة والفهم المشترك للمهمة قبل التفويض أو معه.",
+    "ينتقل الدرس إلى خارج الجيش: لا يحتاج القائد إلى كل الإجابات. عندما يفهم القريبون من العمل الهدف ويمتلكون مهارة كافية، ترتفع سرعة القرار وجودته. القيادة في هذا المنظور بناء قادة أكثر لا أتباع أكثر طاعة."
+   ],
+   "takeaways": [
+    "هذا التركيب يستند إلى وصف الناشر لا قراءة كاملة.",
+    "السلطة تنتمي قرب المشكلة.",
+    "إعلان النية يحل محل طلب الإذن.",
+    "التفويض دون كفاءة ووضوح خطر."
+   ]
+  }
+ },
+ "CAC SaaS: A guide for businesses": {
+  "fa": {
+   "paragraphs": [
+    "اقتصاد واحد یعنی هر مشتری، جدا از بقیه شرکت، چقدر می‌ارزد و چقدر هزینه دارد. این نگاه ساده جلوی یک خطای رایج را می‌گیرد: رشدی که در نمودار فروش زیباست اما برای هر مشتری جدید زیان می‌سازد.",
+    "هزینه جذب مشتری از تقسیم هزینه‌های فروش و بازاریابی یک دوره بر تعداد مشتریان جدید همان دوره به دست می‌آید. نکته در انضباط تعریف است: حقوق تیم فروش، تبلیغات و ابزارها داخل‌اند، اما هزینه پشتیبانی و توسعه محصول جای دیگری دارند.",
+    "این هزینه فقط کنار ارزش طول عمر معنا دارد. نسبت ارزش به هزینه نشان می‌دهد هر واحد پولی که برای جذب خرج می‌شود چقدر برمی‌گردد و دوره بازگشت می‌گوید این پول چند ماه درگیر می‌ماند؛ هر دو برای تصمیم رشد لازم‌اند.",
+    "بهبود اقتصاد واحد دو راه دارد: جذب ارزان‌تر یا مشتری ارزشمندتر. کانال بهتر، تبدیل بالاتر و پیام دقیق‌تر هزینه را کم می‌کند؛ قیمت‌گذاری درست، ماندگاری بیشتر و فروش مکمل ارزش را بالا می‌برد. اغلب راه دوم پایدارتر است.",
+    "سرمایه‌گذار اقتصاد واحد را برای قضاوت درباره مقیاس‌پذیری می‌خواند. شرکتی که واحدش سودده است می‌تواند با سرمایه، رشد را شتاب دهد؛ شرکتی که واحدش زیان‌ده است، با سرمایه فقط سریع‌تر به دیوار می‌رسد."
+   ],
+   "takeaways": [
+    "هزینه جذب را با تعریف ثابت و دوره مشخص حساب کنید.",
+    "هزینه جذب را همیشه کنار ارزش طول عمر و دوره بازگشت بخوانید.",
+    "برای بهبود، هم جذب ارزان‌تر و هم مشتری ارزشمندتر را دنبال کنید.",
+    "پیش از مقیاس دادن رشد، سودده بودن هر واحد را ثابت کنید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Unit economics asks what each customer is worth and what each customer costs, apart from the rest of the company. This simple lens prevents a common error: growth that looks beautiful on a sales chart while losing money on every new customer.",
+    "Customer acquisition cost divides a period's sales and marketing spend by the new customers gained in that period. The discipline is in the definition: sales salaries, advertising and tools belong inside, while support and product development costs belong elsewhere.",
+    "This cost only means something beside lifetime value. The ratio of value to cost shows how much returns for each unit spent on acquisition, and the payback period shows how many months that money stays tied up; growth decisions need both.",
+    "Improving unit economics has two paths: cheaper acquisition or more valuable customers. Better channels, higher conversion and sharper messaging cut cost; sound pricing, longer retention and expansion revenue raise value. The second path is often more durable.",
+    "Investors read unit economics to judge scalability. A company with profitable units can use capital to accelerate growth; a company with losing units only reaches the wall faster with more capital."
+   ],
+   "takeaways": [
+    "Calculate acquisition cost with a fixed definition and period.",
+    "Always read CAC beside lifetime value and payback period.",
+    "Improve both cheaper acquisition and more valuable customers.",
+    "Prove each unit is profitable before scaling growth."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "اقتصاد الوحدة يسأل كم يساوي كل عميل وكم يكلف، بمعزل عن بقية الشركة. هذه العدسة البسيطة تمنع خطأ شائعا: نموا يبدو جميلا في رسم المبيعات بينما يخسر في كل عميل جديد.",
+    "تكلفة استحواذ العميل تقسم إنفاق المبيعات والتسويق في فترة على العملاء الجدد في الفترة نفسها. الانضباط في التعريف: رواتب المبيعات والإعلان والأدوات داخلها، أما تكاليف الدعم وتطوير المنتج فمكانها آخر.",
+    "هذه التكلفة لا تعني شيئا إلا بجانب قيمة العمر. نسبة القيمة إلى التكلفة تبين كم يعود مقابل كل وحدة تُنفق على الاستحواذ، وفترة الاسترداد تبين كم شهرا يبقى المال مقيدا؛ وقرارات النمو تحتاج الاثنين.",
+    "تحسين اقتصاد الوحدة له طريقان: استحواذ أرخص أو عملاء أثمن. القنوات الأفضل والتحويل الأعلى والرسالة الأدق تخفض التكلفة؛ والتسعير السليم والاحتفاظ الأطول وإيراد التوسع يرفع القيمة. الطريق الثاني غالبا أدوم.",
+    "المستثمر يقرأ اقتصاد الوحدة للحكم على قابلية التوسع. الشركة ذات الوحدات الرابحة تستطيع تسريع النمو برأس المال؛ أما ذات الوحدات الخاسرة فتصل إلى الجدار أسرع برأس مال أكثر."
+   ],
+   "takeaways": [
+    "احسب تكلفة الاستحواذ بتعريف ثابت وفترة محددة.",
+    "اقرأ التكلفة دائما بجانب قيمة العمر وفترة الاسترداد.",
+    "حسّن الاستحواذ الأرخص والعملاء الأثمن معا.",
+    "أثبت ربحية كل وحدة قبل توسيع النمو."
+   ]
+  }
+ },
+ "Customer Development": {
+  "ar": {
+   "paragraphs": [
+    "يبدأ تطوير العملاء من تمييز بسيط: الشركة الناشئة ليست نسخة أصغر من شركة كبيرة؛ إنها منظمة تبحث عن نموذج عمل قابل للتكرار والتوسع. لذا فالعمل المبكر ليس تنفيذ خطة بإتقان، بل اختبار الفرضيات التي تقوم عليها الخطة.",
+    "الخطوة الأولى هي اكتشاف العملاء. يختبر المؤسسون فرضياتهم عن المشكلة والعميل والحل خارج المبنى، مع أشخاص حقيقيين. المقابلات الجيدة تسأل عن السلوك الماضي والحلول الحالية، لا تطلب تأييد مستقبل متخيل.",
+    "الخطوة الثانية هي التحقق من العملاء: هل يمكن تكرار المبيعات؟ الإشارة ليست المديح؛ إنها التزام حقيقي، كالدفع أو تجربة جادة أو تعريف بصاحب قرار. إن لم تأت هذه الإشارة، فالعودة إلى الاكتشاف ليست فشلا؛ إنها المنهج نفسه.",
+    "بعد التحقق يأتي خلق العملاء: بناء الطلب ودفعه إلى قناة المبيعات على نطاق أوسع. الترتيب مهم، لأن الإنفاق الثقيل على الطلب قبل إثبات أن أحدا سيشتري يرفع فقط سرعة احتراق المال.",
+    "الخطوة الأخيرة هي بناء الشركة، أي الانتقال من فريق باحث إلى منظمة تنفذ نموذجا مثبتا. الدرس الدائم لفرق المنتج أن القرارات الكبرى يجب أن تستند إلى أدلة من خارج المبنى، لا إلى إجماع داخل غرفة الاجتماعات."
+   ],
+   "takeaways": [
+    "اعتبر الشركة الناشئة بحثا عن نموذج.",
+    "اختبر الفرضيات لدى عملاء حقيقيين.",
+    "اجعل الالتزام الحقيقي، لا المديح، دليل التحقق.",
+    "وسّع الطلب والمنظمة بعد الإثبات."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Customer Development starts with a simple distinction: a startup is not a smaller version of a large company; it is an organization searching for a repeatable and scalable business model. Early work is therefore not flawless plan execution, but testing the hypotheses the plan rests on.",
+    "The first step is customer discovery. Founders test their hypotheses about problem, customer, and solution outside the building, with real people. Good interviews ask about past behavior and current workarounds, rather than asking people to endorse an imagined future.",
+    "The second step is customer validation: can sales repeat? The signal is not praise; it is real commitment, such as payment, a serious pilot, or an introduction to a decision maker. If that signal does not arrive, returning to discovery is not failure; it is the method.",
+    "After validation comes customer creation: building demand and driving it into the sales channel at larger scale. Order matters, because heavy spending on demand before proving anyone will buy only increases the speed at which money burns.",
+    "The final step is company building, the transition from a searching team to an organization executing a proven model. The lasting lesson for product teams is that major decisions should rest on evidence from outside the building, not consensus inside the meeting room."
+   ],
+   "takeaways": [
+    "Treat a startup as a search for a model.",
+    "Test hypotheses with real customers.",
+    "Take real commitment, not praise, as validation.",
+    "Scale demand and organization after proof."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "توسعه مشتری از یک تمایز ساده شروع می‌شود: استارتاپ نسخه کوچک شرکت بزرگ نیست؛ سازمانی است در جست‌وجوی مدل کسب‌وکاری تکرارپذیر و مقیاس‌پذیر. پس کار اصلی در آغاز، اجرای بی‌نقص برنامه نیست؛ آزمودن فرضیه‌هایی است که برنامه بر آن‌ها بنا شده است.",
+    "گام نخست، کشف مشتری است. بنیان‌گذاران فرضیه‌های خود درباره مسئله، مشتری و راه‌حل را بیرون از ساختمان و نزد افراد واقعی می‌آزمایند. مصاحبه خوب درباره رفتار گذشته و راه‌حل‌های فعلی می‌پرسد، نه اینکه از مخاطب بخواهد آینده خیالی را تأیید کند.",
+    "گام دوم، اعتبارسنجی مشتری است: آیا فروش تکرارپذیر ممکن است؟ نشانه آن تعریف و تمجید نیست؛ تعهد واقعی است، مانند پرداخت، پایلوت جدی یا معرفی به تصمیم‌گیرنده. اگر این نشانه نیامد، بازگشت به کشف شکست نیست؛ خود روش است.",
+    "پس از اعتبارسنجی، خلق مشتری آغاز می‌شود؛ یعنی ساختن تقاضا و رساندن آن به کانال فروش در مقیاس بزرگ‌تر. ترتیب مهم است: خرج‌کردن سنگین برای تقاضا، پیش از اثبات اینکه کسی حاضر به خرید است، فقط سرعت سوختن پول را بالا می‌برد.",
+    "گام پایانی، ساختن شرکت است؛ گذار از تیم جست‌وجوگر به سازمانی که مدل اثبات‌شده را اجرا می‌کند. درس ماندگار برای تیم محصول این است که هر تصمیم بزرگ باید به شواهدی از بیرون ساختمان تکیه کند، نه به اجماع درون اتاق جلسه."
+   ],
+   "takeaways": [
+    "استارتاپ را جست‌وجوی مدل بدانید، نه اجرای برنامه.",
+    "فرضیه‌ها را نزد مشتری واقعی بیازمایید.",
+    "تعهد واقعی را نشانه اعتبارسنجی بگیرید، نه تعریف را.",
+    "تقاضا و سازمان را پس از اثبات مدل مقیاس دهید."
+   ]
+  }
+ },
+ "Why Nerds are Unpopular": {
+  "fa": {
+   "paragraphs": [
+    "پرسش مقاله این است که چرا بچه‌های باهوش در مدرسه‌های متوسطه اغلب محبوب نیستند، در حالی که هوش در دنیای بزرگسالان معمولاً مزیت است. پاسخ پیشنهادی این نیست که دیگران صرفاً از هوش متنفرند؛ مسئله بیشتر رقابت بر سر توجه است. محبوبیت نیازمند مراقبت دائمی از جایگاه اجتماعی، ظاهر و رفتار است.",
+    "نوجوانی که ذهنش درگیر کتاب، ساختن یا فهم جهان است، برای این بازی اجتماعی وقت و انرژی کمتری می‌گذارد. در محیطی بسته و بدون هدف مشترک واقعی، رتبه‌بندی اجتماعی به مسابقه‌ای سخت تبدیل می‌شود و هر کس از قواعد نانوشته آن فاصله بگیرد، هزینه می‌پردازد. آزار دیگران گاهی راهی برای تثبیت جایگاه خود است.",
+    "مدرسه از دنیای واقعی جداست، چون در آن انتخاب هم‌نشین محدود و خروج دشوار است. در جهان بزرگ‌تر، فرد می‌تواند جامعه‌ای کوچک از هم‌فکران پیدا کند و همان علاقه‌هایی که در مدرسه عجیب به نظر می‌رسیدند، به سرمایه اجتماعی و حرفه‌ای بدل شوند. مقیاس محیط، معنای متفاوت بودن را عوض می‌کند.",
+    "برداشت تحریریه: پیام امروزی برای والدین و مدیران این است که محیط را طوری طراحی کنیم که کنجکاوی هزینه اجتماعی کمتری داشته باشد؛ گروه‌های علاقه‌محور و کار مشترک واقعی کمک می‌کنند. این توصیه برداشت ماست و نباید به‌عنوان نسخه مستقیم نویسنده خوانده شود.",
+    "متن در عین همدلی با نردها، آن‌ها را بی‌نقص نمی‌داند؛ مهارت اجتماعی آموختنی و ارزشمند است. اما نکته اصلی این است که نامحبوبی در مدرسه حکم نهایی درباره ارزش فرد نیست. بازی مدرسه با بازی زندگی یکی نیست و توجهی که صرف فهمیدن می‌شود، در بلندمدت می‌تواند دارایی اصلی شود."
+   ],
+   "takeaways": [
+    "محبوبیت مدرسه کاری تمام‌وقت است.",
+    "توجه محدود میان یادگیری و جایگاه تقسیم می‌شود.",
+    "محیط بزرگ‌تر برای متفاوت‌ها جا دارد.",
+    "نامحبوبی مدرسه حکم نهایی نیست."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "The essay asks why smart children are often unpopular in secondary school, though intelligence is usually an advantage among adults. The proposed answer is competition for attention: popularity demands constant care for status, appearance, and behavior.",
+    "A teenager absorbed in books, building, or understanding the world has less energy for that social game. In a closed setting without a real shared purpose, ranking becomes fierce and deviation is punished.",
+    "School differs from adult life because companions are limited and exit is hard. In a larger world, people can find a small community of peers, and interests once seen as odd become social and professional assets.",
+    "Editorial note: parents and managers today can design settings where curiosity carries less social cost, through interest groups and real shared work. This recommendation is ours, not a direct prescription from the author.",
+    "The essay is sympathetic without idealizing nerds; social skill is learnable and valuable. Its main point is that school unpopularity is not a final verdict on a person's worth."
+   ],
+   "takeaways": [
+    "School popularity is full-time work.",
+    "Limited attention splits between learning and status.",
+    "Larger environments make room for difference.",
+    "School unpopularity is not a final verdict."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يسأل المقال لماذا لا يحظى الأطفال الأذكياء غالبا بالشعبية في المدرسة الثانوية، مع أن الذكاء ميزة عادة بين الكبار. الجواب المقترح منافسة على الانتباه؛ الشعبية تتطلب عناية دائمة بالمكانة والمظهر والسلوك.",
+    "المراهق المنغمس في الكتب أو البناء أو فهم العالم لديه طاقة أقل لتلك اللعبة الاجتماعية. في بيئة مغلقة بلا هدف مشترك حقيقي يصبح الترتيب شرسا ويعاقب الاختلاف.",
+    "تختلف المدرسة عن حياة الكبار لأن الرفاق محدودون والخروج صعب. في عالم أكبر يجد المرء مجتمعا صغيرا من الأقران، وتصبح الاهتمامات التي بدت غريبة أصولا اجتماعية ومهنية.",
+    "ملاحظة تحريرية: يستطيع الآباء والمديرون اليوم تصميم بيئات تقل فيها الكلفة الاجتماعية للفضول، عبر مجموعات اهتمام وعمل مشترك حقيقي. هذه توصيتنا لا وصفة مباشرة من الكاتب.",
+    "المقال متعاطف دون مثالية؛ المهارة الاجتماعية قابلة للتعلم وقيمة. نقطته الرئيسية أن عدم الشعبية في المدرسة ليس حكما نهائيا على قيمة الإنسان."
+   ],
+   "takeaways": [
+    "شعبية المدرسة عمل كامل الوقت.",
+    "الانتباه المحدود ينقسم بين التعلم والمكانة.",
+    "البيئات الأكبر تتسع للاختلاف.",
+    "عدم الشعبية في المدرسة ليس حكما نهائيا."
+   ]
+  }
+ },
+ "Product strategy means saying no": {
+  "ar": {
+   "paragraphs": [
+    "يرى ديز ترينور أن النسخة الأولى هي الجزء الأسهل. فحين يجذب المنتج مستخدمين تتدفق الطلبات من العملاء والفريق والمستثمرين والسوق، ويصبح التماسك مهدداً.",
+    "الاستراتيجية تعني قول لا، لا ربما أو لاحقاً، حتى للأفكار الجيدة. فكل ميزة تضيف تعقيداً إلى التصميم والدعم والاختبار والقرارات المقبلة.",
+    "الأعذار الشائعة أدلة ضعيفة: سهولة البناء، أو طلب عميل واحد، أو وجود الميزة لدى منافس، أو إخفاؤها خلف خيار. لا شيء منها يثبت القيمة أو الملاءمة.",
+    "قول لا ليس تجاهلاً للمستخدمين؛ بل ينبغي فهم المشكلة والحدود بما يكفي لشرح ما سيُبنى بدلاً من ذلك.",
+    "رأي تحريري: الاستراتيجية الحقيقية تستطيع تسمية أفكار جذابة رفضتها وأسباب الرفض. بلا رفض ذي معنى، الخارطة قائمة أمنيات غالباً."
+   ],
+   "takeaways": [
+    "الجذب يخلق ضغطاً نحو التشتت.",
+    "ارفض الأفكار الجيدة غير المنسجمة.",
+    "لكل ميزة كلفة تعقيد خفية.",
+    "تظهر الاستراتيجية في رفضها."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Des Traynor argues that version one is the easier part. Once a product gains traction, requests arrive from customers, teams, investors and the market, and coherence becomes the thing at risk.",
+    "Strategy means saying no, not maybe or later, even to good ideas. Every feature adds complexity to design, support, testing and future decisions; a product for everyone becomes best at nothing.",
+    "Common excuses are weak evidence: easy to build, demanded by one customer, present in a competitor, or hidden behind an option. None proves value or fit.",
+    "Saying no is not ignoring users. Teams should understand the problem and boundaries well enough to explain what they are building instead.",
+    "Editorial take: a real strategy can name attractive ideas it rejected and why. Without meaningful nos, the roadmap is probably a wish list."
+   ],
+   "takeaways": [
+    "Traction creates pressure to sprawl.",
+    "Reject good ideas that do not fit.",
+    "Every feature carries hidden complexity.",
+    "Strategy shows in its refusals."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "دز ترینور از اینترکام استدلال می‌کند که ساختن نسخه اول، با همه سختی‌اش، بخش ساده‌تر کار است. وقتی محصول کشش پیدا می‌کند، درخواست‌ها از مشتری، تیم، سرمایه‌گذار و بازار سرازیر می‌شوند و خطر اصلی دیگر کمبود ایده نیست؛ از دست رفتن انسجام محصول است.",
+    "استراتژی در این نگاه یعنی توان گفتن نه، نه شاید و نه بعداً به ایده‌هایی که حتی ممکن است خوب باشند. هر قابلیت تازه فقط زمان ساخت نمی‌خواهد؛ سطح محصول، آموزش، پشتیبانی، آزمون و تصمیم‌های آینده را پیچیده‌تر می‌کند. محصولی که برای همه‌کس همه‌چیز می‌شود، در هیچ کاری بهترین نیست.",
+    "برای درخواست‌ها بهانه‌های آماده فراوان است: ساختش آسان است، مشتری مهمی آن را می‌خواهد، رقیب دارد، یا می‌توان آن را اختیاری کرد. ترینور این‌ها را دلیل کافی نمی‌داند. آسانی ساخت، ارزش نمی‌سازد؛ تهدید یک مشتری نباید سرنوشت همه کاربران را تعیین کند؛ و گزینه اختیاری هم پیچیدگی را حذف نمی‌کند، فقط آن را پنهان می‌کند.",
+    "نه گفتن به معنای بی‌توجهی به کاربر نیست. برعکس، تیم باید مسئله و مرزبندی محصول را آن‌قدر روشن بداند که بتواند توضیح دهد چه چیزی ساخته می‌شود و چرا. درخواست‌های تکراری گاهی نشانه مسئله واقعی‌اند، اما راه‌حل پیشنهادی مشتری الزاماً همان چیزی نیست که باید ساخته شود.",
+    "برداشت تحریریه: آزمون عملی استراتژی این است که تیم بتواند چند ایده جذاب ردشده و دلیل ردشان را نام ببرد. اگر هیچ نه معناداری در سابقه تصمیم‌ها نیست، احتمالاً استراتژی فقط فهرست آرزوها است. نه روشن، از بله‌های پراکنده‌ای که محصول را بی‌شکل می‌کنند، احترام بیشتری به کاربر دارد."
+   ],
+   "takeaways": [
+    "کشش محصول، فشار برای پراکندگی می‌آورد.",
+    "ایده خوبِ ناسازگار هم باید رد شود.",
+    "هر قابلیت هزینه پیچیدگی پنهان دارد.",
+    "استراتژی واقعی در نه‌هایش دیده می‌شود."
+   ]
+  }
+ },
+ "The Condensed Guide to Running Meetings": {
+  "fa": {
+   "paragraphs": [
+    "جلسه بد فقط وقت را نمی‌گیرد؛ انرژی و اعتماد تیم را هم فرسوده می‌کند. راهنمای فشرده هاروارد بیزنس ریویو در سال ۲۰۱۵ چند باور رایج درباره جلسه را با نظر متخصصان می‌سنجد و به نتیجه‌ای عملی می‌رسد: جلسه خوب طراحی می‌شود، اتفاق نمی‌افتد.",
+    "نخستین اصل، کوچک نگه داشتن جلسه است. هرچه تعداد بیشتر شود، مشارکت واقعی کمتر و پنهان شدن در جمع آسان‌تر می‌شود. فقط کسانی باید حاضر باشند که برای تصمیم یا اجرای آن لازم‌اند؛ بقیه می‌توانند خلاصه را بعداً بخوانند و نظرشان را پیشاپیش بفرستند.",
+    "اصل دوم هدف و دستور جلسه روشن است. دستور جلسه خوب فهرست موضوع‌ها نیست؛ پرسش‌هایی است که باید پاسخ داده شوند. وقتی شرکت‌کنندگان پیشاپیش بدانند چرا آمده‌اند و چه تصمیمی لازم است، آماده‌تر می‌آیند و بحث کمتر به حاشیه می‌رود.",
+    "در خود جلسه، مدیر باید حواس‌پرتی را کم و مشارکت را زیاد کند. دستگاه‌ها معمولاً تمرکز را می‌شکنند و سکوت چند نفر می‌تواند به معنای از دست رفتن بهترین دیدگاه‌ها باشد. دعوت محترمانه از افراد ساکت، به‌ویژه اگر پیشاپیش هماهنگ شده باشد، کیفیت تصمیم را بالا می‌برد.",
+    "جلسه‌ای که فقط برای اطلاع‌رسانی است، اغلب می‌تواند ایمیل باشد. پایان خوب نیز به اندازه آغاز مهم است: تصمیم‌ها، مسئول هر گام و زمان انجام باید همان‌جا روشن و بعداً مکتوب شود. بدون این پایان، جلسه فقط گفت‌وگویی بوده است که به کار تبدیل نشده است."
+   ],
+   "takeaways": [
+    "فقط افراد لازم برای تصمیم را دعوت کنید.",
+    "دستور جلسه را به صورت پرسش بنویسید.",
+    "مشارکت افراد ساکت را فعالانه دعوت کنید.",
+    "با تصمیم، مسئول و زمان‌بندی تمام کنید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "A bad meeting does more than waste time; it drains team energy and trust. This condensed Harvard Business Review guide from 2015 tests common beliefs about meetings against expert views and reaches a practical conclusion: a good meeting is designed, not accidental.",
+    "The first principle is keeping the meeting small. As numbers grow, real participation falls and hiding in the crowd becomes easier. Only people needed for the decision or its execution should attend; everyone else can read a summary later and send input in advance.",
+    "The second principle is a clear purpose and agenda. A good agenda is not a list of topics; it is the questions that must be answered. When participants know in advance why they are there and what decision is needed, they arrive prepared and discussion drifts less.",
+    "During the meeting, the leader should reduce distraction and increase participation. Devices usually break focus, and silence from a few people can mean losing the best perspectives. Respectfully inviting quiet voices, especially with advance notice, improves decision quality.",
+    "A meeting held only to share updates can often be an email. The ending matters as much as the start: decisions, owners, and deadlines should be settled in the room and written down afterward. Without that ending, the meeting was only a conversation that never became work."
+   ],
+   "takeaways": [
+    "Invite only people needed for the decision.",
+    "Write the agenda as questions to answer.",
+    "Actively invite quiet voices to contribute.",
+    "End with decisions, owners, and deadlines."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "الاجتماع السيئ لا يضيع الوقت فقط، بل يستنزف طاقة الفريق وثقته. يختبر هذا الدليل المكثف من هارفارد بزنس ريفيو عام 2015 معتقدات شائعة عن الاجتماعات أمام آراء الخبراء ويصل إلى نتيجة عملية: الاجتماع الجيد يصمم ولا يحدث صدفة.",
+    "المبدأ الأول إبقاء الاجتماع صغيرا. كلما زاد العدد قلت المشاركة الحقيقية وسهل الاختباء في الحشد. ينبغي أن يحضر فقط اللازمون للقرار أو تنفيذه، ويمكن للباقين قراءة ملخص لاحقا وإرسال مداخلاتهم مسبقا.",
+    "المبدأ الثاني هدف وجدول أعمال واضحان. جدول الأعمال الجيد ليس قائمة موضوعات، بل الأسئلة التي يجب الإجابة عنها. عندما يعرف المشاركون مسبقا لماذا حضروا وما القرار المطلوب، يأتون مستعدين ويقل انحراف النقاش.",
+    "أثناء الاجتماع، ينبغي أن يقلل القائد التشتت ويزيد المشاركة. تكسر الأجهزة التركيز عادة، وقد يعني صمت قلة فقدان أفضل وجهات النظر. دعوة الأصوات الهادئة باحترام، خاصة بإشعار مسبق، تحسن جودة القرار.",
+    "الاجتماع الذي يعقد فقط لمشاركة التحديثات يمكن أن يكون بريدا إلكترونيا غالبا. النهاية مهمة كالبداية: ينبغي حسم القرارات والمسؤولين والمواعيد في الغرفة وتدوينها بعد ذلك. دون هذه النهاية، كان الاجتماع مجرد حوار لم يتحول إلى عمل."
+   ],
+   "takeaways": [
+    "ادع فقط اللازمين للقرار.",
+    "اكتب جدول الأعمال أسئلة تحتاج إجابة.",
+    "ادع الأصوات الهادئة للمشاركة بنشاط.",
+    "اختم بالقرارات والمسؤولين والمواعيد."
+   ]
+  }
+ },
+ "Lean Analytics: Use Data to Build a Better Startup Faster": {
+  "fa": {
+   "paragraphs": [
+    "این نوشته سنتزی بر اساس معرفی ناشر کتاب است و حاصل خوانش کامل آن نیست. ایده مرکزی معرفی ناشر این است که چالش اصلی بنیان‌گذار ساختن محصولی است که مردم واقعاً می‌خواهند و داده باید مسیر رسیدن به آن را روشن کند، نه اینکه فقط گزارش گذشته باشد.",
+    "معرفی ناشر کتاب را راهنمایی برای اعتبارسنجی ایده اولیه، یافتن مشتری درست، تصمیم درباره چه ساختن، درآمدزایی و گسترش پیام توصیف می‌کند. یعنی تحلیل داده در هر مرحله پرسش متفاوتی دارد و شاخص مرحله قبل لزوماً شاخص مرحله بعد نیست.",
+    "از همین معرفی می‌توان نتیجه گرفت که انبوه داشبورد جای تمرکز را نمی‌گیرد. تیمی که در هر مرحله یک شاخص کلیدی را دنبال می‌کند، می‌داند آزمایش بعدی چیست و موفقیت را با چه عددی می‌سنجد؛ تیمی که همه چیز را می‌سنجد، اغلب هیچ چیز را تغییر نمی‌دهد.",
+    "مطالعات موردی و دیدگاه‌های متخصصان که ناشر به آن‌ها اشاره می‌کند، نشان می‌دهد این رویکرد از تجربه واقعی شرکت‌ها آمده است. با این حال، عدد خوب برای یک مدل کسب‌وکار می‌تواند برای مدل دیگر بی‌معنا باشد و تقلید شاخص رقیب خطرناک است.",
+    "جمع‌بندی عملی این سنتز ساده است: مرحله شرکت را مشخص کنید، یک شاخص کلیدی متناسب با همان مرحله برگزینید، با آزمایش‌های کوچک آن را حرکت دهید و وقتی مرحله عوض شد، شاخص را هم عوض کنید."
+   ],
+   "takeaways": [
+    "این سنتز بر اساس معرفی ناشر است، نه خوانش کامل کتاب.",
+    "برای هر مرحله یک شاخص کلیدی انتخاب کنید.",
+    "شاخص را با آزمایش کوچک حرکت دهید، نه با گزارش‌گیری.",
+    "با تغییر مرحله شرکت، شاخص کلیدی را هم تغییر دهید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This piece is a synthesis based on the publisher's description of the book, not a full reading of it. The central idea in that description is that the founder's main challenge is building a product people actually want, and data should light the path there rather than merely report the past.",
+    "The publisher presents the book as a guide to validating the initial idea, finding the right customers, deciding what to build, monetizing, and spreading the word. Analytics therefore asks a different question at each stage, and last stage's metric is not necessarily the next stage's.",
+    "From that description one can conclude that piles of dashboards do not replace focus. A team following one key metric per stage knows what the next experiment is and which number defines success; a team measuring everything often changes nothing.",
+    "The case studies and expert insights the publisher mentions suggest this approach comes from real company experience. Still, a good number for one business model can be meaningless for another, and copying a rival's metric is dangerous.",
+    "The practical summary of this synthesis is simple: identify your stage, choose one key metric suited to it, move it with small experiments, and when the stage changes, change the metric too."
+   ],
+   "takeaways": [
+    "This synthesis rests on the publisher's description, not a full reading.",
+    "Choose one key metric for each stage.",
+    "Move the metric with small experiments, not reporting.",
+    "When the stage changes, change the key metric too."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "هذه القطعة تركيب مبني على وصف الناشر للكتاب، لا قراءة كاملة له. الفكرة المركزية في ذلك الوصف أن تحدي المؤسس الرئيسي بناء منتج يريده الناس فعلا، وأن البيانات يجب أن تضيء الطريق لا أن تروي الماضي فقط.",
+    "يقدّم الناشر الكتاب دليلا للتحقق من الفكرة الأولية، وإيجاد العملاء المناسبين، وتقرير ما يُبنى، وتحقيق الإيراد، ونشر الرسالة. لذا تطرح التحليلات سؤالا مختلفا في كل مرحلة، ومقياس المرحلة السابقة ليس بالضرورة مقياس التالية.",
+    "من ذلك الوصف يمكن الاستنتاج أن أكوام لوحات المتابعة لا تحل محل التركيز. الفريق الذي يتبع مقياسا رئيسيا واحدا لكل مرحلة يعرف التجربة التالية والرقم الذي يعرّف النجاح؛ أما من يقيس كل شيء فغالبا لا يغيّر شيئا.",
+    "دراسات الحالة وآراء الخبراء التي يذكرها الناشر توحي بأن هذا النهج جاء من تجربة شركات حقيقية. ومع ذلك، الرقم الجيد لنموذج عمل قد يكون بلا معنى لآخر، وتقليد مقياس منافس خطير.",
+    "الخلاصة العملية لهذا التركيب بسيطة: حدّد مرحلتك، واختر مقياسا رئيسيا واحدا يناسبها، وحرّكه بتجارب صغيرة، وحين تتغير المرحلة غيّر المقياس أيضا."
+   ],
+   "takeaways": [
+    "هذا التركيب يستند إلى وصف الناشر لا قراءة كاملة.",
+    "اختر مقياسا رئيسيا واحدا لكل مرحلة.",
+    "حرّك المقياس بتجارب صغيرة لا بالتقارير.",
+    "حين تتغير المرحلة، غيّر المقياس الرئيسي أيضا."
+   ]
+  }
+ },
+ "The Innovator's Solution": {
+  "ar": {
+   "paragraphs": [
+    "هذا تركيب يستند إلى تقديم الناشر، لا إلى قراءة كاملة للكتاب. سؤاله يواصل معضلة المبتكر: إن كانت الشركات الجيدة تتضرر من قرارات صحيحة لعملاء اليوم، فكيف تبني نموا جديدا لا يختنق تحت العمل الحالي؟",
+    "نقطة البداية هي مهمة العميل، أي التقدم الذي يريد العميل إحرازه في موقف محدد. المنتجات لا تنافس المنتجات فقط؛ طرق إنجاز المهمة تتنافس. حين يرى الفريق المهمة بصواب، يبدو السوق والمنافس الحقيقي مختلفين.",
+    "التمييز بين الابتكار المستدام والمزعزع يرشد اختيار الساحة. التحسينات للعملاء الحاليين تصب عادة لصالح قائد السوق، أما عرض أبسط وأرخص لغير العملاء أو لشريحة قليلة الخدمة فيمكن أن ينمو من الأسفل ويصعد.",
+    "يجب أن توافق المنظمة هذا المنطق. العمل الجديد يحتاج موارد وعمليات ومقاييس نجاح مختلفة؛ فإذا قيس بمؤشرات العمل الناضج بدا صغيرا وغير مهم قبل بلوغ الحجم، وقطعت موارده.",
+    "الدرس العملي للبناة هو إدارة النمو كمشروع منفصل بفرضية واضحة: من العميل وما مهمته، ولماذا لا يستطيع القائم الرد بسهولة، وما الأدلة التي تبرر استمرار الاستثمار؟ هذه الإجابات الثلاث خريطة لبناء النمو."
+   ],
+   "takeaways": [
+    "ابدأ من مهمة العميل، لا من المنتج.",
+    "افصل ساحات الابتكار المزعزع عن التحسين العادي.",
+    "امنح العمل الجديد مقاييس نجاح مختلفة.",
+    "اربط استمرار الاستثمار بالأدلة."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This is a synthesis based on the publisher introduction, not a full reading of the book. Its question continues the innovator's dilemma: if good companies are hurt by decisions that are right for today's customers, how can they build new growth that is not suffocated by the current business?",
+    "The starting point is the customer job, the progress a customer wants to make in a specific situation. Products do not only compete with products; ways of getting a job done compete. When a team sees the job correctly, the market and the real rival look different.",
+    "The distinction between sustaining and disruptive innovation guides the choice of arena. Improvements for current customers usually favor the market leader, while a simpler, cheaper offer for noncustomers or an underserved segment can grow from the low end and move up.",
+    "Organization must match this logic. A new business needs different resources, processes, and success measures; judged by mature-business metrics, it looks small and unimportant before reaching scale, and its resources get cut.",
+    "The practical lesson for builders is to run growth as a separate venture with a clear hypothesis: who is the customer and their job, why can the incumbent not easily respond, and what evidence justifies continued investment? Those three answers form a map for building growth."
+   ],
+   "takeaways": [
+    "Start from the customer job, not the product.",
+    "Separate disruptive arenas from ordinary improvement.",
+    "Give a new business different success measures.",
+    "Tie continued investment to evidence."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "این متن سنتزی بر اساس معرفی ناشر است، نه خوانش کامل کتاب. پرسش آن ادامه معمای نوآور است: اگر شرکت‌های خوب به دلیل تصمیم‌های درست برای مشتریان امروز آسیب می‌بینند، چگونه می‌توان رشد تازه‌ای ساخت که زیر سایه کسب‌وکار فعلی خفه نشود؟",
+    "نقطه شروع، کار مشتری است؛ یعنی پیشرفتی که مشتری در موقعیتی مشخص می‌خواهد به دست آورد. محصول‌ها با هم رقابت نمی‌کنند، راه‌های انجام یک کار رقابت می‌کنند. وقتی تیم کار را درست ببیند، بازار و رقیب واقعی نیز متفاوت دیده می‌شوند.",
+    "تمایز نوآوری پایدار و برهم‌زننده راهنمای انتخاب میدان است. بهبود برای مشتریان فعلی معمولا به سود رهبر بازار است، اما پیشنهاد ساده‌تر و ارزان‌تر برای غیرمشتریان یا بخش کم‌خدمت، می‌تواند از پایین بازار رشد کند و بعد بالا بیاید.",
+    "ساختار سازمانی باید با این منطق هماهنگ شود. کسب‌وکار تازه به منابع، فرایند و معیار موفقیت متفاوت نیاز دارد؛ اگر با شاخص‌های کسب‌وکار بالغ سنجیده شود، پیش از رسیدن به مقیاس، کوچک و بی‌اهمیت به نظر می‌رسد و منابعش قطع می‌شود.",
+    "درس عملی برای سازندگان این است که رشد را پروژه‌ای جدا با فرضیه روشن اداره کنند: مشتری و کار او کیست، چرا بازیگر جاافتاده نمی‌تواند به‌راحتی پاسخ دهد، و چه شواهدی ادامه سرمایه‌گذاری را توجیه می‌کند؟ پاسخ این سه پرسش، نقشه ساخت رشد است."
+   ],
+   "takeaways": [
+    "از کار مشتری شروع کنید، نه از محصول.",
+    "میدان برهم‌زننده را از بهبود معمولی جدا کنید.",
+    "به کسب‌وکار تازه معیار موفقیت متفاوت بدهید.",
+    "ادامه سرمایه‌گذاری را به شواهد گره بزنید."
+   ]
+  }
+ },
+ "What Business Can Learn from Open Source": {
+  "fa": {
+   "paragraphs": [
+    "این مقاله می‌گوید درس کسب‌وکار از متن‌باز، خود نرم‌افزارهای مشهور نیست، بلکه نیروهایی است که آن‌ها را ساخته‌اند. وقتی آدم‌ها کاری را دوست دارند و نتیجه‌اش را مستقیم می‌بینند، انرژی و دقتی به کار می‌برند که با دستور و پاداش بیرونی به‌سختی ساخته می‌شود. علاقه، فقط احساس خوب نیست؛ سازوکار تولید کیفیت است.",
+    "محیط کار سنتی اداری نیز زیر سؤال می‌رود. جلسه‌های پی‌درپی، وقفه و کنترل نزدیک می‌تواند تمرکز لازم برای کار عمیق را از بین ببرد. در پروژه‌های متن‌باز، مشارکت‌کننده اغلب زمان و شیوه کارش را خودش انتخاب می‌کند و ارزیابی بیشتر بر خروجی است تا حضور ظاهری؛ همین آزادی، مسئولیت‌پذیری را تقویت می‌کند.",
+    "درس سوم، جهت حرکت ایده‌هاست. در ساختار بالا به پایین، ایده باید از سلسله‌مراتب عبور کند و بسیاری از آن‌ها در مسیر می‌میرند؛ اما در نظام پایین به بالا، افراد نزدیک مسئله می‌سازند، منتشر می‌کنند و بهترین کارها با انتخاب کاربران بالا می‌آیند. وب هزینه انتشار و یافتن مخاطب را به‌شدت کم کرده است.",
+    "برداشت تحریریه: شرکت‌ها لازم نیست همه چیز را متن‌باز کنند تا از این درس استفاده کنند؛ می‌توانند برای پروژه‌های داخلی، مالکیت روشن، زمان تمرکز و امکان نمایش عمومی نتیجه درون سازمان بسازند. این ترجمه عملی برداشت ماست، نه ادعای لفظی نویسنده.",
+    "همه شرکت‌ها این تغییر را نمی‌پذیرند و بعضی مدل‌ها در رقابت حذف می‌شوند. پیام ماندگار متن این است که شرایط تولید عوض شده و سازمانی که انگیزه، تمرکز و ابتکار پایین به بالا را جدی نگیرد، با رقیبانی روبه‌رو می‌شود که از این نیروها استفاده می‌کنند."
+   ],
+   "takeaways": [
+    "علاقه واقعی کیفیت و انرژی می‌سازد.",
+    "محیط پر وقفه تمرکز را می‌کشد.",
+    "ایده‌های پایین به بالا سریع‌تر آزموده می‌شوند.",
+    "ارزیابی خروجی از حضور ظاهری مهم‌تر است."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "The essay argues that business should learn not from famous open-source products themselves, but from the forces that produced them. People who like the work and see its results bring energy and care that orders and external rewards rarely create.",
+    "The traditional office is also questioned. Meetings, interruptions, and close control can destroy deep concentration, while open-source contributors often choose their time and are judged by output rather than visible presence.",
+    "The third lesson concerns the direction of ideas. In top-down systems ideas must survive hierarchy; in bottom-up systems people close to a problem build, publish, and let users elevate the best work. The web sharply lowered publishing costs.",
+    "Editorial note: companies need not open-source everything to use this lesson; they can give internal projects clear ownership, focus time, and visible results inside the organization. This practical translation is ours.",
+    "Not every firm will adapt, and some models will be selected out. The lasting message is that production conditions changed, and organizations ignoring motivation, focus, and bottom-up initiative will face rivals who use them."
+   ],
+   "takeaways": [
+    "Real interest creates energy and quality.",
+    "Interruptive settings kill concentration.",
+    "Bottom-up ideas get tested faster.",
+    "Output matters more than visible presence."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "يقول المقال إن على الأعمال أن تتعلم لا من منتجات المصدر المفتوح الشهيرة نفسها بل من القوى التي أنتجتها. من يحب العمل ويرى نتيجته يجلب طاقة وعناية نادرا ما تصنعها الأوامر والمكافآت الخارجية.",
+    "يُساءل المكتب التقليدي أيضا؛ الاجتماعات والمقاطعات والسيطرة القريبة قد تدمر التركيز العميق، بينما يختار مساهمو المصدر المفتوح وقتهم غالبا ويحكم عليهم بالمخرجات لا الحضور الظاهر.",
+    "الدرس الثالث اتجاه الأفكار. في الأنظمة من الأعلى يجب أن تنجو الأفكار من التسلسل؛ وفي الأنظمة من الأسفل يبني القريبون من المشكلة وينشرون ويرفع المستخدمون أفضل عمل. خفضت الشبكة كلفة النشر كثيرا.",
+    "ملاحظة تحريرية: لا تحتاج الشركات فتح كل شيء لاستعمال الدرس؛ يمكنها منح المشاريع الداخلية ملكية واضحة ووقت تركيز ونتائج ظاهرة داخل المنظمة. هذه الترجمة العملية لنا.",
+    "لن تتكيف كل شركة، وستخرج بعض النماذج من المنافسة. الرسالة الباقية أن شروط الإنتاج تغيرت، ومن يتجاهل الدافع والتركيز والمبادرة من الأسفل سيواجه منافسين يستعملونها."
+   ],
+   "takeaways": [
+    "الاهتمام الحقيقي يصنع الطاقة والجودة.",
+    "بيئات المقاطعة تقتل التركيز.",
+    "أفكار الأسفل تختبر أسرع.",
+    "المخرجات أهم من الحضور الظاهر."
+   ]
+  }
+ },
+ "How to know if you've got product-market fit": {
+  "ar": {
+   "paragraphs": [
+    "غالباً تُعامل ملاءمة المنتج للسوق كإحساس غامض، لكن ليني راتشيتسكي يجمع تعريفات من مؤسسين ومستثمرين ويرتبها من إشارات ما قبل المنتج إلى أدلة ما بعد الإطلاق. الخيط المشترك هو سلوك العملاء القابل للملاحظة: تظهر الملاءمة عندما تلتقي مشكلة حقيقية بمنتج يختاره الناس مراراً، لا عندما يعتقد الفريق فقط أن فكرته مقنعة.",
+    "قبل اكتمال المنتج، تهمّ ردود الفعل النوعية القوية. فالعملاء الذين يضغطون للحصول على وصول مبكر، أو يقدمون ملاحظات عميقة غير معتادة، أو يدفعون قبل الإطلاق، يظهرون التزاماً يتجاوز المجاملة. والدفع المبكر مفيد خصوصاً لأنه يكلّف العميل شيئاً ويفصل الإلحاح الحقيقي عن الاهتمام العابر.",
+    "بعد الإطلاق، يصبح احتفاظ الأفواج بالمستخدمين أكثر المقاييس مصداقية. ينبغي للفرق متابعة مجموعات بدأت في الفترة نفسها ومعرفة أين يستقر منحنى الاحتفاظ. فالمنحنى الهابط نحو الصفر يوحي بغياب عادة دائمة، بينما يكشف الاستقرار عند مستوى ثابت عن شريحة أساسية تواصل الحصول على قيمة. ويعتمد المستوى المناسب على فئة المنتج والمنتجات المشابهة.",
+    "تكمل إشارات أخرى الصورة. ففي استطلاع شون إليس، يُعد تجاوز نسبة من يقولون إنهم سيشعرون بخيبة كبيرة دون المنتج أربعين بالمئة علامة إيجابية. كما يدل مقاومة عملاء الشركات لفقدان الفترة التجريبية، والنمو العضوي القوي، والإحالات التلقائية، واستمرار الاستخدام رغم العيوب، على جذب السوق. ومالياً، تقوى الملاءمة عندما يمكن اكتساب العملاء مراراً بتكلفة أقل من قيمتهم.",
+    "وجهة نظر تحريرية: تكمن قيمة هذا الإطار في الجمع بين عدة أدلة. فالتسجيلات أو المديح وحدهما قد يخلطان الفضول بالملاءمة. والاختبار الأصرم يجمع بين استقرار الاحتفاظ، والاستعداد للدفع، والإحالة العضوية، واقتصاد اكتساب سليم. كما أن الملاءمة ليست دائمة؛ فمع تطور الأسواق والشرائح، ينبغي للفرق أن تواصل السؤال: لمن توجد الملاءمة، وما قوتها، وهل ما تزال قائمة؟"
+   ],
+   "takeaways": [
+    "الدفع المبكر وإصرار العملاء دليل أقوى من المديح اللفظي.",
+    "منحنى احتفاظ الأفواج الذي يستقر عند مستوى ثابت يكشف شريحة أساسية وفية.",
+    "عتبة الأربعين بالمئة والنمو العضوي إشارتان داعمتان، لا برهاناً وحدهما.",
+    "ينبغي إعادة اختبار ملاءمة المنتج للسوق بحسب الشريحة وعبر الزمن."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Product-market fit is often treated as a vague feeling, yet Lenny Rachitsky gathers definitions from founders and investors and orders them from pre-product signals to post-launch evidence. The common thread is observable customer behaviour: fit appears when a real problem meets a product people repeatedly choose, rather than when a team merely believes its idea is compelling.",
+    "Before a product is complete, strong qualitative reactions matter. Customers who press for early access, give unusually deep feedback, or pay before launch are showing commitment beyond politeness. Early payment is especially informative because it costs the customer something and separates genuine urgency from casual interest.",
+    "After launch, cohort retention becomes the most credible measure. Teams should follow groups of users who started in the same period and see where their retention curve flattens. A curve falling toward zero suggests no durable habit; a stable plateau reveals a core segment that keeps receiving value. The right level depends on the category and comparable products.",
+    "Other signals complete the picture. In the Sean Ellis survey, more than 40 percent of users saying they would be very disappointed without the product is a positive sign. Enterprise customers who resist losing a trial, strong organic growth, spontaneous referrals, and continued use despite flaws all indicate market pull. Financially, fit is stronger when customers can be acquired repeatably for less than they are worth.",
+    "Editorial take: the value of this framework is triangulation. Sign-ups or praise alone can confuse curiosity with fit. A stricter test combines flattening retention, willingness to pay, organic referral, and healthy acquisition economics. Fit is also not permanent; as markets and segments evolve, teams should keep asking for whom fit exists, how strong it is, and whether it still holds."
+   ],
+   "takeaways": [
+    "Early payment and customer insistence are stronger evidence than verbal praise.",
+    "A cohort retention curve that flattens at a stable level reveals a loyal core segment.",
+    "The 40 percent disappointment threshold and organic growth are supporting signals, not proof alone.",
+    "Product-market fit should be retested by segment and over time."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "تناسب محصول و بازار برای بسیاری از تیم‌ها مفهومی مبهم است: همه می‌دانند مهم است، اما کمتر کسی آن را با نشانه‌های قابل مشاهده می‌سنجد. لنّی راچیتسکی در این نوشته، تعریف‌های پراکنده بنیان‌گذاران و سرمایه‌گذاران را کنار هم می‌گذارد و آن‌ها را از مرحله پیش از ساخت محصول تا پس از عرضه مرتب می‌کند. پیام مرکزی این است که تناسب، یک احساس کلی یا یک عدد جادویی نیست؛ مجموعه‌ای از رفتارهای تکرارشونده مشتری است که نشان می‌دهد مسئله‌ای واقعی با راه‌حلی خواستنی روبه‌رو شده است.",
+    "پیش از آن‌که محصول کامل شود، قوی‌ترین نشانه‌ها کیفی‌اند اما بی‌اثر نیستند. وقتی مشتری در گفت‌وگو واکنشی پرشور نشان می‌دهد، از تیم می‌خواهد محصول را زودتر در اختیارش بگذارد یا حتی حاضر است برای دسترسی اولیه پول بپردازد، علاقه از سطح تعارف گذشته است. پرداخت زودهنگام به‌ویژه مهم است، چون هزینه دارد و ادعای علاقه را به تعهد تبدیل می‌کند. بازخوردهای عمیق و خودجوش از گروهی کوچک نیز می‌تواند نشانه باشد، مشروط بر آن‌که از مشتریان هدف بیاید، نه از دوستان و آشنایان.",
+    "پس از عرضه، ماندگاری هم‌گروهی معتبرترین سنجه معرفی می‌شود. تیم باید گروه‌هایی از کاربران را که در یک بازه وارد شده‌اند دنبال کند و ببیند منحنی ماندگاری آن‌ها پس از افت اولیه کجا تخت می‌شود. اگر منحنی به صفر میل کند، محصول برای تقریباً هیچ‌کس عادت یا ضرورت نشده است؛ اما اگر در سطحی پایدار بایستد، هسته‌ای از کاربران ارزش پایدار می‌گیرند. این سطح به نوع محصول و بازار بستگی دارد و باید با نمونه‌های مشابه سنجیده شود، نه با یک آستانه جهانی واحد.",
+    "نشانه‌های مکمل، تصویر را کامل می‌کنند. در پیمایش شناخته‌شده شان الیس، اگر بیش از چهل درصد کاربران بگویند بدون محصول بسیار ناامید می‌شوند، نشانه‌ای مثبت تلقی می‌شود. در محصولات سازمانی، واکنش مشتری هنگام پایان دوره آزمایشی گویاست: اگر برای ادامه استفاده اصرار کند، نیازش جدی است. رشد ارگانیک بالا، معرفی خودجوش به دیگران، حضور برندهای بزرگ بدون فروش سنگین و حتی ادامه استفاده با وجود نقص‌های محصول نیز از کشش بازار خبر می‌دهند. از سوی مالی هم وقتی هزینه جذب مشتری به‌طور تکرارپذیر از ارزش او کمتر شود یا رشد با سوزاندن نقدینگی کمتری به دست آید، بازار محصول را می‌کشد، نه این‌که تیم آن را هل بدهد.",
+    "برداشت تحریریه: ارزش این چارچوب در کنار هم گذاشتن چند نوع شاهد است، نه انتخاب یک شاخص محبوب. تیمی که فقط به ثبت‌نام یا تحسین کاربران تکیه کند، ممکن است کنجکاوی را با تناسب اشتباه بگیرد. آزمون سخت‌گیرانه‌تر این است که هم‌زمان ماندگاری تخت‌شونده، تمایل به پرداخت، معرفی ارگانیک و اقتصاد جذب سالم دیده شود. همچنین تناسب یک نقطه پایان نیست؛ با تغییر بازار، رقبا و بخش‌های مشتری، باید دوباره سنجیده شود. بنابراین پرسش درست فقط این نیست که آیا به تناسب رسیده‌ایم، بلکه این است که برای کدام بخش، با چه شدتی و تا چه زمانی."
+   ],
+   "takeaways": [
+    "پرداخت زودهنگام و اصرار مشتری، از تحسین کلامی شاهد قوی‌تری برای علاقه واقعی است.",
+    "منحنی ماندگاری هم‌گروهی اگر در سطحی پایدار تخت شود، هسته‌ای از کاربران وفادار را نشان می‌دهد.",
+    "آستانه چهل درصد «بسیار ناامید» و رشد ارگانیک، نشانه‌های مکمل‌اند، نه حکم قطعی.",
+    "تناسب محصول و بازار باید برای هر بخش مشتری و در طول زمان دوباره سنجیده شود."
+   ]
+  }
+ },
+ "Amazon 2023 Letter to Shareholders": {
+  "fa": {
+   "paragraphs": [
+    "نامه سال ۲۰۲۳ آمازون به سهامداران، نوشته اندی جسی، گزارش یک سال بازگشت به رشد سودآور است. درآمد کل به ۵۷۵ میلیارد دلار رسید و سود عملیاتی به‌شدت بهتر شد. اما ارزش نامه فقط در اعداد نیست؛ در توضیح این است که شرکت چگونه هم‌زمان هزینه را کم و تجربه مشتری را بهتر کرده است.",
+    "در بخش فروشگاه، سه محور همیشگی آمازون دیده می‌شود: انتخاب گسترده‌تر، قیمت پایین‌تر و تحویل سریع‌تر. نامه از تحویل میلیاردها کالا در همان روز یا روز بعد و کاهش هزینه خدمت به ازای هر واحد سخن می‌گوید. این ترکیب نشان می‌دهد رشد وقتی پایدار است که بهره‌وری عملیاتی پشت آن باشد.",
+    "در خدمات ابری نیز داستان دو مرحله دارد: مشتریان نخست هزینه‌ها را بهینه کردند و سپس دوباره برای رشد و نوآوری برگشتند. جسی بر هوش مصنوعی مولد به عنوان موج بزرگ بعدی تأکید می‌کند و سرمایه‌گذاری سنگین در مدل‌ها، تراشه و زیرساخت را توجیه می‌کند. این بخش نامه، شرط‌بندی آینده شرکت است.",
+    "نکته مدیریتی مهم، پیوند دادن سرمایه‌گذاری‌های جدید با مسئله مشتری است. پروژه‌هایی مانند اینترنت ماهواره‌ای یا تبلیغات وقتی در نامه معنا پیدا می‌کنند که به انتخاب، قیمت یا راحتی مشتری وصل شوند. بدون این پیوند، تنوع کسب‌وکار به پراکندگی تبدیل می‌شود.",
+    "درس این نامه برای سازندگان شرکت، انضباط در روایت است. مدیرعامل باید نشان دهد اعداد امروز از چه انتخاب‌هایی آمده‌اند و سرمایه فردا چرا لازم است. سهامدار فقط نتیجه نمی‌خواهد؛ منطق تخصیص سرمایه و باور شرکت به آینده را هم می‌خواهد ببیند."
+   ],
+   "takeaways": [
+    "رشد پایدار به بهره‌وری عملیاتی نیاز دارد.",
+    "انتخاب، قیمت و سرعت هنوز محور فروشگاه است.",
+    "هوش مصنوعی شرط‌بندی بزرگ آینده آمازون است.",
+    "نامه خوب منطق تخصیص سرمایه را روشن می‌کند."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Amazon 2023 letter to shareholders, written by Andy Jassy, reports a year of return to profitable growth. Total revenue reached 575 billion dollars and operating income improved sharply. The value of the letter is not only in the numbers; it explains how the company cut costs while improving the customer experience.",
+    "In the stores business, the familiar three axes appear: wider selection, lower prices, and faster delivery. The letter describes billions of items delivered the same or next day and a lower cost to serve per unit. That combination shows growth is durable when operational productivity stands behind it.",
+    "In cloud services the story has two phases: customers first optimized costs, then returned for growth and innovation. Jassy emphasizes generative artificial intelligence as the next large wave and justifies heavy investment in models, chips, and infrastructure. This part of the letter is the company bet on the future.",
+    "An important management point is tying new investments to a customer problem. Projects such as satellite internet or advertising make sense in the letter when they connect to selection, price, or convenience. Without that connection, business diversity becomes fragmentation.",
+    "The lesson for company builders is narrative discipline. A chief executive must show which choices produced today numbers and why tomorrow capital is needed. Shareholders want more than results; they want the logic of capital allocation and the company belief about the future."
+   ],
+   "takeaways": [
+    "Durable growth needs operational productivity.",
+    "Selection, price, and speed remain the store axes.",
+    "Artificial intelligence is Amazon large future bet.",
+    "A good letter clarifies capital allocation logic."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "رسالة أمازون عام 2023 إلى المساهمين، التي كتبها آندي جاسي، تقرير عن عام من العودة إلى النمو المربح. بلغت الإيرادات الكلية 575 مليار دولار وتحسن الدخل التشغيلي بقوة. قيمة الرسالة ليست في الأرقام فقط، بل في شرح كيف خفضت الشركة الكلفة وحسنت تجربة العميل معا.",
+    "في أعمال المتاجر تظهر المحاور الثلاثة المألوفة: اختيار أوسع وأسعار أقل وتسليم أسرع. تصف الرسالة مليارات المنتجات التي سلمت في اليوم نفسه أو التالي وخفض كلفة الخدمة لكل وحدة. يظهر هذا المزيج أن النمو يدوم عندما تقف خلفه إنتاجية تشغيلية.",
+    "في الخدمات السحابية للقصة مرحلتان: حسن العملاء الكلفة أولا، ثم عادوا للنمو والابتكار. يؤكد جاسي الذكاء الاصطناعي التوليدي موجة كبرى تالية ويبرر الاستثمار الثقيل في النماذج والرقائق والبنية التحتية. هذا الجزء من الرسالة رهان الشركة على المستقبل.",
+    "نقطة إدارية مهمة هي ربط الاستثمارات الجديدة بمشكلة عميل. مشاريع مثل الإنترنت عبر الأقمار أو الإعلانات تكتسب معنى في الرسالة عندما تتصل بالاختيار أو السعر أو الراحة. دون هذا الاتصال يتحول تنوع الأعمال إلى تشتت.",
+    "درس الرسالة لبناة الشركات هو انضباط السرد. يجب أن يظهر الرئيس التنفيذي أي خيارات أنتجت أرقام اليوم ولماذا يلزم رأس مال الغد. يريد المساهمون أكثر من النتائج؛ يريدون منطق تخصيص رأس المال وإيمان الشركة بالمستقبل."
+   ],
+   "takeaways": [
+    "النمو الدائم يحتاج إنتاجية تشغيلية.",
+    "الاختيار والسعر والسرعة محاور المتجر.",
+    "الذكاء الاصطناعي رهان أمازون الكبير مستقبلا.",
+    "الرسالة الجيدة توضح منطق تخصيص رأس المال."
+   ]
+  }
+ },
+ "Running Lean: Iterate from Plan A to a Plan That Works": {
+  "fa": {
+   "paragraphs": [
+    "این نوشته سنتزی بر اساس معرفی ناشر کتاب است و حاصل خوانش کامل آن نیست. معرفی ناشر از پارادوکسی شروع می‌کند: امروز بیش از همیشه محصول می‌سازیم، اما بیشترشان شکست می‌خورند، نه چون ساختنشان تمام نمی‌شود، بلکه چون محصول اشتباه ساخته می‌شود.",
+    "پاسخ کتاب، چنان‌که ناشر توصیف می‌کند، فرایندی نظام‌مند برای آزمودن سریع ایده‌ها و بالا بردن شانس موفقیت است. یعنی برنامه اولیه فرضیه است، نه تعهد؛ و کار بنیان‌گذار تبدیل آن فرضیه به برنامه‌ای است که در بازار جواب می‌دهد.",
+    "از این معرفی می‌توان فهمید که سرعت یادگیری از سرعت ساختن مهم‌تر است. هر چرخه آزمایش باید یک فرض پرخطر را هدف بگیرد: مسئله واقعی است؟ مشتری حاضر است بپردازد؟ کانال رسیدن به او چیست؟ پاسخ منفی زودهنگام ارزان‌تر از پاسخ منفی دیرهنگام است.",
+    "ناشر همچنین از تجربه ده‌ها استارتاپ و شناسایی رفتارهای منجر به موفقیت سخن می‌گوید. این یعنی روش کتاب بر مشاهده عملی تکیه دارد، اما هیچ روشی جای قضاوت بنیان‌گذار درباره بازار خودش را نمی‌گیرد.",
+    "جمع‌بندی عملی این سنتز: برنامه الف را روی کاغذ بیاورید، پرخطرترین فرض‌ها را فهرست کنید، با کوچک‌ترین آزمایش ممکن آن‌ها را بیازمایید و بر اساس شواهد، برنامه را اصلاح کنید تا به تناسب محصول و بازار برسید."
+   ],
+   "takeaways": [
+    "این سنتز بر اساس معرفی ناشر است، نه خوانش کامل کتاب.",
+    "برنامه اولیه را فرضیه بدانید، نه تعهد.",
+    "پرخطرترین فرض‌ها را اول و با آزمایش کوچک بیازمایید.",
+    "سرعت یادگیری را بر سرعت ساختن مقدم کنید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This piece is a synthesis based on the publisher's description of the book, not a full reading of it. That description opens with a paradox: we build more products than ever, yet most fail not because they cannot be finished, but because the wrong product gets built.",
+    "The book's answer, as the publisher describes it, is a systematic process for vetting ideas quickly and raising the odds of success. The initial plan is a hypothesis, not a commitment; the founder's job is turning it into a plan that works in the market.",
+    "From this description one can see that learning speed matters more than building speed. Each experiment cycle should target one risky assumption: is the problem real, will customers pay, what channel reaches them? An early no is cheaper than a late no.",
+    "The publisher also speaks of dozens of startups' real-world experience and identifying practices that lead to success. The method thus rests on practical observation, yet no method replaces the founder's judgment about their own market.",
+    "The practical summary of this synthesis: write down plan A, list its riskiest assumptions, test them with the smallest possible experiments, and revise the plan on evidence until product and market fit."
+   ],
+   "takeaways": [
+    "This synthesis rests on the publisher's description, not a full reading.",
+    "Treat the initial plan as a hypothesis, not a commitment.",
+    "Test the riskiest assumptions first, with small experiments.",
+    "Put learning speed ahead of building speed."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "هذه القطعة تركيب مبني على وصف الناشر للكتاب، لا قراءة كاملة له. يفتتح ذلك الوصف بمفارقة: نبني منتجات أكثر من أي وقت، لكن معظمها يفشل لا لعجز عن إتمامها، بل لأن المنتج الخاطئ هو ما يُبنى.",
+    "جواب الكتاب، كما يصفه الناشر، عملية منهجية لفحص الأفكار بسرعة ورفع فرص النجاح. الخطة الأولية فرضية لا التزام؛ ومهمة المؤسس تحويلها إلى خطة تعمل في السوق.",
+    "من هذا الوصف يظهر أن سرعة التعلم أهم من سرعة البناء. كل دورة تجربة يجب أن تستهدف افتراضا خطيرا واحدا: هل المشكلة حقيقية، وهل سيدفع العملاء، وما قناة الوصول إليهم؟ الرفض المبكر أرخص من الرفض المتأخر.",
+    "يتحدث الناشر أيضا عن تجربة عشرات الشركات الناشئة وتحديد الممارسات المؤدية إلى النجاح. المنهج إذن يستند إلى ملاحظة عملية، لكن لا منهج يحل محل حكم المؤسس على سوقه.",
+    "الخلاصة العملية لهذا التركيب: اكتب الخطة أ، وسجّل أخطر افتراضاتها، واختبرها بأصغر تجارب ممكنة، وراجع الخطة بناء على الأدلة حتى تتلاءم مع السوق."
+   ],
+   "takeaways": [
+    "هذا التركيب يستند إلى وصف الناشر لا قراءة كاملة.",
+    "عامل الخطة الأولية كفرضية لا التزام.",
+    "اختبر أخطر الافتراضات أولا بتجارب صغيرة.",
+    "قدّم سرعة التعلم على سرعة البناء."
+   ]
+  }
+ },
+ "Platform Revolution": {
+  "ar": {
+   "paragraphs": [
+    "هذا تركيب يستند إلى تقديم الناشر، لا إلى قراءة كاملة للكتاب. تختلف المنصة عن العمل الخطي لأنها لا تنتج القيمة بنفسها أساسا؛ إنها تمكّن التفاعلات بين منتجين ومستهلكين خارجيين وتديرها.",
+    "محرك هذا النموذج هو أثر الشبكة: كل مستخدم جديد قد يرفع القيمة للآخرين، لكن الآثار السلبية ممكنة أيضا. الازدحام وانخفاض الجودة والسلوك السيئ، مع حوكمة ضعيفة، قد تحول الشبكة التي صنعت النمو إلى سبب لمغادرة المستخدمين.",
+    "مشكلة البداية هي معضلة الدجاجة والبيضة. الجواب المعتاد تضييق المجال: شريحة محدودة واحدة، وتفاعل متكرر واحد، وقيمة واضحة للطرفين. المنصة التي تبدأ للجميع ولكل شيء غالبا لا تصبح مفيدة بما يكفي لأي أحد.",
+    "يجب أن يتوافق تحقيق الدخل مع التفاعل المركزي. أخذ حصة من المعاملات أو الاشتراكات أو بيع الوصول ينجح حين تكون القيمة المنشأة ظاهرة؛ أما فرض ضريبة على تفاعل لم يتشكل بعد فيخنق نمو الشبكة.",
+    "لباني المنصة، الأسئلة الأساسية هي: ما التفاعل المركزي، وماذا يعطي كل طرف ويأخذ، وكيف تحفظ الجودة، وكيف تبني البيانات الثقة؟ الإجابات الواضحة تفصل السوق الشبكي الحي عن مجرد موقع وسيط."
+   ],
+   "takeaways": [
+    "عرّف التفاعل المركزي بين الطرفين بدقة.",
+    "ابدأ بشريحة صغيرة ومتكررة.",
+    "صمم الحوكمة والجودة من اليوم الأول.",
+    "لا تشدد تحقيق الدخل قبل وضوح القيمة."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "This is a synthesis based on the publisher introduction, not a full reading of the book. A platform differs from a linear business because it does not mainly produce value itself; it enables and manages interactions between external producers and consumers.",
+    "The engine of this model is the network effect: each new user can raise value for others, but negative effects are also possible. Congestion, low quality, and bad behavior, under weak platform governance, can turn the network that created growth into a reason users leave.",
+    "The starting problem is the chicken-and-egg dilemma. The usual answer is to narrow the field: one limited segment, one frequent interaction, and clear value for both sides. A platform that starts for everyone and everything often becomes useful enough for no one.",
+    "Monetization must align with the core interaction. Taking a share of transactions, charging subscriptions, or selling access works when created value is obvious; taxing an interaction that has not yet formed chokes network growth.",
+    "For a platform builder, the key questions are these: what is the core interaction, what does each side give and get, how is quality maintained, and how does data build trust? Clear answers separate a living networked market from a mere intermediary website."
+   ],
+   "takeaways": [
+    "Define the core interaction between both sides.",
+    "Start with a small, frequent segment.",
+    "Design governance and quality from day one.",
+    "Do not harden monetization before value is clear."
+   ]
+  },
+  "fa": {
+   "paragraphs": [
+    "این متن سنتزی بر اساس معرفی ناشر است، نه خوانش کامل کتاب. تفاوت بنیادین پلتفرم با کسب‌وکار خطی در این است که ارزش اصلی را خودش تولید نمی‌کند؛ تعامل میان تولیدکنندگان و مصرف‌کنندگان بیرونی را ممکن و مدیریت می‌کند.",
+    "موتور این مدل اثر شبکه‌ای است: هر کاربر تازه می‌تواند ارزش را برای دیگران بالا ببرد، اما اثر منفی هم ممکن است. شلوغی، کیفیت پایین و رفتار بد، اگر حاکمیت پلتفرم ضعیف باشد، همان شبکه‌ای را که رشد ساخته به عامل فرار کاربران تبدیل می‌کند.",
+    "مسئله آغاز، مرغ و تخم‌مرغ است. راه‌حل معمولا کوچک‌کردن میدان است: یک بخش محدود، یک تعامل پرتکرار و ارزشی روشن برای هر دو سو. پلتفرمی که برای همه و همه‌چیز شروع کند، اغلب برای هیچ‌کس به اندازه کافی مفید نمی‌شود.",
+    "درآمدزایی باید با تعامل اصلی هماهنگ باشد. گرفتن سهم از تراکنش، اشتراک یا دسترسی پولی وقتی جواب می‌دهد که ارزش ساخته‌شده آشکار باشد؛ مالیات بستن زودهنگام بر تعاملی که هنوز شکل نگرفته، رشد شبکه را خفه می‌کند.",
+    "برای سازنده پلتفرم، پرسش‌های کلیدی این‌هاست: تعامل مرکزی چیست، هر سو چه می‌آورد و چه می‌گیرد، کیفیت چگونه حفظ می‌شود و داده چگونه اعتماد می‌سازد؟ پاسخ روشن به این پرسش‌ها، تفاوت بازار شبکه‌ای زنده با یک وب‌سایت واسطه‌ای است."
+   ],
+   "takeaways": [
+    "تعامل مرکزی میان دو سو را دقیق تعریف کنید.",
+    "از بخش کوچک و پرتکرار شروع کنید.",
+    "حاکمیت و کیفیت را از روز اول طراحی کنید.",
+    "درآمدزایی را پس از آشکارشدن ارزش سخت نکنید."
+   ]
+  }
  }
 }
