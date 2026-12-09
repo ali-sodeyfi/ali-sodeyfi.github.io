@@ -25,8 +25,9 @@ and Node scripts that generate the static output committed to this repo.
   startup
 - `data/article-essays.json` — trilingual essay bodies keyed by article
   title, lazy-loaded by the reader
-- `styles.css` — generated bundle of the `css/` modules (do not edit)
-  imported in cascade order (manifest in `scripts/style-modules.mjs`)
+- `css/` — ten ordered style modules (`00-foundation.css` …
+  `09-print.css`); `styles.css` is their generated bundle (do not edit),
+  concatenated in cascade order (manifest in `scripts/style-modules.mjs`)
 - `article-page.css` — article-page styling
 - `feed.xml`, `en/feed.xml`, `ar/feed.xml` — generated RSS feeds
 - `sitemap.xml` — generated sitemap
@@ -40,9 +41,20 @@ and Node scripts that generate the static output committed to this repo.
 - `manifest.webmanifest`, `service-worker.js`, `offline.html`,
   `assets/icons/` — installable PWA: pages and article data are
   network-first (daily publishing is never masked by cache), static
-  assets are stale-while-revalidate, and `admin/`, `worker/` and
-  `content-overrides.json` are never cached. Bump `CACHE_NAME` in
-  `service-worker.js` when the precache list changes
+  assets are stale-while-revalidate, and `admin/`, `worker/`, `scripts/`,
+  `reports/`, `content-overrides.json`, `article-requests.json` and the
+  service worker itself are never cached (same-origin GET only). Bump
+  `CACHE_NAME` in `service-worker.js` when the precache list changes
+- `404.html`, `robots.txt`, `.well-known/security.txt`, `_headers` —
+  not-found page, crawler rules, security contact, and host header rules
+  (the last only applies on hosts that read `_headers`)
+
+## Current state (2026-12-09)
+
+Snapshot, kept in sync by `scripts/docs-audit.test.mjs`: 548 catalog
+articles (423 book summaries), 455 scheduled site items running daily
+from 2026-12-10 to 2028-03-08, and 140 tests in 32 test files. The queue
+details live in `CONTENT_AUTOMATION.md`.
 
 ## Development
 

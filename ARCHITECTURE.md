@@ -20,7 +20,10 @@ index.html (fa template) ──┘        ▼
 Browser: homepage loads js/00…09 (defer, in order), fetches
 data/article-catalog.json at startup and data/article-essays.json lazily
 when the reader opens. Static archive cards in the HTML remain as the
-no-JavaScript / fetch-failure fallback.
+no-JavaScript / fetch-failure fallback. A service worker
+(`service-worker.js`, registered by `js/09-app.js` on homepages and inline
+on generated pages) makes the site an installable PWA — see
+"PWA / offline" below.
 
 Scheduler: server cron → scripts/run-publishing-cron.sh →
 scripts/sync-scheduled-publishing.mjs → scripts/publish-scheduled-content.mjs
@@ -76,7 +79,7 @@ content out of the runtime modules; a test guards the gzip size budget.
 
 ## Styles (`styles.css`, `css/`, `article-page.css`)
 
-`styles.css` is a generated bundle: the generator concatenates the nine
+`styles.css` is a generated bundle: the generator concatenates the ten
 modules in `css/` in their original cascade order, so the browser makes
 one stylesheet request instead of following an `@import` chain. Edit
 `css/*.css`, never `styles.css`. Later modules intentionally override
@@ -92,12 +95,13 @@ without checking the cascade.
 | `css/00-foundation.css` | Vazirmatn `@font-face`, design tokens, base, header, hero |
 | `css/01-sections.css` | Page sections, work timeline, thesis |
 | `css/02-articles.css` | Advisor, reader, archive, cards, contact, footer |
-| `css/03-responsive.css` | Breakpoints and reduced-motion for the base layer |
+| `css/03-responsive.css` | Responsive breakpoints for the base layer |
 | `css/04-visual-refresh.css` | Visual refresh pass (overrides) |
 | `css/05-text-rhythm.css` | RTL text-rhythm and mobile readability |
 | `css/06-premium-ui.css` | Premium UI pass (overrides) |
 | `css/07-executive-ui.css` | Executive UI refinement (overrides) |
-| `css/08-reading-a11y.css` | Reading polish, accessibility, archive search |
+| `css/08-reading-a11y.css` | Reading polish, accessibility, reduced-motion, forced-colors, archive search |
+| `css/09-print.css` | Print layout; the design is intentionally light-only (`color-scheme: light`) |
 
 `article-page.css` styles generated article pages separately.
 
@@ -112,8 +116,9 @@ digits and zero-width non-joiner coverage depend on it.
 - `data/article-catalog.json` — a JSON array; one object per article:
   `title` (unique; also the essay key and slug source), `category` (one of
   `ideas`, `product`, `growth`, `funding`, `building`, `leadership`),
-  `author`, `source`, `year`, `url`, localized `tags` and `summary`
-  (`{fa, en, ar}`), and optional `seoTitle` / `seoDescription`. Book
+  `author`, `source`, `year` (string), `url`, localized `tags` and
+  `summary` (`{fa, en, ar}`), and optional localized `seoTitle` /
+  `seoDescription`. Book
   summaries add `contentType: "book-summary"` and `bookTitle`.
 - `data/article-essays.json` — an object keyed by the exact catalog
   `title`; each value has `fa`, `en`, `ar`, each with `paragraphs`,
@@ -175,6 +180,29 @@ stays the source of truth; otherwise it updates the local file. Social
 channels are only marked `ready` — no social publisher is connected.
 Full details and the daily-article workflow are in `CONTENT_AUTOMATION.md`.
 
+## PWA / offline
+
+`manifest.webmanifest` (Persian, RTL, `display: standalone`, theme
+`#0e7068`) plus PNG icons under `assets/icons/` (192, 512, maskable 512,
+apple-touch 180) make the site installable; every page type links the
+manifest, apple-touch icon, and theme-color. `service-worker.js`
+precaches the shell (three homepages, `offline.html`, `404.html`, styles,
+the ten `js/` modules, icons, and the Vazirmatn font) and then:
+
+- navigations and article data/feeds/sitemap are **network-first**, so
+  daily publishing is never masked by a stale cache; unseen pages fall
+  back to `offline.html` when offline;
+- static assets (CSS/JS/font/images/manifest) are
+  **stale-while-revalidate**;
+- only same-origin GET requests are handled, and `admin/`, `worker/`,
+  `scripts/`, `reports/`, `content-overrides.json`,
+  `article-requests.json`, and `service-worker.js` itself are **never
+  cached**;
+- old cache versions are deleted on activate. Bump `CACHE_NAME` when the
+  precache list changes. `scripts/pwa.test.mjs` guards all of this.
+
+These files are hand-maintained, not generated.
+
 ## Tests (`scripts/*.test.mjs`)
 
 Node's built-in test runner; shared setup lives in
@@ -184,13 +212,18 @@ Node's built-in test runner; shared setup lives in
 node --test scripts/*.test.mjs
 ```
 
-Coverage includes: catalog/essay completeness, categories, archive search
-and runtime behavior (filtering, reader fallback/escaping, essay loading
-cache/retry, scheduling, plan normalization), advisor matching, RSS feeds,
-sitemap dates, scheduled visibility, SEO metadata, trilingual quality
-(lang/dir, canonical, hreflang), internal-link integrity, topic pages,
-font integrity, performance/accessibility basics, bundle-size budget, and
-refactor guards (module order, cascade order, thin generator entry point).
+As of 2026-12-09 the suite is 140 tests in 32 files (snapshot kept in
+sync by `scripts/docs-audit.test.mjs`). Coverage includes:
+catalog/essay completeness and content quality, categories, archive
+search and runtime behavior (filtering, reader fallback/escaping, essay
+loading cache/retry, scheduling, plan normalization), advisor matching,
+RSS feeds, sitemap dates, scheduled visibility, SEO metadata and audit,
+trilingual/i18n quality (lang/dir, canonical, hreflang), internal-link
+and navigation integrity, topic pages, font integrity,
+performance/accessibility, responsive, print/light-only, forms/search,
+media, JavaScript and CSS audits, semantic HTML, security, PWA/offline,
+bundle-size budget, documentation sync, and refactor guards (module
+order, cascade order, thin generator entry point).
 
 ## Admin panel (optional)
 

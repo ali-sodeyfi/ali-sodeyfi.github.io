@@ -9,9 +9,22 @@ For the overall system map (runtime/style modules, generator, tests), see
 - `translations`: editable site copy.
 - `publishing.queue`: dated items with `publishAt`, `channel`, `target`, `articleSlug`, and `status`.
 
+## Current queue snapshot (2026-12-09)
+
+<!-- docs-snapshot: catalog=548 book-summaries=423 scheduled-site=455 scheduled-from=2026-12-10 scheduled-through=2028-03-08 test-files=32 -->
+
+The catalog holds 548 articles (423 book summaries). The queue holds 704
+items: 542 site items (87 published, 455 scheduled daily at 06:00
+Asia/Tehran from 2026-12-10 through 2028-03-08) and 162 external items
+(81 LinkedIn, 81 Instagram story) held as `blocked/needs-login` — no
+social account is connected, so they are preparation only and the cron
+never promotes them (it only promotes `scheduled` items). When a batch
+changes these numbers, update this snapshot and the README/ARCHITECTURE
+counts in the same commit; `scripts/docs-audit.test.mjs` enforces it.
+
 ## Requested articles
 
-`article-requests.json` holds user-requested source articles awaiting preparation. Before selecting a new daily source, process the oldest `pending` request whose title and URL are not already in `articleCatalog`. Prepare the attributed multilingual summary and generated pages, then add the site publishing item through the normal daily workflow. Mark the request `completed` with `completedAt` and `articleSlug` only after its article and publishing item exist. If the article already exists, link the request to it instead of creating a duplicate.
+`article-requests.json` holds user-requested source articles awaiting preparation. Before selecting a new daily source, process the oldest `pending` request whose title and URL are not already in the catalog. Prepare the attributed multilingual summary and generated pages, then add the site publishing item through the normal daily workflow. Mark the request `completed` with `completedAt` and `articleSlug` only after its article and publishing item exist. If the article already exists, link the request to it instead of creating a duplicate.
 
 Pending requests are not publication-ready items and must not be promoted by the five-minute publishing cron. A source access problem should be recorded on the request; it must not be silently treated as completion. Keep summaries within the source's permitted limits; do not reproduce a full copyrighted article to meet a paragraph target.
 
@@ -19,7 +32,7 @@ Pending requests are not publication-ready items and must not be promoted by the
 
 The request list also accepts `contentType: "book-summary"`; existing requests without a type are articles. A book summary is distinct from an article or interview about that book: preserve both requests, use distinct titles, source URLs and slugs, and deduplicate within the source work rather than rejecting a book because its subject appeared in an article.
 
-When preparing a book request, retain `bookTitle`, author(s), publisher, publication year and ISBN when available. Display the localized content label (`خلاصهٔ کتاب` / `Book summary` / `ملخص كتاب`) on its card and reading page. Keep topic categories such as `growth` separate from the content type. Include the central argument, main concepts, useful applications and limits of the approach, with links to the book/publisher and supporting primary sources. Clearly distinguish editorial analysis from the authors' ideas. State when the synthesis relies on authorized excerpts and author explanations rather than full-book access. Use original concise prose, not a replacement translation or chapter-by-chapter reproduction. Prepare the supported languages and validate the generated pages through the normal workflow before marking a request completed.
+When preparing a book request, retain `bookTitle`, author(s), publisher, publication year and ISBN when available. Display the localized content label (`خلاصهٔ کتاب` / `Book summary` / `ملخص كتاب`) on its card and reading page. Keep topic categories such as `growth` separate from the content type. Include the central argument, main concepts, useful applications and limits of the approach, with links to the book/publisher and supporting primary sources. Clearly distinguish editorial analysis from the authors' ideas. State the coverage basis honestly — full reading versus publisher/author material and other public sources — when it is not a full-book reading. Use original concise prose, not a replacement translation or chapter-by-chapter reproduction. Prepare the supported languages and validate the generated pages through the normal workflow before marking a request completed.
 
 ## Primary scheduler
 
@@ -51,15 +64,15 @@ Set `GITHUB_TOKEN`, `GITHUB_OWNER`, `GITHUB_REPO`, `GITHUB_BRANCH`, and `CONTENT
 
 ## Notes
 
-- Site items become `published`.
-- Social channels such as LinkedIn and Instagram story are marked `ready` until a real API publisher is connected.
+- Due `scheduled` site items become `published`.
+- Due `scheduled` social items (LinkedIn, Instagram story) are marked `ready` until a real API publisher is connected. Items in any other status (for example the current `blocked/needs-login` social items) are left untouched.
 - Keep publish times in `Asia/Tehran`.
 
 ## Article topics
 
-Every item in `articleCatalog` in `data/article-catalog.json` must have one primary `category`: `ideas`, `product`, `growth`, `funding`, `building`, or `leadership`. Choose the main subject, not every related tag. The multilingual topic labels live in `articleCategories`.
+Every entry in the catalog array in `data/article-catalog.json` must have one primary `category`: `ideas`, `product`, `growth`, `funding`, `building`, or `leadership`. Choose the main subject, not every related tag. The multilingual topic labels live in `articleCategories`.
 
-The archive includes all articles, including the featured article, so counts do not change with the daily selection. Runtime and generated homepages share `renderArticleArchiveCards`; do not maintain a second list. Without JavaScript, all categorized article links remain visible.
+The archive lists published/due articles, including the featured article; future scheduled articles stay hidden until due (see "Scheduled visibility"). Runtime and generated homepages share `renderArticleArchiveCards`; do not maintain a second list. Without JavaScript, all listed categorized article links remain visible.
 
 After adding an article, run `node scripts/generate-article-pages.mjs` and `node --test scripts/article-categories.test.mjs`. The generator rejects articles with missing or unknown categories.
 
@@ -82,7 +95,7 @@ no new article is created that day; otherwise the article stays unlisted.
 
 ## Article data locations
 
-`articleCatalog` (card/search metadata) lives in `data/article-catalog.json`
+The runtime `articleCatalog` array (card/search metadata) is loaded from `data/article-catalog.json`
 and is fetched at startup; the trilingual essay bodies live in
 `data/article-essays.json`, keyed by article title, and are fetched lazily by
 the homepage reader. When adding an article, add the catalog entry to
@@ -186,7 +199,7 @@ and pushed for the article to become listed (see "Scheduled visibility").
    any (see "Requested articles").
 2. Add catalog entry + essay + queue item as above; never duplicate an
    existing title or slug.
-3. Regenerate from a full-history checkout and run all tests.
+3. Regenerate from a full-history checkout, update the queue snapshot above (and the README/ARCHITECTURE counts) if the batch changed them, and run all tests.
 4. Commit and push only on a full test pass; do not hand-edit generated
    pages to fix a failure — fix the source and regenerate.
 5. If a previously scheduled article became due today, regenerate and
