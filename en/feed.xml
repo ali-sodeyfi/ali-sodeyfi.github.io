@@ -1,0 +1,661 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Ali Sodeyfi | Notes on building companies</title>
+  <link>https://alisodeyfi.ir/en/</link>
+  <atom:link href="https://alisodeyfi.ir/en/feed.xml" rel="self" type="application/rss+xml" />
+  <language>en</language>
+  <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>Blitzscaling Book Summary | When Speed Is the Strategy</title>
+    <link>https://alisodeyfi.ir/articles/blitzscaling-book-summary/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/blitzscaling-book-summary/en/</guid>
+    <description>An original summary of Blitzscaling: when speed beats efficiency, the four growth factors, five stages of scale, and the limits of the approach.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>Killing Your Startup By Listening to Customers</title>
+    <link>https://alisodeyfi.ir/articles/killing-your-startup-by-listening-to-customers/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/killing-your-startup-by-listening-to-customers/en/</guid>
+    <description>Customer conversations are only useful when they sharpen the segment, revenue model, and pricing assumptions behind a repeatable business.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>Making Startups Powerful</title>
+    <link>https://alisodeyfi.ir/articles/making-startups-powerful/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/making-startups-powerful/en/</guid>
+    <description>Instead of asking only how to sell more, ask what would make the company more powerful for customers over time—from ownership of the relationship to data, networks, and extensibility.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Lesson to Unlearn</title>
+    <link>https://alisodeyfi.ir/articles/the-lesson-to-unlearn/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-lesson-to-unlearn/en/</guid>
+    <description>From seeking approval to checking results: an operating exercise in spotting gameable metrics, defining data, and turning a weekly report into a decision.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Write Simply</title>
+    <link>https://alisodeyfi.ir/articles/write-simply/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/write-simply/en/</guid>
+    <description>A practical communication exercise: turn a vague update into an explicit request, assign ownership and a review date, and check how customers understand your commitments.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Be Good</title>
+    <link>https://alisodeyfi.ir/articles/be-good/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/be-good/en/</guid>
+    <description>From good intentions to observable outcomes: a practical exercise in defining user benefit, testing a narrow promise, and setting cost and trust boundaries for product decisions.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>How Not to Die</title>
+    <link>https://alisodeyfi.ir/articles/how-not-to-die/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-not-to-die/en/</guid>
+    <description>An operating framework for difficult weeks: a four-field update, observation of real customer tasks, and explicit continue, change, or stop decisions without treating exhaustion as commitment.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Fatal Pinch</title>
+    <link>https://alisodeyfi.ir/articles/the-fatal-pinch/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-fatal-pinch/en/</guid>
+    <description>When spending outruns revenue, hoping for another funding round can consume the time needed to change course; plan survival around committed cash and concrete choices.</description>
+    <category>funding</category>
+  </item>
+  <item>
+    <title>How to Make Wealth</title>
+    <link>https://alisodeyfi.ir/articles/how-to-make-wealth/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-make-wealth/en/</guid>
+    <description>Business wealth starts with creating something people genuinely want, then combining a small team with leverage that multiplies good decisions.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Advice for First Time Founders</title>
+    <link>https://alisodeyfi.ir/articles/advice-for-first-time-founders/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/advice-for-first-time-founders/en/</guid>
+    <description>Practical lessons from first-time founders: learn from customers instead of borrowed analogies, price decisions by their real cost, and improve one thing every week.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>A Fundraising Survival Guide</title>
+    <link>https://alisodeyfi.ir/articles/a-fundraising-survival-guide/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-fundraising-survival-guide/en/</guid>
+    <description>Fundraising is not only a pitching problem; without boundaries, it can consume a startup&#039;s focus, morale, and ability to survive.</description>
+    <category>funding</category>
+  </item>
+  <item>
+    <title>The Top Idea in Your Mind</title>
+    <link>https://alisodeyfi.ir/articles/the-top-idea-in-your-mind/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-top-idea-in-your-mind/en/</guid>
+    <description>The problem that occupies a founder&#039;s unprompted attention shapes the company&#039;s progress; protect that attention from fundraising, disputes, and other costly distractions.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Startups in 13 Sentences</title>
+    <link>https://alisodeyfi.ir/articles/startups-in-13-sentences/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/startups-in-13-sentences/en/</guid>
+    <description>From choosing cofounders and launching early to understanding users, measuring progress, and surviving: a compact operating framework for weekly startup decisions.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Equity Equation</title>
+    <link>https://alisodeyfi.ir/articles/the-equity-equation/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-equity-equation/en/</guid>
+    <description>A framework for equity decisions: dilution makes economic sense when the added value makes your remaining stake worth more, whether you are raising capital or hiring a key colleague.</description>
+    <category>funding</category>
+  </item>
+  <item>
+    <title>Don&#039;t Talk to Corp Dev</title>
+    <link>https://alisodeyfi.ir/articles/dont-talk-to-corp-dev/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/dont-talk-to-corp-dev/en/</guid>
+    <description>Exploratory acquisition talks are not free when you are not planning to sell: a guide to protecting focus and separating initial interest from a serious sale process.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Your Startup Is Probably Dead On Arrival</title>
+    <link>https://alisodeyfi.ir/articles/your-startup-is-probably-dead-on-arrival/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/your-startup-is-probably-dead-on-arrival/en/</guid>
+    <description>A sharp but useful reminder for companies running on old assumptions: revisit the market, technology, pricing, and team before defending a plan that may already be obsolete.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Bus Ticket Theory of Genius | Paul Graham&#039;s Idea</title>
+    <link>https://alisodeyfi.ir/articles/the-bus-ticket-theory-of-genius/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-bus-ticket-theory-of-genius/en/</guid>
+    <description>Paul Graham&#039;s bus ticket theory explores how deep, disinterested curiosity about something that matters can drive discovery alongside ability and effort, without guaranteeing success.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>How to Do Great Work</title>
+    <link>https://alisodeyfi.ir/articles/how-to-do-great-work/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-do-great-work/en/</guid>
+    <description>A guide to finding the intersection of aptitude and interest, choosing ambitious projects, and building a rhythm that turns curiosity, serious effort, and feedback into durable work.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Organic Startup Ideas</title>
+    <link>https://alisodeyfi.ir/articles/organic-startup-ideas/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/organic-startup-ideas/en/</guid>
+    <description>A guide to finding ideas inside lived experience: build what you personally miss, even when the first version looks too small or toy-like to become a company.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>How to Hire Your First Engineer</title>
+    <link>https://alisodeyfi.ir/articles/how-to-hire-your-first-engineer/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-hire-your-first-engineer/en/</guid>
+    <description>A practical guide to the hardest early hires: define the bar, work the personal network deeply, sharpen the recruiting pitch, and keep the founder directly involved.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>How to Raise Money</title>
+    <link>https://alisodeyfi.ir/articles/how-to-raise-money/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-raise-money/en/</guid>
+    <description>A practical guide to treating fundraising as a focused, time-bounded process: start when the evidence is credible, run conversations in parallel, and return quickly to building what users want.</description>
+    <category>funding</category>
+  </item>
+  <item>
+    <title>How Universities Should Prepare Founders</title>
+    <link>https://alisodeyfi.ir/articles/how-universities-should-prepare-founders/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-universities-should-prepare-founders/en/</guid>
+    <description>Instead of turning universities into entrepreneurship-class factories, it argues for deep builder education and enough free time for real projects.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>How to Get Your First Customers</title>
+    <link>https://alisodeyfi.ir/articles/how-to-get-your-first-customers/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-get-your-first-customers/en/</guid>
+    <description>A tactical guide for founders to stop waiting for automatic acquisition and personally learn from early customers, early sales, and real market resistance.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>How to Start a Startup</title>
+    <link>https://alisodeyfi.ir/articles/how-to-start-a-startup/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-start-a-startup/en/</guid>
+    <description>A practical map for starting up: get the right people, build something customers truly want, and keep spending low while market evidence gets clearer.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>What Startups Are Really Like</title>
+    <link>https://alisodeyfi.ir/articles/what-startups-are-really-like/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-startups-are-really-like/en/</guid>
+    <description>A compact map of what founders discover after starting: cofounder intensity, emotional swings, long timelines, user acquisition difficulty, and the value of community.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Before the Startup</title>
+    <link>https://alisodeyfi.ir/articles/before-the-startup/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/before-the-startup/en/</guid>
+    <description>A guide for the period before starting up: do not rehearse startup theater; build user understanding, cofounder trust, and the capacity for a long hard path.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Hardest Lessons for Startups to Learn</title>
+    <link>https://alisodeyfi.ir/articles/the-hardest-lessons-for-startups-to-learn/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-hardest-lessons-for-startups-to-learn/en/</guid>
+    <description>A compact set of counterintuitive startup lessons: launch early, improve quickly, make users happy, fear the right risks, and pair commitment with flexibility.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Lighthouse Playbook</title>
+    <link>https://alisodeyfi.ir/articles/the-lighthouse-playbook/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-lighthouse-playbook/en/</guid>
+    <description>Early growth is not about buying more noise; it is about moving trust through credible people and networked rooms.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>10 Questions to Discuss with a Potential Co-founder</title>
+    <link>https://alisodeyfi.ir/articles/10-questions-to-discuss-with-a-potential-co-founder/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/10-questions-to-discuss-with-a-potential-co-founder/en/</guid>
+    <description>A practical questionnaire for clarifying goals, roles, equity, work location, collaboration rhythm, and conflict handling before committing to a co-founder.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>The 18 Mistakes That Kill Startups</title>
+    <link>https://alisodeyfi.ir/articles/the-18-mistakes-that-kill-startups/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-18-mistakes-that-kill-startups/en/</guid>
+    <description>A rigorous checklist of mistakes that pull a team away from making something users truly want: vague users, derivative ideas, slow launch, bad hiring, and poor money discipline.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Nail the Customer Development Manifesto to the Wall</title>
+    <link>https://alisodeyfi.ir/articles/nail-the-customer-development-manifesto-to-the-wall/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/nail-the-customer-development-manifesto-to-the-wall/en/</guid>
+    <description>A classic reminder that startups are not built from inside the conference room; the truth about the business model lives outside the building.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>Product-User Fit Comes Before Product-Market Fit</title>
+    <link>https://alisodeyfi.ir/articles/product-user-fit-comes-before-product-market-fit/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/product-user-fit-comes-before-product-market-fit/en/</guid>
+    <description>Before talking about the big market, it zooms in on the users who truly want the product, which is useful for early focus.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>The 30 Best Pieces of Advice for Entrepreneurs in 2023</title>
+    <link>https://alisodeyfi.ir/articles/the-30-best-pieces-of-advice-for-entrepreneurs-in-2023/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-30-best-pieces-of-advice-for-entrepreneurs-in-2023/en/</guid>
+    <description>A dense collection of company-building advice, especially useful once a founder has moved past the idea and into operating.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Default Alive or Default Dead?</title>
+    <link>https://alisodeyfi.ir/articles/default-alive-or-default-dead/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/default-alive-or-default-dead/en/</guid>
+    <description>A practical frame for knowing whether a startup can survive on its current path or is dependent on raising more money.</description>
+    <category>funding</category>
+  </item>
+  <item>
+    <title>How to Talk to Users</title>
+    <link>https://alisodeyfi.ir/articles/how-to-talk-to-users/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-talk-to-users/en/</guid>
+    <description>A practical reminder for founders: without better questions, users rarely give you the truth you need.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>Ramen Profitable</title>
+    <link>https://alisodeyfi.ir/articles/ramen-profitable/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/ramen-profitable/en/</guid>
+    <description>A practical essay on how small but real revenue can buy a startup time, focus, and better decision-making power.</description>
+    <category>funding</category>
+  </item>
+  <item>
+    <title>The Minimum Viable Testing Process for Evaluating Startup Ideas</title>
+    <link>https://alisodeyfi.ir/articles/the-minimum-viable-testing-process-for-evaluating-startup-ideas/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-minimum-viable-testing-process-for-evaluating-startup-ideas/en/</guid>
+    <description>A practical frame for testing early ideas with small real-world experiments before committing to heavy product buildout.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>How Superhuman Built an Engine to Find Product Market Fit</title>
+    <link>https://alisodeyfi.ir/articles/how-superhuman-built-an-engine-to-find-product-market-fit/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-superhuman-built-an-engine-to-find-product-market-fit/en/</guid>
+    <description>A practical story of turning product-market fit into a measurable system for teams that want to read market pull more precisely.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>Good Product Manager/Bad Product Manager</title>
+    <link>https://alisodeyfi.ir/articles/good-product-manager-bad-product-manager/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/good-product-manager-bad-product-manager/en/</guid>
+    <description>A sharp training document on product ownership: good PMs understand the problem, market, team, and outcome without diffusing responsibility.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>The Only Thing that Matters | Marc Andreessen on Product-Market Fit</title>
+    <link>https://alisodeyfi.ir/articles/the-only-thing-that-matters/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-only-thing-that-matters/en/</guid>
+    <description>The classic product-market fit essay: without a real market and strong pull, even a good team and product may not be enough.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>1,000 True Fans</title>
+    <link>https://alisodeyfi.ir/articles/1-000-true-fans/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/1-000-true-fans/en/</guid>
+    <description>For community-led and creator-led businesses, it shows why depth of customer relationship can matter more than raw audience size.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>The Refragmentation</title>
+    <link>https://alisodeyfi.ir/articles/the-refragmentation/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-refragmentation/en/</guid>
+    <description>Why small, focused teams are regaining an edge, and how founders can narrow scope to learn faster.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Maker&#039;s Schedule, Manager&#039;s Schedule</title>
+    <link>https://alisodeyfi.ir/articles/makers-schedule-managers-schedule/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/makers-schedule-managers-schedule/en/</guid>
+    <description>For founders pulled between building and managing, it explains the maker/manager rhythm and why meetings can carry hidden costs.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>How to Build an MVP</title>
+    <link>https://alisodeyfi.ir/articles/how-to-build-an-mvp/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-build-an-mvp/en/</guid>
+    <description>A practical guide to treating an MVP as the smallest useful learning vehicle, not a half-finished product or an overbuilt first release.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>Schlep Blindness</title>
+    <link>https://alisodeyfi.ir/articles/schlep-blindness/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/schlep-blindness/en/</guid>
+    <description>A reminder that many valuable startup ideas are ignored because they require tedious, messy work; that avoidance can hide the real opportunity.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>How to Get Startup Ideas</title>
+    <link>https://alisodeyfi.ir/articles/how-to-get-startup-ideas/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-get-startup-ideas/en/</guid>
+    <description>Instead of forcing ideas, it argues for living in the future and noticing what is missing, especially problems you personally feel deeply.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>Relentlessly Resourceful | Paul Graham on Startup Founders</title>
+    <link>https://alisodeyfi.ir/articles/relentlessly-resourceful/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/relentlessly-resourceful/en/</guid>
+    <description>A compact definition of a strong founder: someone who refuses passivity, meets new obstacles directly, and keeps finding a way forward.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Founder Mode</title>
+    <link>https://alisodeyfi.ir/articles/founder-mode/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/founder-mode/en/</guid>
+    <description>A sharp argument against forcing founders into professional-manager habits as a company scales; staying close to detail is not always micromanagement.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Startup = Growth</title>
+    <link>https://alisodeyfi.ir/articles/startup-growth/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/startup-growth/en/</guid>
+    <description>Defines a startup by its capacity for rapid growth, not by size or technology; a clean frame for thinking about venture-scale ambition.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>Do Things that Don&#039;t Scale</title>
+    <link>https://alisodeyfi.ir/articles/do-things-that-dont-scale/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/do-things-that-dont-scale/en/</guid>
+    <description>A classic reminder for founders: in the earliest stage, the unscalable work is often what creates learning, trust, and real growth.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>How to Disagree</title>
+    <link>https://alisodeyfi.ir/articles/how-to-disagree/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-disagree/en/</guid>
+    <description>Turn a sales–product disagreement into a reviewable decision: a free adaptation with an independent exercise in recording assumptions, designing a bounded test, and assigning a decision owner.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>How to Be an Expert in a Changing World</title>
+    <link>https://alisodeyfi.ir/articles/how-to-be-an-expert-in-a-changing-world/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-be-an-expert-in-a-changing-world/en/</guid>
+    <description>An exercise in revisiting an old decision: scope the earlier evidence, test one customer segment again, and define when to continue or stop before running the trial.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Good and Bad Procrastination</title>
+    <link>https://alisodeyfi.ir/articles/good-and-bad-procrastination/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/good-and-bad-procrastination/en/</guid>
+    <description>An exercise in finding a decision buried under routine tasks: inspect one customer case, assign a decision owner, and check for an actual change rather than another completed checklist.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Black Swan Farming</title>
+    <link>https://alisodeyfi.ir/articles/black-swan-farming/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/black-swan-farming/en/</guid>
+    <description>How should a team investigate an unconventional idea? A short adaptation with an independent repair-coordination exercise: a clear hypothesis, real customer commitment, and a bounded trial.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>How to Convince Investors</title>
+    <link>https://alisodeyfi.ir/articles/how-to-convince-investors/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-convince-investors/en/</guid>
+    <description>Prepare for a fundraising conversation with a short adaptation and an independent evidence-file exercise: define real usage, log staff assistance, and recheck one claim before presenting it.</description>
+    <category>funding</category>
+  </item>
+  <item>
+    <title>How to Work Hard</title>
+    <link>https://alisodeyfi.ir/articles/how-to-work-hard/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-work-hard/en/</guid>
+    <description>A short adaptation about effort and quality, with an independent product-team exercise: follow one data-import failure through to a verified fix and track rework alongside output.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>No Business Plan Survives First Contact With A Customer</title>
+    <link>https://alisodeyfi.ir/articles/no-business-plan-survives-first-contact-with-a-customer/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/no-business-plan-survives-first-contact-with-a-customer/en/</guid>
+    <description>Is the evidence behind your plan still current? A short adaptation and an independent meeting-room booking exercise: date evidence, distinguish cancellation reasons, and set a review trigger before expanding.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Early Work</title>
+    <link>https://alisodeyfi.ir/articles/early-work/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/early-work/en/</guid>
+    <description>How should a first version be evaluated? A short adaptation and an independent print-shop order-board exercise: separate appearance from handoff errors, log hidden assistance, and define the next trial decision.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>A Word to the Resourceful</title>
+    <link>https://alisodeyfi.ir/articles/a-word-to-the-resourceful/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-word-to-the-resourceful/en/</guid>
+    <description>From hearing feedback to a reviewable decision: a short adaptation and an independent procurement-software exercise separating customer statements, team interpretations, tests, and follow-up.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Key Startup Metrics</title>
+    <link>https://alisodeyfi.ir/articles/key-startup-metrics/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/key-startup-metrics/en/</guid>
+    <description>A free adaptation of Tom Blomfield&#039;s guide to choosing a small set of metrics that reveal startup health, then connecting revenue, burn, runway, and retention to weekly decisions.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>How To Pick A Startup Idea</title>
+    <link>https://alisodeyfi.ir/articles/how-to-pick-a-startup-idea/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-pick-a-startup-idea/en/</guid>
+    <description>Make an idea choice reviewable: a short adaptation and an independent order-returns exercise with stalled-case records, ownership, and a decision to continue or change the trial.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>Holding a Program in One&#039;s Head</title>
+    <link>https://alisodeyfi.ir/articles/holding-a-program-in-ones-head/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/holding-a-program-in-ones-head/en/</guid>
+    <description>Understanding before changing a product: a short adaptation and an independent booking-software exercise covering rules, interpretation gaps, and rework decisions.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Trouble with the Segway</title>
+    <link>https://alisodeyfi.ir/articles/the-trouble-with-the-segway/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-trouble-with-the-segway/en/</guid>
+    <description>A short adaptation on social acceptance, followed by an independent field exercise for technician voice reports: observe usage context, check report quality, and set a continuation rule.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>How to Present to Investors</title>
+    <link>https://alisodeyfi.ir/articles/how-to-present-to-investors/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-present-to-investors/en/</guid>
+    <description>A brief adaptation on presentation clarity, with an independent exercise for testing audience understanding, tracing claims, and turning meeting ambiguities into assigned work.</description>
+    <category>funding</category>
+  </item>
+  <item>
+    <title>The Anatomy of Determination</title>
+    <link>https://alisodeyfi.ir/articles/the-anatomy-of-determination/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-anatomy-of-determination/en/</guid>
+    <description>A brief adaptation on determination and discipline, with an independent exercise for recording team commitments, exposing dependencies, and deciding what to do with overdue work.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Why to Not Not Start a Startup</title>
+    <link>https://alisodeyfi.ir/articles/why-to-not-not-start-a-startup/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-to-not-not-start-a-startup/en/</guid>
+    <description>A brief adaptation on separating doubts about starting, with an independent exercise for building an evidence sheet, bounding an experiment, and deciding the next step.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Other Half of &quot;Artists Ship&quot;</title>
+    <link>https://alisodeyfi.ir/articles/the-other-half-of-artists-ship/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-other-half-of-artists-ship/en/</guid>
+    <description>A brief adaptation on the cost of organizational checks, followed by an independent guide to mapping a release queue, assigning decision ownership, and testing a bounded path for reversible changes.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Airbnbs</title>
+    <link>https://alisodeyfi.ir/articles/the-airbnbs/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-airbnbs/en/</guid>
+    <description>A brief adaptation of the Airbnb founders’ experience, followed by an independent guide to observing customer work, separating facts from interpretations, and evaluating a bounded product change.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>Why to Start a Startup in a Bad Economy</title>
+    <link>https://alisodeyfi.ir/articles/why-to-start-a-startup-in-a-bad-economy/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-to-start-a-startup-in-a-bad-economy/en/</guid>
+    <description>A brief adaptation of an essay on starting during a downturn, followed by an independent exercise on separating customer need from buying capacity and setting pilot decision criteria.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>How to Lose Time and Money</title>
+    <link>https://alisodeyfi.ir/articles/how-to-lose-time-and-money/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-lose-time-and-money/en/</guid>
+    <description>A brief adaptation about apparently useful work, followed by an independent exercise for reviewing team meetings, reports, and internal requests.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>What We Look for in Founders</title>
+    <link>https://alisodeyfi.ir/articles/what-we-look-for-in-founders/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-we-look-for-in-founders/en/</guid>
+    <description>A brief adaptation on founder qualities, with an independent exercise for evaluating collaboration, follow-through, and shared decisions before starting a company.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Novelty and Heresy</title>
+    <link>https://alisodeyfi.ir/articles/novelty-and-heresy/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/novelty-and-heresy/en/</guid>
+    <description>A brief adaptation on novelty and established beliefs, with an independent exercise for testing a product assumption before investing in it.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>Six Principles for Making New Things</title>
+    <link>https://alisodeyfi.ir/articles/six-principles-for-making-new-things/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/six-principles-for-making-new-things/en/</guid>
+    <description>A brief adaptation of six principles for making new things, with an independent exercise for evaluating a limited first release.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>Why Smart People Have Bad Ideas</title>
+    <link>https://alisodeyfi.ir/articles/why-smart-people-have-bad-ideas/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-smart-people-have-bad-ideas/en/</guid>
+    <description>A brief adaptation on building ability and problem selection, followed by an independent exercise for comparing three opportunities before committing a team.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>Mean People Fail</title>
+    <link>https://alisodeyfi.ir/articles/mean-people-fail/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/mean-people-fail/en/</guid>
+    <description>A brief adaptation on the cost of meanness in a company, with an independent exercise for handling disagreement and release decisions.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Disconnecting Distraction</title>
+    <link>https://alisodeyfi.ir/articles/disconnecting-distraction/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/disconnecting-distraction/en/</guid>
+    <description>A brief adaptation on distraction, preserving the author’s correction, with an independent exercise for testing focus time in a small team.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Why Startup Hubs Work</title>
+    <link>https://alisodeyfi.ir/articles/why-startup-hubs-work/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-startup-hubs-work/en/</guid>
+    <description>A brief adaptation on startup communities, with an independent exercise for evaluating a problem-solving session and following through.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Python Paradox</title>
+    <link>https://alisodeyfi.ir/articles/the-python-paradox/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-python-paradox/en/</guid>
+    <description>A brief adaptation of a historical idea about tool choice, with an independent exercise for designing technical interviews and recording evidence of skill.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Frighteningly Ambitious Startup Ideas</title>
+    <link>https://alisodeyfi.ir/articles/frighteningly-ambitious-startup-ideas/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/frighteningly-ambitious-startup-ideas/en/</guid>
+    <description>A brief adaptation with an independent exercise for evaluating a service pilot, its delivery costs, and a decision to continue or stop.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>Hiring is Obsolete</title>
+    <link>https://alisodeyfi.ir/articles/hiring-is-obsolete/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/hiring-is-obsolete/en/</guid>
+    <description>A brief adaptation with an independent exercise for documenting how a new team delivers and maintains a product.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>What I&#039;ve Learned from Users</title>
+    <link>https://alisodeyfi.ir/articles/what-ive-learned-from-users/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/what-ive-learned-from-users/en/</guid>
+    <description>A brief adaptation on learning from users, followed by an independent exercise in diagnosing abandonment and designing a reviewable experiment.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>How to Write Usefully</title>
+    <link>https://alisodeyfi.ir/articles/how-to-write-usefully/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/how-to-write-usefully/en/</guid>
+    <description>A brief adaptation on useful writing, with an independent exercise for turning a sales–product disagreement into a decision memo with an owner and review date.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Submarine</title>
+    <link>https://alisodeyfi.ir/articles/the-submarine/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-submarine/en/</guid>
+    <description>A brief adaptation on public relations and news, followed by an independent guide to testing a media campaign and tracking the path to product use.</description>
+    <category>growth</category>
+  </item>
+  <item>
+    <title>A Student&#039;s Guide to Startups</title>
+    <link>https://alisodeyfi.ir/articles/a-students-guide-to-startups/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-students-guide-to-startups/en/</guid>
+    <description>A brief adaptation about student entrepreneurship, followed by an independent guide to testing an equipment-loan tool and deciding whether to continue.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The Power of the Marginal</title>
+    <link>https://alisodeyfi.ir/articles/the-power-of-the-marginal/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-power-of-the-marginal/en/</guid>
+    <description>A brief adaptation about opportunities for outsiders, with an independent exercise for testing a print-order tool and separating trust barriers from product defects.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>The High-Res Society</title>
+    <link>https://alisodeyfi.ir/articles/the-high-res-society/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-high-res-society/en/</guid>
+    <description>A brief adaptation about small-team speed, with an independent exercise on decision authority, waiting time, and customer account setup.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Why There Aren&#039;t More Googles</title>
+    <link>https://alisodeyfi.ir/articles/why-there-arent-more-googles/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/why-there-arent-more-googles/en/</guid>
+    <description>A brief adaptation on evaluating unfamiliar ideas, with an independent repair-workshop exercise for turning objections into product tests.</description>
+    <category>ideas</category>
+  </item>
+  <item>
+    <title>You Weren&#039;t Meant to Have a Boss</title>
+    <link>https://alisodeyfi.ir/articles/you-werent-meant-to-have-a-boss/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/you-werent-meant-to-have-a-boss/en/</guid>
+    <description>A brief adaptation on initiative at work, followed by an independent exercise in delegating a product experiment with clear boundaries, ownership, and evidence.</description>
+    <category>leadership</category>
+  </item>
+  <item>
+    <title>Design and Research</title>
+    <link>https://alisodeyfi.ir/articles/design-and-research/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/design-and-research/en/</guid>
+    <description>A brief adaptation on designing for user needs, with an independent exercise for assessing a reporting request in inventory software.</description>
+    <category>product</category>
+  </item>
+  <item>
+    <title>Great Hackers</title>
+    <link>https://alisodeyfi.ir/articles/great-hackers/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/great-hackers/en/</guid>
+    <description>A brief adaptation on recognizing programming ability, followed by an independent exercise for a technical collaboration session and an evidence-based hiring decision.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Keep Your Identity Small</title>
+    <link>https://alisodeyfi.ir/articles/keep-your-identity-small/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/keep-your-identity-small/en/</guid>
+    <description>A brief adaptation on identity and discussion, followed by an independent exercise for turning a product disagreement into a testable decision.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>A Project of One’s Own | From Personal Tool to Product Decision</title>
+    <link>https://alisodeyfi.ir/articles/a-project-of-ones-own/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/a-project-of-ones-own/en/</guid>
+    <description>A brief adaptation on ownership of work, with an independent exercise for deciding when a personal tool deserves to become a product.</description>
+    <category>building</category>
+  </item>
+  <item>
+    <title>Persuade xor Discover | Turn Experiment Reports into Decisions</title>
+    <link>https://alisodeyfi.ir/articles/persuade-xor-discover/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/persuade-xor-discover/en/</guid>
+    <description>A brief adaptation on writing to discover, with an independent example of turning a product experiment report into a decision the team can follow up.</description>
+    <category>leadership</category>
+  </item>
+</channel>
+</rss>

@@ -42,6 +42,10 @@ function getHomepageUrl(language) {
   return language === "fa" ? `${siteUrl}/` : `${siteUrl}/${language}/`;
 }
 
+function getFeedUrl(language) {
+  return language === "fa" ? `${siteUrl}/feed.xml` : `${siteUrl}/${language}/feed.xml`;
+}
+
 function getHomepagePath(language) {
   return language === "fa" ? "/" : `/${language}/`;
 }
@@ -99,6 +103,16 @@ function renderLocalizedHomepage(source, data, language) {
   html = html.replace(
     /<link rel="alternate" hreflang="x-default" href="[^"]*"\s*\/>/i,
     `<link rel="alternate" hreflang="x-default" href="${getHomepageUrl("fa")}" />`,
+  );
+
+  html = html.replace(
+    /<link rel="alternate" type="application\/rss\+xml"[^>]*\/>/i,
+    `<link rel="alternate" type="application/rss+xml" title="Ali Sodeyfi" href="${getFeedUrl(language)}" />`,
+  );
+  const skipLabels = { fa: "رد شدن از ناوبری", en: "Skip to content", ar: "تخطَّ إلى المحتوى" };
+  html = html.replace(
+    /(<a class="skip-link" href="#top">)[^<]*(<\/a>)/,
+    `$1${skipLabels[language] ?? skipLabels.fa}$2`,
   );
 
   html = html.replace(
@@ -406,6 +420,7 @@ function getPageHtml(data, article, language) {
     <meta name="description" content="${escapeHtml(description)}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${canonicalUrl}" />
+    <link rel="alternate" type="application/rss+xml" title="Ali Sodeyfi" href="${getFeedUrl(language)}" />
     ${alternateLinks}
     <meta property="og:title" content="${escapeHtml(title)}" />
     <meta property="og:description" content="${escapeHtml(description)}" />
@@ -597,6 +612,38 @@ ${body}
 `;
 }
 
+function buildFeed(data, language, buildDate) {
+  const titles = {
+    fa: "علی سدیفی | یادداشت‌هایی درباره ساخت کسب‌وکار",
+    en: "Ali Sodeyfi | Notes on building companies",
+    ar: "علي صديفي | ملاحظات حول بناء الشركات",
+  };
+  const items = [...data.articleCatalog].reverse().map((article) => {
+    const url = getArticleUrl(data.getArticleSlug(article), language);
+    const title = article.seoTitle?.[language] ?? article.title;
+    const description = article.summary?.[language] ?? "";
+    return `  <item>
+    <title>${escapeHtml(title)}</title>
+    <link>${escapeHtml(url)}</link>
+    <guid isPermaLink="true">${escapeHtml(url)}</guid>
+    <description>${escapeHtml(description)}</description>
+    <category>${escapeHtml(article.category ?? "")}</category>
+  </item>`;
+  }).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>${escapeHtml(titles[language])}</title>
+  <link>${escapeHtml(getHomepageUrl(language))}</link>
+  <atom:link href="${escapeHtml(getFeedUrl(language))}" rel="self" type="application/rss+xml" />
+  <language>${language}</language>
+  <lastBuildDate>${new Date(`${buildDate}T00:00:00Z`).toUTCString()}</lastBuildDate>
+${items}
+</channel>
+</rss>
+`;
+}
+
 async function main() {
   const source = await readFile(scriptPath, "utf8");
   const homepageSource = await readFile(homepagePath, "utf8");
@@ -630,6 +677,10 @@ async function main() {
   }
 
   await writeFile(sitemapPath, buildSitemap(data, getSitemapDates(siteRoot, buildDate)), "utf8");
+  for (const language of ["fa", "en", "ar"]) {
+    const feedPath = language === "fa" ? join(siteRoot, "feed.xml") : join(siteRoot, language, "feed.xml");
+    await writeFile(feedPath, buildFeed(data, language, buildDate), "utf8");
+  }
   console.log(`Generated ${data.articleCatalog.length * 3} article pages and sitemap.xml.`);
 }
 
