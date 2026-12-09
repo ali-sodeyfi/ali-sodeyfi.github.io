@@ -68,3 +68,12 @@ Run `node scripts/generate-article-pages.mjs` from a checkout with complete Git 
 `SITEMAP_LASTMOD=YYYY-MM-DD` overrides the build date for changed pages only. Without complete Git history (including shallow clones), the generator omits the optional `lastmod` values instead of assigning unsupported dates. Review HTML changes before committing; stylesheet cache-version edits inside HTML still count as file changes.
 
 Run `node --test scripts/sitemap-dates.test.mjs` to check unchanged, edited, staged, new, archive and shallow-clone cases. This follows [Google's sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap#additional-notes-about-xml-sitemaps) on keeping `lastmod` accurate.
+
+## Scheduled visibility
+
+Articles whose site queue item is `scheduled` with a future `publishAt` are
+excluded by the generator from the homepage archive, topic pages, sitemap,
+and RSS feeds, and their generated pages carry `noindex, nofollow` until due.
+When a scheduled item becomes due, regenerate the site
+(`node scripts/generate-article-pages.mjs`), run the tests, and push, even if
+no new article is created that day; otherwise the article stays unlisted.

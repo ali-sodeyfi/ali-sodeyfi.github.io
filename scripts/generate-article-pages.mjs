@@ -50,8 +50,18 @@ function getHomepagePath(language) {
   return language === "fa" ? "/" : `/${language}/`;
 }
 
+function isFutureScheduled(data, article) {
+  return data.futureScheduledSlugs?.has(data.getArticleSlug(article));
+}
+
 function renderStaticArticleLinks(data, language) {
-  const cards = data.renderArticleArchiveCards(language);
+  let cards = data.renderArticleArchiveCards(language);
+  for (const slug of data.futureScheduledSlugs ?? []) {
+    cards = cards.replace(
+      new RegExp(`\\s*<article class="article-card"[^>]*>(?:(?!</article>)[\\s\\S])*?/articles/${slug}/(?:(?!</article>)[\\s\\S])*?</article>`, "g"),
+      "",
+    );
+  }
 
   return `<!-- STATIC_ARTICLE_LINKS_START -->${cards}\n        <!-- STATIC_ARTICLE_LINKS_END -->`;
 }
@@ -382,14 +392,19 @@ function getPageHtml(data, article, language) {
   const shareLabel = dictionary.articleShareLabel ?? "Share";
   const shareSuccess = dictionary.articleShareSuccess ?? "Article link copied.";
   const relatedArticles = renderRelatedArticles(data, article, language);
+  const publishDate = data.publishDates?.get(slug);
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: article.title,
+    headline: title,
     description,
+    image: `${siteUrl}/assets/ali-sodeyfi.jpg`,
+    ...(publishDate ? { datePublished: publishDate, dateModified: publishDate } : {}),
     author: {
       "@type": "Person",
-      name: article.author,
+      name: "Ali Sodeyfi",
+      alternateName: "علی سدیفی",
+      url: siteUrl,
     },
     publisher: {
       "@type": "Person",
@@ -420,7 +435,7 @@ function getPageHtml(data, article, language) {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0e7068" />
     <meta name="description" content="${escapeHtml(description)}" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="robots" content="${isFutureScheduled(data, article) ? "noindex, nofollow" : "index, follow, max-image-preview:large"}" />
     <link rel="canonical" href="${canonicalUrl}" />
     <link rel="alternate" type="application/rss+xml" title="Ali Sodeyfi" href="${getFeedUrl(language)}" />
     ${alternateLinks}
@@ -599,6 +614,7 @@ function buildSitemap(data, dates) {
   });
 
   data.articleCatalog.forEach((article) => {
+    if (isFutureScheduled(data, article)) return;
     const slug = data.getArticleSlug(article);
     ["fa", "en", "ar"].forEach((language) => {
       urls.push(getArticleUrl(slug, language));
@@ -632,7 +648,7 @@ function getTopicPageHtml(data, category, language) {
   const alternates = ["fa", "en", "ar"].map((l) =>
     `    <link rel="alternate" hreflang="${l}" href="${getTopicUrl(category.id, l)}" />`).join("\n");
   const items = data.articleCatalog
-    .filter((article) => article.category === category.id)
+    .filter((article) => article.category === category.id && !isFutureScheduled(data, article))
     .map((article) => {
       const url = getArticleUrl(data.getArticleSlug(article), language);
       const summary = article.summary?.[language] ?? "";
@@ -672,7 +688,7 @@ function buildFeed(data, language, buildDate) {
     en: "Ali Sodeyfi | Notes on building companies",
     ar: "علي صديفي | ملاحظات حول بناء الشركات",
   };
-  const items = [...data.articleCatalog].reverse().map((article) => {
+  const items = [...data.articleCatalog].reverse().filter((article) => !isFutureScheduled(data, article)).map((article) => {
     const url = getArticleUrl(data.getArticleSlug(article), language);
     const title = article.seoTitle?.[language] ?? article.title;
     const description = article.summary?.[language] ?? "";
@@ -702,6 +718,16 @@ async function main() {
   const source = await readFile(scriptPath, "utf8");
   const homepageSource = await readFile(homepagePath, "utf8");
   const data = getSiteData(source);
+  const overrides = JSON.parse(await readFile(join(siteRoot, "content-overrides.json"), "utf8"));
+  const queue = overrides?.publishing?.queue ?? [];
+  const now = Date.now();
+  data.futureScheduledSlugs = new Set(queue
+    .filter((item) => item.channel === "site" && item.status === "scheduled"
+      && Date.parse(item.publishAt) > now)
+    .map((item) => item.articleSlug));
+  data.publishDates = new Map(queue
+    .filter((item) => item.channel === "site" && item.articleSlug && item.publishAt)
+    .map((item) => [item.articleSlug, item.publishAt.slice(0, 10)]));
   const buildDate = validateSitemapDate(process.env.SITEMAP_LASTMOD ?? new Date().toISOString().slice(0, 10));
 
   await mkdir(articleRoot, { recursive: true });
