@@ -3879,3 +3879,61 @@ main[tabindex="-1"]:focus { outline: none; }
   }
 }
 
+/* Responsive audit pass (2026-12-09): media and long content can never
+   force horizontal overflow; form text stays at 16px so iOS does not
+   auto-zoom on focus; narrow headers shrink instead of clipping. */
+img,
+svg,
+video,
+iframe {
+  max-width: 100%;
+}
+img,
+video {
+  height: auto;
+}
+h1,
+h2,
+h3,
+.article-title {
+  overflow-wrap: break-word;
+}
+.article-body a,
+.article-summary a {
+  overflow-wrap: anywhere;
+}
+.article-body table,
+.article-body pre {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.article-search input,
+.article-advisor-form textarea,
+.article-feedback-field textarea {
+  font-size: 1rem;
+}
+.article-results-status {
+  white-space: normal;
+}
+@media (max-width: 620px) {
+  .brand,
+  .header-tools,
+  .main-nav,
+  .language-switcher {
+    min-width: 0;
+  }
+  .brand > span:last-child {
+    min-width: 0;
+  }
+  .brand strong,
+  .brand small {
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 380px) {
+  .hero-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
