@@ -2600,6 +2600,259 @@ const articleCatalog = [
       ar: "ملخص كتاب بليتزسكيلينغ؛ عندما تكون السرعة هي الاستراتيجية",
     },
   },
+  {
+    "author": "Sam Altman",
+    "category": "building",
+    "seoTitle": {
+      "ar": "ملخص Startup Playbook لسام ألتمان: الفكرة والفريق والمنتج والتنفيذ",
+      "en": "Startup Playbook by Sam Altman: Idea, Team, Product, Execution",
+      "fa": "خلاصه Startup Playbook سم آلتمن؛ ایده، تیم، محصول و اجرا"
+    },
+    "source": "Y Combinator / playbook.samaltman.com",
+    "summary": {
+      "ar": "ملخص أصيل لدليل سام ألتمان حول ربط الفكرة والفريق والمنتج والتنفيذ عند بدء شركة ناشئة.",
+      "en": "An original summary of Sam Altman's guide to linking idea, team, product, and execution when starting a startup.",
+      "fa": "خلاصه‌ای اصیل از راهنمای سم آلتمن درباره پیوند ایده، تیم، محصول و اجرا در آغاز یک استارتاپ."
+    },
+    "tags": {
+      "ar": [
+        "الشركات الناشئة",
+        "بناء المنتج",
+        "التنفيذ"
+      ],
+      "en": [
+        "startup",
+        "building",
+        "execution"
+      ],
+      "fa": [
+        "استارتاپ",
+        "ساختن محصول",
+        "اجرا"
+      ]
+    },
+    "title": "Startup Playbook",
+    "url": "https://playbook.samaltman.com/",
+    "year": "2015"
+  },
+  {
+    "author": "Colin Bryar and Bill Carr",
+    "bookTitle": "Working Backwards: Insights, Stories, and Secrets from Inside Amazon",
+    "category": "product",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Working Backwards: آليات المنتج والثقافة في أمازون",
+      "en": "Working Backwards Book Summary: Amazon Product and Culture Mechanisms",
+      "fa": "خلاصه کتاب Working Backwards؛ سازوکارهای محصول و فرهنگ آمازون"
+    },
+    "source": "St. Martin's Press / Pan Macmillan",
+    "summary": {
+      "ar": "تركيب مبني على تقديم الناشر والمؤلفين لكتاب Working Backwards حول آليات أمازون الثقافية والمنتجية، وليس نتيجة قراءة كاملة للكتاب.",
+      "en": "A synthesis based on publisher and author introductions to Working Backwards on Amazon's cultural and product mechanisms; it is not based on a full reading of the book.",
+      "fa": "سنتزی بر اساس معرفی ناشر و نویسندگان از کتاب Working Backwards درباره سازوکارهای فرهنگی و محصولی آمازون؛ این متن حاصل خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "المنتج",
+        "ثقافة المنظمة"
+      ],
+      "en": [
+        "book summary",
+        "product",
+        "organizational culture"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "محصول",
+        "فرهنگ سازمانی"
+      ]
+    },
+    "title": "Working Backwards",
+    "url": "https://www.panmacmillan.com/authors/colin-bryar/working-backwards/9781529033861",
+    "year": "2021"
+  },
+  {
+    "author": "Brian Balfour",
+    "category": "growth",
+    "seoTitle": {
+      "ar": "حلقات النمو من منظور برايان بالفور",
+      "en": "Growth Loops Through Brian Balfour",
+      "fa": "حلقه‌های رشد از نگاه برایان بالفور"
+    },
+    "source": "Brian Balfour — The Universal Growth Loop",
+    "summary": {
+      "ar": "قراءة موجزة في فكرة برايان بالفور عن حلقة يجذب فيها نمو المنتج موارد أقوى، وتتيح تلك الموارد حل مشكلات جديدة وتحقيق نمو لاحق، مع تنبيه إلى إمكان انعكاس الحلقة نفسها.",
+      "en": "A short reading of Brian Balfour on the loop in which product growth attracts stronger resources, and those resources make new problems solvable and further growth possible, with a warning about the same loop reversing.",
+      "fa": "خوانشی کوتاه از یادداشت برایان بالفور درباره حلقه‌ای که در آن رشد محصول، منابع بهتر جذب می‌کند و آن منابع امکان حل مسئله‌های تازه و رشد بعدی را می‌سازند؛ با هشدار درباره برگشت همین حلقه هنگام تخصیص نادرست منابع."
+    },
+    "tags": {
+      "ar": [
+        "حلقات النمو",
+        "نمو المنتج",
+        "تخصيص الموارد"
+      ],
+      "en": [
+        "growth loops",
+        "product growth",
+        "resource allocation"
+      ],
+      "fa": [
+        "حلقه رشد",
+        "رشد محصول",
+        "تخصیص منابع"
+      ]
+    },
+    "title": "Growth Loops",
+    "url": "https://brianbalfour.com/quick-takes/universal-growth-loop",
+    "year": "2020"
+  },
+  {
+    "author": "Kim Scott",
+    "bookTitle": "Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity",
+    "category": "leadership",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Radical Candor لكيم سكوت",
+      "en": "Radical Candor by Kim Scott: A Short Summary",
+      "fa": "خلاصه کتاب Radical Candor از کیم اسکات"
+    },
+    "source": "Radical Candor official book site; St. Martin's Press",
+    "summary": {
+      "ar": "توليف موجز يستند إلى تعريف المؤلفة والناشر بكتاب Radical Candor لكيم سكوت (2017)، وليس قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، حول الجمع بين الاهتمام الشخصي والتحدي المباشر في تغذية القائد الراجعة.",
+      "en": "A short synthesis based on the author and publisher introductions to Kim Scott Radical Candor (2017), not a full reading of the book and with no direct quotations, on joining personal care with direct challenge in leadership feedback.",
+      "fa": "سنتزی کوتاه بر پایه معرفی رسمی نویسنده و ناشر از کتاب Radical Candor کیم اسکات (۲۰۱۷)، نه حاصل خوانش کامل کتاب و بدون نقل‌قول مستقیم؛ درباره پیوند توجه شخصی و چالش مستقیم در بازخورد رهبری."
+    },
+    "tags": {
+      "ar": [
+        "القيادة",
+        "التغذية الراجعة",
+        "ثقافة الفريق"
+      ],
+      "en": [
+        "leadership",
+        "feedback",
+        "team culture"
+      ],
+      "fa": [
+        "رهبری",
+        "بازخورد",
+        "فرهنگ تیمی"
+      ]
+    },
+    "title": "Radical Candor",
+    "url": "https://www.radicalcandor.com/the-book",
+    "year": "2017"
+  },
+  {
+    "author": "Paul Graham",
+    "category": "ideas",
+    "seoTitle": {
+      "ar": "كيف تفكر بنفسك؟ ملخص مقال بول غراهام",
+      "en": "How to Think for Yourself: A Summary of Paul Graham's Essay",
+      "fa": "چطور برای خودمان فکر کنیم؟ خلاصه جستار پل گراهام"
+    },
+    "source": "paulgraham.com",
+    "summary": {
+      "ar": "ملخص أصيل لمقال بول غراهام (نوفمبر ٢٠٢٠) عن سبب حاجة العمل القيّم إلى رؤية مختلفة عن الرأي السائد، وكيفية حماية العقل من ضغط الامتثال.",
+      "en": "An original summary of Paul Graham's November 2020 essay on why valuable work requires seeing differently from received opinion, and how to protect the mind from conformity.",
+      "fa": "خلاصه‌ای اصیل از جستار پل گراهام (نوامبر ۲۰۲۰) درباره اینکه چرا کارهای ارزشمند به دیدنی متفاوت از باور رایج نیاز دارند و چطور می‌توان ذهن را از فشار همرنگی محافظت کرد."
+    },
+    "tags": {
+      "ar": [
+        "التفكير المستقل",
+        "الأفكار",
+        "الامتثال"
+      ],
+      "en": [
+        "independent thinking",
+        "ideas",
+        "conformity"
+      ],
+      "fa": [
+        "تفکر مستقل",
+        "ایده",
+        "همرنگی"
+      ]
+    },
+    "title": "How to Think for Yourself",
+    "url": "https://www.paulgraham.com/think.html",
+    "year": "2020"
+  },
+  {
+    "author": "Brad Feld and Jason Mendelson",
+    "bookTitle": "Venture Deals",
+    "category": "funding",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Venture Deals: قراءة ورقة الشروط دون أوهام",
+      "en": "Venture Deals Book Summary: Reading a Term Sheet Without Illusions",
+      "fa": "خلاصه کتاب Venture Deals: خواندن ترم‌شیت بدون توهم"
+    },
+    "source": "Wiley (fourth edition); authors' site venturedeals.com",
+    "summary": {
+      "ar": "ملخص كتاب «Venture Deals» لبراد فيلد وجيسون مندلسون (الطبعة الرابعة، ٢٠١٩؛ نُشر أولًا عام ٢٠١١)، وهو تركيب من تعريف الناشر والمؤلفين لا قراءة كاملة، وبدون اقتباسات مباشرة.",
+      "en": "A summary of Venture Deals by Brad Feld and Jason Mendelson (fourth edition, 2019; first published 2011), synthesized from publisher and author descriptions rather than a full reading, with no direct quotations.",
+      "fa": "خلاصه کتاب «Venture Deals» اثر برد فلد و جیسون مندلسون (ویرایش چهارم، ۲۰۱۹؛ چاپ نخست ۲۰۱۱)؛ سنتزی بر اساس معرفی ناشر و نویسندگان، نه خوانش کامل کتاب و بدون نقل‌قول مستقیم."
+    },
+    "tags": {
+      "ar": [
+        "جمع التمويل",
+        "ورقة الشروط",
+        "رأس المال المغامر"
+      ],
+      "en": [
+        "fundraising",
+        "term sheet",
+        "venture capital"
+      ],
+      "fa": [
+        "جذب سرمایه",
+        "ترم‌شیت",
+        "سرمایه‌گذاری خطرپذیر"
+      ]
+    },
+    "title": "Venture Deals: Reading a Term Sheet Without Illusions",
+    "url": "https://venturedeals.com",
+    "year": "2019"
+  },
+  {
+    "author": "Rob Fitzpatrick",
+    "bookTitle": "The Mom Test",
+    "category": "product",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب The Mom Test: أسئلة لا يستطيع العملاء تزييفها بأدب",
+      "en": "The Mom Test Book Summary: Questions Customers Cannot Politely Fake",
+      "fa": "خلاصه کتاب The Mom Test: پرسش‌هایی که مشتری نمی‌تواند مؤدبانه جعل کند"
+    },
+    "source": "momtestbook.com (official book site)",
+    "summary": {
+      "ar": "ملخص كتاب «The Mom Test» لروب فيتزباتريك (نُشر أولًا عام ٢٠١٣، وتسجل بعض الفهارس طبعة ٢٠١٤)، وهو تركيب من التعريف الرسمي بالكتاب والمؤلف لا قراءة كاملة، وبدون اقتباسات مباشرة.",
+      "en": "A summary of The Mom Test by Rob Fitzpatrick (first published 2013; some catalogs list a 2014 edition), synthesized from the official book and author descriptions rather than a full reading, with no direct quotations.",
+      "fa": "خلاصه کتاب «The Mom Test» اثر راب فیتزپاتریک (نخستین انتشار ۲۰۱۳؛ برخی فهرست‌ها نسخه ۲۰۱۴ را ثبت کرده‌اند)؛ سنتزی بر اساس معرفی رسمی کتاب و نویسنده، نه خوانش کامل و بدون نقل‌قول مستقیم."
+    },
+    "tags": {
+      "ar": [
+        "مقابلات العملاء",
+        "التحقق من الفكرة",
+        "المنتج"
+      ],
+      "en": [
+        "customer interviews",
+        "idea validation",
+        "product"
+      ],
+      "fa": [
+        "گفت‌وگو با مشتری",
+        "اعتبارسنجی ایده",
+        "محصول"
+      ]
+    },
+    "title": "The Mom Test: Questions Customers Cannot Politely Fake",
+    "url": "https://www.momtestbook.com/",
+    "year": "2013"
+  },
 ];
 
 const articleEssays = {
@@ -8115,6 +8368,337 @@ const articleEssays = {
         "بلا ملاءمة بين المنتج والسوق، السرعة تسرّع الفشل فقط.",
         "أعد تصميم دور المؤسس وعادات الإدارة في كل مرحلة نمو.",
         "في النمو السريع، عالج الحرائق الحاسمة فقط."
+      ]
+    }
+  },
+  "Startup Playbook": {
+    "ar": {
+      "paragraphs": [
+        "كتب سام ألتمان هذا الدليل عام 2015 عبر واي كومبيناتور للمؤسسين الجدد، وجمع فيه نصائح متفرقة في إطار واحد مختصر. يقوم الإطار على أربعة عناصر مترابطة: فكرة واضحة في سوق ذي معنى، وفريق قادر، ومنتج يريده المستخدمون فعلاً، وتنفيذ منضبط.",
+        "في موضوع الفكرة، يشدد ألتمان على إجابة بسيطة عما يُبنى ولمن ولماذا الآن، ويعد السوق جزءاً من الفكرة نفسها من حيث حجمه ونموه ومستقبله. كما يفضل الاختبار المبكر عبر إطلاق محدود أو محاولة بيع على النقاش النظري الطويل.",
+        "أما المنتج الجيد فيبدأ عنده برضا عميق لدى مجموعة صغيرة وحقيقية من المستخدمين، لا بانتباه سطحي من جمهور واسع. ويتحقق ذلك بالحوار المباشر والإطلاق السريع والتحسين المستمر، مع توظيف انتقائي وفريق قادر على حل المشكلات بموارد محدودة.",
+        "رأينا التحريري أن قيمة الدليل في بساطته لا في جدة كل نصيحة على حدة، وأنه خريطة لترتيب الأسئلة أكثر منه وصفة صالحة لكل سوق ومرحلة دون تعديل."
+      ],
+      "takeaways": [
+        "قيّم الفكرة وسوقها معاً.",
+        "رضا مجموعة صغيرة بعمق أهم من انتباه واسع وسطحي.",
+        "التوظيف يشكل جودة التنفيذ منذ البداية.",
+        "التركيز يعني ترك الأعمال قليلة الأثر عمداً."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "Sam Altman's 2015 guide, published through Y Combinator, was written for people new to startups and gathers common advice into one compact frame. Its centre is four connected parts: a clear idea in a meaningful market, a capable team, a product users genuinely want, and disciplined execution.",
+        "On the idea, Altman stresses a plain answer to what is being built, for whom, and why now. The market is part of the idea itself, including its present size, growth, and likely future. Early tests through a limited launch or an attempt to sell are treated as more useful than prolonged theory.",
+        "A strong product, in this account, begins with deep satisfaction among a small but real group of users rather than shallow attention from a large crowd. Direct conversations, fast release, and steady improvement based on actual behaviour are the route toward that outcome, supported by selective hiring and a founding team able to solve problems with limited resources.",
+        "Execution combines focus with intensity: few priorities, measured growth, attention to unit economics, and limited anxiety about competitors. The chief executive's work is framed as setting direction, bringing in and keeping the right people, and securing the resources needed to continue.",
+        "Our editorial take is that the guide's value lies in its simplicity rather than the novelty of each point. It works best as a map for ordering questions, not as a formula that fits every market or stage unchanged."
+      ],
+      "takeaways": [
+        "Judge the idea and its market together.",
+        "Deep satisfaction in a small user group matters more than scattered attention.",
+        "Hiring shapes execution quality from the start.",
+        "Focus means deliberately leaving low-impact work aside."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "راهنمای سم آلتمن، که در سال ۲۰۱۵ از مسیر وای کامبینیتور منتشر شد، برای بنیان‌گذاران تازه‌کار نوشته شده و کوشش می‌کند توصیه‌های پراکنده درباره شروع شرکت را در یک چارچوب فشرده کنار هم بگذارد. محور آن چهار جزء به‌هم‌پیوسته است: ایده‌ای روشن در بازاری معنادار، تیمی توانمند، محصولی که کاربران واقعاً بخواهند و اجرایی منضبط.",
+        "در بخش ایده، تأکید بر پاسخ ساده به این پرسش است که چه چیزی ساخته می‌شود، برای چه کسی و چرا اکنون. آلتمن بازار را جدا از ایده نمی‌بیند؛ اندازه امروز، سرعت رشد و چشم‌انداز آینده بازار بخشی از کیفیت خود ایده است. آزمودن زودهنگام با عرضه محدود یا تلاش برای فروش، از بحث نظری طولانی ارزشمندتر دانسته می‌شود.",
+        "تیم در این چارچوب فقط مجموعه‌ای از مهارت‌ها نیست. پایداری، توان حل مسئله با منابع محدود و شناخت عمیق مسئله از ویژگی‌هایی است که برای بنیان‌گذاران برجسته می‌شود. استخدام نیز باید گزینشی و آهسته باشد، زیرا هر عضو تازه هم فرهنگ و هم سرعت تصمیم‌گیری را تغییر می‌دهد.",
+        "محصول خوب از نظر نویسنده با رضایت عمیق گروهی کوچک اما واقعی از کاربران آغاز می‌شود، نه با جلب توجه سطحی جمعیت بزرگ. گفت‌وگوی مستقیم با کاربران، عرضه سریع و بهبود پیوسته بر اساس رفتار واقعی، راه رسیدن به چنین محصولی معرفی می‌شود.",
+        "در اجرا، تمرکز و شدت عمل در کنار هم قرار می‌گیرند: انتخاب چند اولویت محدود، سنجش رشد، توجه به اقتصاد واحد و پرهیز از وسواس نسبت به رقبا. نقش مدیرعامل نیز تعیین جهت، جذب و حفظ افراد مناسب و تأمین منابع لازم برای ادامه مسیر دانسته می‌شود.",
+        "برداشت تحریریه ما این است که ارزش اصلی این راهنما در سادگی آن است، نه در تازگی تک‌تک توصیه‌ها. خواننده باید آن را نقشه‌ای برای مرتب‌کردن پرسش‌ها بداند، نه دستورالعملی که در هر بازار و هر مرحله‌ای بدون تغییر جواب بدهد."
+      ],
+      "takeaways": [
+        "ایده و بازار را جدا از هم ارزیابی نکنید.",
+        "رضایت عمیق گروهی کوچک از کاربران، نشانه‌ای مهم‌تر از توجه پراکنده است.",
+        "تیم و استخدام، کیفیت اجرا را از همان ابتدا شکل می‌دهند.",
+        "تمرکز یعنی کنار گذاشتن آگاهانه کارهای کم‌اثر.",
+        "رشد و اقتصاد واحد باید هم‌زمان دیده شوند."
+      ]
+    }
+  },
+  "Working Backwards": {
+    "ar": {
+      "paragraphs": [
+        "تنبيه حول التغطية: هذا تركيب أصيل مبني على تقديم الناشر والمؤلفين للكتاب، لا على قراءة كاملة له، ولا يتضمن أي اقتباس مباشر. صدر كتاب Working Backwards لكولين براير وبيل كار عام 2021، ويستند إلى خبرتهما الطويلة في أمازون لشرح ثقافة الشركة وطرق عملها.",
+        "يؤكد تقديم الناشر أن نجاح أمازون لا يُنسب إلى عبقرية قائد واحد، بل إلى مجموعة مبادئ وآليات واضحة وقابلة للتكرار، منها مبادئ القيادة والتركيز على العميل والتفكير طويل الأمد والرغبة في الابتكار والتميز التشغيلي.",
+        "في عمل المنتج، الفكرة المحورية هي البدء من تجربة العميل المرغوبة ثم العودة إلى قرارات اليوم. وترافقها آليات تنظيمية مثل حماية مستوى التوظيف، ومسؤولية واضحة ومركزة عن كل مبادرة، وكتابة سرد تحليلي، وقياس مؤشرات المدخلات إلى جانب النتائج النهائية.",
+        "رأينا التحريري أن الدرس القابل للنقل ليس تقليد مظهر أمازون، بل اختيار آليات بسيطة قليلة وتعريفها بدقة وتطبيقها باستمرار بما يناسب حجم كل منظمة وسوقها وثقافتها."
+      ],
+      "takeaways": [
+        "ابدأ من تجربة العميل المرغوبة واعمل بالعكس.",
+        "المبادئ الثقافية محدودة الأثر دون آليات تنفيذ.",
+        "امنح كل مبادرة مسؤولية واضحة ومركزة.",
+        "قس مؤشرات المدخلات القابلة للتحكم إلى جانب النتائج."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "A note on coverage: this is an original synthesis based on publisher and author introductions to the book, not on a full reading of it, and it contains no direct quotations. Working Backwards by Colin Bryar and Bill Carr was published in 2021 and draws on the authors' long experience as Amazon executives to explain the company's culture and ways of working.",
+        "The publisher's introduction stresses that Amazon's success is not attributed to a single leader's genius, but to a set of clear, repeatable principles and mechanisms. Leadership principles, customer focus, long-term thinking, eagerness to invent, and operational excellence are presented as cultural foundations.",
+        "For product work, the central idea is in the title: start from the desired customer experience and work backwards to present decisions. That approach forces a team to clarify the outcome a user should experience before internal constraints dominate the discussion, then plan the path to build it.",
+        "Organizational mechanisms also feature prominently in the introduced account, including a quality-guarding role in hiring, clear single-threaded ownership of initiatives, analytical narratives rather than reliance on slides alone, and input metrics alongside final outputs. Examples such as Kindle, Prime, and Amazon Web Services are used by the publisher to show these mechanisms in action.",
+        "Our editorial take is that the transferable lesson is not copying Amazon's surface, but choosing a few simple mechanisms, defining them precisely, and applying them consistently. Each organization should test them against its own size, market, and culture."
+      ],
+      "takeaways": [
+        "Start from the desired customer experience and work backwards.",
+        "Cultural principles have limited effect without operating mechanisms.",
+        "Give each initiative clear, focused ownership.",
+        "Measure controllable input metrics alongside final outcomes."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "درباره پوشش منابع: این متن سنتزی اصیل بر اساس معرفی ناشر و نویسندگان کتاب است، نه حاصل خوانش کامل آن، و هیچ نقل‌قول مستقیمی در آن نیامده است. کتاب Working Backwards نوشته کالین برایر و بیل کار در سال ۲۰۲۱ منتشر شد و تجربه دو مدیر باسابقه آمازون را مبنای توضیح فرهنگ و شیوه کار آن شرکت قرار می‌دهد.",
+        "معرفی ناشر بر این نکته تأکید دارد که موفقیت آمازون فقط به نبوغ یک رهبر نسبت داده نمی‌شود، بلکه به مجموعه‌ای از اصول و سازوکارهای روشن و تکرارپذیر پیوند می‌خورد. اصول رهبری، توجه به مشتری، نگاه بلندمدت، میل به نوآوری و تعالی عملیاتی در این معرفی به‌عنوان پایه‌های فرهنگی برجسته می‌شوند.",
+        "در حوزه محصول، ایده محوری کتاب از عنوان آن پیداست: حرکت وارونه از تجربه مطلوب مشتری به سوی تصمیم‌های امروز. چنین رویکردی تیم را وادار می‌کند پیش از درگیرشدن با محدودیت‌های داخلی، نتیجه‌ای را که کاربر باید تجربه کند روشن کند و سپس مسیر ساخت را از همان نقطه بچیند.",
+        "سازوکارهای سازمانی نیز بخش مهمی از روایت معرفی‌شده‌اند؛ از جمله فرایند استخدام با نقش نگهبان سطح کیفی، مسئولیت روشن و متمرکز برای هر ابتکار، نوشتن روایت‌های تحلیلی به‌جای اتکای صرف به اسلاید و سنجش شاخص‌های ورودی به‌جای تمرکز تنها بر خروجی نهایی. نمونه‌هایی مانند کیندل، پرایم و خدمات ابری آمازون در معرفی ناشر برای نشان‌دادن کاربرد این سازوکارها آمده‌اند.",
+        "برداشت تحریریه ما این است که نکته قابل انتقال کتاب، تقلید از ظاهر آمازون نیست؛ انتخاب چند سازوکار ساده، تعریف دقیق آن‌ها و اجرای پیوسته‌شان است. هر سازمانی باید این سازوکارها را با اندازه، بازار و فرهنگ خودش بسنجد و از کپی‌کردن بی‌تغییر پرهیز کند."
+      ],
+      "takeaways": [
+        "از تجربه مطلوب مشتری شروع کنید و به عقب برگردید.",
+        "اصول فرهنگی بدون سازوکار اجرایی اثر محدودی دارند.",
+        "برای هر ابتکار، مسئولیت روشن و متمرکز تعیین کنید.",
+        "شاخص‌های ورودی قابل‌کنترل را کنار نتایج نهایی بسنجید.",
+        "سازوکارها را با زمینه سازمان خودتان سازگار کنید."
+      ]
+    }
+  },
+  "Growth Loops": {
+    "ar": {
+      "paragraphs": [
+        "في مقال The Universal Growth Loop المنشور على موقعه الشخصي عام 2020، يصف برايان بالفور حلقة تغذية راجعة يراها خلف نمو شركات كثيرة. فنمو المنتج يجذب موارد أكثر وأفضل، من رأس المال إلى الكفاءات، وتسمح تلك الموارد بحل مشكلات جديدة مهمة قد تصنع موجة النمو التالية.",
+        "قيمة هذا الإطار تشخيصية؛ فالزخم يضعف لا عند نقص الجهد فقط، بل عند انكسار إحدى حلقات النظام: حين لا يتحول النمو إلى الموارد الصحيحة، أو يوظف الأشخاص غير المناسبين، أو تتوزع الموارد على مشروعات لا تعود إلى النمو.",
+        "يدعو بالفور أيضا إلى تخيل الحلقة في دورات مستقبلية والعودة منها إلى قرارات اليوم، لأن التوظيف وجمع رأس المال والرهانات الجديدة تحتاج إلى وقت. كما يحذر من أن النظام ذاته قد ينعكس، فتؤدي إساءة التخصيص إلى تباطؤ النمو وصعوبة جذب الموارد الجيدة.",
+        "قراءة تحريرية: السؤال العملي هو ما المورد الذي يصنعه نمو اليوم، وما المشكلة التالية التي سيحلها هذا المورد. إذا غاب الجوابان، فقد يكون النمو زخما لم يتصل بعد بدورته المقبلة."
+      ],
+      "takeaways": [
+        "انظر إلى النمو بوصفه حلقة تغذية راجعة لا تكتيكات منفصلة.",
+        "حوّل النمو إلى موارد أفضل، ولا سيما الأشخاص المناسبين.",
+        "إساءة تخصيص الموارد قد تعكس الحلقة وتضاعف التراجع.",
+        "خطط للدورات المقبلة مبكرا لأن تأمين الموارد يستغرق وقتا."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "In The Universal Growth Loop, published on his own site in 2020, Brian Balfour describes a feedback cycle he sees behind many companies. Product growth attracts more and better resources, from capital to people, and those resources let the company solve new, meaningful problems that can produce the next round of growth.",
+        "The value of the frame is diagnostic. Momentum fades not only when effort drops, but when a link in the loop breaks: growth is not converted into the right resources, the wrong people are hired, or resources are spread across projects that do not lead back to growth.",
+        "Balfour also argues for playing the loop forward. Because hiring, fundraising, and new bets take time, a team should imagine several future cycles and work backward to what must start now. Planning only for the current quarter can leave a company without options when it most needs them.",
+        "The same self-reinforcing system can run in reverse. Misallocated resources flatten growth, flat growth makes strong resources harder to attract, and that scarcity makes both current work and new problem-solving harder. His remedy is a reset: concentrate effort again, even if that means cutting initiatives.",
+        "Editorial take: the useful test is concrete. What resource does today's growth create, and which next problem will that resource solve? If neither answer is clear, growth may be momentum that has not yet connected to its next cycle."
+      ],
+      "takeaways": [
+        "Treat growth as a feedback loop, not isolated tactics.",
+        "Convert growth into better resources, especially the right people.",
+        "Misallocation can reverse the loop and compound decline.",
+        "Plan future cycles early because resources take time to secure."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "برایان بالفور در یادداشت The Universal Growth Loop که در سال ۲۰۲۰ در سایت شخصی او منتشر شد، به حلقه‌ای اشاره می‌کند که به باور او در پس بسیاری از مسیرهای رشد شرکت‌ها حضور دارد. این متن خلاصه‌ای اصیل و کوتاه از همان یادداشت است، نه بازنشر آن.",
+        "سازوکار حلقه ساده است: محصول رشد می‌کند، این رشد منابع بیشتری و باکیفیت‌تری، از سرمایه تا نیروی انسانی، جذب می‌کند و آن منابع به شرکت امکان می‌دهند مسئله‌های مهم تازه‌ای را حل کند؛ حل آن مسئله‌ها نیز می‌تواند موج بعدی رشد را بسازد. ارزش این نگاه در دیدن رشد به‌صورت یک نظام بازخوردی است، نه مجموعه‌ای از اقدام‌های جدا از هم.",
+        "از همین‌جا می‌توان فهمید چرا بعضی شرکت‌ها شتاب خود را از دست می‌دهند. اگر رشد به جذب منابع مناسب تبدیل نشود، اگر آدم‌های درست به تیم نیایند، یا اگر منابع به پروژه‌هایی بروند که به رشد تازه نمی‌رسند، حلقه ضعیف می‌شود. مسئله فقط کمبود تلاش نیست؛ گسست در یکی از پیوندهای حلقه است.",
+        "بالفور همچنین بر جلو بردن ذهنی حلقه تأکید می‌کند: باید چند چرخه آینده را تصور کرد و از آنجا به تصمیم‌های امروز برگشت. چون استخدام و تأمین سرمایه زمان می‌برند و شرط‌بندی‌های تازه نیز یک‌شبه به نتیجه نمی‌رسند، شرکتی که فقط به نیاز همین فصل نگاه کند ممکن است وقتی به منابع و گزینه‌های تازه احتیاج دارد، دست خالی بماند.",
+        "نکته هشداردهنده متن این است که نظام‌های خودتقویت‌کننده در جهت عکس هم کار می‌کنند. تخصیص نادرست منابع رشد را کند می‌کند، رشد کند جذب منابع خوب را دشوارتر می‌سازد و این دشواری نگهداشت کارهای جاری و گشودن مسیرهای تازه را هم‌زمان سخت می‌کند. در چنین وضعی، بالفور از بازتنظیم حلقه سخن می‌گوید؛ یعنی تمرکز دوباره نیروها، حتی اگر در کوتاه‌مدت به معنای کنار گذاشتن برخی کارها باشد.",
+        "برداشت تحریریه: پرسش عملی برای هر تیم این است که رشد امروز دقیقاً چه منبعی می‌سازد و آن منبع قرار است کدام مسئله بعدی را حل کند. اگر پاسخ این دو پرسش روشن نباشد، عدد رشد به‌تنهایی نشانه سلامت نظام نیست؛ شاید فقط نشانه شتابی باشد که هنوز به چرخه بعدی وصل نشده است."
+      ],
+      "takeaways": [
+        "رشد پایدار را به‌صورت حلقه بازخوردی ببینید، نه اقدام‌های پراکنده.",
+        "رشد باید به منابع بهتر، به‌ویژه آدم‌های درست، تبدیل شود.",
+        "تخصیص منابع به پروژه‌های بی‌ربط با رشد، حلقه را معکوس می‌کند.",
+        "برای چرخه‌های آینده از امروز برنامه بریزید، چون جذب منابع زمان می‌برد.",
+        "هنگام افت شتاب، تمرکز دوباره بر چند اولویت می‌تواند بر ادامه همه کارها مقدم باشد."
+      ]
+    }
+  },
+  "Radical Candor": {
+    "ar": {
+      "paragraphs": [
+        "هذا توليف موجز يستند إلى تعريف المؤلفة والناشر بكتاب Radical Candor لكيم سكوت، الصادر أول مرة عام 2017. وهو ليس نتيجة قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، بل خريطة مختصرة للفكرة المقدمة رسميا.",
+        "يقوم الإطار المركزي على الجمع بين الاهتمام الشخصي بالناس وتحديهم مباشرة. فالقائد مطالب بأن يهتم بنمو كل فرد وظروفه، وأن يطرح المشكلات بوضوح وفي وقتها حين لا يسير العمل جيدا، ولا يكفي أحد السلوكين وحده.",
+        "وتقابل التعريفات الرسمية هذا التوازن بثلاثة إخفاقات مألوفة: اهتمام بلا تحد يتحول إلى صمت لطيف يترك المشكلة، وتحد بلا اهتمام يصبح قسوة تضر بالثقة، وغيابهما معا يجعل التواصل حذرا وسياسيا. كما تشمل التغذية الراجعة الثناء الدقيق وطلب النقد والتوجيه المساعد على النمو.",
+        "قراءة تحريرية: القيمة العملية هي التعامل مع الصراحة بوصفها مهارة قابلة للتدريب لا سمة ثابتة. وقبل أي حوار صعب يمكن سؤال النفس هل الاهتمام ظاهر للطرف الآخر، وهل النقطة الأساسية واضحة بما يكفي للتصرف بناء عليها."
+      ],
+      "takeaways": [
+        "الاهتمام الشخصي والتحدي المباشر يجب أن يجتمعا.",
+        "الصمت اللطيف يترك المشكلات، والحدة بلا اهتمام تكسر الثقة.",
+        "تشمل التغذية الراجعة الثناء الدقيق وطلب النقد.",
+        "يستند هذا الملخص إلى التعريفات الرسمية لا إلى قراءة كاملة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short synthesis based on the author and publisher introductions to Kim Scott Radical Candor, first published in 2017. It is not based on a full reading of the book and contains no direct quotations, so it should be read as a compact map of the presented idea rather than a substitute for the book.",
+        "The central framework joins two behaviors: caring personally about people and challenging them directly. A leader is expected both to care about each person's growth and situation, and to raise problems clearly and promptly when work is not going well. Either behavior on its own is insufficient.",
+        "Official introductions contrast that balance with three familiar failures. Care without challenge can become kind silence that leaves problems untouched; challenge without care turns abrasive and damages trust; neither produces guarded, political communication. The framework labels these ruinous empathy, obnoxious aggression, and manipulative insincerity.",
+        "Feedback in this view is broader than criticism. It includes specific praise, inviting criticism of one's own leadership, and guidance that helps people grow, within a culture where a cohesive team can achieve results it is proud of without losing its humanity.",
+        "Editorial take: the practical value is treating candor as a trainable skill rather than a fixed trait. Before a hard conversation, a team can ask whether care is visible to the other person and whether the main point is clear enough to act on."
+      ],
+      "takeaways": [
+        "Personal care and direct challenge belong together.",
+        "Kind silence leaves problems unsolved; careless bluntness breaks trust.",
+        "Feedback includes specific praise and inviting criticism.",
+        "This summary rests on official introductions, not a full reading."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن سنتزی کوتاه بر پایه معرفی رسمی نویسنده و ناشر از کتاب Radical Candor اثر کیم اسکات است که نخستین بار در سال ۲۰۱۷ منتشر شد؛ حاصل خوانش کامل کتاب نیست و هیچ نقل‌قول مستقیمی در آن نیامده است. بنابراین آنچه در ادامه می‌آید نقشه‌ای فشرده از ایده مرکزی معرفی‌شده است، نه جایگزین خود کتاب.",
+        "ایده مرکزی چارچوب اسکات پیوند دو رفتار است: توجه واقعی به انسان‌ها و چالش مستقیم و روشن. رهبر هم باید برای رشد و وضعیت افرادش اهمیت قائل شود و هم وقتی کاری درست پیش نمی‌رود، آن را بی‌پرده و به‌موقع مطرح کند. هیچ‌کدام از این دو به‌تنهایی کافی نیست.",
+        "معرفی‌های رسمی کتاب سه لغزش آشنا را در برابر این نقطه تعادل می‌گذارند. توجه بدون چالش می‌تواند به سکوت مهربانانه‌ای بدل شود که مسئله را حل نمی‌کند؛ چالش بدون توجه به تندی و آسیب به رابطه می‌انجامد؛ و نبود هر دو، گفت‌وگو را به احتیاط و پنهان‌کاری سیاسی نزدیک می‌کند. نام‌های چارچوب برای این وضعیت‌ها به ترتیب همدلی ویرانگر، پرخاشگری زننده و ناصداقتی دست‌کارانه است.",
+        "در این نگاه، بازخورد فقط نقد نیست؛ ستایش دقیق، درخواست نقد از دیگران و راهنمایی‌ای که به رشد فرد کمک کند نیز بخشی از آن است. مدیر مسئول ساختن فرهنگی است که در آن گفتن و شنیدن حقیقت کاری عادی شود، تیم منسجم بماند و نتیجه‌ای به دست آید که اعضا به آن افتخار کنند.",
+        "نکته مهم دیگر، انسانی ماندن رهبری است. صراحت در این چارچوب مجوز بی‌ملاحظگی نیست؛ برعکس، قرار است اعتماد بسازد تا حرف دشوار شنیده شود و به اصلاح بینجامد. به همین دلیل کیفیت رابطه، زمان‌بندی و وضوح پیام از خود پیام جدا نیستند.",
+        "برداشت تحریریه: ارزش عملی این چارچوب در تبدیل صراحت به مهارتی تمرین‌پذیر است، نه ویژگی شخصیتی ثابت. تیم می‌تواند پیش از هر گفت‌وگوی دشوار دو پرسش بپرسد: آیا توجه ما به طرف مقابل برای او محسوس است و آیا نکته اصلی را آن‌قدر روشن گفته‌ایم که قابل اقدام باشد؟"
+      ],
+      "takeaways": [
+        "توجه شخصی و چالش مستقیم باید هم‌زمان حضور داشته باشند.",
+        "مهربانیِ بی‌صراحت مسئله را حل نمی‌کند و تندیِ بی‌توجه اعتماد را می‌شکند.",
+        "بازخورد شامل ستایش دقیق و درخواست نقد نیز می‌شود.",
+        "هدف صراحت ساختن اعتماد و اصلاح است، نه نمایش قدرت.",
+        "این خلاصه بر معرفی رسمی نویسنده و ناشر تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "How to Think for Yourself": {
+    "ar": {
+      "paragraphs": [
+        "يرى بول غراهام في مقاله الصادر في نوفمبر ٢٠٢٠ أن الصواب وحده لا يكفي في بعض الأعمال؛ إذ يجب أن تكون الفكرة صائبة وجديدة معًا. فمن يكرر ما يعرفه الجميع لا يصنع ميزة، والقيمة تأتي من ملاحظة ما فات الآخرين، وهذا يتطلب تفكيرًا مستقلًا عن المحيط.",
+        "ويلاحظ غراهام أن الناس يخطئون عادة في تقدير موقعهم بين الامتثال والاستقلال، فقد يشعر المرء بالاستقلال بينما يختلف في أمور هامشية ويردد رأي بيئته في الأمور الجوهرية. لذلك لا يُقاس الاستقلال بالشعور، بل بالمواضع التي يبتعد فيها الشخص فعلًا عن الجماعة.",
+        "ويقترح عادات عملية: تقليل التعرض للآراء السائدة، ومصاحبة المستقلين في تفكيرهم، والفضول تجاه الأفكار التي تبدو غريبة أولًا، مع الفصل بين التفكير والتصريح حتى يبقى للعقل فضاء خاص لاختبار الأفكار الخام.",
+        "رأي تحريري: الدرس العملي الأهم اليوم هو سؤال بسيط قبل قبول أي إجماع في العمل: من أين جاء هذا الاعتقاد، وما الدليل الذي سيظهر لو كان عكسه صحيحًا؟ هذا التطبيق منّا وليس ادعاءً من غراهام."
+      ],
+      "takeaways": [
+        "الفكرة القيّمة صائبة وجديدة معًا، لا صائبة فقط.",
+        "الشعور بالاستقلال غير موثوق؛ المهم هو الابتعاد الفعلي عن الإجماع.",
+        "مصاحبة المستقلين تقوّي التفكير المستقل.",
+        "رأي تحريري: تتبّع مصدر الاعتقاد السائد تطبيق عملي لفكرة المقال."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "In his November 2020 essay, Paul Graham argues that in some kinds of work being correct is not enough; an idea must be both correct and new. A scientist, investor, or founder who only repeats what everyone already knows creates no advantage. Value comes from noticing something others have missed, and that requires thinking independently of one's peers.",
+        "Graham observes that people usually misjudge where they sit on the spectrum between conformity and independence. Someone may feel independent while differing only on minor topics and echoing their environment on everything central. Self-perception is therefore a poor measure; what matters is where a person actually departs from the crowd.",
+        "He suggests practical habits: exposing oneself less to received opinion, spending time with independent-minded people, and staying curious about ideas that initially look odd or wrong. He also separates thinking from speaking, so the mind keeps a private space to test raw ideas without turning each one into a public position.",
+        "Editorial take: the essay's most usable lesson today is a simple check before accepting a consensus view at work — ask where the belief came from and what evidence would appear if the opposite were true. That application is ours, not Graham's claim, and it matters most where early consensus can quietly erase an opportunity."
+      ],
+      "takeaways": [
+        "Valuable ideas must be correct and novel, not merely correct.",
+        "Feeling independent is unreliable; actual departures from consensus count.",
+        "Independent-minded company strengthens independent thought.",
+        "Editorial take: tracing where a consensus belief came from is a practical way to apply the essay."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "پل گراهام در جستار «چطور برای خودمان فکر کنیم» (نوامبر ۲۰۲۰) از این مشاهده شروع می‌کند که در برخی کارها، درست بودن به‌تنهایی کافی نیست؛ ایده باید هم درست باشد و هم تازه. دانشمند، سرمایه‌گذار یا بنیان‌گذاری که همان چیزی را می‌گوید که همه می‌دانند، مزیت خاصی نمی‌سازد. ارزش از جایی می‌آید که کسی چیزی را ببیند که دیگران هنوز ندیده‌اند و آن دیدن، به استقلال فکری نیاز دارد.",
+        "نکته مهم گراهام این است که بیشتر آدم‌ها جایگاه خودشان را روی طیف همرنگی و استقلال اشتباه حدس می‌زنند. کسی که خودش را مستقل می‌داند ممکن است فقط در چند موضوع حاشیه‌ای متفاوت باشد، در حالی که در باورهای اصلی دقیقاً همان چیزی را تکرار می‌کند که محیطش به او آموخته است. به همین دلیل، سنجش استقلال با احساس درونی قابل اعتماد نیست؛ باید دید فرد در عمل کجاها از جمع فاصله گرفته است.",
+        "گراهام چند عادت عملی پیشنهاد می‌کند: کمتر در معرض باورهای رایج قرار گرفتن، معاشرت با آدم‌های مستقل‌فکر، و کنجکاوی نسبت به ایده‌هایی که در نگاه اول عجیب یا نادرست به نظر می‌رسند. او همچنین بر جدایی میان فکر کردن و گفتن تأکید دارد؛ ذهن باید جایی امن برای آزمودن ایده‌های خام داشته باشد، بدون اینکه هر فکری بلافاصله به موضع‌گیری عمومی تبدیل شود.",
+        "از نگاه نویسنده، کنجکاوی موتور اصلی این استقلال است. آدمی که واقعاً می‌خواهد بداند چه چیزی درست است، کمتر نگران آن است که پاسخش با نظر جمع یکی باشد یا نه. در مقابل، کسی که بیشتر دنبال تأیید اجتماعی است، ناخودآگاه پاسخ‌هایی را انتخاب می‌کند که برایش هزینه اجتماعی نداشته باشند.",
+        "برداشت تحریریه: ارزش این جستار برای خواننده امروز در یک تمرین ساده است؛ پیش از پذیرفتن هر باور رایج در حوزه کاری خود بپرسیم این باور از کجا آمده و اگر برعکسش درست بود، چه نشانه‌ای می‌دیدیم. این پرسش، ادعای گراهام نیست، بلکه کاربردی است که از ایده او می‌توان ساخت؛ کاربردی که به‌ویژه در تصمیم‌های محصول و سرمایه‌گذاری، جایی که اجماع زودهنگام می‌تواند فرصت را از بین ببرد، معنا پیدا می‌کند."
+      ],
+      "takeaways": [
+        "در کارهای خلاقانه، ایده باید هم درست باشد و هم تازه؛ تکرار دانسته‌های جمع مزیت نمی‌سازد.",
+        "احساس استقلال فکری معیار قابل اعتمادی نیست؛ رفتار واقعی در برابر باور رایج مهم است.",
+        "محیط و هم‌نشینان مستقل‌فکر، استقلال ذهنی را تقویت می‌کنند.",
+        "جدا نگه داشتن فضای فکر از فضای اعلام موضع، امکان آزمودن ایده‌های خام را حفظ می‌کند.",
+        "برداشت تحریریه: پرسش از منشأ باورهای رایج، تمرینی عملی برای به‌کارگیری ایده جستار است."
+      ]
+    }
+  },
+  "Venture Deals: Reading a Term Sheet Without Illusions": {
+    "ar": {
+      "paragraphs": [
+        "ملاحظة عن المصادر: هذا النص تركيب من تعريف الناشر والمؤلفين بكتاب «Venture Deals»، لا قراءة كاملة له، ولا يتضمن اقتباسات مباشرة. صدر الكتاب أولًا عام ٢٠١١، وصدرت طبعته الرابعة عن دار وايلي عام ٢٠١٩، وموقع المؤلفين الرسمي للمواد الإضافية هو venturedeals.com.",
+        "يهدف الكتاب، كما يقدمه براد فيلد وجيسون مندلسون، إلى جعل التمويل المغامر شفافًا للمؤسسين، فيبدأ بالأطراف — المؤسس والمستثمر والمحامي وغيرهم — الذين لا تتطابق حوافزهم دائمًا، ويعتبر فهم هذه الحوافز جزءًا من فهم أي صفقة.",
+        "ومحور الكتاب هو ورقة الشروط التي تحدد شروط الاستثمار الرئيسية قبل العقود النهائية، وتنقسم شروطها إلى اقتصادية كالتقييم وتقسيم العوائد عند الخروج، ورقابية كتشكيل مجلس الإدارة وحق النقض على القرارات الكبرى، ما يعني أن رقم التقييم وحده لا يحدد مصير المؤسس.",
+        "رأي تحريري: أهم تحول يقدمه الكتاب للمؤسس الجديد هو تغيير السؤال من مقدار التقييم إلى من يحصل على ماذا ومن يقرر في سيناريوهات الخروج المختلفة، وهذا رأينا لا ادعاء مباشر من المؤلفين، ولا يغني هذا الملخص عن المشورة المهنية."
+      ],
+      "takeaways": [
+        "هذا الملخص تركيب من تعريف الناشر والمؤلفين لا قراءة كاملة؛ الطبعة الرابعة ٢٠١٩ والأولى ٢٠١١.",
+        "ورقة الشروط قلب الصفقة، وشروطها اقتصادية ورقابية.",
+        "التقييم وحده لا يكفي؛ شروط الرقابة وعوائد الخروج لا تقل أهمية.",
+        "رأي تحريري: اسأل من يحصل على ماذا ومن يقرر، لا عن رقم التقييم فقط."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "A note on sources: this piece is a synthesis based on the publisher's and authors' descriptions of Venture Deals, not a full reading of the book, and it contains no direct quotations. The book first appeared in 2011; its fourth edition was published by Wiley in 2019, and the authors' official site for supplementary material is venturedeals.com.",
+        "As Brad Feld and Jason Mendelson present it, the book aims to make venture financing transparent for founders. It starts with the players — founder, investor, lawyer, and others — whose incentives are not always aligned, and treats understanding those incentives as part of understanding any deal.",
+        "The center of the book is the term sheet, the document that sets the main investment terms before final contracts. Its description highlights two families of terms: economic terms, such as valuation and how proceeds are divided at exit, and control terms, such as board composition and veto rights over major decisions. The implication is that the valuation number alone does not determine a founder's outcome.",
+        "Other topics in the book's presentation include the capitalization table, convertible debt, crowdfunding, how venture funds work, negotiation tactics, and how financing differs across company stages, along with letters of intent and basic legal matters every founder should know.",
+        "Editorial take: for a first-time founder, the book's most useful shift may be changing the question from how high the valuation is to who receives what, and who decides, under different exit scenarios. That is our reading, not a direct claim by the authors, and local legal and financial conditions vary, so this summary is no substitute for professional advice."
+      ],
+      "takeaways": [
+        "This summary synthesizes publisher and author descriptions, not a full reading; fourth edition 2019, first published 2011.",
+        "The term sheet is the heart of a venture deal, split into economic and control terms.",
+        "Valuation alone is not enough; control terms and exit proceeds matter as much.",
+        "Editorial take: ask who gets what and who decides in each scenario, not only what the valuation is."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "درباره پوشش منابع این نوشته صادق باشیم: این متن سنتزی است بر اساس معرفی ناشر (وایلی) و توضیحات نویسندگان درباره کتاب «Venture Deals»، نه نتیجه خوانش کامل کتاب، و هیچ نقل‌قول مستقیمی از آن ندارد. کتاب نخستین بار در سال ۲۰۱۱ منتشر شد و ویرایش چهارم آن در سال ۲۰۱۹ به چاپ رسید؛ نشانی رسمی نویسندگان برای منابع تکمیلی venturedeals.com است.",
+        "ایده مرکزی کتاب، چنان‌که ناشر و نویسندگان معرفی می‌کنند، شفاف کردن زبان و سازوکار تأمین مالی خطرپذیر برای بنیان‌گذاران است. برد فلد و جیسون مندلسون، هر دو از چهره‌های باسابقه سرمایه‌گذاری خطرپذیر، ساختار یک معامله را از بازیگرانش شروع می‌کنند: بنیان‌گذار، سرمایه‌گذار، وکیل و دیگر طرف‌هایی که انگیزه‌هایشان همیشه هم‌جهت نیست و شناخت همین انگیزه‌ها بخشی از فهم معامله است.",
+        "محور کتاب ترم‌شیت است؛ سندی که شرایط اصلی سرمایه‌گذاری را پیش از قراردادهای نهایی مشخص می‌کند. معرفی کتاب بر دو دسته شرط تأکید دارد: شروط اقتصادی، مانند ارزش‌گذاری و نحوه تقسیم عواید هنگام خروج، و شروط کنترلی، مانند ترکیب هیئت‌مدیره و حق وتو بر تصمیم‌های مهم. پیام ضمنی این تقسیم‌بندی روشن است: عدد ارزش‌گذاری به‌تنهایی سرنوشت بنیان‌گذار را تعیین نمی‌کند و شروط کنترلی می‌توانند به همان اندازه مهم باشند.",
+        "موضوعات دیگری که در معرفی و فهرست کتاب دیده می‌شود شامل جدول سهام‌داران، بدهی قابل تبدیل، تأمین مالی جمعی، نحوه کار صندوق‌های خطرپذیر، تاکتیک‌های مذاکره و تفاوت تأمین مالی در مراحل مختلف رشد شرکت است. کتاب همچنین به نامه‌های قصد و دلیل وجود ترم‌شیت می‌پردازد و نکات حقوقی پایه‌ای را که هر بنیان‌گذار باید بداند مرور می‌کند.",
+        "برداشت تحریریه: برای بنیان‌گذاری که نخستین بار با ترم‌شیت روبه‌رو می‌شود، مهم‌ترین کاربرد این کتاب شاید تغییر پرسش باشد؛ به جای تمرکز صرف بر اینکه ارزش‌گذاری چقدر است، بپرسد در سناریوهای مختلف خروج چه کسی چقدر می‌گیرد و چه کسی حق تصمیم‌گیری دارد. این برداشت ماست و نباید به‌عنوان ادعای مستقیم نویسندگان خوانده شود؛ همچنین شرایط حقوقی و مالی هر کشور متفاوت است و این خلاصه جای مشاوره تخصصی را نمی‌گیرد."
+      ],
+      "takeaways": [
+        "این خلاصه سنتزی از معرفی ناشر و نویسندگان است، نه خوانش کامل کتاب؛ ویرایش چهارم در ۲۰۱۹ و چاپ نخست در ۲۰۱۱ منتشر شده است.",
+        "ترم‌شیت قلب معامله خطرپذیر است و شروط آن به اقتصادی و کنترلی تقسیم می‌شوند.",
+        "ارزش‌گذاری به‌تنهایی کافی نیست؛ شروط کنترلی و نحوه تقسیم عواید خروج سرنوشت‌سازند.",
+        "شناخت انگیزه همه بازیگران معامله، بخشی از فهم خود معامله است.",
+        "برداشت تحریریه: پرسش درست، سهم و حق تصمیم‌گیری در سناریوهای مختلف است، نه فقط عدد ارزش‌گذاری."
+      ]
+    }
+  },
+  "The Mom Test: Questions Customers Cannot Politely Fake": {
+    "ar": {
+      "paragraphs": [
+        "ملاحظة عن المصادر: هذا النص تركيب من التعريف الرسمي بالكتاب والمؤلف في momtestbook.com، لا قراءة كاملة له، ولا يتضمن اقتباسات مباشرة. نُشر كتاب «The Mom Test» لروب فيتزباتريك أولًا عام ٢٠١٣، بينما تسجل بعض الفهارس طبعة عام ٢٠١٤.",
+        "المشكلة التي يعالجها الكتاب مألوفة: حين نسأل الناس عن فكرتنا يجيب معظمهم بأدب وإيجابية، وهذه الإجابات ليست بيانات موثوقة، فقد يشجعنا حتى المقربون بما لا يطابق سلوكهم الفعلي عند الشراء، لذا تعتمد جودة الحوار مع العميل على جودة الأسئلة.",
+        "ومنهج الكتاب، كما يقدمه تعريفه الرسمي، هو السؤال عن حياة العميل وسلوكه الماضي بدل رأيه في المستقبل: ماذا فعل آخر مرة واجه فيها المشكلة، وكيف يحلها الآن، وكم تكلفه وقتًا أو مالًا، فالسلوك الماضي لا يمكن تزييفه بأدب.",
+        "رأي تحريري: تتجاوز هذه الطريقة الشركات الناشئة؛ ففي أي موضع نطلب فيه تغذية راجعة، يكون السؤال عن السلوك الماضي الحقيقي أصدق من السؤال عن النية المستقبلية، وهذا التوسيع رأينا لا ادعاء مباشر من المؤلف."
+      ],
+      "takeaways": [
+        "هذا الملخص تركيب من التعريف الرسمي لا قراءة كاملة؛ نُشر أولًا عام ٢٠١٣ وتسجل بعض الفهارس طبعة ٢٠١٤.",
+        "الموافقة المهذبة ليست بيانات؛ السلوك الماضي أصدق من وعود المستقبل.",
+        "اسأل عن مشكلة العميل وحلّه الحالي، لا عن رأيه في فكرتك.",
+        "رأي تحريري: تخفض الطريقة كلفة الخطأ قبل البناء في أي سياق للتغذية الراجعة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "A note on sources: this piece is a synthesis based on the official book and author descriptions at momtestbook.com, not a full reading of the book, and it contains no direct quotations. The Mom Test by Rob Fitzpatrick was first published in 2013, while some catalogs list a 2014 edition.",
+        "The problem the book addresses is familiar: when we ask people about our idea, most respond politely and positively, and those answers are unreliable data. Even people close to us may encourage us in ways that do not match how they would actually behave as buyers, so the quality of a customer conversation depends on the quality of the questions.",
+        "The book's approach, as its official description presents it, is to ask about the customer's life and past behavior instead of opinions about the future. Rather than asking whether someone would buy a product, ask what they did the last time they faced the problem, how they solve it now, and what it costs them in time or money. Past behavior cannot be politely faked.",
+        "It also emphasizes talking less and listening more, treating good conversations as a route to both learning and sales, while compliments, vague promises, and cost-free wish lists count as weak data.",
+        "Editorial take: the method travels beyond startups; wherever feedback matters, asking about real past behavior is more honest than asking about future intentions. That wider application is our reading, not the author's direct claim, and its value is reducing the cost of being wrong before building."
+      ],
+      "takeaways": [
+        "This summary synthesizes official descriptions, not a full reading; first published 2013, some catalogs list 2014.",
+        "Polite approval is not data; past behavior beats future promises.",
+        "Ask about the customer's problem and current workaround, not their opinion of your idea.",
+        "Editorial take: the method lowers the cost of being wrong before building, in any feedback setting."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "درباره پوشش منابع این نوشته صادق باشیم: این متن سنتزی است بر اساس معرفی رسمی کتاب و نویسنده در momtestbook.com و توضیحات ناشر، نه نتیجه خوانش کامل کتاب، و هیچ نقل‌قول مستقیمی ندارد. «The Mom Test» اثر راب فیتزپاتریک نخستین بار در سال ۲۰۱۳ منتشر شد و برخی فهرست‌های کتاب نسخه سال ۲۰۱۴ آن را ثبت کرده‌اند.",
+        "مسئله‌ای که کتاب به آن می‌پردازد ساده و آشناست: وقتی از آدم‌ها درباره ایده‌مان می‌پرسیم، بیشترشان از روی ادب یا علاقه پاسخ مثبت می‌دهند و این پاسخ‌ها داده قابل اعتمادی نیستند. حتی نزدیک‌ترین آدم‌ها هم ممکن است برای دلگرمی ما چیزی بگویند که با رفتار واقعی‌شان هنگام خرید یکی نیست. پس کیفیت گفت‌وگو با مشتری به کیفیت پرسش‌ها بستگی دارد، نه به تعداد تعریف‌هایی که می‌شنویم.",
+        "راه‌حل کتاب، چنان‌که در معرفی رسمی آن آمده، پرسیدن درباره زندگی و رفتار گذشته مشتری به جای نظر او درباره آینده است. به جای اینکه بپرسیم آیا محصول ما را می‌خرد، می‌پرسیم آخرین بار که با این مسئله روبه‌رو شد چه کرد، چطور آن را حل می‌کند و برای حلش چه هزینه‌ای از وقت یا پول می‌پردازد. رفتار گذشته، برخلاف وعده آینده، چیزی است که نمی‌شود مؤدبانه جعلش کرد.",
+        "کتاب همچنین بر کم حرف زدن و بیشتر شنیدن تأکید دارد و گفت‌وگوی خوب را ابزاری هم برای یادگیری و هم برای فروش می‌داند؛ چون فهم دقیق مسئله مشتری، هم محصول را بهتر می‌کند و هم نشان می‌دهد چه کسی واقعاً حاضر است قدم بعدی را بردارد. تعریف و تمجید، وعده‌های کلی و فهرست خواسته‌های بدون هزینه، از نگاه این رویکرد داده ضعیف محسوب می‌شوند.",
+        "برداشت تحریریه: کاربرد این کتاب فراتر از استارتاپ‌هاست؛ هر جا که از مخاطب بازخورد می‌گیریم، از طراحی محصول تا ارائه یک پیشنهاد کاری، پرسش درباره رفتار واقعی گذشته از پرسش درباره نیت آینده صادقانه‌تر است. این گسترش دامنه برداشت ماست، نه ادعای مستقیم نویسنده، و ارزش روش در این است که پیش از ساختن، هزینه اشتباه را کم می‌کند."
+      ],
+      "takeaways": [
+        "این خلاصه سنتزی از معرفی رسمی کتاب است، نه خوانش کامل؛ نخستین انتشار ۲۰۱۳ و برخی فهرست‌ها نسخه ۲۰۱۴ را ثبت کرده‌اند.",
+        "پاسخ مثبت مؤدبانه داده نیست؛ رفتار گذشته مشتری قابل اعتمادتر از وعده آینده است.",
+        "درباره مسئله و راه‌حل فعلی مشتری بپرسید، نه درباره نظر او نسبت به ایده شما.",
+        "کمتر حرف بزنید و بیشتر بشنوید؛ تعریف و وعده کلی داده ضعیف است.",
+        "برداشت تحریریه: این روش در هر بازخوردگیری، هزینه اشتباه پیش از ساختن را کم می‌کند."
       ]
     }
   },

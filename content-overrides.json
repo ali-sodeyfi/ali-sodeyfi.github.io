@@ -3988,6 +3988,62 @@
         "publishAt": "2026-12-09T08:15:00+03:30",
         "status": "published",
         "publishedAt": "2026-12-09T08:15:00+03:30"
+      },
+      {
+        "id": "2026-12-10-site-startup-playbook",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "startup-playbook",
+        "publishAt": "2026-12-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-11-site-working-backwards",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "working-backwards",
+        "publishAt": "2026-12-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-12-site-growth-loops",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "growth-loops",
+        "publishAt": "2026-12-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-13-site-radical-candor",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "radical-candor",
+        "publishAt": "2026-12-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-14-site-how-to-think-for-yourself",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "how-to-think-for-yourself",
+        "publishAt": "2026-12-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-15-site-venture-deals-reading-a-term-sheet-without-illusions",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "venture-deals-reading-a-term-sheet-without-illusions",
+        "publishAt": "2026-12-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2026-12-16-site-the-mom-test-questions-customers-cannot-politely-fake",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-mom-test-questions-customers-cannot-politely-fake",
+        "publishAt": "2026-12-16T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
