@@ -1,12 +1,9 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import { test } from "node:test";
+import { readSiteFile } from "./test-helpers.mjs";
 
 test("the product-market fit article has a specific English search title and description", async () => {
-  const html = await readFile(
-    new URL("../articles/the-only-thing-that-matters/en/index.html", import.meta.url),
-    "utf8",
-  );
+  const html = await readSiteFile("articles/the-only-thing-that-matters/en/index.html");
   const title = "The Only Thing that Matters | Marc Andreessen on Product-Market Fit";
   const description = "A concise adaptation of Marc Andreessen&#039;s essay on product-market fit: why market pull matters more than product polish, and which user signals to watch.";
 
@@ -18,10 +15,7 @@ test("the product-market fit article has a specific English search title and des
 });
 
 test("relentlessly resourceful identifies the source and independent adaptation", async () => {
-  const html = await readFile(
-    new URL("../articles/relentlessly-resourceful/en/index.html", import.meta.url),
-    "utf8",
-  );
+  const html = await readSiteFile("articles/relentlessly-resourceful/en/index.html");
   const title = "Relentlessly Resourceful | Paul Graham on Startup Founders";
   const description = "An independent adaptation of Paul Graham&#039;s 2009 essay on startup founders: why persistence needs flexibility, with practical ways to respond to obstacles.";
 
@@ -41,9 +35,8 @@ test("bus ticket article describes curiosity rather than spare-time scheduling i
   };
 
   for (const [language, phrases] of Object.entries(expectations)) {
-    const html = await readFile(
-      new URL(`../articles/the-bus-ticket-theory-of-genius/${language}/index.html`, import.meta.url),
-      "utf8",
+    const html = await readSiteFile(
+      `articles/the-bus-ticket-theory-of-genius/${language}/index.html`,
     );
 
     for (const phrase of phrases) {

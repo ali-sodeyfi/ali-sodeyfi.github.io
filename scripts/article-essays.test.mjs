@@ -1,23 +1,16 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
-import { readRuntimeSource } from "./runtime-modules.mjs";
 import { test } from "node:test";
+import { languages, readSiteJson, runtimeSource } from "./test-helpers.mjs";
 
-const root = new URL("../", import.meta.url);
-const source = await readRuntimeSource(fileURLToPath(root));
-const articleCatalog = JSON.parse(
-  await readFile(new URL("data/article-catalog.json", root), "utf8"),
-);
-const articleEssays = JSON.parse(
-  await readFile(new URL("data/article-essays.json", root), "utf8"),
-);
+const source = await runtimeSource();
+const articleCatalog = await readSiteJson("data/article-catalog.json");
+const articleEssays = await readSiteJson("data/article-essays.json");
 
 test("every catalog article has its own essay in all three languages", () => {
   for (const article of articleCatalog) {
     const essay = articleEssays[article.title];
     assert(essay, `Missing essay for ${article.title}`);
-    for (const language of ["fa", "en", "ar"]) {
+    for (const language of languages) {
       assert(essay[language]?.paragraphs?.length > 0, `${article.title} ${language} paragraphs`);
       assert(essay[language]?.takeaways?.length > 0, `${article.title} ${language} takeaways`);
     }

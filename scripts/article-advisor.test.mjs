@@ -1,24 +1,16 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
-import { readRuntimeSource } from "./runtime-modules.mjs";
 import { test } from "node:test";
-import vm from "node:vm";
+import { evaluateRuntime, languages, readHomepage, readSiteJson } from "./test-helpers.mjs";
 
-const root = new URL("../", import.meta.url);
-const source = await readRuntimeSource(fileURLToPath(root));
-const dataStart = source.indexOf("const articleCategories =");
-const dataEnd = source.indexOf("const currentScriptUrl =");
-const matchStart = source.indexOf("const advisorCategoryCues =");
-const matchEnd = source.indexOf("function appendAdvisorMessage");
-assert(dataStart > 0 && dataEnd > dataStart && matchStart > dataEnd && matchEnd > matchStart);
-
-const articleCatalog = JSON.parse(
-  await readFile(new URL("data/article-catalog.json", root), "utf8"),
-);
-const { rankAdvisorArticles } = vm.runInNewContext(
-  `let articleCatalog = ${JSON.stringify(articleCatalog)};\n${source.slice(dataStart, dataEnd)}\n${source.slice(matchStart, matchEnd)}\n({ rankAdvisorArticles })`,
-);
+const articleCatalog = await readSiteJson("data/article-catalog.json");
+const { rankAdvisorArticles } = await evaluateRuntime({
+  prelude: `let articleCatalog = ${JSON.stringify(articleCatalog)};`,
+  slices: [
+    ["const articleCategories =", "const currentScriptUrl ="],
+    ["const advisorCategoryCues =", "function appendAdvisorMessage"],
+  ],
+  exports: ["rankAdvisorArticles"],
+});
 
 test("matches a Persian idea-validation challenge to idea articles", () => {
   const results = rankAdvisorArticles("نمی دانم ایده ام را چطور اعتبارسنجی کنم");
@@ -48,10 +40,9 @@ test("does not invent a match for empty or unrelated input", () => {
   assert.equal(rankAdvisorArticles("cooking pasta recipe").length, 0);
 });
 
-for (const language of ["fa", "en", "ar"]) {
+for (const language of languages) {
   test(`${language} homepage contains the advisor form`, async () => {
-    const path = language === "fa" ? "index.html" : `${language}/index.html`;
-    const html = await readFile(new URL(path, root), "utf8");
+    const html = await readHomepage(language);
     assert.match(html, /data-article-advisor/);
     assert.match(html, /data-advisor-form/);
     assert.match(html, /data-advisor-input/);

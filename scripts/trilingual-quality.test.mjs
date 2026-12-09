@@ -1,14 +1,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFile, readdir } from "node:fs/promises";
+import { readdir } from "node:fs/promises";
+import { categoryIds, readHomepage, readSiteFile, siteRoot } from "./test-helpers.mjs";
 
 const locales = { fa: "fa_IR", en: "en_US", ar: "ar_EG" };
 
 test("topic pages carry localized description and og:locale in every language", async () => {
-  for (const category of ["ideas", "product", "growth", "funding", "building", "leadership"]) {
+  for (const category of categoryIds) {
     for (const [language, locale] of Object.entries(locales)) {
-      const html = await readFile(
-        new URL(`../topics/${category}/${language}/index.html`, import.meta.url), "utf8");
+      const html = await readSiteFile(`topics/${category}/${language}/index.html`);
       assert.ok(html.includes(`<meta property="og:locale" content="${locale}" />`), `${category}/${language}`);
       const description = html.match(/<meta name="description" content="([^"]*)" \/>/)?.[1] ?? "";
       assert.ok(description.length >= 50, `${category}/${language} description too short`);
@@ -23,19 +23,19 @@ test("localized homepages localize the article search label and placeholder", as
     ar: ["ابحث في المقالات", "العنوان أو المؤلف أو الموضوع…"],
   };
   for (const [language, [label, placeholder]] of Object.entries(expected)) {
-    const html = await readFile(new URL(`../${language}/index.html`, import.meta.url), "utf8");
+    const html = await readHomepage(language);
     assert.ok(html.includes(`aria-label="${label}"`), language);
     assert.ok(html.includes(`placeholder="${placeholder}"`), language);
   }
 });
 
 test("article meta descriptions stay within search-result length", async () => {
-  const root = new URL("../articles/", import.meta.url);
+  const root = new URL("articles/", siteRoot);
   for (const slug of await readdir(root)) {
     for (const language of Object.keys(locales)) {
       let html;
       try {
-        html = await readFile(new URL(`${slug}/${language}/index.html`, root), "utf8");
+        html = await readSiteFile(`articles/${slug}/${language}/index.html`);
       } catch { continue; }
       const description = (html.match(/<meta name="description" content="([^"]*)" \/>/)?.[1] ?? "")
         .replace(/&#039;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
