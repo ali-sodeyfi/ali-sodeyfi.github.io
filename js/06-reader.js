@@ -16,7 +16,7 @@ function escapeHtml(value) {
 }
 
 function renderArticleTags(article, language) {
-  const tags = article.tags[language] ?? article.tags.en;
+  const tags = article.tags?.[language] ?? article.tags?.en ?? [];
 
   return tags
     .map((tag) => `<span class="article-tag">${escapeHtml(tag)}</span>`)
@@ -39,20 +39,22 @@ function getArticleEssay(article, language) {
 }
 
 function expandArticleEssay(article, language, essay) {
-  const paragraphs = [...(essay.paragraphs ?? [])];
-  const takeaways = [...(essay.takeaways ?? [])];
-  const advice = [...(essay.advice ?? [])];
+  const paragraphs = Array.isArray(essay?.paragraphs) ? [...essay.paragraphs] : [];
+  const takeaways = Array.isArray(essay?.takeaways) ? [...essay.takeaways] : [];
+  const advice = Array.isArray(essay?.advice) ? [...essay.advice] : [];
   const minimumParagraphs = language === "fa" ? 5 : 4;
   const minimumTakeaways = language === "fa" ? 5 : 4;
   const expansion = articleEssayExpansion[language] ?? articleEssayExpansion.en;
+  const initialParagraphCount = paragraphs.length;
+  const initialTakeawayCount = takeaways.length;
 
   while (paragraphs.length < minimumParagraphs && expansion.paragraphs.length > 0) {
-    const template = expansion.paragraphs[(paragraphs.length - (essay.paragraphs?.length ?? 0)) % expansion.paragraphs.length];
+    const template = expansion.paragraphs[(paragraphs.length - initialParagraphCount) % expansion.paragraphs.length];
     paragraphs.push(template(article));
   }
 
   while (takeaways.length < minimumTakeaways && expansion.takeaways.length > 0) {
-    const template = expansion.takeaways[(takeaways.length - (essay.takeaways?.length ?? 0)) % expansion.takeaways.length];
+    const template = expansion.takeaways[(takeaways.length - initialTakeawayCount) % expansion.takeaways.length];
     takeaways.push(template(article));
   }
 
@@ -89,11 +91,7 @@ function getArticleFeedbackKey(article, language) {
 }
 
 function getSavedArticleFeedback(article, language) {
-  try {
-    return localStorage.getItem(getArticleFeedbackKey(article, language)) ?? "";
-  } catch {
-    return "";
-  }
+  return readStoredValue(getArticleFeedbackKey(article, language)) ?? "";
 }
 
 function renderArticleFeedback(article, language) {

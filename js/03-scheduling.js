@@ -2,6 +2,10 @@
    3. Scheduling, dates and article lookup
    ------------------------------------------------------------------ */
 function getDailyArticleIndex() {
+  if (!articleCatalog.length) {
+    return 0;
+  }
+
   const scheduledIndex = getLatestScheduledSiteArticleIndex();
 
   if (scheduledIndex !== null) {
@@ -114,5 +118,7 @@ function getInitialLanguage() {
     return pathLanguage;
   }
 
-  return localStorage.getItem("site-language") ?? "fa";
+  const storedLanguage = readStoredValue("site-language");
+
+  return storedLanguage && translations[storedLanguage] ? storedLanguage : "fa";
 }

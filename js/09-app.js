@@ -33,19 +33,19 @@ function applyLanguage(language) {
 
   renderArticles(selectedLanguage);
 
-  if (selectedArticleIndex !== null) {
+  if (selectedArticleIndex !== null && articleCatalog[selectedArticleIndex]) {
     updateArticleUrl(articleCatalog[selectedArticleIndex], selectedLanguage, "replace");
   } else {
     const pageUrl = new URL(getLanguagePageUrl(selectedLanguage));
     pageUrl.hash = window.location.hash;
     if (pageUrl.origin === window.location.origin) {
-      window.history.replaceState(window.history.state, "", pageUrl);
+      replaceHistoryState(window.history.state, pageUrl);
     }
   }
 
   updateSeoMetadata(selectedLanguage);
 
-  localStorage.setItem("site-language", selectedLanguage);
+  writeStoredValue("site-language", selectedLanguage);
 }
 
 async function shareArticle(index) {
@@ -97,11 +97,7 @@ function saveArticleFeedbackChoice(root, choice) {
   const language = getCurrentLanguage();
   const dictionary = getDictionary(language);
 
-  try {
-    localStorage.setItem(root.dataset.feedbackKey, choice);
-  } catch {
-    // Feedback still works when local storage is unavailable.
-  }
+  writeStoredValue(root.dataset.feedbackKey, choice);
 
   root.querySelectorAll("[data-feedback-choice]").forEach((button) => {
     const isSelected = button.dataset.feedbackChoice === choice;
@@ -172,7 +168,7 @@ function submitAdvisorQuery(event) {
   const language = getCurrentLanguage();
   const query = advisorInput.value.trim();
   if (!query) {
-    if (advisorError) advisorError.textContent = translations[language].advisorEmpty;
+    if (advisorError) advisorError.textContent = getDictionary(language).advisorEmpty;
     advisorInput.setAttribute("aria-invalid", "true");
     advisorInput.focus();
     return;
@@ -285,10 +281,16 @@ async function initializeSite() {
 
 function registerServiceWorker() {
   if (!("serviceWorker" in navigator)) return;
-  window.addEventListener("load", () => {
+  const register = () => {
     navigator.serviceWorker.register("/service-worker.js").catch(() => {});
-  });
+  };
+  if (document.readyState === "complete") {
+    register();
+  } else {
+    window.addEventListener("load", register, { once: true });
+  }
 }
 
 registerServiceWorker();
-initializeSite();
+// Static content stays usable if startup data loading fails unexpectedly.
+initializeSite().catch(() => {});

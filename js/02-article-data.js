@@ -32,6 +32,7 @@ async function loadArticleCatalog() {
 const articleEssaysUrl = new URL("data/article-essays.json", siteScriptUrl);
 let articleEssays = null;
 let articleEssaysPromise = null;
+let articleEssaysRenderPending = false;
 
 function loadArticleEssays() {
   if (articleEssays) return Promise.resolve(articleEssays);

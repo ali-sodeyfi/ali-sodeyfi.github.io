@@ -57,7 +57,7 @@ function updateSeoMetadata(language) {
     ? `${article.title} | Ali Sodeyfi`
     : dictionary.documentTitle;
   const description = article
-    ? article.summary[selectedLanguage] ?? article.summary.en
+    ? article.summary?.[selectedLanguage] ?? article.summary?.en ?? ""
     : dictionary.metaDescription;
 
   document.title = title;
@@ -112,5 +112,9 @@ function updateArticleUrl(article, language, mode = "push") {
   url.searchParams.set("article", getArticleSlug(article));
   url.searchParams.set("lang", translations[language] ? language : "fa");
   url.hash = "daily-article-reader";
-  window.history[`${mode}State`](null, "", url);
+  try {
+    window.history[`${mode}State`](null, "", url);
+  } catch {
+    // URL sync is best-effort.
+  }
 }

@@ -69,7 +69,7 @@ function filterArticleArchive(categoryId, language) {
     return;
   }
   selectedArticleCategory = categoryId;
-  window.history.replaceState({ ...window.history.state, articleCategory: categoryId }, "");
+  replaceHistoryState({ ...window.history.state, articleCategory: categoryId });
   let count = 0;
   const queryTokens = normalizeSearchText(articleSearchQuery).trim().split(/\s+/).filter(Boolean);
   articleListContainer?.querySelectorAll("[data-article-topic]").forEach((card) => {
@@ -102,8 +102,10 @@ function renderArticles(language) {
   const featuredIndex = selectedArticleIndex ?? dailyIndex;
   const dailyArticle = articleCatalog[featuredIndex];
   const dailySummary = dailyArticle.summary[language] ?? dailyArticle.summary.en;
-  if (!articleEssays) {
+  if (!articleEssays && !articleEssaysRenderPending) {
+    articleEssaysRenderPending = true;
     loadArticleEssays().then((data) => {
+      articleEssaysRenderPending = false;
       if (data) renderArticles(html.lang || language);
     });
   }
@@ -193,7 +195,9 @@ function settleArticleStartScroll() {
   [160, 500, 1000].forEach((delay) => {
     setTimeout(() => scrollToArticleStart("auto"), delay);
   });
-  window.addEventListener("load", () => scrollToArticleStart("auto"), { once: true });
+  if (document.readyState !== "complete") {
+    window.addEventListener("load", () => scrollToArticleStart("auto"), { once: true });
+  }
 }
 
 function showArticle(index, options = {}) {

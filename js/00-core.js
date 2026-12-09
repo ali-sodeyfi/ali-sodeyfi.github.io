@@ -32,3 +32,29 @@ function getDictionary(language) {
 function getCurrentLanguage() {
   return html.lang || "fa";
 }
+
+// localStorage and history can throw (private mode, blocked cookies,
+// sandboxed embeds); neither may take the whole runtime down with it.
+function readStoredValue(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function writeStoredValue(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // The choice simply does not persist.
+  }
+}
+
+function replaceHistoryState(state, url) {
+  try {
+    window.history.replaceState(state, "", url);
+  } catch {
+    // URL/state sync is best-effort.
+  }
+}

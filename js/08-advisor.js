@@ -75,8 +75,8 @@ function rankAdvisorArticles(query, limit = 3) {
   }));
 
   return articleCatalog.map((article, index) => {
-    const tags = Object.values(article.tags).flat();
-    const summaries = Object.values(article.summary).join(" ");
+    const tags = Object.values(article.tags ?? {}).flat();
+    const summaries = Object.values(article.summary ?? {}).join(" ");
     const tagMatches = tags.filter((tag) => countAdvisorMatches(queryTokens, tag) > 0).length;
     const intentBonus = advisorIntentBoosts.reduce((bonus, intent) => {
       if (intent.title !== article.title) return bonus;
@@ -131,7 +131,7 @@ function renderAdvisorReply(results, language) {
     topic.className = "article-advisor-topic";
     topic.textContent = `${dictionary.advisorTopic}: ${getArticleCategory(article).label[language]}`;
     const summary = document.createElement("p");
-    summary.textContent = article.summary[language] ?? article.summary.en;
+    summary.textContent = article.summary?.[language] ?? article.summary?.en ?? "";
     item.append(link, topic, summary);
     list.append(item);
   }

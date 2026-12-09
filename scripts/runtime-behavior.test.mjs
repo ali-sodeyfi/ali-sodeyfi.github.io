@@ -40,6 +40,7 @@ async function loadArchive() {
       let articleSearchQuery = "";
       const setSearchQuery = (value) => { articleSearchQuery = value; };
       const getSelectedCategory = () => selectedArticleCategory;
+      const replaceHistoryState = () => {};
       const getDictionary = () => ({
         articleAllTopicsLabel: "All topics",
         articleArchiveReadOnSiteLabel: "Read here",
@@ -135,9 +136,8 @@ async function loadReader() {
       const getArticlePageUrl = (article, language) =>
         "https://alisodeyfi.ir/articles/x/" + language + "/";
       const getArticleSlug = () => "known-article";
-      const localStorage = {
-        getItem: (key) => key === "article-feedback:known-article:fa" ? "useful" : null,
-      };
+      const readStoredValue = (key) =>
+        key === "article-feedback:known-article:fa" ? "useful" : null;
     `,
     slices: [
       ["const defaultArticleEssay =", "function getDailyArticleIndex"],
