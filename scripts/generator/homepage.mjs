@@ -55,7 +55,11 @@ export function renderLocalizedHomepage(source, data, language) {
   const direction = getDirection(language);
   let html = injectStaticArticleLinks(source, data, language)
     .replace('<html lang="fa" dir="rtl">', `<html lang="${language}" dir="${direction}">`)
-    .replace(/(href|src)="\.\//g, '$1="../');
+    .replace(/(href|src)="\.\//g, '$1="../')
+    // srcset candidates are relative URLs too; without this the en/ar
+    // portrait resolved to /en/assets/... and 404ed.
+    .replace(/srcset="([^"]*)"/g, (_match, value) =>
+      `srcset="${value.replace(/(^|,\s*)\.\//g, "$1../")}"`);
 
   html = replaceMetaContent(html, 'name="description"', dictionary.metaDescription);
   html = replaceMetaContent(html, 'property="og:title"', dictionary.documentTitle);
@@ -104,14 +108,15 @@ export function renderLocalizedHomepage(source, data, language) {
   }
   const skipLabels = { fa: "رد شدن از ناوبری", en: "Skip to content", ar: "تخطَّ إلى المحتوى" };
   const ariaLabels = {
-    fa: { nav: "ناوبری اصلی", language: "زبان", portrait: "تصویر و نمای کلی علی سدیفی", signals: "نشانه‌های برند شخصی" },
-    en: { nav: "Main navigation", language: "Language", portrait: "Ali Sodeyfi portrait and snapshot", signals: "Personal brand signals" },
-    ar: { nav: "التنقل الرئيسي", language: "اللغة", portrait: "صورة علي صديفي ونبذة عنه", signals: "مؤشرات العلامة الشخصية" },
+    fa: { nav: "ناوبری اصلی", language: "زبان", portrait: "تصویر و نمای کلی علی سدیفی", portraitAlt: "تصویر علی سدیفی", signals: "نشانه‌های برند شخصی" },
+    en: { nav: "Main navigation", language: "Language", portrait: "Ali Sodeyfi portrait and snapshot", portraitAlt: "Ali Sodeyfi portrait", signals: "Personal brand signals" },
+    ar: { nav: "التنقل الرئيسي", language: "اللغة", portrait: "صورة علي صديفي ونبذة عنه", portraitAlt: "صورة علي صديفي", signals: "مؤشرات العلامة الشخصية" },
   }[language];
   html = html
     .replace(/(<nav class="main-nav" aria-label=")[^"]*(")/, `$1${ariaLabels.nav}$2`)
     .replace(/(<div class="language-switcher" role="group" aria-label=")[^"]*(")/, `$1${ariaLabels.language}$2`)
     .replace(/(<aside class="portrait-panel" aria-label=")[^"]*(")/, `$1${ariaLabels.portrait}$2`)
+    .replace(/(<img class="portrait-photo"[^>]* alt=")[^"]*(")/, `$1${ariaLabels.portraitAlt}$2`)
     .replace(/(<div class="brief-list" aria-label=")[^"]*(")/, `$1${ariaLabels.signals}$2`);
   html = html.replace(
     /(<a class="skip-link" href="#top">)[^<]*(<\/a>)/,
