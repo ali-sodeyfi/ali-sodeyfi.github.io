@@ -112,6 +112,7 @@ export function getTopicPageHtml(data, category, language) {
       return `      <li><a href="${escapeHtml(url)}">${escapeHtml(article.seoTitle?.[language] ?? article.title)}</a><p>${escapeHtml(summary)}</p></li>`;
     }).join("\n");
   const topicsLabel = { fa: "موضوع‌های دیگر", en: "Other topics", ar: "مواضيع أخرى" }[language];
+  const languageLabel = { fa: "زبان", en: "Language", ar: "اللغة" }[language];
   const otherTopics = data.articleCategories
     .filter((item) => item.id !== category.id)
     .map((item) => `<a href="/topics/${item.id}/${language}/">${escapeHtml(item.label[language] ?? item.label.fa)}</a>`)
@@ -163,6 +164,8 @@ ${items}
       </ul>
       <nav aria-label="${escapeHtml(topicsLabel)}">
         <p>${escapeHtml(topicsLabel)}: ${otherTopics}</p>
+      </nav>
+      <nav aria-label="${escapeHtml(languageLabel)}">
         <p>${languageLinks}</p>
       </nav>
     </main>

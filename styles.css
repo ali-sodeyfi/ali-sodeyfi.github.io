@@ -1398,6 +1398,7 @@ h2 {
     linear-gradient(135deg, color-mix(in srgb, var(--paper) 86%, var(--accent-gold-soft)), color-mix(in srgb, var(--paper) 88%, var(--accent-soft)));
 }
 
+.article-feedback h2,
 .article-feedback h3 {
   max-width: 680px;
   margin: 0 0 0.35rem;
@@ -1506,6 +1507,7 @@ h2 {
 }
 
 [dir="rtl"] .article-feedback,
+[dir="rtl"] .article-feedback h2,
 [dir="rtl"] .article-feedback h3,
 [dir="rtl"] .article-feedback-intro,
 [dir="rtl"] .article-feedback-field,

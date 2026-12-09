@@ -80,7 +80,7 @@ function renderArticleFeedback(data, article, language) {
   return `
         <section class="article-feedback" data-article-feedback data-feedback-key="${escapeHtml(feedbackKey)}" data-feedback-title="${escapeHtml(article.title)}" data-feedback-url="${escapeHtml(feedbackUrl)}" aria-labelledby="article-feedback-title">
           <p class="article-section-label">${escapeHtml(dictionary.articleFeedbackLabel ?? "")}</p>
-          <h3 id="article-feedback-title">${escapeHtml(dictionary.articleFeedbackTitle ?? "")}</h3>
+          <h2 id="article-feedback-title">${escapeHtml(dictionary.articleFeedbackTitle ?? "")}</h2>
           <p class="article-feedback-intro">${escapeHtml(dictionary.articleFeedbackIntro ?? "")}</p>
           <div class="article-feedback-reactions" role="group" aria-label="${escapeHtml(dictionary.articleFeedbackTitle ?? "")}">
             ${choices
