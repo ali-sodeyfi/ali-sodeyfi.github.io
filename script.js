@@ -1,3 +1,7 @@
+/* alisodeyfi.ir — homepage runtime.
+   Single deferred script by design: the page generator and tests read the
+   translations/categories from this file, and article data is lazy-loaded
+   from data/*.json. Sections are numbered below for navigation. */
 const email = "Sodeyfi.ali@gmail.com";
 const copyEmailButton = document.querySelector("[data-copy-email]");
 const copyStatus = document.querySelector("[data-copy-status]");
@@ -21,6 +25,17 @@ let selectedArticleIndex = null;
 let selectedArticleCategory = "all";
 let articleSearchQuery = "";
 
+function getDictionary(language) {
+  return getDictionary(language);
+}
+
+function getCurrentLanguage() {
+  return getCurrentLanguage();
+}
+
+/* ------------------------------------------------------------------
+   1. UI translations (fa / en / ar)
+   ------------------------------------------------------------------ */
 const translations = {
   fa: {
     documentTitle: "علی سدیفی | یادداشت‌هایی درباره ساخت کسب‌وکار",
@@ -477,6 +492,9 @@ const translations = {
   },
 };
 
+/* ------------------------------------------------------------------
+   2. Article data: categories, lazy catalog/essays, fallback essay
+   ------------------------------------------------------------------ */
 const articleCategories = [
   { id: "ideas", label: { fa: "ایده و اعتبارسنجی", en: "Ideas & validation", ar: "الأفكار والتحقق" } },
   { id: "product", label: { fa: "محصول و شناخت کاربر", en: "Product & users", ar: "المنتج وفهم المستخدم" } },
@@ -604,6 +622,9 @@ const articleEssayExpansion = {
   },
 };
 
+/* ------------------------------------------------------------------
+   3. Scheduling, dates and article lookup
+   ------------------------------------------------------------------ */
 function getDailyArticleIndex() {
   const scheduledIndex = getLatestScheduledSiteArticleIndex();
 
@@ -653,19 +674,6 @@ function getLatestScheduledSiteArticleIndex() {
   );
 
   return index >= 0 ? index : null;
-}
-
-function getTehranDayStartTimestamp(offsetDays = 0) {
-  const tehranOffsetMs = 3.5 * 60 * 60 * 1000;
-  const tehranNow = new Date(Date.now() + tehranOffsetMs);
-
-  return (
-    Date.UTC(
-      tehranNow.getUTCFullYear(),
-      tehranNow.getUTCMonth(),
-      tehranNow.getUTCDate() + offsetDays,
-    ) - tehranOffsetMs
-  );
 }
 
 function getTehranDate(language) {
@@ -729,6 +737,9 @@ function getInitialLanguage() {
   return localStorage.getItem("site-language") ?? "fa";
 }
 
+/* ------------------------------------------------------------------
+   4. Publishing plan (content overrides) loading and normalization
+   ------------------------------------------------------------------ */
 function isPlainObject(value) {
   return Boolean(value) && typeof value === "object" && !Array.isArray(value);
 }
@@ -816,6 +827,9 @@ async function loadContentOverrides() {
   }
 }
 
+/* ------------------------------------------------------------------
+   5. URLs and SEO metadata
+   ------------------------------------------------------------------ */
 function getArticleShareUrl(article, language) {
   const url = new URL(getArticlePageUrl(article, language));
 
@@ -930,6 +944,9 @@ function updateArticleUrl(article, language, mode = "push") {
   window.history[`${mode}State`](null, "", url);
 }
 
+/* ------------------------------------------------------------------
+   6. Article reader rendering and feedback
+   ------------------------------------------------------------------ */
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (character) => {
     const entities = {
@@ -1026,7 +1043,7 @@ function getSavedArticleFeedback(article, language) {
 }
 
 function renderArticleFeedback(article, language) {
-  const dictionary = translations[language] ?? translations.fa;
+  const dictionary = getDictionary(language);
   const selectedChoice = getSavedArticleFeedback(article, language);
   const feedbackUrl = getArticlePageUrl(article, language);
   const feedbackButtons = [
@@ -1076,6 +1093,9 @@ function renderArticleFeedback(article, language) {
   `;
 }
 
+/* ------------------------------------------------------------------
+   7. Archive: cards, filters, search and selection
+   ------------------------------------------------------------------ */
 function getArticleCategory(article) {
   const category = articleCategories.find((item) => item.id === article.category);
   if (!category) {
@@ -1085,7 +1105,7 @@ function getArticleCategory(article) {
 }
 
 function renderArticleArchiveCards(language) {
-  const dictionary = translations[language] ?? translations.fa;
+  const dictionary = getDictionary(language);
   return articleCatalog.map((article) => {
     const category = getArticleCategory(article);
     const summary = article.summary[language] ?? article.summary.en;
@@ -1112,7 +1132,7 @@ function renderArticleArchiveCards(language) {
 }
 
 function renderArticleFilters(language) {
-  const dictionary = translations[language] ?? translations.fa;
+  const dictionary = getDictionary(language);
   const categories = [
     { id: "all", label: { [language]: dictionary.articleAllTopicsLabel } },
     ...articleCategories,
@@ -1144,7 +1164,7 @@ function filterArticleArchive(categoryId, language) {
     button.setAttribute("aria-pressed", String(button.dataset.articleCategory === categoryId));
   });
   if (articleResultsStatus) {
-    const dictionary = translations[language] ?? translations.fa;
+    const dictionary = getDictionary(language);
     const label = articleCategories.find((category) => category.id === categoryId)?.label[language]
       ?? dictionary.articleAllTopicsLabel;
     const countLabel = dictionary.articleCountLabel.replace("{count}", count.toLocaleString(language));
@@ -1157,7 +1177,7 @@ function renderArticles(language) {
     return;
   }
 
-  const dictionary = translations[language] ?? translations.fa;
+  const dictionary = getDictionary(language);
   const dailyIndex = getDailyArticleIndex();
   const featuredIndex = selectedArticleIndex ?? dailyIndex;
   const dailyArticle = articleCatalog[featuredIndex];
@@ -1276,6 +1296,9 @@ function showArticle(index, options = {}) {
   }
 }
 
+/* ------------------------------------------------------------------
+   8. Article advisor (keyword ranking over the catalog)
+   ------------------------------------------------------------------ */
 const advisorCategoryCues = {
   ideas: ["ایده", "اعتبارسنجی", "فرضیه", "آزمایش بازار", "idea", "validate", "validation", "hypothesis", "فكرة", "التحقق", "فرضية"],
   product: ["محصول", "کاربر", "مصاحبه", "نیاز مشتری", "product", "user", "interview", "usage", "المنتج", "المستخدم", "مقابلة"],
@@ -1383,7 +1406,7 @@ function appendAdvisorMessage(message, className) {
 }
 
 function renderAdvisorReply(results, language) {
-  const dictionary = translations[language] ?? translations.fa;
+  const dictionary = getDictionary(language);
   if (!results.length) {
     appendAdvisorMessage(dictionary.advisorNoMatch, "article-advisor-message-guide");
     return;
@@ -1426,6 +1449,9 @@ function resetAdvisorConversation(language) {
   if (advisorError) advisorError.textContent = "";
 }
 
+/* ------------------------------------------------------------------
+   9. Language application, feedback/advisor submission, events, init
+   ------------------------------------------------------------------ */
 function applyLanguage(language) {
   const selectedLanguage = translations[language] ? language : "fa";
   const dictionary = translations[selectedLanguage];
@@ -1480,8 +1506,8 @@ async function shareArticle(index) {
     return;
   }
 
-  const language = html.lang || "fa";
-  const dictionary = translations[language] ?? translations.fa;
+  const language = getCurrentLanguage();
+  const dictionary = getDictionary(language);
   const shareUrl = getArticleShareUrl(article, language);
   const shareStatus = dailyArticleContainer?.querySelector("[data-article-share-status]");
   const shareData = {
@@ -1519,8 +1545,8 @@ async function shareArticle(index) {
 }
 
 function saveArticleFeedbackChoice(root, choice) {
-  const language = html.lang || "fa";
-  const dictionary = translations[language] ?? translations.fa;
+  const language = getCurrentLanguage();
+  const dictionary = getDictionary(language);
 
   try {
     localStorage.setItem(root.dataset.feedbackKey, choice);
@@ -1544,8 +1570,8 @@ function submitArticleFeedback(form) {
   const root = form.closest("[data-article-feedback]");
   const messageField = form.querySelector("[data-feedback-message]");
   const status = root?.querySelector("[data-feedback-status]");
-  const language = html.lang || "fa";
-  const dictionary = translations[language] ?? translations.fa;
+  const language = getCurrentLanguage();
+  const dictionary = getDictionary(language);
   const message = messageField?.value.trim() ?? "";
 
   if (!root || !message) {
@@ -1592,7 +1618,7 @@ function submitAdvisorQuery(event) {
   event.preventDefault();
   if (!advisorLog || !advisorInput) return;
 
-  const language = html.lang || "fa";
+  const language = getCurrentLanguage();
   const query = advisorInput.value.trim();
   if (!query) {
     if (advisorError) advisorError.textContent = translations[language].advisorEmpty;
@@ -1651,13 +1677,13 @@ articleFiltersContainer?.addEventListener("click", (event) => {
     ? event.target.closest("[data-article-category]")
     : null;
   if (button) {
-    filterArticleArchive(button.dataset.articleCategory, html.lang || "fa");
+    filterArticleArchive(button.dataset.articleCategory, getCurrentLanguage());
   }
 });
 
 articleSearchInput?.addEventListener("input", () => {
   articleSearchQuery = articleSearchInput.value;
-  filterArticleArchive(selectedArticleCategory, html.lang || "fa");
+  filterArticleArchive(selectedArticleCategory, getCurrentLanguage());
 });
 
 articleListContainer?.addEventListener("click", (event) => {
