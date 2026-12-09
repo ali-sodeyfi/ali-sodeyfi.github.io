@@ -483,10 +483,6 @@ h1 {
   --section-bg: linear-gradient(180deg, rgba(255, 240, 222, 0.48), rgba(229, 239, 250, 0.34));
 }
 
-.content-calendar {
-  --section-bg: linear-gradient(90deg, rgba(244, 237, 203, 0.5), rgba(223, 242, 238, 0.28));
-}
-
 .contact {
   --section-bg: linear-gradient(180deg, rgba(244, 229, 234, 0.42), rgba(255, 253, 250, 0));
 }
@@ -613,10 +609,6 @@ h2 {
 
 .articles .section-head {
   border-inline-start-color: var(--accent-gold);
-}
-
-.content-calendar .section-head {
-  border-inline-start-color: var(--accent-rose);
 }
 
 .section-head .eyebrow {
@@ -1812,123 +1804,6 @@ h2 {
   color: var(--ink);
 }
 
-.content-calendar-list {
-  display: grid;
-  gap: 0.75rem;
-  border-top: 0;
-}
-
-.content-calendar-item {
-  position: relative;
-  overflow: hidden;
-  display: grid;
-  grid-template-columns: minmax(9rem, 0.24fr) minmax(0, 1fr);
-  gap: clamp(1rem, 4vw, 2.25rem);
-  padding: 1rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: color-mix(in srgb, var(--paper) 88%, var(--accent-warm-soft));
-  box-shadow: 0 10px 24px rgba(28, 37, 30, 0.035);
-}
-
-.content-calendar-item::before {
-  content: "";
-  position: absolute;
-  inset-block: 0;
-  inset-inline-start: 0;
-  width: 0.34rem;
-  background: var(--accent-gold);
-}
-
-.content-calendar-item:nth-child(2n)::before {
-  background: var(--accent);
-}
-
-.content-calendar-item:nth-child(3n)::before {
-  background: var(--accent-blue);
-}
-
-.content-calendar-meta {
-  display: grid;
-  align-content: start;
-  gap: 0.45rem;
-  padding-top: 0.1rem;
-}
-
-.content-calendar-date {
-  color: var(--accent);
-  font-size: 0.78rem;
-  font-weight: 900;
-  line-height: 1.4;
-}
-
-.content-calendar-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-}
-
-.content-calendar-channel,
-.content-calendar-status {
-  display: inline-flex;
-  align-items: center;
-  min-height: 1.7rem;
-  padding: 0.16rem 0.5rem;
-  border: 1px solid color-mix(in srgb, var(--accent) 18%, var(--line));
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--paper) 86%, transparent);
-  font-size: 0.74rem;
-  font-weight: 800;
-  line-height: 1.2;
-  white-space: nowrap;
-}
-
-.content-calendar-channel {
-  color: var(--muted);
-}
-
-.content-calendar-status {
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--line));
-  background: color-mix(in srgb, var(--accent-soft) 72%, var(--paper));
-  color: var(--accent);
-}
-
-.content-calendar-copy h3 {
-  margin-bottom: 0.45rem;
-  font-size: 1.04rem;
-  line-height: 1.45;
-}
-
-.content-calendar-copy p {
-  margin-bottom: 0;
-  color: var(--muted);
-  font-size: 0.95rem;
-  line-height: 1.85;
-}
-
-.content-calendar-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 0.85rem;
-  padding-top: 0.8rem;
-  border-top: 1px solid var(--line);
-}
-
-.content-calendar-source {
-  color: var(--muted);
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
-.content-calendar-link {
-  min-height: 2rem;
-  padding: 0.35rem 0.65rem;
-  font-size: 0.76rem;
-  white-space: nowrap;
-}
-
 .contact-card {
   padding: 1.15rem;
   border: 1px solid color-mix(in srgb, var(--accent) 16%, var(--line));
@@ -2065,11 +1940,6 @@ h2 {
   .article-card {
     grid-template-columns: 1fr;
   }
-
-  .content-calendar-item {
-    grid-template-columns: 1fr;
-    gap: 0.7rem;
-  }
 }
 
 @media (max-width: 620px) {
@@ -2171,10 +2041,9 @@ h2 {
   }
 
   .daily-article,
-  .article-card,
-  .content-calendar-item,
-  .contact-card,
-  .timeline article {
+.article-card,
+.contact-card,
+.timeline article {
     padding: 0.95rem;
   }
 
@@ -2199,11 +2068,6 @@ h2 {
   }
 
   .article-meta-line {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .content-calendar-footer {
     align-items: flex-start;
     flex-direction: column;
   }
@@ -2454,10 +2318,6 @@ h1 {
   --section-bg: linear-gradient(180deg, rgba(251, 229, 217, 0.75), rgba(224, 235, 246, 0.48));
 }
 
-.content-calendar {
-  --section-bg: linear-gradient(90deg, rgba(243, 231, 195, 0.72), rgba(217, 236, 231, 0.56));
-}
-
 .contact {
   --section-bg: linear-gradient(180deg, rgba(243, 223, 231, 0.58), rgba(255, 253, 248, 0.04));
 }
@@ -2480,8 +2340,7 @@ h1 {
 
 .timeline article,
 .focus-grid article,
-.article-card,
-.content-calendar-item {
+.article-card {
   border-color: rgba(23, 44, 51, 0.14);
   box-shadow: 0 14px 30px rgba(23, 44, 51, 0.07);
 }
@@ -2574,18 +2433,6 @@ h1 {
   background: var(--paper);
 }
 
-.content-calendar-item {
-  background: rgba(255, 253, 248, 0.88);
-}
-
-.content-calendar-item:nth-child(2n) {
-  background: rgba(217, 236, 231, 0.78);
-}
-
-.content-calendar-item:nth-child(3n) {
-  background: rgba(243, 231, 195, 0.78);
-}
-
 .contact-card {
   border-color: rgba(173, 92, 120, 0.26);
   background: linear-gradient(135deg, var(--accent-rose-soft), var(--accent-warm-soft));
@@ -2658,7 +2505,6 @@ h1 {
 [dir="rtl"] .daily-article,
 [dir="rtl"] .article-body,
 [dir="rtl"] .article-card,
-[dir="rtl"] .content-calendar-item,
 [dir="rtl"] .contact-card {
   text-align: right;
 }
@@ -2676,7 +2522,6 @@ h1 {
 [dir="rtl"] .article-advice li,
 [dir="rtl"] .article-takeaways li,
 [dir="rtl"] .article-card p,
-[dir="rtl"] .content-calendar-copy p,
 [dir="rtl"] .contact-card p {
   direction: rtl;
   text-align: right;
@@ -2685,7 +2530,6 @@ h1 {
 
 [dir="rtl"] .article-title,
 [dir="rtl"] .article-card h3,
-[dir="rtl"] .content-calendar-copy h3,
 [dir="rtl"] .work-title-row h3 {
   text-align: right;
   unicode-bidi: plaintext;
@@ -2694,16 +2538,11 @@ h1 {
 [dir="rtl"] .article-source,
 [dir="rtl"] .article-date,
 [dir="rtl"] .article-kicker,
-[dir="rtl"] .article-tag,
-[dir="rtl"] .content-calendar-source,
-[dir="rtl"] .content-calendar-date,
-[dir="rtl"] .content-calendar-channel,
-[dir="rtl"] .content-calendar-status {
+[dir="rtl"] .article-tag {
   unicode-bidi: plaintext;
 }
 
-[dir="rtl"] .article-card-footer,
-[dir="rtl"] .content-calendar-footer {
+[dir="rtl"] .article-card-footer {
   direction: rtl;
 }
 
@@ -2732,8 +2571,7 @@ h1 {
     text-align: right;
   }
 
-  .article-card,
-  .content-calendar-item {
+  .article-card {
     gap: 0.9rem;
   }
 
@@ -2774,7 +2612,6 @@ h1 {
   .focus-grid article,
   .daily-article,
   .article-card,
-  .content-calendar-item,
   .contact-card,
   .profile-caption {
     padding-inline: 1.15rem;
@@ -3126,8 +2963,7 @@ h1 {
 
 .timeline h3,
 .focus-grid h3,
-.article-card h3,
-.content-calendar-copy h3 {
+.article-card h3 {
   color: var(--ink);
 }
 
@@ -3136,8 +2972,7 @@ h1 {
 }
 
 .focus-grid article,
-.article-card,
-.content-calendar-item {
+.article-card {
   border: 1px solid rgba(17, 38, 45, 0.12);
   border-radius: 8px;
   box-shadow: var(--soft-shadow);
@@ -3202,22 +3037,12 @@ h1 {
   background: rgba(255, 253, 248, 0.88);
 }
 
-.article-card::before,
-.content-calendar-item::before {
+.article-card::before {
   width: 0.4rem;
 }
 
 .article-card-action {
   border-radius: 8px;
-}
-
-.content-calendar-list {
-  gap: 0.85rem;
-}
-
-.content-calendar-item {
-  padding: 1.05rem 1.1rem;
-  background: rgba(255, 253, 248, 0.88);
 }
 
 .contact-card {
@@ -3237,8 +3062,7 @@ h1 {
   }
 
   .timeline article,
-  .article-card,
-  .content-calendar-item {
+.article-card {
     grid-template-columns: 1fr;
   }
 }
@@ -3381,14 +3205,13 @@ h1 {
   }
 
   .brief-list p,
-  .section-head,
-  .section-index,
-  .timeline article,
-  .focus-grid article,
-  .daily-article,
-  .article-card,
-  .content-calendar-item,
-  .contact-card {
+.section-head,
+.section-index,
+.timeline article,
+.focus-grid article,
+.daily-article,
+.article-card,
+.contact-card {
     padding-inline: 1rem;
   }
 
@@ -3414,8 +3237,7 @@ h1 {
     gap: 0.8rem;
   }
 
-  .article-actions .button,
-  .content-calendar-link {
+  .article-actions .button {
     width: 100%;
   }
 }
@@ -3590,7 +3412,6 @@ h1 {
 .focus-grid article,
 .daily-article,
 .article-card,
-.content-calendar-item,
 .contact-card {
   border-color: rgba(16, 33, 41, 0.12);
   box-shadow: var(--soft-shadow);
@@ -3618,10 +3439,6 @@ h1 {
 
 .article-body p {
   line-height: 2.04;
-}
-
-.content-calendar-item {
-  background: rgba(255, 250, 242, 0.9);
 }
 
 .contact-email {
@@ -3784,13 +3601,12 @@ h1 {
   }
 
   .brief-list p,
-  .section-index,
-  .timeline article,
-  .focus-grid article,
-  .daily-article,
-  .article-card,
-  .content-calendar-item,
-  .contact-card {
+.section-index,
+.timeline article,
+.focus-grid article,
+.daily-article,
+.article-card,
+.contact-card {
     padding-inline: 1.05rem;
   }
 
