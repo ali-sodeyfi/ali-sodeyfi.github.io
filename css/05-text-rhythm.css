@@ -40,7 +40,6 @@
 }
 
 [dir="rtl"] .article-source,
-[dir="rtl"] .article-date,
 [dir="rtl"] .article-kicker,
 [dir="rtl"] .article-tag {
   unicode-bidi: plaintext;

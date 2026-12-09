@@ -187,8 +187,7 @@
 }
 
 .article-kicker,
-.article-source,
-.article-date {
+.article-source {
   color: var(--accent);
   font-size: 0.78rem;
   font-weight: 900;

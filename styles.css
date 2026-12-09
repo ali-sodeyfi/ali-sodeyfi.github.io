@@ -1200,8 +1200,7 @@ h2 {
 }
 
 .article-kicker,
-.article-source,
-.article-date {
+.article-source {
   color: var(--accent);
   font-size: 0.78rem;
   font-weight: 900;
@@ -2133,19 +2132,6 @@ h2 {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-  }
-}
 
 
 /* css/04-visual-refresh.css — Visual refresh pass; intentionally overrides earlier rules.
@@ -2566,7 +2552,6 @@ h1 {
 }
 
 [dir="rtl"] .article-source,
-[dir="rtl"] .article-date,
 [dir="rtl"] .article-kicker,
 [dir="rtl"] .article-tag {
   unicode-bidi: plaintext;
