@@ -1,19 +1,29 @@
 # Ali Sodeyfi Personal Website
 
-Minimal personal brand website for Ali Sodeyfi.
-
-## Focus
-
-- Venture building
-- Executive operations
-- Ecosystem development
-- Startup investment and scaling
+Trilingual (Persian, English, Arabic) static site for Ali Sodeyfi: notes on
+building companies, product, growth, leadership, ideas, and funding.
 
 ## Structure
 
-- `index.html`
-- `styles.css`
-- `script.js`
-- `assets/hero-workspace.png`
+- `index.html`, `en/index.html`, `ar/index.html` — homepages with the article archive
+- `articles/<slug>/<lang>/index.html` — generated article pages
+- `script.js` — article catalog, essays, and runtime behaviour
+- `styles.css`, `article-page.css` — styling
+- `feed.xml`, `en/feed.xml`, `ar/feed.xml` — generated RSS feeds
+- `sitemap.xml` — generated sitemap
+- `content-overrides.json` — scheduled publishing queue (see `CONTENT_AUTOMATION.md`)
+- `admin/` and `worker/` — optional admin panel and its Cloudflare Worker
 
-The site is static and can be hosted directly on GitHub Pages.
+## Development
+
+Regenerate article pages, homepages, sitemap, and feeds after changing the
+catalog or essays in `script.js` (run from a checkout with full Git history so
+sitemap `lastmod` dates stay accurate):
+
+```bash
+node scripts/generate-article-pages.mjs
+node --test scripts/*.test.mjs
+```
+
+Do not hand-edit generated article pages; change `script.js` or
+`scripts/generate-article-pages.mjs` and regenerate.
