@@ -1,0 +1,100 @@
+/* css/08-reading-a11y.css — Article reading polish, accessibility, motion and archive search.
+   Imported by styles.css; do not reorder: later modules win by cascade. */
+/* Article reading polish: stable line length, justified RTL prose, and cleaner mobile/tablet rhythm. */
+.article-summary,
+.article-body {
+  max-width: min(100%, 720px);
+}
+
+.article-body p {
+  margin-bottom: 1.55rem;
+}
+
+[dir="rtl"] .article-summary,
+[dir="rtl"] .article-body > p:not(.article-section-label):not(.article-note),
+[dir="rtl"] .article-advice li,
+[dir="rtl"] .article-takeaways li {
+  direction: rtl;
+  text-align: justify;
+  text-align-last: right;
+  text-justify: inter-word;
+}
+
+[dir="rtl"] .article-section-label,
+[dir="rtl"] .article-note {
+  text-align: right;
+}
+
+.article-advice,
+.article-takeaways {
+  max-width: 100%;
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .daily-article {
+    max-width: 760px;
+  }
+
+  .article-summary,
+  .article-body {
+    max-width: min(100%, 660px);
+  }
+}
+
+@media (max-width: 640px) {
+  .article-summary,
+  .article-body {
+    max-width: none;
+  }
+
+  .article-body {
+    margin-top: 1.9rem;
+    padding-top: 1.35rem;
+  }
+
+  .article-body p {
+    margin-bottom: 1.38rem;
+    line-height: 2.02;
+  }
+
+  .article-translation-note,
+  .article-advice,
+  .article-takeaways {
+    padding-inline: 0.95rem;
+  }
+}
+
+/* Accessibility and motion preferences */
+.skip-link {
+  position: absolute;
+  inset-block-start: -4rem;
+  inset-inline-start: 1rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  border-radius: 0 0 var(--radius) var(--radius);
+  background: var(--accent-strong);
+  color: #fff;
+  transition: inset-block-start 0.15s ease;
+}
+.skip-link:focus-visible { inset-block-start: 0; }
+:focus-visible { outline: 3px solid var(--accent-blue) !important; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.article-search { display: block; margin-block-end: 0.75rem; }
+.article-search input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.article-search input:focus-visible { border-color: var(--accent); }

@@ -1,0 +1,181 @@
+/* css/05-text-rhythm.css — RTL text-rhythm and mobile-readability passes.
+   Imported by styles.css; do not reorder: later modules win by cascade. */
+/* Text rhythm pass: keep Persian pages visually ordered when English titles appear inside RTL content. */
+[dir="rtl"] .hero-copy,
+[dir="rtl"] .intro-copy,
+[dir="rtl"] .section-head,
+[dir="rtl"] .timeline article,
+[dir="rtl"] .focus-grid article,
+[dir="rtl"] .daily-article,
+[dir="rtl"] .article-body,
+[dir="rtl"] .article-card,
+[dir="rtl"] .contact-card {
+  text-align: right;
+}
+
+[dir="rtl"] .lead,
+[dir="rtl"] .hero-thesis,
+[dir="rtl"] .intro-copy > p,
+[dir="rtl"] .section-note,
+[dir="rtl"] .work-description,
+[dir="rtl"] .timeline p,
+[dir="rtl"] .focus-grid p,
+[dir="rtl"] .article-summary,
+[dir="rtl"] .article-body p,
+[dir="rtl"] .article-translation-note,
+[dir="rtl"] .article-advice li,
+[dir="rtl"] .article-takeaways li,
+[dir="rtl"] .article-card p,
+[dir="rtl"] .contact-card p {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+}
+
+[dir="rtl"] .article-title,
+[dir="rtl"] .article-card h3,
+[dir="rtl"] .work-title-row h3 {
+  text-align: right;
+  unicode-bidi: plaintext;
+}
+
+[dir="rtl"] .article-source,
+[dir="rtl"] .article-date,
+[dir="rtl"] .article-kicker,
+[dir="rtl"] .article-tag {
+  unicode-bidi: plaintext;
+}
+
+[dir="rtl"] .article-card-footer {
+  direction: rtl;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    position: static;
+  }
+
+  .section,
+  .article-title-row {
+    scroll-margin-top: 1.25rem;
+  }
+}
+
+@media (max-width: 620px) {
+  .hero::before {
+    inset-inline-start: 0;
+    width: 100%;
+  }
+
+  .hero-copy,
+  .hero-copy .eyebrow,
+  .hero-copy h1,
+  .lead,
+  .hero-thesis {
+    text-align: right;
+  }
+
+  .article-card {
+    gap: 0.9rem;
+  }
+
+  .article-card-links {
+    direction: rtl;
+  }
+}
+
+/* Mobile readability pass: give Persian text more breathing room on large phones. */
+@media (max-width: 620px) {
+  :root {
+    --page-gutter: clamp(1.45rem, 6.4vw, 2.05rem);
+  }
+
+  body {
+    line-height: 1.82;
+  }
+
+  .site-header {
+    padding: 0.8rem 0.9rem;
+  }
+
+  .hero,
+  .section,
+  .site-footer {
+    width: min(calc(100% - (var(--page-gutter) * 2)), var(--max));
+  }
+
+  .hero {
+    padding-block: 3.25rem 4rem;
+  }
+
+  .hero-thesis,
+  .brief-list p,
+  .section-head,
+  .section-index,
+  .timeline article,
+  .focus-grid article,
+  .daily-article,
+  .article-card,
+  .contact-card,
+  .profile-caption {
+    padding-inline: 1.15rem;
+  }
+
+  .daily-article {
+    padding-block: 1.45rem 1.2rem;
+  }
+
+  .article-title-row {
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+  }
+
+  .article-share-button {
+    width: 2.35rem;
+    height: 2.35rem;
+  }
+
+  .article-summary {
+    line-height: 1.9;
+  }
+
+  .article-body {
+    margin-top: 1.7rem;
+    padding-top: 1.25rem;
+  }
+
+  .article-body p {
+    margin-bottom: 1.25rem;
+    line-height: 2;
+  }
+
+  .article-translation-note,
+  .article-advice,
+  .article-takeaways {
+    padding-inline: 1rem;
+  }
+}
+
+@media (max-width: 430px) {
+  :root {
+    --page-gutter: clamp(1.35rem, 7vw, 1.85rem);
+  }
+
+  .main-nav a,
+  .language-switcher button {
+    min-height: 2.25rem;
+  }
+
+  h1,
+  [dir="ltr"] h1 {
+    font-size: 2.35rem;
+  }
+
+  .lead,
+  .hero-thesis,
+  .article-summary,
+  .article-body p {
+    font-size: 0.98rem;
+  }
+}
+

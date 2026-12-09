@@ -1,6 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import { readStyleSource } from "./style-modules.mjs";
 
 const pages = ["index.html", "en/index.html", "ar/index.html"];
 
@@ -14,7 +16,7 @@ test("homepages preload the font, defer the main script and offer a skip link", 
 });
 
 test("stylesheet supports keyboard focus and reduced motion", async () => {
-  const css = await readFile(new URL("../styles.css", import.meta.url), "utf8");
+  const css = await readStyleSource(fileURLToPath(new URL("../", import.meta.url)));
   assert.match(css, /\.skip-link:focus-visible/);
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
 });

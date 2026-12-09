@@ -1,0 +1,278 @@
+/* css/03-responsive.css — Responsive breakpoints and reduced-motion rules for the base layer.
+   Imported by styles.css; do not reorder: later modules win by cascade. */
+@media (max-width: 1100px) {
+  h1 {
+    font-size: 4.05rem;
+  }
+
+  h2 {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    position: static;
+    align-items: flex-start;
+    flex-direction: column;
+    border-radius: 18px;
+  }
+
+  .header-tools {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .hero,
+  .intro,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    gap: 2.5rem;
+    min-height: auto;
+    padding-top: 3.4rem;
+  }
+
+  .hero::before {
+    width: 52vw;
+    height: 8rem;
+    opacity: 0.78;
+  }
+
+  h1,
+  [dir="ltr"] h1 {
+    font-size: 3rem;
+    line-height: 1.08;
+  }
+
+  h2,
+  [dir="ltr"] h2 {
+    font-size: 2.15rem;
+    line-height: 1.12;
+  }
+
+  .portrait-panel {
+    max-width: 230px;
+    margin-inline: auto;
+    border-block-start: 0;
+    border-inline-start: 0;
+    padding-block-start: 0;
+    padding-inline-start: 0;
+  }
+
+  .focus-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .focus-grid article {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    gap: 0.55rem 1rem;
+    min-height: auto;
+    padding: 1rem;
+    border: 1px solid var(--line);
+  }
+
+  .focus-grid article::before {
+    grid-row: 1 / span 2;
+    width: 0.32rem;
+    height: 100%;
+    min-height: 3.1rem;
+  }
+
+  .focus-grid p {
+    grid-column: 2;
+  }
+
+  .focus-grid article:last-child {
+    border-block-end: 1px solid var(--line);
+  }
+
+  .article-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  :root {
+    --page-gutter: clamp(1.25rem, 5.5vw, 1.75rem);
+  }
+
+  .site-header {
+    width: min(calc(100% - (var(--page-gutter) * 2)), var(--max));
+  }
+
+  .header-tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .main-nav,
+  .language-switcher {
+    display: grid;
+    width: 100%;
+  }
+
+  .main-nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .article-card-footer {
+    align-items: stretch;
+  }
+
+  .article-card-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .language-switcher {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .main-nav a,
+  .language-switcher button {
+    padding-inline: 0.3rem;
+    text-align: center;
+    font-size: 0.78rem;
+  }
+
+  .hero,
+  .section,
+  .site-footer {
+    width: min(calc(100% - (var(--page-gutter) * 2)), var(--max));
+  }
+
+  .hero {
+    padding: 2.4rem 0 3.4rem;
+  }
+
+  .hero::after {
+    inset-inline-end: 0;
+    width: 5.5rem;
+  }
+
+  h1,
+  [dir="ltr"] h1 {
+    font-size: 2.42rem;
+    line-height: 1.12;
+  }
+
+  h2,
+  [dir="ltr"] h2 {
+    font-size: 1.85rem;
+  }
+
+  .lead {
+    font-size: 1.04rem;
+  }
+
+  .hero-thesis {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .brief-list p {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+
+  .section-head,
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .article-title {
+    font-size: 1.78rem;
+    line-height: 1.16;
+  }
+
+  .daily-article,
+.article-card,
+.contact-card,
+.timeline article {
+    padding: 0.95rem;
+  }
+
+  .article-summary,
+  .article-body p {
+    font-size: 1rem;
+  }
+
+  .article-feedback {
+    padding: 0.9rem;
+  }
+
+  .article-feedback-choice,
+  .article-feedback-form-footer .button {
+    width: 100%;
+  }
+
+  .article-feedback-reactions,
+  .article-feedback-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .article-meta-line {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .timeline article {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  .work-marker {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+  }
+
+  .portrait-panel dl > div {
+    grid-template-columns: 5.4rem minmax(0, 1fr);
+  }
+
+  .hero-actions,
+  .contact-actions {
+    flex-direction: column;
+  }
+
+  .button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  h1,
+  [dir="ltr"] h1 {
+    font-size: 2.35rem;
+  }
+
+  h2,
+  [dir="ltr"] h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+

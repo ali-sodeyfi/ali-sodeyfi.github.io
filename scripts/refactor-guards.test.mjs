@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { readRuntimeSource, runtimeModulePaths } from "./runtime-modules.mjs";
+import { readStyleSource, styleModulePaths } from "./style-modules.mjs";
 import test from "node:test";
 
 const root = new URL("../", import.meta.url);
@@ -9,7 +10,7 @@ const root = new URL("../", import.meta.url);
 test("shared helpers are not self-recursive and dead calendar code stays removed", async () => {
   const script = await readRuntimeSource(fileURLToPath(root));
   const generator = await readFile(new URL("scripts/generate-article-pages.mjs", root), "utf8");
-  const styles = await readFile(new URL("styles.css", root), "utf8");
+  const styles = await readStyleSource(fileURLToPath(root));
 
   assert.match(script, /function getDictionary\(language\) \{\s+return translations\[language\] \?\? translations\.fa;/);
   assert.match(generator, /function getDictionary\(data, language\) \{\s+return data\.translations\[language\] \?\? data\.translations\.fa;/);
@@ -28,4 +29,10 @@ test("homepages load runtime modules deferred and in manifest order", async () =
       path,
     );
   }
+});
+
+test("styles.css imports style modules in manifest cascade order", async () => {
+  const entry = await readFile(new URL("styles.css", root), "utf8");
+  const imported = [...entry.matchAll(/@import url\("\.\/(css\/[^"?]+)(?:\?[^"]*)?"\);/g)].map((m) => m[1]);
+  assert.deepEqual(imported, styleModulePaths);
 });

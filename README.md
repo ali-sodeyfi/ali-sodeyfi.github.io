@@ -9,7 +9,9 @@ building companies, product, growth, leadership, ideas, and funding.
 - `articles/<slug>/<lang>/index.html` — generated article pages
 - `js/` — homepage runtime modules (load order in `scripts/runtime-modules.mjs`)
 - `data/` — article catalog and essays, lazy-loaded by the runtime
-- `styles.css`, `article-page.css` — styling
+- `styles.css` — stylesheet entry point; rules live in `css/` modules
+  imported in cascade order (manifest in `scripts/style-modules.mjs`)
+- `article-page.css` — article-page styling
 - `feed.xml`, `en/feed.xml`, `ar/feed.xml` — generated RSS feeds
 - `sitemap.xml` — generated sitemap
 - `content-overrides.json` — scheduled publishing queue (see `CONTENT_AUTOMATION.md`)

@@ -1,0 +1,456 @@
+/* css/00-foundation.css — Font (Vazirmatn), design tokens, base, header, hero and portrait.
+   Imported by styles.css; do not reorder: later modules win by cascade. */
+/* alisodeyfi.ir — homepage styles.
+   Structure: font + design tokens, base layout, sections, article reader,
+   then dated visual passes that intentionally override earlier rules.
+   Do not reorder the passes: later rules win by cascade order.
+   Vazirmatn is the Persian/Arabic font; keep its @font-face and fallbacks. */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/Vazirmatn-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f2f5ee;
+  --paper: #fffdfa;
+  --paper-soft: #edf2e8;
+  --ink: #151b18;
+  --muted: #636961;
+  --line: #d2dacd;
+  --accent: #0e7068;
+  --accent-strong: #094d48;
+  --accent-soft: #dff2ee;
+  --accent-warm: #a34d28;
+  --accent-warm-soft: #fff0de;
+  --accent-blue: #2f629d;
+  --accent-blue-soft: #e5effa;
+  --accent-gold: #756118;
+  --accent-gold-soft: #f4edcb;
+  --accent-rose: #85586b;
+  --accent-rose-soft: #f4e5ea;
+  --shadow: 0 18px 44px rgba(32, 42, 34, 0.08);
+  --radius: 8px;
+  --max: 1000px;
+  --page-gutter: clamp(1.25rem, 4vw, 2rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background:
+    linear-gradient(90deg, rgba(14, 112, 104, 0.075) 0 16%, transparent 16% 44%, rgba(47, 98, 157, 0.055) 44% 45%, transparent 45% 72%, rgba(189, 96, 56, 0.07) 72% 100%),
+    linear-gradient(180deg, rgba(223, 242, 238, 0.95) 0, rgba(242, 245, 238, 0.4) 360px, transparent 780px),
+    repeating-linear-gradient(90deg, rgba(21, 27, 24, 0.03) 0 1px, transparent 1px 112px),
+    repeating-linear-gradient(0deg, rgba(21, 27, 24, 0.018) 0 1px, transparent 1px 96px),
+    var(--bg);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: "Vazirmatn", Tahoma, "Segoe UI", Arial, sans-serif;
+  line-height: 1.75;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: min(calc(100% - (var(--page-gutter) * 2)), var(--max));
+  margin: 0.7rem auto 0;
+  padding: 0.72rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--line) 76%, transparent);
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--paper) 90%, var(--accent-soft)), color-mix(in srgb, var(--paper) 90%, var(--accent-warm-soft)));
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(28, 37, 30, 0.06);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: max-content;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 18%, var(--line));
+  border-radius: 6px;
+  background: linear-gradient(135deg, var(--accent-strong), var(--accent));
+  color: var(--paper);
+  font-size: 0.78rem;
+  font-weight: 900;
+  box-shadow: 0 8px 22px rgba(20, 100, 95, 0.18);
+}
+
+.brand strong,
+.brand small {
+  display: block;
+  line-height: 1.25;
+}
+
+.brand strong {
+  font-size: 0.95rem;
+}
+
+.brand small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.main-nav,
+.language-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+}
+
+.language-switcher {
+  padding: 0.2rem;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--paper) 88%, var(--accent-soft));
+}
+
+.main-nav a,
+.language-switcher button {
+  min-height: 2.15rem;
+  padding: 0.38rem 0.62rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.84rem;
+  white-space: nowrap;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible,
+.language-switcher button:hover,
+.language-switcher button:focus-visible,
+.language-switcher button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--accent-soft) 72%, var(--paper));
+  color: var(--ink);
+  outline: none;
+}
+
+.hero,
+.section,
+.site-footer {
+  width: min(calc(100% - (var(--page-gutter) * 2)), var(--max));
+  margin: 0 auto;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 0.74fr) minmax(190px, 0.26fr);
+  gap: clamp(2rem, 6vw, 4.5rem);
+  align-items: start;
+  min-height: auto;
+  padding: 4.35rem 0 4.1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 2.1rem;
+  inset-inline-start: -2rem;
+  z-index: -1;
+  width: min(44vw, 360px);
+  height: 15.5rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 13%, transparent);
+  border-radius: var(--radius);
+  background:
+    linear-gradient(135deg, rgba(14, 112, 104, 0.16), rgba(189, 96, 56, 0.12) 52%, rgba(47, 98, 157, 0.12)),
+    repeating-linear-gradient(135deg, rgba(21, 27, 24, 0.048) 0 1px, transparent 1px 12px);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset-block-end: 2rem;
+  inset-inline-end: 24%;
+  z-index: -1;
+  width: 7.5rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-warm), var(--accent-blue));
+  opacity: 0.72;
+}
+
+.hero-copy {
+  position: relative;
+}
+
+.hero-copy::before {
+  content: "";
+  display: block;
+  width: min(18rem, 58vw);
+  height: 0.45rem;
+  margin-bottom: 1.25rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-gold), var(--accent-warm), var(--accent-blue));
+  box-shadow: 0 10px 28px rgba(14, 112, 104, 0.14);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  margin: 0 0 0.8rem;
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 1.8rem;
+  height: 0.22rem;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 700px;
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.65rem, 6vw, 4rem);
+  font-weight: 900;
+  line-height: 1.06;
+  letter-spacing: 0;
+}
+
+[dir="ltr"] h1 {
+  max-width: 760px;
+  line-height: 1;
+}
+
+.lead {
+  max-width: 650px;
+  margin-bottom: 0.9rem;
+  color: var(--ink);
+  font-size: clamp(1.06rem, 2vw, 1.22rem);
+  font-weight: 650;
+  line-height: 1.85;
+}
+
+.hero-thesis {
+  max-width: 620px;
+  margin-bottom: 1.65rem;
+  padding: 1rem 1.05rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 16%, var(--line));
+  border-inline-start: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--paper) 82%, var(--accent-soft));
+  color: var(--muted);
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+.hero-actions,
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.65rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--paper) 76%, transparent);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 9px 24px rgba(28, 37, 30, 0.05);
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--ink));
+  background: var(--paper);
+  box-shadow: 0 14px 30px rgba(28, 37, 30, 0.08);
+  outline: none;
+}
+
+.button.primary {
+  border-color: var(--accent-strong);
+  background: linear-gradient(135deg, var(--accent-strong), var(--accent));
+  color: var(--paper);
+}
+
+.portrait-panel {
+  position: relative;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: visible;
+  border: 0;
+  border-inline-start: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  padding-inline-start: 0;
+}
+
+.portrait-panel::before {
+  content: "";
+  position: absolute;
+  inset-block-start: -0.9rem;
+  inset-inline-start: -0.9rem;
+  width: 7rem;
+  height: 7rem;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(135deg, var(--accent-warm-soft), var(--accent-blue-soft));
+  z-index: -1;
+}
+
+.portrait-panel::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 2.1rem;
+  inset-inline-end: -1.1rem;
+  z-index: -1;
+  width: 3.6rem;
+  height: 9.2rem;
+  border-radius: var(--radius);
+  background:
+    repeating-linear-gradient(0deg, rgba(47, 98, 157, 0.24) 0 0.45rem, transparent 0.45rem 0.9rem),
+    color-mix(in srgb, var(--paper) 60%, var(--accent-blue-soft));
+}
+
+.portrait-photo {
+  display: block;
+  width: 100%;
+  max-width: 230px;
+  aspect-ratio: 1 / 1;
+  border: 1px solid color-mix(in srgb, var(--accent) 18%, var(--line));
+  border-radius: var(--radius);
+  object-fit: cover;
+  object-position: 54% 42%;
+  filter: saturate(0.94) contrast(1.04);
+  box-shadow: var(--shadow);
+}
+
+.profile-caption {
+  max-width: 230px;
+  margin-top: 0.85rem;
+  padding: 0.9rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--paper) 88%, var(--accent-warm-soft));
+  box-shadow: 0 10px 24px rgba(28, 37, 30, 0.04);
+}
+
+.profile-caption span {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 900;
+}
+
+.profile-caption p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.75;
+}
+
+.portrait-panel dl {
+  display: none;
+  gap: 0;
+  margin: 0;
+  background: transparent;
+}
+
+.portrait-panel dl > div {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: center;
+  min-height: 4.75rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.portrait-panel dt {
+  color: var(--accent);
+  direction: ltr;
+  font-size: 1.75rem;
+  font-weight: 900;
+  line-height: 1;
+  unicode-bidi: isolate;
+}
+
+.portrait-panel dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+

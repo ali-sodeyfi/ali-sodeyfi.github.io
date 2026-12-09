@@ -1,0 +1,392 @@
+/* css/07-executive-ui.css — Executive UI refinement; intentionally overrides earlier rules.
+   Imported by styles.css; do not reorder: later modules win by cascade. */
+/* Executive UI refinement: more editorial structure, calmer surfaces, stronger mobile rhythm. */
+:root {
+  --bg: #f4efe6;
+  --paper: #fffaf2;
+  --paper-soft: #ede5d8;
+  --ink: #102129;
+  --muted: #5c686b;
+  --line: #d8d2c7;
+  --accent: #007263;
+  --accent-strong: #005246;
+  --accent-soft: #dcefe8;
+  --accent-warm: #cf6040;
+  --accent-warm-soft: #fde2d3;
+  --accent-blue: #326da0;
+  --accent-blue-soft: #dfebf5;
+  --accent-gold: #967720;
+  --accent-gold-soft: #f0e4bb;
+  --accent-rose: #a95f7b;
+  --accent-rose-soft: #f1dfe7;
+  --shadow: 0 24px 58px rgba(16, 33, 41, 0.11);
+  --soft-shadow: 0 12px 28px rgba(16, 33, 41, 0.075);
+  --max: 1140px;
+  --page-gutter: clamp(1.45rem, 4.5vw, 2.8rem);
+}
+
+body {
+  background:
+    linear-gradient(90deg, rgba(0, 114, 99, 0.08) 0 4.75rem, transparent 4.75rem),
+    linear-gradient(180deg, rgba(220, 239, 232, 0.92) 0, rgba(244, 239, 230, 0.18) 32rem, rgba(244, 239, 230, 0) 54rem),
+    repeating-linear-gradient(90deg, rgba(16, 33, 41, 0.024) 0 1px, transparent 1px 9.25rem),
+    var(--bg);
+}
+
+body::before {
+  width: min(4.75rem, 6vw);
+  background: linear-gradient(180deg, rgba(0, 114, 99, 0.14), rgba(50, 109, 160, 0.11) 48%, rgba(207, 96, 64, 0.14));
+}
+
+.site-header {
+  margin-top: 1rem;
+  padding: 0.58rem 0.7rem;
+  border-color: rgba(16, 33, 41, 0.11);
+  border-radius: 8px;
+  background: rgba(255, 250, 242, 0.92);
+  box-shadow: 0 16px 42px rgba(16, 33, 41, 0.08);
+}
+
+.brand-mark {
+  box-shadow: 0 10px 24px rgba(0, 82, 70, 0.2);
+}
+
+.main-nav a,
+.language-switcher button {
+  min-height: 2.1rem;
+  font-weight: 820;
+}
+
+.hero {
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.34fr);
+  gap: clamp(2rem, 6vw, 4.75rem);
+  align-items: center;
+  margin-top: 0;
+  padding: clamp(4rem, 7vw, 6rem) clamp(1.25rem, 3vw, 2.25rem) clamp(4.4rem, 7vw, 6.5rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.hero::before {
+  inset-block: 0;
+  inset-inline-start: auto;
+  left: 50%;
+  right: auto;
+  width: 100vw;
+  height: 100%;
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: 0;
+  background:
+    linear-gradient(115deg, rgba(255, 250, 242, 0.72), rgba(220, 239, 232, 0.74) 50%, rgba(253, 226, 211, 0.42)),
+    repeating-linear-gradient(135deg, rgba(16, 33, 41, 0.032) 0 1px, transparent 1px 15px);
+}
+
+.hero::after {
+  inset-block: 3.2rem auto;
+  inset-inline-end: 0;
+  width: clamp(6rem, 14vw, 10rem);
+  height: 0.48rem;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: -1.65rem 0 0 var(--accent-blue), -3.3rem 0 0 var(--accent-warm);
+  opacity: 0.94;
+}
+
+.hero-copy::before {
+  width: 6.4rem;
+  height: 0.46rem;
+  background: var(--accent-warm);
+  box-shadow: 1.35rem 0 0 var(--accent-blue), 2.7rem 0 0 var(--accent);
+}
+
+h1 {
+  max-width: 720px;
+  font-size: clamp(3.2rem, 6.8vw, 5.25rem);
+  line-height: 1;
+}
+
+.lead {
+  max-width: 700px;
+  color: #223d44;
+  font-size: clamp(1.05rem, 1.6vw, 1.22rem);
+}
+
+.hero-thesis {
+  max-width: 680px;
+  border-color: rgba(0, 114, 99, 0.2);
+  background: rgba(255, 250, 242, 0.84);
+  box-shadow: 0 14px 32px rgba(16, 33, 41, 0.055);
+}
+
+.portrait-panel {
+  width: min(100%, 17.5rem);
+  margin-inline: auto 0;
+  padding: 0.9rem;
+  border-color: rgba(50, 109, 160, 0.22);
+  background: rgba(255, 250, 242, 0.76);
+  box-shadow: var(--soft-shadow);
+}
+
+[dir="rtl"] .portrait-panel {
+  margin-inline: 0 auto;
+}
+
+.portrait-photo {
+  max-width: 100%;
+}
+
+.profile-caption {
+  max-width: none;
+  background: rgba(253, 226, 211, 0.86);
+}
+
+.section {
+  padding-block: clamp(5.2rem, 8vw, 7.25rem);
+}
+
+.section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.38fr);
+  align-items: end;
+  gap: clamp(1.4rem, 4vw, 2.5rem);
+  padding: 0 0 1.25rem;
+  border-bottom: 1px solid rgba(16, 33, 41, 0.13);
+}
+
+.section-head h2 {
+  max-width: 760px;
+}
+
+.section-note {
+  max-width: 460px;
+}
+
+.brief-list p,
+.timeline article,
+.focus-grid article,
+.daily-article,
+.article-card,
+.contact-card {
+  border-color: rgba(16, 33, 41, 0.12);
+  box-shadow: var(--soft-shadow);
+}
+
+.brief-list p {
+  background: rgba(255, 250, 242, 0.86);
+}
+
+.timeline article {
+  padding: 1.25rem 1.35rem;
+  background: rgba(255, 250, 242, 0.88);
+}
+
+.work-logo {
+  background: rgba(255, 250, 242, 0.92);
+}
+
+.daily-article {
+  max-width: 960px;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 242, 0.98), rgba(255, 250, 242, 0.91)),
+    repeating-linear-gradient(135deg, rgba(0, 114, 99, 0.035) 0 1px, transparent 1px 15px);
+}
+
+.article-body p {
+  line-height: 2.04;
+}
+
+.contact-email {
+  margin-block: 0.25rem 1rem;
+  font-size: 0.98rem;
+  font-weight: 800;
+}
+
+.contact-email a {
+  color: var(--accent-strong);
+  overflow-wrap: anywhere;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25rem;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+    padding-block: 3.4rem 4.8rem;
+  }
+
+  .portrait-panel,
+  [dir="rtl"] .portrait-panel {
+    margin-inline: auto;
+  }
+
+  .section-head {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+}
+
+@media (max-width: 620px) {
+  :root {
+    --page-gutter: clamp(1.35rem, 6vw, 1.9rem);
+  }
+
+  body {
+    background:
+      linear-gradient(180deg, rgba(220, 239, 232, 0.86) 0, rgba(244, 239, 230, 0.16) 28rem, rgba(244, 239, 230, 0) 43rem),
+      var(--bg);
+  }
+
+  body::before {
+    width: 0.42rem;
+    opacity: 0.75;
+  }
+
+  .site-header {
+    gap: 0.75rem;
+    margin-top: 0.7rem;
+    padding: 0.78rem;
+    border-radius: 8px;
+  }
+
+  .brand {
+    align-items: center;
+  }
+
+  .header-tools {
+    gap: 0.5rem;
+  }
+
+  .main-nav a,
+  .language-switcher button {
+    min-height: 2.2rem;
+    font-size: 0.8rem;
+  }
+
+  .hero {
+    padding-block: 2.8rem 3.6rem;
+  }
+
+  .hero::after {
+    inset-block-start: 1.1rem;
+    inset-inline-end: 0;
+    width: 4.6rem;
+    height: 0.38rem;
+    box-shadow: -1rem 0 0 var(--accent-blue), -2rem 0 0 var(--accent-warm);
+  }
+
+  .hero-copy::before {
+    width: 4.8rem;
+    height: 0.38rem;
+    margin-bottom: 1rem;
+    box-shadow: 0.95rem 0 0 var(--accent-blue), 1.9rem 0 0 var(--accent);
+  }
+
+  h1,
+  [dir="ltr"] h1 {
+    font-size: clamp(2.2rem, 11vw, 3rem);
+    line-height: 1.08;
+  }
+
+  .lead {
+    font-size: 0.99rem;
+    line-height: 1.8;
+  }
+
+  .hero-thesis {
+    padding: 0.95rem 1.05rem;
+    font-size: 0.94rem;
+    line-height: 1.78;
+  }
+
+  .hero-actions {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+  }
+
+  .hero-actions .button {
+    min-height: 2.7rem;
+  }
+
+  .portrait-panel {
+    display: grid;
+    grid-template-columns: minmax(7.35rem, 0.42fr) minmax(0, 1fr);
+    align-items: center;
+    width: 100%;
+    max-width: none;
+    gap: 1rem;
+    justify-items: stretch;
+    padding: 0.9rem;
+  }
+
+  .portrait-panel::before,
+  .portrait-panel::after {
+    display: none;
+  }
+
+  .portrait-photo {
+    width: 100%;
+    max-width: none;
+  }
+
+  .profile-caption {
+    margin-top: 0;
+    padding: 0.85rem 0.95rem;
+  }
+
+  .profile-caption p {
+    font-size: 0.86rem;
+    line-height: 1.75;
+  }
+
+  .section {
+    padding-block: 4.2rem;
+  }
+
+  .section-head {
+    margin-bottom: 1.45rem;
+    padding-bottom: 1rem;
+  }
+
+  h2,
+  [dir="ltr"] h2 {
+    font-size: clamp(1.62rem, 7vw, 2rem);
+    line-height: 1.24;
+  }
+
+  .brief-list p,
+.section-index,
+.timeline article,
+.focus-grid article,
+.daily-article,
+.article-card,
+.contact-card {
+    padding-inline: 1.05rem;
+  }
+
+  .article-title {
+    font-size: clamp(1.65rem, 8.2vw, 2.25rem);
+    line-height: 1.16;
+  }
+
+  .article-summary,
+  .article-body p {
+    font-size: 0.98rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .portrait-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait-photo {
+    width: min(11rem, 100%);
+    margin-inline: auto;
+  }
+}
+
