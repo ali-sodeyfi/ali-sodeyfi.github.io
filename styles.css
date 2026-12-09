@@ -3879,3 +3879,26 @@ h1 {
     padding-inline: 0.95rem;
   }
 }
+
+/* Accessibility and motion preferences */
+.skip-link {
+  position: absolute;
+  inset-block-start: -4rem;
+  inset-inline-start: 1rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  border-radius: 0 0 var(--radius) var(--radius);
+  background: var(--accent-strong);
+  color: #fff;
+  transition: inset-block-start 0.15s ease;
+}
+.skip-link:focus-visible { inset-block-start: 0; }
+:focus-visible { outline: 3px solid var(--accent-blue); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
