@@ -6508,6 +6508,286 @@
         "articleSlug": "talking-to-strangers",
         "publishAt": "2027-10-20T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2027-10-21-site-made-in-america",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "made-in-america",
+        "publishAt": "2027-10-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-22-site-the-innovators",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-innovators",
+        "publishAt": "2027-10-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-23-site-steve-jobs",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "steve-jobs",
+        "publishAt": "2027-10-23T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-24-site-the-wright-brothers",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-wright-brothers",
+        "publishAt": "2027-10-24T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-25-site-moneyball",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "moneyball",
+        "publishAt": "2027-10-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-26-site-the-big-short",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-big-short",
+        "publishAt": "2027-10-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-27-site-when-genius-failed",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "when-genius-failed",
+        "publishAt": "2027-10-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-28-site-a-brief-history-of-time",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "a-brief-history-of-time",
+        "publishAt": "2027-10-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-29-site-the-gene",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-gene",
+        "publishAt": "2027-10-29T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-30-site-behave",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "behave",
+        "publishAt": "2027-10-30T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-31-site-the-selfish-gene",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-selfish-gene",
+        "publishAt": "2027-10-31T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-01-site-the-age-of-surveillance-capitalism",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-age-of-surveillance-capitalism",
+        "publishAt": "2027-11-01T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-02-site-the-attention-merchants",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-attention-merchants",
+        "publishAt": "2027-11-02T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-03-site-amusing-ourselves-to-death",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "amusing-ourselves-to-death",
+        "publishAt": "2027-11-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-04-site-four-thousand-weeks",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "four-thousand-weeks",
+        "publishAt": "2027-11-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-05-site-stolen-focus",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "stolen-focus",
+        "publishAt": "2027-11-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-06-site-so-good-they-cant-ignore-you",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "so-good-they-cant-ignore-you",
+        "publishAt": "2027-11-06T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-07-site-tiny-habits",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "tiny-habits",
+        "publishAt": "2027-11-07T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-08-site-the-power-of-habit",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-power-of-habit",
+        "publishAt": "2027-11-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-09-site-nonviolent-communication",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "nonviolent-communication",
+        "publishAt": "2027-11-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-10-site-difficult-conversations",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "difficult-conversations",
+        "publishAt": "2027-11-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-11-site-meditations",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "meditations",
+        "publishAt": "2027-11-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-12-site-the-obstacle-is-the-way",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-obstacle-is-the-way",
+        "publishAt": "2027-11-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-13-site-ego-is-the-enemy",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "ego-is-the-enemy",
+        "publishAt": "2027-11-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-14-site-educated",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "educated",
+        "publishAt": "2027-11-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-15-site-born-a-crime",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "born-a-crime",
+        "publishAt": "2027-11-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-16-site-becoming",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "becoming",
+        "publishAt": "2027-11-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-17-site-alexander-hamilton",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "alexander-hamilton",
+        "publishAt": "2027-11-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-18-site-the-man-who-solved-the-market",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-man-who-solved-the-market",
+        "publishAt": "2027-11-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-19-site-barbarians-at-the-gate",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "barbarians-at-the-gate",
+        "publishAt": "2027-11-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-20-site-liars-poker",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "liars-poker",
+        "publishAt": "2027-11-20T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-21-site-capital-in-the-twenty-first-century",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "capital-in-the-twenty-first-century",
+        "publishAt": "2027-11-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-22-site-the-wealth-of-nations",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-wealth-of-nations",
+        "publishAt": "2027-11-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-23-site-the-master-algorithm",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-master-algorithm",
+        "publishAt": "2027-11-23T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-11-24-site-the-shallows",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-shallows",
+        "publishAt": "2027-11-24T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
