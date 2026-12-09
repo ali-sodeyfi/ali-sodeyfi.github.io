@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>خلاصه کتاب گذار به اقیانوس آبی | کیم و موبورن</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"خلاصه کتاب گذار به اقیانوس آبی | کیم و موبورن","description":"کیم و موبورن فرایندی گام‌به‌گام برای خروج از رقابت فرساینده و ساختن فضای بازار تازه ارائه می‌کنند؛ فرایندی که شناخت مشتریان غیرموجود، بازطراحی ارزش و همراه‌کردن سازمان را کنار هم می‌نشاند.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-05-08","dateModified":"2027-05-08","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://www.hachettebookgroup.com/","mainEntityOfPage":"https://alisodeyfi.ir/articles/blue-ocean-shift/fa/","inLanguage":"fa","articleSection":"رشد و مشتری","keywords":"اقیانوس آبی, نوآوری ارزش, استراتژی رشد","about":["اقیانوس آبی","نوآوری ارزش","استراتژی رشد"]}</script>
@@ -211,6 +217,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "با ارسال، برنامه ایمیل دستگاه باز می‌شود.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

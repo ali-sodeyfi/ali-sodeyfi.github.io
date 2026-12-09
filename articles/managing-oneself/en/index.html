@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>Managing Oneself book summary | Peter F. Drucker</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Managing Oneself book summary | Peter F. Drucker","description":"This summary is based on the publisher description. This short work invites readers to know their strengths, how they work and learn, their values and their possible contribution, so they can shape their career deliberately.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-08-16","dateModified":"2027-08-16","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://store.hbr.org/content/pdfs/2312pr.pdf","mainEntityOfPage":"https://alisodeyfi.ir/articles/managing-oneself/en/","inLanguage":"en","articleSection":"Leadership & focus","keywords":"self-management, strengths, career","about":["self-management","strengths","career"]}</script>
@@ -214,6 +220,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "Sending opens your device's email app.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

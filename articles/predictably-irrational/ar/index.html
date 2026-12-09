@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>ملخص كتاب Predictably Irrational | لاعقلانية قابلة للتنبؤ</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ملخص كتاب Predictably Irrational | لاعقلانية قابلة للتنبؤ","description":"ملخص تحريري أصيل يستند إلى وصف الناشر: تُظهر التجارب السلوكية أن أخطاء القرار البشري ليست عشوائية بل تتبع أنماطًا قابلة للتنبؤ.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-07-20","dateModified":"2027-07-20","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://www.google.ws/books/edition/_/lwKRgkLNgXsC?sa=X&ved=2ahUKEwj2_b6m3KyXAxURQzABHbpuGkcQ7_IDegQIDBAI","mainEntityOfPage":"https://alisodeyfi.ir/articles/predictably-irrational/ar/","inLanguage":"ar","articleSection":"الأفكار والتحقق","keywords":"الاقتصاد السلوكي, انحياز القرار, علم نفس الاختيار","about":["الاقتصاد السلوكي","انحياز القرار","علم نفس الاختيار"]}</script>
@@ -214,6 +220,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "سيؤدي الإرسال إلى فتح تطبيق البريد على جهازك.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

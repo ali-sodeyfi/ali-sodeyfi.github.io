@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>Why to Start a Startup in a Bad Economy | Notes on building</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why to Start a Startup in a Bad Economy | Notes on building","description":"A brief adaptation of an essay on starting during a downturn, followed by an independent exercise on separating customer need from buying capacity and setting pilot decision criteria.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2026-10-23","dateModified":"2026-10-23","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://paulgraham.com/badeconomy.html","mainEntityOfPage":"https://alisodeyfi.ir/articles/why-to-start-a-startup-in-a-bad-economy/en/","inLanguage":"en","articleSection":"Company building","keywords":"demand tests, customer budgets, pilot decisions","about":["demand tests","customer budgets","pilot decisions"]}</script>
@@ -214,6 +220,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "Sending opens your device's email app.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

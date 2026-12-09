@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>خلاصه کتاب خلق مدل کسب‌وکار و بوم مدل کسب‌وکار</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"خلاصه کتاب خلق مدل کسب‌وکار و بوم مدل کسب‌وکار","description":"کتاب با بوم مدل کسب‌وکار، نه جزء اصلی خلق و ارائه و کسب ارزش را در یک صفحه دیدنی کنار هم می‌نشاند تا طراحی مدل تازه ساده‌تر شود.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-04-19","dateModified":"2027-04-19","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://www.wiley.com/en-us/Business+Model+Generation%3A+A+Handbook+for+Visionaries%2C+Game+Changers%2C+and+Challengers-p-9780470876411","mainEntityOfPage":"https://alisodeyfi.ir/articles/business-model-generation/fa/","inLanguage":"fa","articleSection":"محصول و شناخت کاربر","keywords":"مدل کسب‌وکار, بوم مدل کسب‌وکار, استراتژی","about":["مدل کسب‌وکار","بوم مدل کسب‌وکار","استراتژی"]}</script>
@@ -211,6 +217,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "با ارسال، برنامه ایمیل دستگاه باز می‌شود.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

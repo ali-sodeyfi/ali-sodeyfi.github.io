@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>The Four Steps to the Epiphany summary: customer development</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Four Steps to the Epiphany summary: customer development","description":"This synthesis is based on the publisher description of The Four Steps to the Epiphany, not a full reading of the book; it focuses on the four steps of customer development and the difference between searching for and executing a business model.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-02-14","dateModified":"2027-02-14","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://www.abebooks.com/9780989200509/Four-Steps-Epiphany-Successful-Strategies-0989200507/plp","mainEntityOfPage":"https://alisodeyfi.ir/articles/the-four-steps-to-the-epiphany/en/","inLanguage":"en","articleSection":"Product & users","keywords":"customer development, product, lean startup","about":["customer development","product","lean startup"]}</script>
@@ -210,6 +216,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "Sending opens your device's email app.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

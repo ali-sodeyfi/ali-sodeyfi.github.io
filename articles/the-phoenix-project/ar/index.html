@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>ملخص كتاب The Phoenix Project | ديف أوبس وتدفق عمل تقنية المعلومات</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ملخص كتاب The Phoenix Project | ديف أوبس وتدفق عمل تقنية المعلومات","description":"رواية تنظيمية عن إنقاذ مشروع تقني مهم عبر تحسين تدفق العمل والتغذية الراجعة والتعلم المستمر بين تقنية المعلومات والأعمال.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-07-09","dateModified":"2027-07-09","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://www.google.pl/books/edition/_/H6x-DwAAQBAJ?hl=en&sa=X&ved=2ahUKEwi8suDUx4WXAxXjLFkFHQAPLXIQ8fIDegQIFhAQ","mainEntityOfPage":"https://alisodeyfi.ir/articles/the-phoenix-project/ar/","inLanguage":"ar","articleSection":"بناء الشركة","keywords":"ديف أوبس, تدفق عمل تقنية المعلومات, الموثوقية","about":["ديف أوبس","تدفق عمل تقنية المعلومات","الموثوقية"]}</script>
@@ -214,6 +220,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "سيؤدي الإرسال إلى فتح تطبيق البريد على جهازك.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

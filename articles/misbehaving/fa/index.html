@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>خلاصه کتاب Misbehaving | پیدایش اقتصاد رفتاری</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"خلاصه کتاب Misbehaving | پیدایش اقتصاد رفتاری","description":"این خلاصه بر پایه معرفی ناشر است و متن اصیل تحریریه‌ای دارد. کتاب روایت شکل‌گیری اقتصاد رفتاری است؛ تلاشی برای واردکردن انسان واقعی، با خطاها و عادت‌هایش، به مدل‌های اقتصادی.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-07-21","dateModified":"2027-07-21","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://wwnorton.com/books/Misbehaving","mainEntityOfPage":"https://alisodeyfi.ir/articles/misbehaving/fa/","inLanguage":"fa","articleSection":"ایده و اعتبارسنجی","keywords":"اقتصاد رفتاری, تاریخ یک رشته, تصمیم‌گیری انسانی","about":["اقتصاد رفتاری","تاریخ یک رشته","تصمیم‌گیری انسانی"]}</script>
@@ -215,6 +221,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "با ارسال، برنامه ایمیل دستگاه باز می‌شود.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

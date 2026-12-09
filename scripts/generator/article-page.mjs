@@ -13,6 +13,8 @@ import {
   getHomepageUrl,
   getTopicUrl,
   isFutureScheduled,
+  pwaHeadLinks,
+  serviceWorkerRegistration,
 } from "./helpers.mjs";
 
 function getEssay(data, article, language) {
@@ -309,6 +311,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
     <meta name="twitter:image" content="${siteUrl}/assets/og-cover.jpg" />
     <title>${escapeHtml(title)}</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    ${pwaHeadLinks}
     <link rel="stylesheet" href="/styles.css?v=${stylesheetVersion}" />
     <link rel="stylesheet" href="/article-page.css?v=${stylesheetVersion}" />
     <script type="application/ld+json">${escapeJsonLd(structuredData)}</script>
@@ -453,6 +456,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
         window.location.href = "mailto:${feedbackEmail}?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
     </script>
+    ${serviceWorkerRegistration}
   </body>
 </html>
 `;

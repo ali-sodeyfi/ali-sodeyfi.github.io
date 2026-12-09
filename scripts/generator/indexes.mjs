@@ -10,6 +10,8 @@ import {
   getHomepageUrl,
   getTopicUrl,
   isFutureScheduled,
+  pwaHeadLinks,
+  serviceWorkerRegistration,
 } from "./helpers.mjs";
 
 export function buildSitemap(data, dates) {
@@ -138,6 +140,7 @@ ${alternates}
     <link rel="alternate" type="application/rss+xml" title="Ali Sodeyfi" href="${getFeedUrl(language)}" />
     <title>${escapeHtml(label)} | Ali Sodeyfi</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    ${pwaHeadLinks}
     <link rel="stylesheet" href="/styles.css?v=${stylesheetVersion}" />
     <script type="application/ld+json">${escapeJsonLd(structuredData)}</script>
   </head>
@@ -149,6 +152,7 @@ ${alternates}
 ${items}
       </ul>
     </main>
+    ${serviceWorkerRegistration}
   </body>
 </html>
 `;

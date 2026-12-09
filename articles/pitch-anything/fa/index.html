@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>خلاصه کتاب Pitch Anything؛ ارائه‌ای که چارچوب ذهنی را می‌سازد</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"خلاصه کتاب Pitch Anything؛ ارائه‌ای که چارچوب ذهنی را می‌سازد","description":"اورن کلاف نشان می‌دهد موفقیت ارائه به کنترل چارچوب ذهنی گفت‌وگو، جایگاه ارائه‌دهنده و برانگیختن کنجکاوی مخاطب بستگی دارد.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-05-25","dateModified":"2027-05-25","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://www.mheducation.com/","mainEntityOfPage":"https://alisodeyfi.ir/articles/pitch-anything/fa/","inLanguage":"fa","articleSection":"سرمایه و سهام","keywords":"ارائه و متقاعدسازی, مذاکره, جذب سرمایه‌گذار","about":["ارائه و متقاعدسازی","مذاکره","جذب سرمایه‌گذار"]}</script>
@@ -211,6 +217,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "با ارسال، برنامه ایمیل دستگاه باز می‌شود.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

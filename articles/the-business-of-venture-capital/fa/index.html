@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>خلاصه کتاب کسب‌وکار سرمایه‌گذاری خطرپذیر</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"خلاصه کتاب کسب‌وکار سرمایه‌گذاری خطرپذیر","description":"کتاب چرخه کامل سرمایه‌گذاری خطرپذیر، از تشکیل صندوق و جذب سرمایه تا ساخت سبد، خلق ارزش و خروج را از نگاه دست‌اندرکاران این صنعت شرح می‌دهد.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-04-17","dateModified":"2027-04-17","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://www.wiley.com/en-us/The+Business+of+Venture+Capital%2C+3rd+Edition-p-9781119639701","mainEntityOfPage":"https://alisodeyfi.ir/articles/the-business-of-venture-capital/fa/","inLanguage":"fa","articleSection":"سرمایه و سهام","keywords":"سرمایه‌گذاری خطرپذیر, صندوق, خروج","about":["سرمایه‌گذاری خطرپذیر","صندوق","خروج"]}</script>
@@ -211,6 +217,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "با ارسال، برنامه ایمیل دستگاه باز می‌شود.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

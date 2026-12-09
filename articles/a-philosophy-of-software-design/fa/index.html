@@ -38,6 +38,12 @@
     <meta name="twitter:image" content="https://alisodeyfi.ir/assets/og-cover.jpg" />
     <title>خلاصه کتاب فلسفه طراحی نرم‌افزار | مدیریت پیچیدگی</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <link rel="stylesheet" href="/article-page.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"خلاصه کتاب فلسفه طراحی نرم‌افزار | مدیریت پیچیدگی","description":"این خلاصه بر پایه معرفی ناشر است و مدیریت پیچیدگی را مسئله مرکزی طراحی نرم‌افزار می‌داند و بر رابط‌های ساده، پنهان‌سازی اطلاعات و تصمیم‌های سنجیده تأکید می‌کند.","image":{"@type":"ImageObject","url":"https://alisodeyfi.ir/assets/ali-sodeyfi.jpg","width":900,"height":900},"datePublished":"2027-08-25","dateModified":"2027-08-25","author":{"@type":"Person","name":"Ali Sodeyfi","alternateName":"علی سدیفی","url":"https://alisodeyfi.ir/"},"publisher":{"@type":"Person","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"isBasedOn":"https://web.stanford.edu/~ouster/cgi-bin/publications.php","mainEntityOfPage":"https://alisodeyfi.ir/articles/a-philosophy-of-software-design/fa/","inLanguage":"fa","articleSection":"محصول و شناخت کاربر","keywords":"طراحی نرم‌افزار, پیچیدگی, ماژول عمیق","about":["طراحی نرم‌افزار","پیچیدگی","ماژول عمیق"]}</script>
@@ -215,6 +221,13 @@
         if (feedbackStatus) feedbackStatus.textContent = "با ارسال، برنامه ایمیل دستگاه باز می‌شود.";
         window.location.href = "mailto:Sodeyfi.ali@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+    </script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

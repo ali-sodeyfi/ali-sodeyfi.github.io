@@ -60,3 +60,21 @@ export function getTopicUrl(categoryId, language) {
   return `${siteUrl}/topics/${categoryId}/${language}/`;
 }
 
+
+// PWA install/offline wiring shared by generated pages. The homepage
+// registers the same worker from js/09-app.js; article/topic pages use
+// this inline snippet so a first visit there is covered too.
+export const pwaHeadLinks = `<link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />`;
+
+export const serviceWorkerRegistration = `<script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
+    </script>`;

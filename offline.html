@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e7068" />
+    <meta name="color-scheme" content="light" />
+    <meta name="robots" content="noindex, follow" />
+    <title>آفلاین | علی سدیفی</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="not-found" style="max-width: 42rem; margin: 12vh auto; padding: 1.5rem; text-align: right;">
+      <h1>اتصال اینترنت برقرار نیست</h1>
+      <p>این صفحه قبلاً روی دستگاه شما ذخیره نشده است. صفحه‌هایی که قبلاً باز کرده‌اید در حالت آفلاین هم در دسترس‌اند.</p>
+      <p lang="en" dir="ltr" style="text-align: left;">You are offline. Pages you have already opened remain available.</p>
+      <p>
+        <a href="/">صفحه اصلی</a>
+        ·
+        <a href="/#articles">آرشیو مقاله‌ها</a>
+        ·
+        <a href="/en/">English</a>
+        ·
+        <a href="/ar/">العربية</a>
+      </p>
+    </main>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>

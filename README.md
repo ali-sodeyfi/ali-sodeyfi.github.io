@@ -37,6 +37,12 @@ and Node scripts that generate the static output committed to this repo.
   point; rendering in `scripts/generator/`)
 - `scripts/*.test.mjs` — test suite (Node's built-in runner)
 - `admin/` and `worker/` — optional admin panel and its Cloudflare Worker
+- `manifest.webmanifest`, `service-worker.js`, `offline.html`,
+  `assets/icons/` — installable PWA: pages and article data are
+  network-first (daily publishing is never masked by cache), static
+  assets are stale-while-revalidate, and `admin/`, `worker/` and
+  `content-overrides.json` are never cached. Bump `CACHE_NAME` in
+  `service-worker.js` when the precache list changes
 
 ## Development
 

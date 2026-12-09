@@ -31,6 +31,12 @@
     <link rel="alternate" type="application/rss+xml" title="Ali Sodeyfi" href="https://alisodeyfi.ir/feed.xml" />
     <title>محصول و شناخت کاربر | Ali Sodeyfi</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ali Sodeyfi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="/styles.css?v=20261209-print" />
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"محصول و شناخت کاربر | Ali Sodeyfi","description":"مجموعه یادداشت‌های علی سدیفی درباره محصول و شناخت کاربر؛ خلاصه‌ها و برداشت‌های کاربردی برای ساختن شرکت و محصول بهتر.","url":"https://alisodeyfi.ir/topics/product/fa/","inLanguage":"fa","isPartOf":{"@type":"WebSite","name":"Ali Sodeyfi","url":"https://alisodeyfi.ir/"},"mainEntity":{"@type":"ItemList","numberOfItems":13,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://alisodeyfi.ir/articles/design-and-research/fa/","name":"Design and Research"},{"@type":"ListItem","position":2,"url":"https://alisodeyfi.ir/articles/what-ive-learned-from-users/fa/","name":"What I've Learned from Users"},{"@type":"ListItem","position":3,"url":"https://alisodeyfi.ir/articles/six-principles-for-making-new-things/fa/","name":"Six Principles for Making New Things"},{"@type":"ListItem","position":4,"url":"https://alisodeyfi.ir/articles/the-airbnbs/fa/","name":"The Airbnbs"},{"@type":"ListItem","position":5,"url":"https://alisodeyfi.ir/articles/the-trouble-with-the-segway/fa/","name":"The Trouble with the Segway"},{"@type":"ListItem","position":6,"url":"https://alisodeyfi.ir/articles/how-to-build-an-mvp/fa/","name":"How to Build an MVP"},{"@type":"ListItem","position":7,"url":"https://alisodeyfi.ir/articles/the-only-thing-that-matters/fa/","name":"The Only Thing that Matters"},{"@type":"ListItem","position":8,"url":"https://alisodeyfi.ir/articles/good-product-manager-bad-product-manager/fa/","name":"Good Product Manager/Bad Product Manager"},{"@type":"ListItem","position":9,"url":"https://alisodeyfi.ir/articles/how-superhuman-built-an-engine-to-find-product-market-fit/fa/","name":"How Superhuman Built an Engine to Find Product Market Fit"},{"@type":"ListItem","position":10,"url":"https://alisodeyfi.ir/articles/how-to-talk-to-users/fa/","name":"How to Talk to Users"},{"@type":"ListItem","position":11,"url":"https://alisodeyfi.ir/articles/product-user-fit-comes-before-product-market-fit/fa/","name":"Product-User Fit Comes Before Product-Market Fit"},{"@type":"ListItem","position":12,"url":"https://alisodeyfi.ir/articles/nail-the-customer-development-manifesto-to-the-wall/fa/","name":"Nail the Customer Development Manifesto to the Wall"},{"@type":"ListItem","position":13,"url":"https://alisodeyfi.ir/articles/be-good/fa/","name":"Be Good"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ali Sodeyfi","item":"https://alisodeyfi.ir/"},{"@type":"ListItem","position":2,"name":"محصول و شناخت کاربر","item":"https://alisodeyfi.ir/topics/product/fa/"}]}]}</script>
   </head>
@@ -54,5 +60,12 @@
       <li><a href="https://alisodeyfi.ir/articles/be-good/fa/">Be Good</a><p>از نیت خوب تا نتیجه قابل مشاهده: تمرینی برای تعریف منفعت کاربر، آزمودن یک وعده محدود و تعیین مرز هزینه و اعتماد در تصمیم‌های محصول.</p></li>
       </ul>
     </main>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+        });
+      }
+    </script>
   </body>
 </html>
