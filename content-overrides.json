@@ -6228,6 +6228,286 @@
         "articleSlug": "fooled-by-randomness",
         "publishAt": "2027-09-15T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2027-09-16-site-skin-in-the-game",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "skin-in-the-game",
+        "publishAt": "2027-09-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-17-site-digital-minimalism",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "digital-minimalism",
+        "publishAt": "2027-09-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-18-site-getting-things-done",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "getting-things-done",
+        "publishAt": "2027-09-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-19-site-homo-deus",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "homo-deus",
+        "publishAt": "2027-09-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-20-site-why-nations-fail",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "why-nations-fail",
+        "publishAt": "2027-09-20T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-21-site-the-managers-path",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-managers-path",
+        "publishAt": "2027-09-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-22-site-invent-and-wander",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "invent-and-wander",
+        "publishAt": "2027-09-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-23-site-remote",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "remote",
+        "publishAt": "2027-09-23T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-24-site-indistractable",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "indistractable",
+        "publishAt": "2027-09-24T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-25-site-storytelling-with-data",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "storytelling-with-data",
+        "publishAt": "2027-09-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-26-site-how-to-lie-with-statistics",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "how-to-lie-with-statistics",
+        "publishAt": "2027-09-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-27-site-when",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "when",
+        "publishAt": "2027-09-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-28-site-start-with-why",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "start-with-why",
+        "publishAt": "2027-09-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-29-site-the-infinite-game",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-infinite-game",
+        "publishAt": "2027-09-29T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-09-30-site-competitive-advantage",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "competitive-advantage",
+        "publishAt": "2027-09-30T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-01-site-masters-of-scale",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "masters-of-scale",
+        "publishAt": "2027-10-01T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-02-site-talking-to-humans",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "talking-to-humans",
+        "publishAt": "2027-10-02T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-03-site-security-analysis",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "security-analysis",
+        "publishAt": "2027-10-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-04-site-one-up-on-wall-street",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "one-up-on-wall-street",
+        "publishAt": "2027-10-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-05-site-stocks-for-the-long-run",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "stocks-for-the-long-run",
+        "publishAt": "2027-10-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-06-site-poor-charlies-almanack",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "poor-charlies-almanack",
+        "publishAt": "2027-10-06T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-07-site-guns-germs-and-steel",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "guns-germs-and-steel",
+        "publishAt": "2027-10-07T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-08-site-the-world-is-flat",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-world-is-flat",
+        "publishAt": "2027-10-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-09-site-pour-your-heart-into-it",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "pour-your-heart-into-it",
+        "publishAt": "2027-10-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-10-site-it-doesnt-have-to-be-crazy-at-work",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "it-doesnt-have-to-be-crazy-at-work",
+        "publishAt": "2027-10-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-11-site-the-visual-display-of-quantitative-information",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-visual-display-of-quantitative-information",
+        "publishAt": "2027-10-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-12-site-calling-bullshit",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "calling-bullshit",
+        "publishAt": "2027-10-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-13-site-the-data-detective",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-data-detective",
+        "publishAt": "2027-10-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-14-site-the-art-of-strategy",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-art-of-strategy",
+        "publishAt": "2027-10-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-15-site-strategy-safari",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "strategy-safari",
+        "publishAt": "2027-10-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-16-site-the-business-model-navigator",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-business-model-navigator",
+        "publishAt": "2027-10-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-17-site-rich-dad-poor-dad",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "rich-dad-poor-dad",
+        "publishAt": "2027-10-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-18-site-the-little-book-that-beats-the-market",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-little-book-that-beats-the-market",
+        "publishAt": "2027-10-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-19-site-the-essays-of-warren-buffett",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-essays-of-warren-buffett",
+        "publishAt": "2027-10-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-10-20-site-talking-to-strangers",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "talking-to-strangers",
+        "publishAt": "2027-10-20T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
