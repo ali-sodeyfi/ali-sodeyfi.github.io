@@ -11,6 +11,7 @@ const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const siteUrl = "https://alisodeyfi.ir";
 const scriptPath = join(siteRoot, "script.js");
 const essaysPath = join(siteRoot, "data", "article-essays.json");
+const catalogPath = join(siteRoot, "data", "article-catalog.json");
 const articleRoot = join(siteRoot, "articles");
 const sitemapPath = join(siteRoot, "sitemap.xml");
 const homepagePath = join(siteRoot, "index.html");
@@ -143,10 +144,10 @@ function renderLocalizedHomepage(source, data, language) {
   return cleanTrailingWhitespace(html);
 }
 
-function getSiteData(source, articleEssays) {
+function getSiteData(source, articleEssays, articleCatalog) {
   const runtimeSource = source.replace(/initializeSite\(\);\s*$/s, "") + `
+articleCatalog = globalThis.__injectedCatalog;` + `
 globalThis.__articlePageData = {
-  articleCatalog,
   articleCategories,
   defaultArticleEssay,
   articleEssayExpansion,
@@ -207,9 +208,10 @@ globalThis.__articlePageData = {
     Element: class Element {},
   };
 
+  context.__injectedCatalog = articleCatalog;
   vm.runInNewContext(runtimeSource, context, { filename: scriptPath });
 
-  return { ...context.__articlePageData, articleEssays };
+  return { ...context.__articlePageData, articleEssays, articleCatalog };
 }
 
 function getEssay(data, article, language) {
@@ -722,7 +724,8 @@ async function main() {
   const source = await readFile(scriptPath, "utf8");
   const homepageSource = await readFile(homepagePath, "utf8");
   const articleEssays = JSON.parse(await readFile(essaysPath, "utf8"));
-  const data = getSiteData(source, articleEssays);
+  const articleCatalog = JSON.parse(await readFile(catalogPath, "utf8"));
+  const data = getSiteData(source, articleEssays, articleCatalog);
   const overrides = JSON.parse(await readFile(join(siteRoot, "content-overrides.json"), "utf8"));
   const queue = overrides?.publishing?.queue ?? [];
   const now = Date.now();

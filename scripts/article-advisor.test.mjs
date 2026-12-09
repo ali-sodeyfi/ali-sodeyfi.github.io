@@ -6,13 +6,16 @@ import vm from "node:vm";
 const root = new URL("../", import.meta.url);
 const source = await readFile(new URL("script.js", root), "utf8");
 const dataStart = source.indexOf("const articleCategories =");
-const dataEnd = source.indexOf("const articleEssaysUrl =");
+const dataEnd = source.indexOf("const siteScriptUrl =");
 const matchStart = source.indexOf("const advisorCategoryCues =");
 const matchEnd = source.indexOf("function appendAdvisorMessage");
 assert(dataStart > 0 && dataEnd > dataStart && matchStart > dataEnd && matchEnd > matchStart);
 
-const { articleCatalog, rankAdvisorArticles } = vm.runInNewContext(
-  `${source.slice(dataStart, dataEnd)}\n${source.slice(matchStart, matchEnd)}\n({ articleCatalog, rankAdvisorArticles })`,
+const articleCatalog = JSON.parse(
+  await readFile(new URL("data/article-catalog.json", root), "utf8"),
+);
+const { rankAdvisorArticles } = vm.runInNewContext(
+  `let articleCatalog = ${JSON.stringify(articleCatalog)};\n${source.slice(dataStart, dataEnd)}\n${source.slice(matchStart, matchEnd)}\n({ rankAdvisorArticles })`,
 );
 
 test("matches a Persian idea-validation challenge to idea articles", () => {

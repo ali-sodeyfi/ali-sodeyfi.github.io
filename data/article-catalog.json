@@ -1,0 +1,4103 @@
+[
+ {
+  "title": "Persuade xor Discover",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/discover.html",
+  "tags": {
+   "fa": [
+    "یادداشت تصمیم",
+    "گزارش آزمایش",
+    "یادگیری تیم"
+   ],
+   "en": [
+    "decision memos",
+    "experiment reports",
+    "team learning"
+   ],
+   "ar": [
+    "مذكرات القرار",
+    "تقارير التجارب",
+    "تعلم الفريق"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره نوشتن برای کشف، همراه با مثال مستقل برای تبدیل گزارش آزمایش محصول به یک تصمیم قابل پیگیری.",
+   "en": "A brief adaptation on writing to discover, with an independent example of turning a product experiment report into a decision the team can follow up.",
+   "ar": "معالجة موجزة للكتابة بهدف الاكتشاف، مع مثال مستقل لتحويل تقرير تجربة منتج إلى قرار يمكن للفريق متابعته."
+  },
+  "seoTitle": {
+   "fa": "نوشتن برای کشف؛ گزارش آزمایش را به تصمیم تبدیل کنیم",
+   "en": "Persuade xor Discover | Turn Experiment Reports into Decisions",
+   "ar": "الكتابة للاكتشاف؛ تحويل تقرير التجربة إلى قرار"
+  }
+ },
+ {
+  "title": "A Project of One's Own",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2021",
+  "url": "https://paulgraham.com/own.html",
+  "tags": {
+   "fa": [
+    "پروژه شخصی",
+    "نمونه اولیه",
+    "اعتبارسنجی تقاضا"
+   ],
+   "en": [
+    "personal projects",
+    "prototypes",
+    "demand validation"
+   ],
+   "ar": [
+    "مشاريع شخصية",
+    "نماذج أولية",
+    "اختبار الطلب"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره حس مالکیت بر کار، همراه با تمرین مستقل برای بررسی اینکه یک ابزار شخصی چه زمانی ارزش تبدیل‌شدن به محصول را دارد.",
+   "en": "A brief adaptation on ownership of work, with an independent exercise for deciding when a personal tool deserves to become a product.",
+   "ar": "معالجة موجزة للشعور بملكية العمل، مع تمرين مستقل لتحديد متى تستحق أداة شخصية أن تتحول إلى منتج."
+  },
+  "seoTitle": {
+   "fa": "پروژه‌ای از آن خود؛ از ابزار شخصی تا تصمیم محصول",
+   "en": "A Project of One’s Own | From Personal Tool to Product Decision",
+   "ar": "مشروع خاص بك؛ من أداة شخصية إلى قرار منتج"
+  }
+ },
+ {
+  "title": "Keep Your Identity Small",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/identity.html",
+  "tags": {
+   "fa": [
+    "تصمیم‌گیری تیمی",
+    "فرضیه محصول",
+    "بازنگری تصمیم"
+   ],
+   "en": [
+    "team decisions",
+    "product hypotheses",
+    "decision review"
+   ],
+   "ar": [
+    "قرارات الفريق",
+    "فرضيات المنتج",
+    "مراجعة القرار"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره اثر هویت بر گفت‌وگو، همراه با تمرینی مستقل برای تبدیل اختلاف بر سر مسیر محصول به یک تصمیم قابل‌آزمون.",
+   "en": "A brief adaptation on identity and discussion, followed by an independent exercise for turning a product disagreement into a testable decision.",
+   "ar": "معالجة موجزة لأثر الهوية في النقاش، يتبعها تمرين مستقل لتحويل خلاف حول مسار المنتج إلى قرار قابل للاختبار."
+  }
+ },
+ {
+  "title": "Great Hackers",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2004",
+  "url": "https://paulgraham.com/gh.html",
+  "tags": {
+   "fa": [
+    "استخدام فنی",
+    "همکاری تیمی",
+    "ارزیابی مهارت"
+   ],
+   "en": [
+    "technical hiring",
+    "team collaboration",
+    "skill assessment"
+   ],
+   "ar": [
+    "التوظيف التقني",
+    "تعاون الفريق",
+    "تقييم المهارات"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه از شناخت توانایی برنامه‌نویسان، همراه با تمرین مستقل برای طراحی یک جلسه همکاری فنی و تصمیم استخدام مبتنی بر شواهد.",
+   "en": "A brief adaptation on recognizing programming ability, followed by an independent exercise for a technical collaboration session and an evidence-based hiring decision.",
+   "ar": "معالجة موجزة للتعرف على قدرة المبرمجين، يتبعها تمرين مستقل لتصميم جلسة تعاون تقني وقرار توظيف يستند إلى الأدلة."
+  }
+ },
+ {
+  "title": "Design and Research",
+  "category": "product",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2003",
+  "url": "https://paulgraham.com/desres.html",
+  "tags": {
+   "fa": [
+    "طراحی محصول",
+    "درخواست مشتری",
+    "آزمون کاربردپذیری"
+   ],
+   "en": [
+    "product design",
+    "customer requests",
+    "usability testing"
+   ],
+   "ar": [
+    "تصميم المنتج",
+    "طلبات العملاء",
+    "اختبار الاستخدام"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره طراحی برای نیاز کاربر، همراه با تمرین مستقل برای بررسی درخواست گزارش در نرم‌افزار مدیریت موجودی.",
+   "en": "A brief adaptation on designing for user needs, with an independent exercise for assessing a reporting request in inventory software.",
+   "ar": "معالجة موجزة للتصميم وفق حاجة المستخدم، مع تمرين مستقل لفحص طلب تقرير في برنامج لإدارة المخزون."
+  }
+ },
+ {
+  "title": "You Weren't Meant to Have a Boss",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/boss.html",
+  "tags": {
+   "fa": [
+    "اختیار عمل",
+    "آزمایش محصول",
+    "مسئولیت تیم"
+   ],
+   "en": [
+    "initiative",
+    "product experiments",
+    "team ownership"
+   ],
+   "ar": [
+    "المبادرة",
+    "تجارب المنتج",
+    "مسؤولية الفريق"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره اختیار عمل در محیط کار، همراه با تمرین مستقل برای واگذاری یک آزمایش محصول با مرز تصمیم، مسئول و معیار روشن.",
+   "en": "A brief adaptation on initiative at work, followed by an independent exercise in delegating a product experiment with clear boundaries, ownership, and evidence.",
+   "ar": "معالجة موجزة للمبادرة في العمل، يتبعها تمرين مستقل لتفويض تجربة منتج بحدود واضحة ومسؤول ومعيار قابل للفحص."
+  }
+ },
+ {
+  "title": "Why There Aren't More Googles",
+  "category": "ideas",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/googles.html",
+  "tags": {
+   "fa": [
+    "ارزیابی ایده",
+    "شواهد محصول",
+    "آزمون فرضیه"
+   ],
+   "en": [
+    "idea evaluation",
+    "product evidence",
+    "hypothesis testing"
+   ],
+   "ar": [
+    "تقييم الأفكار",
+    "أدلة المنتج",
+    "اختبار الفرضيات"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره دشواری ارزیابی ایده‌های ناآشنا، همراه با تمرین مستقل برای تبدیل مخالفت به آزمون محصول در یک کارگاه تعمیرات.",
+   "en": "A brief adaptation on evaluating unfamiliar ideas, with an independent repair-workshop exercise for turning objections into product tests.",
+   "ar": "معالجة موجزة لصعوبة تقييم الأفكار غير المألوفة، مع تمرين مستقل في ورشة إصلاح لتحويل الاعتراضات إلى اختبارات للمنتج."
+  }
+ },
+ {
+  "title": "The High-Res Society",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/highres.html",
+  "tags": {
+   "fa": [
+    "اختیار تصمیم",
+    "زمان انتظار",
+    "هماهنگی تیم"
+   ],
+   "en": [
+    "decision authority",
+    "waiting time",
+    "team coordination"
+   ],
+   "ar": [
+    "صلاحية القرار",
+    "وقت الانتظار",
+    "تنسيق الفريق"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره سرعت تیم‌های کوچک، همراه با تمرین مستقل برای تعیین اختیار تصمیم، اندازه‌گیری زمان انتظار و بهبود راه‌اندازی حساب مشتری.",
+   "en": "A brief adaptation about small-team speed, with an independent exercise on decision authority, waiting time, and customer account setup.",
+   "ar": "معالجة موجزة لسرعة الفرق الصغيرة، مع تمرين مستقل لتحديد صلاحية القرار وقياس الانتظار وتحسين إعداد حساب العميل."
+  }
+ },
+ {
+  "title": "The Power of the Marginal",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2006",
+  "url": "https://paulgraham.com/marginal.html",
+  "tags": {
+   "fa": [
+    "تیم کوچک",
+    "آزمایش محصول",
+    "اعتماد مشتری"
+   ],
+   "en": [
+    "small teams",
+    "product experiments",
+    "customer trust"
+   ],
+   "ar": [
+    "فرق صغيرة",
+    "تجارب المنتج",
+    "ثقة العملاء"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره فرصت تیم‌های بیرون از جریان اصلی، همراه با تمرین مستقل برای آزمودن ابزار سفارش چاپ و تشخیص مانع اعتماد از نقص محصول.",
+   "en": "A brief adaptation about opportunities for outsiders, with an independent exercise for testing a print-order tool and separating trust barriers from product defects.",
+   "ar": "معالجة موجزة لفرص الفرق خارج التيار السائد، مع تمرين مستقل لاختبار أداة لطلبات الطباعة والتمييز بين عوائق الثقة وعيوب المنتج."
+  }
+ },
+ {
+  "title": "A Student's Guide to Startups",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2006",
+  "url": "https://paulgraham.com/mit.html",
+  "tags": {
+   "fa": [
+    "پروژه دانشجویی",
+    "آزمایش کاربرد",
+    "همکاری تیمی"
+   ],
+   "en": [
+    "student projects",
+    "usage experiments",
+    "team collaboration"
+   ],
+   "ar": [
+    "مشاريع طلابية",
+    "تجارب الاستخدام",
+    "التعاون داخل الفريق"
+   ]
+  },
+  "summary": {
+   "fa": "برداشت کوتاه از مقاله‌ای درباره شروع کارآفرینی در دوران دانشجویی، همراه با راهنمای مستقل برای آزمایش یک ابزار امانت تجهیزات و تصمیم درباره ادامه آن.",
+   "en": "A brief adaptation about student entrepreneurship, followed by an independent guide to testing an equipment-loan tool and deciding whether to continue.",
+   "ar": "معالجة موجزة لمقالة عن ريادة الأعمال أثناء الدراسة، يتبعها دليل مستقل لاختبار أداة لإعارة المعدات واتخاذ قرار بشأن استمرارها."
+  }
+ },
+ {
+  "title": "The Submarine",
+  "category": "growth",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2005",
+  "url": "https://paulgraham.com/submarine.html",
+  "tags": {
+   "fa": [
+    "روابط عمومی",
+    "سنجش جذب",
+    "آزمایش کمپین"
+   ],
+   "en": [
+    "public relations",
+    "acquisition measurement",
+    "campaign experiments"
+   ],
+   "ar": [
+    "العلاقات العامة",
+    "قياس الاستقطاب",
+    "تجارب الحملات"
+   ]
+  },
+  "summary": {
+   "fa": "برداشت کوتاه از نقش روابط عمومی در خبر، همراه با راهنمای مستقل برای طراحی یک آزمایش رسانه‌ای و پیگیری مسیر مخاطب تا استفاده از محصول.",
+   "en": "A brief adaptation on public relations and news, followed by an independent guide to testing a media campaign and tracking the path to product use.",
+   "ar": "معالجة موجزة لدور العلاقات العامة في الأخبار، يتبعها دليل مستقل لاختبار حملة إعلامية وتتبع المسار إلى استخدام المنتج."
+  }
+ },
+ {
+  "title": "How to Write Usefully",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2020",
+  "url": "https://paulgraham.com/useful.html",
+  "tags": {
+   "fa": [
+    "یادداشت تصمیم",
+    "هماهنگی تیم",
+    "ثبت فرضیه"
+   ],
+   "en": [
+    "decision memos",
+    "team coordination",
+    "assumption tracking"
+   ],
+   "ar": [
+    "مذكرات القرار",
+    "تنسيق الفريق",
+    "تسجيل الافتراضات"
+   ]
+  },
+  "summary": {
+   "fa": "برداشت کوتاه از نوشتن مفید، همراه با تمرین مستقل برای تبدیل اختلاف فروش و محصول به یادداشت تصمیم، مسئول اجرا و زمان بازبینی.",
+   "en": "A brief adaptation on useful writing, with an independent exercise for turning a sales–product disagreement into a decision memo with an owner and review date.",
+   "ar": "معالجة موجزة عن الكتابة المفيدة، مع تمرين مستقل لتحويل خلاف المبيعات والمنتج إلى مذكرة قرار لها مسؤول وموعد مراجعة."
+  }
+ },
+ {
+  "title": "What I've Learned from Users",
+  "category": "product",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2022",
+  "url": "https://paulgraham.com/users.html",
+  "tags": {
+   "fa": [
+    "تشخیص مسئله",
+    "ریزش کاربر",
+    "آزمون محصول"
+   ],
+   "en": [
+    "problem diagnosis",
+    "user abandonment",
+    "product experiments"
+   ],
+   "ar": [
+    "تشخيص المشكلة",
+    "تسرب المستخدمين",
+    "تجارب المنتج"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه از یادگیری از کاربران، همراه با تمرین مستقل برای تشخیص علت رهاکردن محصول و طراحی یک آزمون قابل بررسی.",
+   "en": "A brief adaptation on learning from users, followed by an independent exercise in diagnosing abandonment and designing a reviewable experiment.",
+   "ar": "معالجة موجزة عن التعلم من المستخدمين، يتبعها تمرين مستقل لتشخيص ترك المنتج وتصميم تجربة قابلة للمراجعة."
+  }
+ },
+ {
+  "title": "Hiring is Obsolete",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2005",
+  "url": "https://paulgraham.com/hiring.html",
+  "tags": {
+   "fa": [
+    "شواهد توان تیم",
+    "تحویل محصول",
+    "تیم تازه‌کار"
+   ],
+   "en": [
+    "team capability",
+    "product delivery",
+    "new teams"
+   ],
+   "ar": [
+    "قدرة الفريق",
+    "تسليم المنتج",
+    "فرق جديدة"
+   ]
+  },
+  "summary": {
+   "fa": "برداشت کوتاه از مقاله، همراه با تمرین مستقل برای ثبت شواهد توان یک تیم تازه‌کار در تحویل و نگهداری محصول.",
+   "en": "A brief adaptation with an independent exercise for documenting how a new team delivers and maintains a product.",
+   "ar": "معالجة موجزة مع تمرين مستقل لتوثيق قدرة فريق جديد على تسليم منتج وصيانته."
+  }
+ },
+ {
+  "title": "Frighteningly Ambitious Startup Ideas",
+  "category": "ideas",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2012",
+  "url": "https://paulgraham.com/ambitious.html",
+  "tags": {
+   "fa": [
+    "انتخاب مسئله",
+    "آزمون تقاضا",
+    "دامنه محصول"
+   ],
+   "en": [
+    "problem selection",
+    "demand testing",
+    "product scope"
+   ],
+   "ar": [
+    "اختيار المشكلة",
+    "اختبار الطلب",
+    "نطاق المنتج"
+   ]
+  },
+  "summary": {
+   "fa": "برداشت کوتاه از ایده مقاله، همراه با تمرین مستقل برای ارزیابی یک پایلوت خدماتی، هزینه اجرای آن و تصمیم ادامه یا توقف.",
+   "en": "A brief adaptation with an independent exercise for evaluating a service pilot, its delivery costs, and a decision to continue or stop.",
+   "ar": "معالجة موجزة مع تمرين مستقل لتقييم تجربة خدمية وتكلفة تنفيذها واتخاذ قرار الاستمرار أو التوقف."
+  }
+ },
+ {
+  "title": "The Python Paradox",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2004",
+  "url": "https://paulgraham.com/pypar.html",
+  "tags": {
+   "fa": [
+    "استخدام فنی",
+    "شواهد مهارت",
+    "طراحی مصاحبه"
+   ],
+   "en": [
+    "technical hiring",
+    "skill evidence",
+    "interview design"
+   ],
+   "ar": [
+    "التوظيف التقني",
+    "أدلة المهارة",
+    "تصميم المقابلات"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه از یک ایده تاریخی درباره انتخاب ابزار، همراه با تمرین مستقل برای طراحی مصاحبه فنی و ثبت شواهد مهارت.",
+   "en": "A brief adaptation of a historical idea about tool choice, with an independent exercise for designing technical interviews and recording evidence of skill.",
+   "ar": "معالجة موجزة لفكرة تاريخية عن اختيار الأدوات، مع تمرين مستقل لتصميم المقابلات التقنية وتسجيل أدلة المهارة."
+  }
+ },
+ {
+  "title": "Why Startup Hubs Work",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2011",
+  "url": "https://paulgraham.com/hubs.html",
+  "tags": {
+   "fa": [
+    "شبکه حرفه‌ای",
+    "حل مسئله",
+    "ارزیابی همکاری"
+   ],
+   "en": [
+    "professional networks",
+    "problem solving",
+    "evaluating collaboration"
+   ],
+   "ar": [
+    "الشبكات المهنية",
+    "حل المشكلات",
+    "تقييم التعاون"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره نقش جامعه کارآفرینی، همراه با تمرین مستقل برای ارزیابی یک جلسه حل مسئله و پیگیری نتیجه آن.",
+   "en": "A brief adaptation on startup communities, with an independent exercise for evaluating a problem-solving session and following through.",
+   "ar": "معالجة موجزة لدور مجتمع الشركات الناشئة، مع تمرين مستقل لتقييم جلسة حل مشكلة ومتابعة نتيجتها."
+  }
+ },
+ {
+  "title": "Disconnecting Distraction",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/distraction.html",
+  "tags": {
+   "fa": [
+    "تمرکز تیم",
+    "پوشش پشتیبانی",
+    "آزمایش فرایند"
+   ],
+   "en": [
+    "team focus",
+    "support coverage",
+    "process experiments"
+   ],
+   "ar": [
+    "تركيز الفريق",
+    "تغطية الدعم",
+    "تجارب العمل"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه از مقاله درباره حواس‌پرتی، با حفظ یادداشت اصلاحی نویسنده و تمرین مستقل برای آزمایش زمان تمرکز در یک تیم کوچک.",
+   "en": "A brief adaptation on distraction, preserving the author’s correction, with an independent exercise for testing focus time in a small team.",
+   "ar": "معالجة موجزة لمقالة عن التشتت، مع توضيح تصحيح الكاتب وتمرين مستقل لاختبار وقت التركيز في فريق صغير."
+  }
+ },
+ {
+  "title": "Mean People Fail",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2014",
+  "url": "https://paulgraham.com/mean.html",
+  "tags": {
+   "fa": [
+    "مدیریت اختلاف",
+    "بازخورد",
+    "تصمیم انتشار"
+   ],
+   "en": [
+    "disagreement",
+    "feedback",
+    "release decisions"
+   ],
+   "ar": [
+    "إدارة الخلاف",
+    "الملاحظات",
+    "قرار الإطلاق"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره هزینه بدرفتاری در شرکت، همراه با تمرین مستقل برای رسیدگی به اختلاف و تصمیم انتشار محصول.",
+   "en": "A brief adaptation on the cost of meanness in a company, with an independent exercise for handling disagreement and release decisions.",
+   "ar": "معالجة موجزة لتكلفة سوء المعاملة في الشركة، مع تمرين مستقل لإدارة الخلاف واتخاذ قرار إطلاق المنتج."
+  }
+ },
+ {
+  "title": "Why Smart People Have Bad Ideas",
+  "category": "ideas",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2005",
+  "url": "https://paulgraham.com/bronze.html",
+  "tags": {
+   "fa": [
+    "انتخاب مسئله",
+    "مقایسه فرصت‌ها",
+    "شواهد خرید"
+   ],
+   "en": [
+    "problem selection",
+    "opportunity comparison",
+    "buying evidence"
+   ],
+   "ar": [
+    "اختيار المشكلة",
+    "مقارنة الفرص",
+    "أدلة الشراء"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره فاصله توان ساختن و انتخاب مسئله، همراه با تمرین مستقل برای مقایسه سه فرصت پیش از تعهد تیم.",
+   "en": "A brief adaptation on building ability and problem selection, followed by an independent exercise for comparing three opportunities before committing a team.",
+   "ar": "معالجة موجزة للفارق بين القدرة على البناء واختيار المشكلة، يتبعها تمرين مستقل لمقارنة ثلاث فرص قبل التزام الفريق."
+  }
+ },
+ {
+  "title": "Six Principles for Making New Things",
+  "category": "product",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/newthings.html",
+  "tags": {
+   "fa": [
+    "نسخه اولیه",
+    "دامنه محصول",
+    "یادگیری از استفاده"
+   ],
+   "en": [
+    "first release",
+    "product scope",
+    "learning from use"
+   ],
+   "ar": [
+    "الإصدار الأول",
+    "نطاق المنتج",
+    "التعلم من الاستخدام"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه از شش اصل ساختن چیزهای تازه، همراه با تمرین مستقل برای طراحی و ارزیابی یک نسخه اولیه محدود.",
+   "en": "A brief adaptation of six principles for making new things, with an independent exercise for evaluating a limited first release.",
+   "ar": "معالجة موجزة لستة مبادئ لصنع أشياء جديدة، مع تمرين مستقل لتقييم إصدار أول محدود."
+  }
+ },
+ {
+  "title": "Novelty and Heresy",
+  "category": "ideas",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2019",
+  "url": "https://paulgraham.com/nov.html",
+  "tags": {
+   "fa": [
+    "فرض محصول",
+    "آزمایش محدود",
+    "شواهد مشتری"
+   ],
+   "en": [
+    "product assumptions",
+    "bounded experiments",
+    "customer evidence"
+   ],
+   "ar": [
+    "افتراضات المنتج",
+    "تجارب محدودة",
+    "أدلة العملاء"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه از نوآوری و مخالفت با باورهای جاافتاده، همراه با تمرین مستقل برای سنجیدن یک فرض محصول پیش از سرمایه‌گذاری روی آن.",
+   "en": "A brief adaptation on novelty and established beliefs, with an independent exercise for testing a product assumption before investing in it.",
+   "ar": "معالجة موجزة للجديد والمعتقدات الراسخة، مع تمرين مستقل لاختبار افتراض عن المنتج قبل الاستثمار فيه."
+  }
+ },
+ {
+  "title": "What We Look for in Founders",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2010",
+  "url": "https://paulgraham.com/founders.html",
+  "tags": {
+   "fa": [
+    "هم‌بنیان‌گذار",
+    "همکاری آزمایشی",
+    "تصمیم مشترک"
+   ],
+   "en": [
+    "cofounders",
+    "trial collaboration",
+    "shared decisions"
+   ],
+   "ar": [
+    "الشركاء المؤسسون",
+    "تعاون تجريبي",
+    "قرارات مشتركة"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره ویژگی‌های بنیان‌گذاران، همراه با تمرین مستقل برای سنجیدن همکاری، پیگیری و تصمیم‌گیری مشترک پیش از شروع شرکت.",
+   "en": "A brief adaptation on founder qualities, with an independent exercise for evaluating collaboration, follow-through, and shared decisions before starting a company.",
+   "ar": "معالجة موجزة لصفات المؤسسين، مع تمرين مستقل لتقييم التعاون والمتابعة واتخاذ القرارات المشتركة قبل تأسيس الشركة."
+  }
+ },
+ {
+  "title": "How to Lose Time and Money",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2010",
+  "url": "https://paulgraham.com/selfindulgence.html",
+  "tags": {
+   "fa": [
+    "اولویت تیم",
+    "خروجی قابل بررسی",
+    "بازبینی کار"
+   ],
+   "en": [
+    "team priorities",
+    "reviewable outcomes",
+    "work reviews"
+   ],
+   "ar": [
+    "أولويات الفريق",
+    "نتائج قابلة للمراجعة",
+    "مراجعة العمل"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره کارهایی که ظاهر مفید دارند، همراه با تمرین مستقل برای بررسی خروجی جلسه‌ها، گزارش‌ها و درخواست‌های داخلی تیم.",
+   "en": "A brief adaptation about apparently useful work, followed by an independent exercise for reviewing team meetings, reports, and internal requests.",
+   "ar": "معالجة موجزة للعمل الذي يبدو مفيدا، مع تمرين مستقل لمراجعة نتائج اجتماعات الفريق وتقاريره وطلباته الداخلية."
+  }
+ },
+ {
+  "title": "Why to Start a Startup in a Bad Economy",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/badeconomy.html",
+  "tags": {
+   "fa": [
+    "آزمایش تقاضا",
+    "بودجه مشتری",
+    "تصمیم پایلوت"
+   ],
+   "en": [
+    "demand tests",
+    "customer budgets",
+    "pilot decisions"
+   ],
+   "ar": [
+    "اختبار الطلب",
+    "ميزانية العميل",
+    "قرارات التجربة"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه از مقاله‌ای درباره شروع شرکت در رکود، همراه با تمرین مستقل برای تفکیک نیاز مشتری از توان خرید و تعیین شرایط ادامه یک پایلوت.",
+   "en": "A brief adaptation of an essay on starting during a downturn, followed by an independent exercise on separating customer need from buying capacity and setting pilot decision criteria.",
+   "ar": "معالجة موجزة لمقال عن تأسيس شركة أثناء الركود، تتبعها تجربة مستقلة لفصل حاجة العميل عن قدرته على الشراء وتحديد شروط استمرار مشروع تجريبي."
+  }
+ },
+ {
+  "title": "The Airbnbs",
+  "category": "product",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2020",
+  "url": "https://paulgraham.com/airbnbs.html",
+  "tags": {
+   "fa": [
+    "مشاهده مشتری",
+    "آزمایش محصول",
+    "ثبت شواهد"
+   ],
+   "en": [
+    "customer observation",
+    "product experiments",
+    "evidence logs"
+   ],
+   "ar": [
+    "ملاحظة العملاء",
+    "تجارب المنتج",
+    "تسجيل الأدلة"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه از تجربه بنیان‌گذاران Airbnb، همراه با راهنمای مستقل برای مشاهده کار مشتری، جداکردن واقعیت از تفسیر و سنجش یک تغییر محدود در محصول.",
+   "en": "A brief adaptation of the Airbnb founders’ experience, followed by an independent guide to observing customer work, separating facts from interpretations, and evaluating a bounded product change.",
+   "ar": "معالجة موجزة لتجربة مؤسسي Airbnb، تتبعها خطوات مستقلة لملاحظة عمل العميل وفصل الوقائع عن التفسير وتقييم تغيير محدود في المنتج."
+  }
+ },
+ {
+  "title": "The Other Half of \"Artists Ship\"",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/artistsship.html",
+  "tags": {
+   "fa": [
+    "فرایند انتشار",
+    "اختیار تصمیم",
+    "بازبینی کنترل‌ها"
+   ],
+   "en": [
+    "release process",
+    "decision ownership",
+    "reviewing controls"
+   ],
+   "ar": [
+    "عملية الإطلاق",
+    "صلاحية القرار",
+    "مراجعة الضوابط"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره هزینه کنترل‌های سازمانی، همراه با راهنمای عملی مستقل برای ثبت صف انتشار، تعیین مسئول تصمیم و آزمایش یک مسیر محدود برای تغییرات برگشت‌پذیر.",
+   "en": "A brief adaptation on the cost of organizational checks, followed by an independent guide to mapping a release queue, assigning decision ownership, and testing a bounded path for reversible changes.",
+   "ar": "معالجة موجزة لتكلفة الضوابط التنظيمية، تتبعها خطوات مستقلة لرسم طابور الإطلاق وتحديد صاحب القرار وتجربة مسار محدود للتغييرات القابلة للتراجع."
+  }
+ },
+ {
+  "title": "Why to Not Not Start a Startup",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2007",
+  "url": "https://paulgraham.com/notnot.html",
+  "tags": {
+   "fa": [
+    "آمادگی بنیان‌گذار",
+    "آزمایش محدود",
+    "تصمیم شروع"
+   ],
+   "en": [
+    "founder readiness",
+    "bounded experiments",
+    "starting decisions"
+   ],
+   "ar": [
+    "استعداد المؤسس",
+    "تجارب محدودة",
+    "قرار البدء"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره تفکیک تردیدهای شروع، همراه با تمرین مستقل برای ساخت برگه شواهد، تعیین مرز آزمایش و تصمیم روشن درباره قدم بعدی.",
+   "en": "A brief adaptation on separating doubts about starting, with an independent exercise for building an evidence sheet, bounding an experiment, and deciding the next step.",
+   "ar": "معالجة موجزة حول تفكيك التردد قبل البدء، مع تمرين مستقل لإعداد ورقة أدلة وتحديد حدود التجربة واتخاذ قرار بشأن الخطوة التالية."
+  }
+ },
+ {
+  "title": "The Anatomy of Determination",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/determination.html",
+  "tags": {
+   "fa": [
+    "انضباط اجرایی",
+    "تعهدهای تیم",
+    "بازبینی تصمیم"
+   ],
+   "en": [
+    "execution discipline",
+    "team commitments",
+    "decision review"
+   ],
+   "ar": [
+    "انضباط التنفيذ",
+    "التزامات الفريق",
+    "مراجعة القرار"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره عزم و انضباط، همراه با تمرین مستقل برای ثبت تعهدهای تیم، آشکارکردن وابستگی‌ها و تصمیم درباره کارهای عقب‌افتاده.",
+   "en": "A brief adaptation on determination and discipline, with an independent exercise for recording team commitments, exposing dependencies, and deciding what to do with overdue work.",
+   "ar": "معالجة موجزة حول العزم والانضباط، مع تمرين مستقل لتسجيل التزامات الفريق وكشف الاعتماد بين المهام واتخاذ قرار بشأن العمل المتأخر."
+  }
+ },
+ {
+  "title": "How to Present to Investors",
+  "category": "funding",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2006",
+  "url": "https://paulgraham.com/investors.html",
+  "tags": {
+   "fa": [
+    "ارائه به سرمایه‌گذار",
+    "وضوح پیام",
+    "آزمون فهم"
+   ],
+   "en": [
+    "investor presentation",
+    "message clarity",
+    "comprehension testing"
+   ],
+   "ar": [
+    "عرض للمستثمرين",
+    "وضوح الرسالة",
+    "اختبار الفهم"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره روشن‌بودن ارائه، همراه با تمرین مستقل برای آزمودن برداشت مخاطب، ردیابی ادعاها و تبدیل ابهام‌های جلسه به کار مشخص.",
+   "en": "A brief adaptation on presentation clarity, with an independent exercise for testing audience understanding, tracing claims, and turning meeting ambiguities into assigned work.",
+   "ar": "معالجة موجزة حول وضوح العرض، مع تمرين مستقل لاختبار فهم الجمهور وتتبع الادعاءات وتحويل غموض الاجتماع إلى مهام محددة."
+  }
+ },
+ {
+  "title": "The Trouble with the Segway",
+  "category": "product",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/segway.html",
+  "tags": {
+   "fa": [
+    "پذیرش محصول",
+    "محیط استفاده",
+    "آزمون میدانی"
+   ],
+   "en": [
+    "product adoption",
+    "usage context",
+    "field testing"
+   ],
+   "ar": [
+    "تبني المنتج",
+    "سياق الاستخدام",
+    "اختبار ميداني"
+   ]
+  },
+  "summary": {
+   "fa": "برداشتی کوتاه درباره پذیرش اجتماعی محصول، همراه با تمرین مستقل برای آزمایش گزارش صوتی تعمیرکاران: مشاهده موقعیت استفاده، سنجش کیفیت گزارش و تعیین شرط ادامه آزمایش.",
+   "en": "A short adaptation on social acceptance, followed by an independent field exercise for technician voice reports: observe usage context, check report quality, and set a continuation rule.",
+   "ar": "معالجة موجزة حول القبول الاجتماعي، يتبعها تمرين مستقل لاختبار التقارير الصوتية للفنيين: مراقبة سياق الاستخدام وفحص جودة التقرير وتحديد شرط استمرار التجربة."
+  }
+ },
+ {
+  "title": "Holding a Program in One's Head",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2007",
+  "url": "https://paulgraham.com/head.html",
+  "tags": {
+   "fa": [
+    "فهم محصول",
+    "دوباره‌کاری",
+    "مالکیت تصمیم"
+   ],
+   "en": [
+    "product understanding",
+    "rework",
+    "decision ownership"
+   ],
+   "ar": [
+    "فهم المنتج",
+    "إعادة العمل",
+    "مسؤولية القرار"
+   ]
+  },
+  "summary": {
+   "fa": "فهم مشترک پیش از تغییر محصول: اقتباسی کوتاه و تمرین مستقل برای تیم نرم‌افزار نوبت‌دهی؛ ثبت قواعد، سنجش اختلاف برداشت و تصمیم درباره دوباره‌کاری.",
+   "en": "Understanding before changing a product: a short adaptation and an independent booking-software exercise covering rules, interpretation gaps, and rework decisions.",
+   "ar": "الفهم قبل تعديل المنتج: معالجة موجزة وتمرين مستقل لفريق برنامج حجز المواعيد، لتسجيل القواعد وقياس اختلاف الفهم واتخاذ قرار بشأن إعادة العمل."
+  }
+ },
+ {
+  "title": "How To Pick A Startup Idea",
+  "category": "ideas",
+  "author": "Jon Xu",
+  "source": "Y Combinator Startup Library",
+  "year": "2026",
+  "url": "https://www.ycombinator.com/library/Ri-how-to-pick-a-startup-idea",
+  "tags": {
+   "fa": [
+    "انتخاب ایده",
+    "مرجوعی سفارش",
+    "تصمیم آزمایش"
+   ],
+   "en": [
+    "idea selection",
+    "order returns",
+    "trial decisions"
+   ],
+   "ar": [
+    "اختيار الفكرة",
+    "مرتجعات الطلبات",
+    "قرارات التجربة"
+   ]
+  },
+  "summary": {
+   "fa": "انتخاب ایده را به یک تصمیم قابل بررسی تبدیل کنید: اقتباسی کوتاه و تمرین مستقل درباره مرجوعی سفارش، با ثبت علت توقف، تعیین مسئول و تصمیم ادامه یا تغییر آزمایش.",
+   "en": "Make an idea choice reviewable: a short adaptation and an independent order-returns exercise with stalled-case records, ownership, and a decision to continue or change the trial.",
+   "ar": "حول اختيار الفكرة إلى قرار قابل للمراجعة: معالجة موجزة وتمرين مستقل حول مرتجعات الطلبات، يسجل أسباب التعطل والمسؤوليات وقرار استمرار التجربة أو تعديلها."
+  }
+ },
+ {
+  "title": "Key Startup Metrics",
+  "category": "growth",
+  "author": "Tom Blomfield",
+  "source": "Y Combinator Startup Library",
+  "year": "2024",
+  "url": "https://www.ycombinator.com/library/KR-key-startup-metrics",
+  "tags": {
+   "fa": [
+    "معیارهای استارتاپ",
+    "ماندگاری",
+    "باند مالی"
+   ],
+   "en": [
+    "startup metrics",
+    "retention",
+    "runway"
+   ],
+   "ar": [
+    "مقاييس الشركات الناشئة",
+    "الاحتفاظ",
+    "المدى المالي"
+   ]
+  },
+  "summary": {
+   "fa": "برداشت آزاد از راهنمای تام بلامفیلد درباره انتخاب چند معیار روشن برای دیدن سلامت واقعی استارتاپ؛ درآمد، سوخت نقدی، runway و ماندگاری را به تصمیم‌های هفتگی وصل کنید.",
+   "en": "A free adaptation of Tom Blomfield's guide to choosing a small set of metrics that reveal startup health, then connecting revenue, burn, runway, and retention to weekly decisions.",
+   "ar": "معالجة حرة لدليل توم بلومفيلد حول اختيار مجموعة صغيرة من المقاييس التي تكشف صحة الشركة الناشئة وربط الإيراد والحرق والمدى المالي والاحتفاظ بقرارات أسبوعية."
+  }
+ },
+ {
+  "title": "A Word to the Resourceful",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2012",
+  "url": "https://paulgraham.com/word.html",
+  "tags": {
+   "fa": [
+    "بررسی بازخورد",
+    "تصمیم محصول",
+    "پیگیری مشتری"
+   ],
+   "en": [
+    "feedback review",
+    "product decisions",
+    "customer follow-up"
+   ],
+   "ar": [
+    "مراجعة الملاحظات",
+    "قرارات المنتج",
+    "متابعة العملاء"
+   ]
+  },
+  "summary": {
+   "fa": "از شنیدن نقد تا تصمیم قابل بررسی: اقتباسی کوتاه و تمرین مستقل برای یک نرم‌افزار خرید سازمانی؛ تفکیک گفته مشتری از برداشت تیم، تعیین آزمون و بستن حلقه پیگیری.",
+   "en": "From hearing feedback to a reviewable decision: a short adaptation and an independent procurement-software exercise separating customer statements, team interpretations, tests, and follow-up.",
+   "ar": "من سماع الملاحظات إلى قرار قابل للمراجعة: معالجة موجزة وتمرين مستقل لبرنامج مشتريات، يفصل كلام العميل عن تفسير الفريق والاختبار والمتابعة."
+  }
+ },
+ {
+  "title": "Early Work",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2020",
+  "url": "https://paulgraham.com/early.html",
+  "tags": {
+   "fa": [
+    "نمونه اولیه",
+    "ارزیابی محصول",
+    "تحویل سفارش"
+   ],
+   "en": [
+    "prototypes",
+    "product evaluation",
+    "order handoffs"
+   ],
+   "ar": [
+    "النماذج الأولية",
+    "تقييم المنتج",
+    "تسليم الطلبات"
+   ]
+  },
+  "summary": {
+   "fa": "نسخه اول را چگونه ارزیابی کنیم؟ اقتباسی کوتاه و تمرین مستقل تابلوی سفارش چاپخانه: تفکیک ظاهر از خطای تحویل، ثبت کمک پنهان و تعیین شرط ادامه آزمایش.",
+   "en": "How should a first version be evaluated? A short adaptation and an independent print-shop order-board exercise: separate appearance from handoff errors, log hidden assistance, and define the next trial decision.",
+   "ar": "كيف نقيم النسخة الأولى؟ معالجة موجزة وتمرين مستقل للوحة طلبات مطبعة: فصل المظهر عن أخطاء التسليم، وتسجيل المساعدة الخفية، وتحديد قرار التجربة التالية."
+  }
+ },
+ {
+  "title": "No Business Plan Survives First Contact With A Customer",
+  "category": "building",
+  "author": "Steve Blank",
+  "source": "Steve Blank",
+  "year": "2010",
+  "url": "https://steveblank.com/2010/11/01/no-business-plan-survives-first-contact-with-a-customer-%E2%80%93-the-5-2-billion-dollar-mistake/",
+  "tags": {
+   "fa": [
+    "اعتبار فرض‌ها",
+    "بازبینی بازار",
+    "تصمیم اجرایی"
+   ],
+   "en": [
+    "assumption freshness",
+    "market review",
+    "operating decisions"
+   ],
+   "ar": [
+    "صلاحية الافتراضات",
+    "مراجعة السوق",
+    "قرارات التنفيذ"
+   ]
+  },
+  "summary": {
+   "fa": "آیا شواهد برنامه هنوز معتبرند؟ اقتباسی کوتاه و تمرینی مستقل برای خدمت رزرو اتاق جلسه: تاریخ‌گذاری شواهد، تفکیک دلایل انصراف و تعیین شرط بازبینی پیش از توسعه.",
+   "en": "Is the evidence behind your plan still current? A short adaptation and an independent meeting-room booking exercise: date evidence, distinguish cancellation reasons, and set a review trigger before expanding.",
+   "ar": "هل ما زالت أدلة الخطة صالحة؟ معالجة موجزة وتمرين مستقل لخدمة حجز غرف الاجتماعات: تأريخ الأدلة، وفصل أسباب الإلغاء، وتحديد موعد مراجعة قبل التوسع."
+  }
+ },
+ {
+  "title": "How to Work Hard",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2021",
+  "url": "https://paulgraham.com/hwh.html",
+  "tags": {
+   "fa": [
+    "کیفیت کار",
+    "ظرفیت تیم",
+    "بازکاری"
+   ],
+   "en": [
+    "work quality",
+    "team capacity",
+    "rework"
+   ],
+   "ar": [
+    "جودة العمل",
+    "قدرة الفريق",
+    "إعادة العمل"
+   ]
+  },
+  "summary": {
+   "fa": "اقتباسی کوتاه درباره تلاش و کیفیت، همراه با تمرین مستقل برای تیم محصول: یک خطای ورود اطلاعات را تا رفع واقعی دنبال کنید و زمان بازکاری را کنار خروجی بسنجید.",
+   "en": "A short adaptation about effort and quality, with an independent product-team exercise: follow one data-import failure through to a verified fix and track rework alongside output.",
+   "ar": "معالجة موجزة عن الجهد والجودة، مع تمرين مستقل لفريق منتج: تابع خطأ استيراد بيانات حتى التحقق من إصلاحه، وسجل إعادة العمل بجانب المخرجات."
+  }
+ },
+ {
+  "title": "How to Convince Investors",
+  "category": "funding",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2013",
+  "url": "https://paulgraham.com/convince.html",
+  "tags": {
+   "fa": [
+    "آمادگی جذب سرمایه",
+    "شواهد محصول",
+    "کیفیت داده"
+   ],
+   "en": [
+    "fundraising readiness",
+    "product evidence",
+    "data quality"
+   ],
+   "ar": [
+    "الاستعداد للتمويل",
+    "أدلة المنتج",
+    "جودة البيانات"
+   ]
+  },
+  "summary": {
+   "fa": "چگونه برای گفت‌وگوی جذب سرمایه آماده شویم؟ اقتباسی کوتاه همراه با تمرین مستقل ساخت پرونده شواهد: تعریف استفاده واقعی، ثبت کمک تیم و بررسی دوباره یک ادعا پیش از ارائه.",
+   "en": "Prepare for a fundraising conversation with a short adaptation and an independent evidence-file exercise: define real usage, log staff assistance, and recheck one claim before presenting it.",
+   "ar": "استعد لحوار التمويل بمعالجة موجزة وتمرين مستقل لبناء ملف أدلة: حدد الاستخدام الفعلي، وسجل مساعدة الفريق، وراجع ادعاء واحدا قبل عرضه."
+  }
+ },
+ {
+  "title": "Black Swan Farming",
+  "category": "ideas",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2012",
+  "url": "https://paulgraham.com/swan.html",
+  "tags": {
+   "fa": [
+    "ایده نامتعارف",
+    "شواهد مشتری",
+    "آزمایش محصول"
+   ],
+   "en": [
+    "unconventional ideas",
+    "customer evidence",
+    "product experiments"
+   ],
+   "ar": [
+    "أفكار غير مألوفة",
+    "أدلة العملاء",
+    "تجارب المنتج"
+   ]
+  },
+  "summary": {
+   "fa": "ایده نامتعارف را چگونه بررسی کنیم؟ اقتباس کوتاه همراه با تمرینی مستقل برای آزمودن یک خدمت هماهنگی تعمیرات: فرض روشن، تعهد واقعی مشتری و سقف مشخص برای آزمایش.",
+   "en": "How should a team investigate an unconventional idea? A short adaptation with an independent repair-coordination exercise: a clear hypothesis, real customer commitment, and a bounded trial.",
+   "ar": "كيف يفحص الفريق فكرة غير مألوفة؟ معالجة موجزة مع تمرين مستقل لخدمة تنسيق الإصلاحات: فرضية واضحة، والتزام فعلي من العميل، وتجربة محدودة."
+  }
+ },
+ {
+  "title": "Good and Bad Procrastination",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2005",
+  "url": "https://paulgraham.com/procrastination.html",
+  "tags": {
+   "fa": [
+    "اولویت‌گذاری",
+    "تصمیم‌های معوق",
+    "اجرای تیمی"
+   ],
+   "en": [
+    "prioritization",
+    "pending decisions",
+    "team execution"
+   ],
+   "ar": [
+    "ترتيب الأولويات",
+    "القرارات المؤجلة",
+    "تنفيذ الفريق"
+   ]
+  },
+  "summary": {
+   "fa": "تمرینی برای پیدا کردن تصمیمی که زیر کارهای روزمره پنهان شده است: یک پرونده مشتری را بررسی کنید، مسئول تصمیم را مشخص کنید و نتیجه را با تغییر واقعی بسنجید.",
+   "en": "An exercise in finding a decision buried under routine tasks: inspect one customer case, assign a decision owner, and check for an actual change rather than another completed checklist.",
+   "ar": "تمرين لاكتشاف قرار تخفيه المهام اليومية: افحص حالة عميل واحدة، وحدد مسؤول القرار، وقس النتيجة بتغير فعلي لا بقائمة مهام مكتملة أخرى."
+  }
+ },
+ {
+  "title": "How to Be an Expert in a Changing World",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2014",
+  "url": "https://paulgraham.com/ecw.html",
+  "tags": {
+   "fa": [
+    "بازبینی فرض‌ها",
+    "یادگیری تیمی",
+    "تصمیم محصول"
+   ],
+   "en": [
+    "assumption reviews",
+    "team learning",
+    "product decisions"
+   ],
+   "ar": [
+    "مراجعة الافتراضات",
+    "تعلم الفريق",
+    "قرارات المنتج"
+   ]
+  },
+  "summary": {
+   "fa": "تمرینی برای بازبینی یک تصمیم قدیمی: مرز شواهد قبلی را مشخص کنید، یک گروه مشتری را دوباره بسنجید و شرط ادامه یا توقف آزمون را از قبل بنویسید.",
+   "en": "An exercise in revisiting an old decision: scope the earlier evidence, test one customer segment again, and define when to continue or stop before running the trial.",
+   "ar": "تمرين لمراجعة قرار قديم: حدد نطاق الأدلة السابقة، واختبر شريحة واحدة مجددا، واكتب شروط الاستمرار أو التوقف قبل بدء التجربة."
+  }
+ },
+ {
+  "title": "How to Disagree",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/disagree.html",
+  "tags": {
+   "fa": [
+    "اختلاف‌نظر تیمی",
+    "تصمیم محصول",
+    "آزمایش"
+   ],
+   "en": [
+    "team disagreement",
+    "product decisions",
+    "experiments"
+   ],
+   "ar": [
+    "اختلاف الفريق",
+    "قرارات المنتج",
+    "التجارب"
+   ]
+  },
+  "summary": {
+   "fa": "چطور اختلاف فروش و محصول را به یک تصمیم قابل بازبینی تبدیل کنیم؟ اقتباس آزاد همراه با تمرینی مستقل برای ثبت فرض، طراحی آزمون محدود و تعیین مسئول تصمیم.",
+   "en": "Turn a sales–product disagreement into a reviewable decision: a free adaptation with an independent exercise in recording assumptions, designing a bounded test, and assigning a decision owner.",
+   "ar": "كيف نحول خلاف المبيعات والمنتج إلى قرار قابل للمراجعة؟ معالجة حرة مع تمرين مستقل لتسجيل الافتراضات وتصميم اختبار محدود وتحديد مسؤول القرار."
+  }
+ },
+ {
+  "title": "Do Things that Don't Scale",
+  "category": "growth",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2013",
+  "url": "https://paulgraham.com/ds.html",
+  "tags": {
+   "fa": [
+    "رشد اولیه",
+    "کاربر",
+    "اجرا"
+   ],
+   "en": [
+    "early growth",
+    "users",
+    "execution"
+   ],
+   "ar": [
+    "النمو المبكر",
+    "المستخدمون",
+    "التنفيذ"
+   ]
+  },
+  "summary": {
+   "fa": "یکی از روشن‌ترین یادآوری‌ها برای بنیان‌گذارها: در شروع، کارهایی که مقیاس‌پذیر نیستند اغلب همان چیزهایی‌اند که یادگیری، اعتماد و رشد واقعی را می‌سازند.",
+   "en": "A classic reminder for founders: in the earliest stage, the unscalable work is often what creates learning, trust, and real growth.",
+   "ar": "تذكير كلاسيكي للمؤسسين: في المرحلة الأولى، الأعمال غير القابلة للتوسع غالبا هي ما يصنع التعلم والثقة والنمو الحقيقي."
+  }
+ },
+ {
+  "title": "Startup = Growth",
+  "category": "growth",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2012",
+  "url": "https://paulgraham.com/growth.html",
+  "tags": {
+   "fa": [
+    "رشد",
+    "تعریف استارتاپ"
+   ],
+   "en": [
+    "growth",
+    "startup definition"
+   ],
+   "ar": [
+    "النمو",
+    "تعريف الشركة الناشئة"
+   ]
+  },
+  "summary": {
+   "fa": "استارتاپ را نه با کوچک بودن یا تکنولوژی، بلکه با ظرفیت رشد سریع تعریف می‌کند؛ چارچوبی ساده برای فهمیدن اینکه چه چیزی واقعا venture-scale است.",
+   "en": "Defines a startup by its capacity for rapid growth, not by size or technology; a clean frame for thinking about venture-scale ambition.",
+   "ar": "يعرّف الشركة الناشئة بقدرتها على النمو السريع، لا بحجمها أو تقنيتها؛ إطار واضح لفهم الطموح القابل للاستثمار الجريء."
+  }
+ },
+ {
+  "title": "Founder Mode",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2019",
+  "url": "https://paulgraham.com/foundermode.html",
+  "tags": {
+   "fa": [
+    "رهبری",
+    "مقیاس",
+    "سازمان"
+   ],
+   "en": [
+    "leadership",
+    "scaling",
+    "organization"
+   ],
+   "ar": [
+    "القيادة",
+    "التوسع",
+    "المنظمة"
+   ]
+  },
+  "summary": {
+   "fa": "درباره خطای رایجِ تبدیل بنیان‌گذار به مدیر حرفه‌ای هنگام رشد شرکت؛ یادآوری می‌کند که نزدیک ماندن به جزئیات همیشه micromanagement نیست.",
+   "en": "A sharp argument against forcing founders into professional-manager habits as a company scales; staying close to detail is not always micromanagement.",
+   "ar": "طرح حاد ضد دفع المؤسسين إلى عادات المدير المحترف عند توسع الشركة؛ البقاء قريبا من التفاصيل ليس دائما إدارة تفصيلية سيئة."
+  }
+ },
+ {
+  "title": "Relentlessly Resourceful",
+  "seoTitle": {
+   "en": "Relentlessly Resourceful | Paul Graham on Startup Founders"
+  },
+  "seoDescription": {
+   "en": "An independent adaptation of Paul Graham's 2009 essay on startup founders: why persistence needs flexibility, with practical ways to respond to obstacles."
+  },
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/relres.html",
+  "tags": {
+   "fa": [
+    "بنیان‌گذار",
+    "منابع محدود",
+    "حل مسئله"
+   ],
+   "en": [
+    "founders",
+    "resourcefulness",
+    "problem solving"
+   ],
+   "ar": [
+    "المؤسسون",
+    "الحيلة العملية",
+    "حل المشكلات"
+   ]
+  },
+  "summary": {
+   "fa": "یک تعریف کوتاه و ماندگار از کیفیت اصلی بنیان‌گذار خوب: کسی که منفعل نمی‌ماند، با مانع تازه روبه‌رو می‌شود و مدام راه تازه پیدا می‌کند.",
+   "en": "A compact definition of a strong founder: someone who refuses passivity, meets new obstacles directly, and keeps finding a way forward.",
+   "ar": "تعريف موجز لصفة المؤسس القوي: شخص لا يبقى سلبيا، يواجه العوائق الجديدة مباشرة، ويواصل إيجاد الطريق."
+  }
+ },
+ {
+  "title": "How to Get Startup Ideas",
+  "category": "ideas",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2012",
+  "url": "https://paulgraham.com/startupideas.html",
+  "tags": {
+   "fa": [
+    "ایده",
+    "مسئله",
+    "بازار"
+   ],
+   "en": [
+    "ideas",
+    "problems",
+    "market"
+   ],
+   "ar": [
+    "الأفكار",
+    "المشكلات",
+    "السوق"
+   ]
+  },
+  "summary": {
+   "fa": "به‌جای فشار آوردن برای ایده‌پردازی، پیشنهاد می‌کند در آینده زندگی کنی و کمبودها را ببینی؛ مخصوصا مسائلی که خودت عمیقا لمس می‌کنی.",
+   "en": "Instead of forcing ideas, it argues for living in the future and noticing what is missing, especially problems you personally feel deeply.",
+   "ar": "بدلا من افتعال الأفكار، يدعو إلى العيش في المستقبل وملاحظة ما ينقص، خصوصا المشكلات التي تختبرها بنفسك بعمق."
+  }
+ },
+ {
+  "title": "Schlep Blindness",
+  "category": "ideas",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2012",
+  "url": "https://paulgraham.com/schlep.html",
+  "tags": {
+   "fa": [
+    "انتخاب مسئله",
+    "کار سخت",
+    "مزیت پنهان"
+   ],
+   "en": [
+    "problem selection",
+    "hard work",
+    "hidden advantage"
+   ],
+   "ar": [
+    "اختيار المشكلة",
+    "العمل الصعب",
+    "ميزة خفية"
+   ]
+  },
+  "summary": {
+   "fa": "درباره ایده‌هایی که جلوی چشم‌اند اما چون پر از کار خسته‌کننده، مذاکره، قانون یا عملیات‌اند نادیده گرفته می‌شوند؛ همان جایی که گاهی فرصت واقعی پنهان است.",
+   "en": "A reminder that many valuable startup ideas are ignored because they require tedious, messy work; that avoidance can hide the real opportunity.",
+   "ar": "تذكير بأن أفكارا ناشئة كثيرة وقيمة تُهمل لأنها تتطلب عملا مملا ومعقدا؛ وقد تكون الفرصة الحقيقية مخفية في هذا التجنب."
+  }
+ },
+ {
+  "title": "How to Build an MVP",
+  "category": "product",
+  "author": "Michael Seibel",
+  "source": "Y Combinator",
+  "year": "2023",
+  "url": "https://www.ycombinator.com/library/Io-how-to-build-an-mvp",
+  "tags": {
+   "fa": [
+    "MVP",
+    "ساخت محصول",
+    "یادگیری"
+   ],
+   "en": [
+    "MVP",
+    "product building",
+    "learning"
+   ],
+   "ar": [
+    "النموذج الأولي",
+    "بناء المنتج",
+    "التعلم"
+   ]
+  },
+  "summary": {
+   "fa": "یک راهنمای عملی برای اینکه MVP را به کوچک‌ترین نسخه قابل یادگیری تبدیل کنی؛ نه محصول ناقص، نه پروژه بزرگ، بلکه آزمایشی که کاربر واقعی را به واکنش وادار کند.",
+   "en": "A practical guide to treating an MVP as the smallest useful learning vehicle, not a half-finished product or an overbuilt first release.",
+   "ar": "دليل عملي للتعامل مع النموذج الأولي كأصغر وسيلة مفيدة للتعلم، لا كمنتج ناقص ولا كإطلاق أول مبالغ فيه."
+  }
+ },
+ {
+  "title": "Maker's Schedule, Manager's Schedule",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/makersschedule.html",
+  "tags": {
+   "fa": [
+    "تمرکز",
+    "مدیریت زمان"
+   ],
+   "en": [
+    "focus",
+    "time management"
+   ],
+   "ar": [
+    "التركيز",
+    "إدارة الوقت"
+   ]
+  },
+  "summary": {
+   "fa": "برای بنیان‌گذارهایی که بین ساختن و مدیریت گیر می‌کنند، تفاوت ریتم maker و manager را توضیح می‌دهد و نشان می‌دهد چرا جلسه‌ها می‌توانند هزینه پنهان داشته باشند.",
+   "en": "For founders pulled between building and managing, it explains the maker/manager rhythm and why meetings can carry hidden costs.",
+   "ar": "للمؤسسين العالقين بين البناء والإدارة، يشرح إيقاع الصانع والمدير ولماذا قد تحمل الاجتماعات كلفة خفية."
+  }
+ },
+ {
+  "title": "The Refragmentation",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2016",
+  "url": "https://paulgraham.com/refragmentation.html",
+  "tags": {
+   "fa": [
+    "تمرکز",
+    "ساخت شرکت",
+    "بازار"
+   ],
+   "en": [
+    "focus",
+    "company building",
+    "markets"
+   ],
+   "ar": [
+    "التركيز",
+    "بناء الشركة",
+    "الأسواق"
+   ]
+  },
+  "summary": {
+   "fa": "چرا تیم‌های کوچک و متمرکز دوباره مزیت پیدا می‌کنند و چگونه بنیان‌گذار می‌تواند دامنه کار را برای یادگیری سریع محدود کند.",
+   "en": "Why small, focused teams are regaining an edge, and how founders can narrow scope to learn faster.",
+   "ar": "لماذا تستعيد الفرق الصغيرة المركزة ميزتها، وكيف يضيق المؤسسون النطاق للتعلم أسرع."
+  }
+ },
+ {
+  "title": "1,000 True Fans",
+  "category": "growth",
+  "author": "Kevin Kelly",
+  "source": "The Technium",
+  "year": "2008",
+  "url": "https://kk.org/thetechnium/1000-true-fans/",
+  "tags": {
+   "fa": [
+    "جامعه",
+    "درآمد",
+    "خلق ارزش"
+   ],
+   "en": [
+    "community",
+    "revenue",
+    "value creation"
+   ],
+   "ar": [
+    "المجتمع",
+    "الإيراد",
+    "خلق القيمة"
+   ]
+  },
+  "summary": {
+   "fa": "برای کسب‌وکارهای جامعه‌محور و creator-led، یادآوری می‌کند که گاهی عمق رابطه با مشتری از اندازه خام بازار مهم‌تر است.",
+   "en": "For community-led and creator-led businesses, it shows why depth of customer relationship can matter more than raw audience size.",
+   "ar": "للأعمال المبنية حول المجتمع أو صناع المحتوى، يوضح لماذا قد يكون عمق علاقة العميل أهم من حجم الجمهور الخام."
+  }
+ },
+ {
+  "title": "The Only Thing that Matters",
+  "seoTitle": {
+   "en": "The Only Thing that Matters | Marc Andreessen on Product-Market Fit"
+  },
+  "seoDescription": {
+   "en": "A concise adaptation of Marc Andreessen's essay on product-market fit: why market pull matters more than product polish, and which user signals to watch."
+  },
+  "category": "product",
+  "author": "Marc Andreessen",
+  "source": "PMarchive",
+  "year": "2007",
+  "url": "https://pmarchive.com/guide_to_startups_part4.html",
+  "tags": {
+   "fa": [
+    "PMF",
+    "بازار",
+    "محصول"
+   ],
+   "en": [
+    "PMF",
+    "market",
+    "product"
+   ],
+   "ar": [
+    "ملاءمة المنتج للسوق",
+    "السوق",
+    "المنتج"
+   ]
+  },
+  "summary": {
+   "fa": "متن کلاسیک product-market fit: اگر بازار واقعی و کشش جدی وجود نداشته باشد، تیم و محصول خوب هم کافی نیستند.",
+   "en": "The classic product-market fit essay: without a real market and strong pull, even a good team and product may not be enough.",
+   "ar": "النص الكلاسيكي عن ملاءمة المنتج للسوق: من دون سوق حقيقي وجذب قوي، قد لا يكفي الفريق الجيد ولا المنتج الجيد."
+  }
+ },
+ {
+  "title": "Good Product Manager/Bad Product Manager",
+  "category": "product",
+  "author": "Ben Horowitz",
+  "source": "a16z",
+  "year": "2012",
+  "url": "https://a16z.com/good-product-manager-bad-product-manager/",
+  "tags": {
+   "fa": [
+    "محصول",
+    "مالکیت",
+    "استاندارد"
+   ],
+   "en": [
+    "product",
+    "ownership",
+    "standards"
+   ],
+   "ar": [
+    "المنتج",
+    "الملكية",
+    "المعايير"
+   ]
+  },
+  "summary": {
+   "fa": "یک متن آموزشی تیز درباره مالکیت محصول: مدیر محصول خوب مسئله، بازار، تیم و نتیجه را یکجا می‌بیند و مسئولیت را پخش نمی‌کند.",
+   "en": "A sharp training document on product ownership: good PMs understand the problem, market, team, and outcome without diffusing responsibility.",
+   "ar": "وثيقة تدريبية حادة عن ملكية المنتج: مدير المنتج الجيد يفهم المشكلة والسوق والفريق والنتيجة ولا يوزع المسؤولية."
+  }
+ },
+ {
+  "title": "How Superhuman Built an Engine to Find Product Market Fit",
+  "category": "product",
+  "author": "Rahul Vohra",
+  "source": "First Round Review",
+  "year": "2019",
+  "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+  "tags": {
+   "fa": [
+    "PMF",
+    "تحقیق کاربر",
+    "اندازه‌گیری"
+   ],
+   "en": [
+    "PMF",
+    "user research",
+    "measurement"
+   ],
+   "ar": [
+    "ملاءمة المنتج للسوق",
+    "بحث المستخدم",
+    "القياس"
+   ]
+  },
+  "summary": {
+   "fa": "روایت عملی از تبدیل product-market fit به یک سیستم قابل اندازه‌گیری؛ برای تیم‌هایی که می‌خواهند سیگنال بازار را دقیق‌تر بخوانند.",
+   "en": "A practical story of turning product-market fit into a measurable system for teams that want to read market pull more precisely.",
+   "ar": "قصة عملية عن تحويل ملاءمة المنتج للسوق إلى نظام قابل للقياس للفرق التي تريد قراءة جذب السوق بدقة أكبر."
+  }
+ },
+ {
+  "title": "The Minimum Viable Testing Process for Evaluating Startup Ideas",
+  "category": "ideas",
+  "author": "First Round Review",
+  "source": "First Round Review",
+  "year": "2016",
+  "url": "https://review.firstround.com/the-minimum-viable-testing-process-for-evaluating-startup-ideas/",
+  "tags": {
+   "fa": [
+    "اعتبارسنجی",
+    "MVP",
+    "آزمایش"
+   ],
+   "en": [
+    "validation",
+    "MVP",
+    "testing"
+   ],
+   "ar": [
+    "التحقق",
+    "الاختبار",
+    "النموذج الأولي"
+   ]
+  },
+  "summary": {
+   "fa": "برای ایده‌های اولیه، چارچوبی عملی می‌دهد تا قبل از ساخت سنگین، فرضیه‌ها با آزمون‌های کوچک و واقعی سنجیده شوند.",
+   "en": "A practical frame for testing early ideas with small real-world experiments before committing to heavy product buildout.",
+   "ar": "إطار عملي لاختبار الأفكار الأولى بتجارب صغيرة واقعية قبل الالتزام ببناء منتج كبير."
+  }
+ },
+ {
+  "title": "Ramen Profitable",
+  "category": "funding",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/ramenprofitable.html",
+  "tags": {
+   "fa": [
+    "بقا",
+    "درآمد اولیه",
+    "فاندریزینگ"
+   ],
+   "en": [
+    "survival",
+    "early revenue",
+    "fundraising"
+   ],
+   "ar": [
+    "البقاء",
+    "الإيراد المبكر",
+    "جمع التمويل"
+   ]
+  },
+  "summary": {
+   "fa": "یک متن کاربردی درباره اینکه درآمد کوچک اما واقعی چگونه به تیم زمان، تمرکز و قدرت تصمیم‌گیری بیشتری می‌دهد.",
+   "en": "A practical essay on how small but real revenue can buy a startup time, focus, and better decision-making power.",
+   "ar": "مقال عملي عن كيف يمكن للإيراد الصغير لكنه الحقيقي أن يمنح الشركة الناشئة وقتا وتركيزا وقوة قرار أفضل."
+  }
+ },
+ {
+  "title": "How to Talk to Users",
+  "category": "product",
+  "author": "Gustaf Alstromer",
+  "source": "Y Combinator",
+  "year": "2022",
+  "url": "https://www.ycombinator.com/library/Iq-how-to-talk-to-users",
+  "tags": {
+   "fa": [
+    "مصاحبه کاربر",
+    "کشف مسئله"
+   ],
+   "en": [
+    "user interviews",
+    "discovery"
+   ],
+   "ar": [
+    "مقابلات المستخدمين",
+    "الاكتشاف"
+   ]
+  },
+  "summary": {
+   "fa": "برای بنیان‌گذارها یک یادآوری عملی است: اگر سوال خوب نپرسی، کاربر هم حقیقت مفید را به تو نمی‌گوید.",
+   "en": "A practical reminder for founders: without better questions, users rarely give you the truth you need.",
+   "ar": "تذكير عملي للمؤسسين: من دون أسئلة أفضل، نادرا ما يعطيك المستخدمون الحقيقة التي تحتاجها."
+  }
+ },
+ {
+  "title": "Default Alive or Default Dead?",
+  "category": "funding",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2015",
+  "url": "https://paulgraham.com/aord.html",
+  "tags": {
+   "fa": [
+    "بقا",
+    "Runway",
+    "فاندریزینگ"
+   ],
+   "en": [
+    "survival",
+    "runway",
+    "fundraising"
+   ],
+   "ar": [
+    "البقاء",
+    "المدى المالي",
+    "جمع التمويل"
+   ]
+  },
+  "summary": {
+   "fa": "یک چارچوب عملی برای اینکه تیم بداند با همین مسیر و منابع فعلی زنده می‌ماند یا برای ادامه حتما به سرمایه تازه وابسته است.",
+   "en": "A practical frame for knowing whether a startup can survive on its current path or is dependent on raising more money.",
+   "ar": "إطار عملي لمعرفة هل تستطيع الشركة الناشئة البقاء بمسارها ومواردها الحالية أم أنها تعتمد على تمويل جديد."
+  }
+ },
+ {
+  "title": "The 30 Best Pieces of Advice for Entrepreneurs in 2023",
+  "category": "leadership",
+  "author": "First Round Review",
+  "source": "First Round Review",
+  "year": "2024",
+  "url": "https://review.firstround.com/the-30-best-pieces-of-advice-for-entrepreneurs-in-2023/",
+  "tags": {
+   "fa": [
+    "اپراتوری",
+    "رهبری",
+    "تاکتیک"
+   ],
+   "en": [
+    "operating",
+    "leadership",
+    "tactics"
+   ],
+   "ar": [
+    "التشغيل",
+    "القيادة",
+    "التكتيكات"
+   ]
+  },
+  "summary": {
+   "fa": "یک مجموعه فشرده از توصیه‌های عملی برای ساخت شرکت؛ بیشتر برای بنیان‌گذارهایی مفید است که از ایده عبور کرده‌اند و با اجرا درگیرند.",
+   "en": "A dense collection of company-building advice, especially useful once a founder has moved past the idea and into operating.",
+   "ar": "مجموعة مكثفة من نصائح بناء الشركات، مفيدة خصوصا عندما يتجاوز المؤسس مرحلة الفكرة ويدخل مرحلة التشغيل."
+  }
+ },
+ {
+  "title": "Product-User Fit Comes Before Product-Market Fit",
+  "category": "product",
+  "author": "Andrew Chen",
+  "source": "a16z",
+  "year": "2019",
+  "url": "https://a16z.com/product-user-fit-comes-before-product-market-fit/",
+  "tags": {
+   "fa": [
+    "کاربر",
+    "PMF",
+    "رشد"
+   ],
+   "en": [
+    "users",
+    "PMF",
+    "growth"
+   ],
+   "ar": [
+    "المستخدمون",
+    "ملاءمة المنتج للسوق",
+    "النمو"
+   ]
+  },
+  "summary": {
+   "fa": "قبل از حرف زدن درباره بازار بزرگ، روی گروهی از کاربران که واقعا محصول را می‌خواهند زوم می‌کند؛ دید خوبی برای تمرکز اولیه می‌دهد.",
+   "en": "Before talking about the big market, it zooms in on the users who truly want the product, which is useful for early focus.",
+   "ar": "قبل الحديث عن السوق الكبير، يركز على المستخدمين الذين يريدون المنتج فعلا، وهذا مفيد للتركيز في البداية."
+  }
+ },
+ {
+  "title": "Nail the Customer Development Manifesto to the Wall",
+  "category": "product",
+  "author": "Steve Blank",
+  "source": "Steve Blank",
+  "year": "2012",
+  "url": "https://steveblank.com/2012/03/29/nail-the-customer-development-manifesto/",
+  "tags": {
+   "fa": [
+    "کشف مشتری",
+    "اعتبارسنجی",
+    "مدل کسب‌وکار"
+   ],
+   "en": [
+    "customer development",
+    "validation",
+    "business model"
+   ],
+   "ar": [
+    "تطوير العملاء",
+    "التحقق",
+    "نموذج العمل"
+   ]
+  },
+  "summary": {
+   "fa": "یک متن کلاسیک درباره اینکه استارتاپ نباید از داخل اتاق مدیریت ساخته شود؛ حقیقت مدل کسب‌وکار بیرون از ساختمان و نزد مشتری پیدا می‌شود.",
+   "en": "A classic reminder that startups are not built from inside the conference room; the truth about the business model lives outside the building.",
+   "ar": "تذكير كلاسيكي بأن الشركة الناشئة لا تبنى من داخل غرفة الاجتماعات؛ حقيقة نموذج العمل توجد خارج المبنى، عند العملاء."
+  }
+ },
+ {
+  "title": "The 18 Mistakes That Kill Startups",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2006",
+  "url": "https://paulgraham.com/startupmistakes.html",
+  "tags": {
+   "fa": [
+    "شکست استارتاپ",
+    "کاربر",
+    "اجرا"
+   ],
+   "en": [
+    "startup failure",
+    "users",
+    "execution"
+   ],
+   "ar": [
+    "فشل الشركات الناشئة",
+    "المستخدمون",
+    "التنفيذ"
+   ]
+  },
+  "summary": {
+   "fa": "یک چک‌لیست سخت‌گیرانه برای خطاهایی که تیم را از ساختن چیزی که کاربران واقعاً می‌خواهند دور می‌کند: از ایده مشتق و کاربر مبهم تا لانچ دیرهنگام، استخدام بد و مدیریت نادرست پول.",
+   "en": "A rigorous checklist of mistakes that pull a team away from making something users truly want: vague users, derivative ideas, slow launch, bad hiring, and poor money discipline.",
+   "ar": "قائمة فحص صارمة للأخطاء التي تبعد الفريق عن صنع شيء يريده المستخدمون فعلا: مستخدم غامض، فكرة مشتقة، إطلاق بطيء، توظيف سيئ، وانضباط مالي ضعيف."
+  }
+ },
+ {
+  "title": "10 Questions to Discuss with a Potential Co-founder",
+  "category": "leadership",
+  "author": "Y Combinator",
+  "source": "Y Combinator",
+  "year": "2023",
+  "url": "https://www.ycombinator.com/blog/10-questions-to-discuss-with-a-potential-co-founder?trk=public_post_comment-text",
+  "tags": {
+   "fa": [
+    "هم‌بنیان‌گذار",
+    "هم‌راستایی",
+    "تیم"
+   ],
+   "en": [
+    "co-founder",
+    "alignment",
+    "team"
+   ],
+   "ar": [
+    "شريك مؤسس",
+    "التوافق",
+    "الفريق"
+   ]
+  },
+  "summary": {
+   "fa": "پرسش‌نامه‌ای عملی برای روشن کردن هدف، نقش، equity، محل کار، ریتم همکاری و نحوه حل اختلاف پیش از تعهد جدی به یک هم‌بنیان‌گذار.",
+   "en": "A practical questionnaire for clarifying goals, roles, equity, work location, collaboration rhythm, and conflict handling before committing to a co-founder.",
+   "ar": "استبيان عملي لتوضيح الأهداف والأدوار والأسهم ومكان العمل وإيقاع التعاون وطريقة حل الخلاف قبل الالتزام بشريك مؤسس."
+  }
+ },
+ {
+  "title": "The Lighthouse Playbook",
+  "category": "growth",
+  "author": "David Booth",
+  "source": "Andreessen Horowitz",
+  "year": "2026",
+  "url": "https://a16z.com/the-lighthouse-playbook/",
+  "tags": {
+   "fa": [
+    "رشد",
+    "اعتماد",
+    "شبکه"
+   ],
+   "en": [
+    "growth",
+    "trust",
+    "network"
+   ],
+   "ar": [
+    "النمو",
+    "الثقة",
+    "الشبكة"
+   ]
+  },
+  "summary": {
+   "fa": "برای رشد اولیه، سیگنال را با تبلیغ بیشتر نمی‌سازی؛ با جابه‌جا کردن اعتبار و ساختن حلقه‌های اعتماد می‌سازی.",
+   "en": "Early growth is not about buying more noise; it is about moving trust through credible people and networked rooms.",
+   "ar": "النمو المبكر لا يعني شراء ضجيج أكثر؛ بل نقل الثقة عبر أشخاص موثوقين وغرف مترابطة."
+  }
+ },
+ {
+  "title": "The Hardest Lessons for Startups to Learn",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2006",
+  "url": "https://paulgraham.com/startuplessons.html",
+  "tags": {
+   "fa": [
+    "لانچ",
+    "کاربر",
+    "ریتم ساخت"
+   ],
+   "en": [
+    "launch",
+    "users",
+    "building rhythm"
+   ],
+   "ar": [
+    "الإطلاق",
+    "المستخدمون",
+    "إيقاع البناء"
+   ]
+  },
+  "summary": {
+   "fa": "چک‌لیستی از درس‌های خلاف شهود برای تیم‌های نوپا: زود لانچ کردن، سریع بهتر شدن، جدی گرفتن کاربر، ترسیدن از خطرهای درست و ساختن تعهدی که با انعطاف همراه است.",
+   "en": "A compact set of counterintuitive startup lessons: launch early, improve quickly, make users happy, fear the right risks, and pair commitment with flexibility.",
+   "ar": "مجموعة مركزة من دروس الشركات الناشئة غير البديهية: أطلق مبكرا، حسّن بسرعة، أسعد المستخدمين، خف من المخاطر الصحيحة، واجمع الالتزام بالمرونة."
+  }
+ },
+ {
+  "title": "Before the Startup",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2014",
+  "url": "https://paulgraham.com/before.html",
+  "tags": {
+   "fa": [
+    "آمادگی بنیان‌گذار",
+    "کاربر",
+    "ایده"
+   ],
+   "en": [
+    "founder preparation",
+    "users",
+    "ideas"
+   ],
+   "ar": [
+    "استعداد المؤسس",
+    "المستخدمون",
+    "الأفكار"
+   ]
+  },
+  "summary": {
+   "fa": "راهنمایی برای قبل از شروع شرکت: به جای بازی کردن نقش استارتاپ، باید مسئله، کاربر، هم‌بنیان‌گذار و توان تحمل مسیر را جدی‌تر ساخت.",
+   "en": "A guide for the period before starting up: do not rehearse startup theater; build user understanding, cofounder trust, and the capacity for a long hard path.",
+   "ar": "دليل لما قبل بدء الشركة: لا تمارس مسرح الشركات الناشئة؛ ابن فهم المستخدم وثقة الشركاء والقدرة على طريق طويل وصعب."
+  }
+ },
+ {
+  "title": "What Startups Are Really Like",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/really.html",
+  "tags": {
+   "fa": [
+    "واقعیت استارتاپ",
+    "تاب‌آوری",
+    "هم‌بنیان‌گذار"
+   ],
+   "en": [
+    "startup reality",
+    "resilience",
+    "cofounders"
+   ],
+   "ar": [
+    "واقع الشركات الناشئة",
+    "المرونة",
+    "الشركاء المؤسسون"
+   ]
+  },
+  "summary": {
+   "fa": "روایتی فشرده از چیزهایی که بنیان‌گذارها بعد از شروع می‌فهمند: شدت رابطه هم‌بنیان‌گذارها، نوسان احساسی، طولانی بودن مسیر، سختی جذب کاربر و ارزش جامعه.",
+   "en": "A compact map of what founders discover after starting: cofounder intensity, emotional swings, long timelines, user acquisition difficulty, and the value of community.",
+   "ar": "خريطة مكثفة لما يكتشفه المؤسسون بعد البداية: شدة علاقة الشركاء، التقلب العاطفي، طول الطريق، صعوبة جذب المستخدمين، وقيمة المجتمع."
+  }
+ },
+ {
+  "title": "How to Start a Startup",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2005",
+  "url": "https://paulgraham.com/start.html",
+  "tags": {
+   "fa": [
+    "شروع استارتاپ",
+    "مشتری",
+    "تیم"
+   ],
+   "en": [
+    "starting up",
+    "customers",
+    "team"
+   ],
+   "ar": [
+    "بدء الشركة الناشئة",
+    "العملاء",
+    "الفريق"
+   ]
+  },
+  "summary": {
+   "fa": "یک نقشه عملی برای شروع شرکت: آدم‌های درست، ساختن چیزی که مشتری واقعاً بخواهد، و کم نگه داشتن هزینه تا وقتی شواهد بازار روشن‌تر شود.",
+   "en": "A practical map for starting up: get the right people, build something customers truly want, and keep spending low while market evidence gets clearer.",
+   "ar": "خريطة عملية لبداية الشركة: الأشخاص المناسبون، وبناء شيء يريده العملاء فعلا، وخفض الإنفاق حتى يصبح دليل السوق أوضح."
+  }
+ },
+ {
+  "title": "How to Get Your First Customers",
+  "category": "growth",
+  "author": "Gustaf Alstromer",
+  "source": "Y Combinator",
+  "year": "2022",
+  "url": "https://www.ycombinator.com/library/Ip-how-to-get-your-first-customers",
+  "tags": {
+   "fa": [
+    "فروش اولیه",
+    "مشتری اول",
+    "یادگیری بازار"
+   ],
+   "en": [
+    "early sales",
+    "first customers",
+    "market learning"
+   ],
+   "ar": [
+    "المبيعات الأولى",
+    "العملاء الأوائل",
+    "تعلم السوق"
+   ]
+  },
+  "summary": {
+   "fa": "یک راهنمای تاکتیکی برای اینکه بنیان‌گذار منتظر جذب خودکار نماند و خودش با مشتری‌های اولیه حرف بزند، بفروشد و از مقاومت واقعی بازار یاد بگیرد.",
+   "en": "A tactical guide for founders to stop waiting for automatic acquisition and personally learn from early customers, early sales, and real market resistance.",
+   "ar": "دليل تكتيكي للمؤسسين كي لا ينتظروا الاكتساب التلقائي، بل يتعلموا مباشرة من العملاء الأوائل والمبيعات الأولى ومقاومة السوق الحقيقية."
+  }
+ },
+ {
+  "title": "How Universities Should Prepare Founders",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2026",
+  "url": "https://paulgraham.com/prepare.html",
+  "tags": {
+   "fa": [
+    "آموزش بنیان‌گذار",
+    "ساختن",
+    "پروژه شخصی"
+   ],
+   "en": [
+    "founder education",
+    "building",
+    "personal projects"
+   ],
+   "ar": [
+    "تعليم المؤسسين",
+    "البناء",
+    "المشاريع الشخصية"
+   ]
+  },
+  "summary": {
+   "fa": "به‌جای تبدیل دانشگاه به کارخانه کلاس کارآفرینی، روی دو چیز ساده تأکید می‌کند: یادگیری عمیق برای ساختن و زمان آزاد برای پروژه‌های واقعی.",
+   "en": "Instead of turning universities into entrepreneurship-class factories, it argues for deep builder education and enough free time for real projects.",
+   "ar": "بدلا من تحويل الجامعة إلى مصنع لدروس ريادة الأعمال، يركز على تعليم عميق للبناء ووقت حر كاف لمشاريع حقيقية."
+  }
+ },
+ {
+  "title": "How to Raise Money",
+  "category": "funding",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2013",
+  "url": "https://paulgraham.com/fr.html",
+  "tags": {
+   "fa": [
+    "جذب سرمایه",
+    "مذاکره",
+    "تمرکز بنیان‌گذار"
+   ],
+   "en": [
+    "fundraising",
+    "negotiation",
+    "founder focus"
+   ],
+   "ar": [
+    "جمع التمويل",
+    "التفاوض",
+    "تركيز المؤسس"
+   ]
+  },
+  "summary": {
+   "fa": "راهنمایی عملی برای جذب سرمایه به‌عنوان یک فرایند فشرده و محدود: وقتی شواهد کافی داری شروع کن، مذاکره‌ها را موازی پیش ببر و هدف اصلی شرکت یعنی ساختن چیزی که کاربران می‌خواهند را فراموش نکن.",
+   "en": "A practical guide to treating fundraising as a focused, time-bounded process: start when the evidence is credible, run conversations in parallel, and return quickly to building what users want.",
+   "ar": "دليل عملي للتعامل مع جمع التمويل كعملية مركزة ومحدودة: ابدأ عندما يكون الدليل مقنعا، وأدر المحادثات بالتوازي، ثم عد سريعا إلى بناء ما يريده المستخدمون."
+  }
+ },
+ {
+  "title": "How to Hire Your First Engineer",
+  "category": "leadership",
+  "author": "Harj Taggar",
+  "source": "Y Combinator",
+  "year": "2018",
+  "url": "https://www.ycombinator.com/blog/how-to-hire-your-first-engineer",
+  "tags": {
+   "fa": [
+    "استخدام اولیه",
+    "تیم فنی",
+    "نقش بنیان‌گذار"
+   ],
+   "en": [
+    "early hiring",
+    "engineering team",
+    "founder role"
+   ],
+   "ar": [
+    "التوظيف المبكر",
+    "الفريق الهندسي",
+    "دور المؤسس"
+   ]
+  },
+  "summary": {
+   "fa": "راهنمایی عملی برای سخت‌ترین استخدام‌های آغاز شرکت: معیارها را پیشاپیش روشن کن، شبکه شخصی را واقعاً بکاو، پیام جذب را مثل فروش دقیق بساز و فرایند را خود بنیان‌گذار جلو ببرد.",
+   "en": "A practical guide to the hardest early hires: define the bar, work the personal network deeply, sharpen the recruiting pitch, and keep the founder directly involved.",
+   "ar": "دليل عملي لأصعب التعيينات المبكرة: حدد المعايير، واستنفد الشبكة الشخصية، وصقل رسالة الاستقطاب، وأبق المؤسس مشاركا مباشرة."
+  }
+ },
+ {
+  "title": "Organic Startup Ideas",
+  "category": "ideas",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2010",
+  "url": "https://paulgraham.com/organic.html",
+  "tags": {
+   "fa": [
+    "ایده استارتاپ",
+    "مسئله واقعی",
+    "ساخت محصول"
+   ],
+   "en": [
+    "startup ideas",
+    "real problems",
+    "product building"
+   ],
+   "ar": [
+    "أفكار الشركات الناشئة",
+    "المشكلات الحقيقية",
+    "بناء المنتج"
+   ]
+  },
+  "summary": {
+   "fa": "راهنمایی برای پیدا کردن ایده از دل تجربه روزمره: چیزی را بساز که خودت کمبودش را حس می‌کنی، حتی اگر نسخه اول بیش از حد کوچک یا شبیه اسباب‌بازی به نظر برسد.",
+   "en": "A guide to finding ideas inside lived experience: build what you personally miss, even when the first version looks too small or toy-like to become a company.",
+   "ar": "دليل لاكتشاف الأفكار داخل التجربة اليومية: ابن ما تفتقده بنفسك، حتى لو بدت النسخة الأولى صغيرة جدا أو شبيهة بلعبة كي تصبح شركة."
+  }
+ },
+ {
+  "title": "How to Do Great Work",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2023",
+  "url": "https://paulgraham.com/greatwork.html",
+  "tags": {
+   "fa": [
+    "انتخاب مسئله",
+    "کار عمیق",
+    "یادگیری"
+   ],
+   "en": [
+    "problem selection",
+    "deep work",
+    "learning"
+   ],
+   "ar": [
+    "اختيار المشكلة",
+    "العمل العميق",
+    "التعلم"
+   ]
+  },
+  "summary": {
+   "fa": "راهنمایی برای پیدا کردن محل تلاقی توانایی و علاقه، انتخاب پروژه‌های بلندپروازانه و ساختن ریتمی که کنجکاوی، کار جدی و بازخورد را به خروجی ماندگار تبدیل کند.",
+   "en": "A guide to finding the intersection of aptitude and interest, choosing ambitious projects, and building a rhythm that turns curiosity, serious effort, and feedback into durable work.",
+   "ar": "دليل للعثور على تقاطع القدرة والاهتمام، واختيار مشاريع طموحة، وبناء إيقاع يحول الفضول والعمل الجاد والتغذية الراجعة إلى عمل مستدام."
+  }
+ },
+ {
+  "title": "The Bus Ticket Theory of Genius",
+  "seoTitle": {
+   "fa": "نظریه بلیت اتوبوس و نبوغ | برداشتی از پل گراهام",
+   "en": "The Bus Ticket Theory of Genius | Paul Graham's Idea",
+   "ar": "نظرية تذكرة الحافلة والعبقرية | قراءة في مقال بول غراهام"
+  },
+  "seoDescription": {
+   "fa": "برداشتی از مقاله پل گراهام درباره کنجکاوی عمیق و بی‌چشمداشت: چرا علاقه به مسئله‌ای مهم می‌تواند مسیر کشف را باز کند و چرا نتیجه آن تضمین‌شده نیست.",
+   "en": "An adaptation of Paul Graham's essay on disinterested, obsessive curiosity about consequential problems, and the uncertainty involved in following it.",
+   "ar": "قراءة في مقال بول غراهام عن الفضول العميق بلا منفعة مباشرة تجاه مسائل ذات أهمية، وعن عدم اليقين في اتباع هذا الاهتمام."
+  },
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2019",
+  "url": "https://paulgraham.com/genius.html",
+  "tags": {
+   "fa": [
+    "کنجکاوی",
+    "خلاقیت",
+    "کشف"
+   ],
+   "en": [
+    "curiosity",
+    "creativity",
+    "discovery"
+   ],
+   "ar": [
+    "الفضول",
+    "الإبداع",
+    "الاكتشاف"
+   ]
+  },
+  "summary": {
+   "fa": "پل گراهام در نظریه بلیت اتوبوس می‌گوید کنجکاوی عمیق و بی‌چشمداشت درباره موضوعی مهم، در کنار توانایی و تلاش، می‌تواند به کشف‌های ارزشمند راه ببرد؛ هرچند نتیجه از پیش معلوم نیست.",
+   "en": "Paul Graham's bus ticket theory explores how deep, disinterested curiosity about something that matters can drive discovery alongside ability and effort, without guaranteeing success.",
+   "ar": "تستكشف نظرية تذكرة الحافلة لبول غراهام كيف يمكن لفضول عميق بلا منفعة مباشرة تجاه موضوع مهم أن يقود إلى اكتشافات، إلى جانب القدرة والجهد، من دون ضمان النتيجة."
+  }
+ },
+ {
+  "title": "Your Startup Is Probably Dead On Arrival",
+  "category": "building",
+  "author": "Steve Blank",
+  "source": "Steve Blank",
+  "year": "2026",
+  "url": "https://steveblank.com/2026/03/17/your-startup-is-probably-dead-on-arrival/",
+  "tags": {
+   "fa": [
+    "بازنگری استراتژیک",
+    "هوش مصنوعی",
+    "مدل کسب‌وکار"
+   ],
+   "en": [
+    "strategic review",
+    "AI",
+    "business model"
+   ],
+   "ar": [
+    "المراجعة الاستراتيجية",
+    "الذكاء الاصطناعي",
+    "نموذج العمل"
+   ]
+  },
+  "summary": {
+   "fa": "یادآوری تند اما کاربردی برای شرکت‌هایی که چند سال با فرض‌های قدیمی جلو رفته‌اند: بازار، فناوری، قیمت‌گذاری و تیم را دوباره بررسی کن، چون پافشاری روی برنامه‌ای کهنه می‌تواند از خود تغییر پرهزینه‌تر باشد.",
+   "en": "A sharp but useful reminder for companies running on old assumptions: revisit the market, technology, pricing, and team before defending a plan that may already be obsolete.",
+   "ar": "تذكير حاد لكنه عملي للشركات التي تعمل بافتراضات قديمة: أعد فحص السوق والتقنية والتسعير والفريق قبل الدفاع عن خطة ربما أصبحت متقادمة."
+  }
+ },
+ {
+  "title": "Don't Talk to Corp Dev",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2015",
+  "url": "https://paulgraham.com/corpdev.html",
+  "tags": {
+   "fa": [
+    "تمرکز بنیان‌گذار",
+    "تملک",
+    "مذاکره"
+   ],
+   "en": [
+    "founder focus",
+    "acquisitions",
+    "negotiation"
+   ],
+   "ar": [
+    "تركيز المؤسس",
+    "الاستحواذ",
+    "التفاوض"
+   ]
+  },
+  "summary": {
+   "fa": "اگر قصد فروش شرکت را ندارید، گفت‌وگوی اکتشافی با خریدار احتمالی بی‌هزینه نیست؛ راهنمایی برای حفظ تمرکز و جدا کردن علاقه اولیه از یک فرایند جدی تملک.",
+   "en": "Exploratory acquisition talks are not free when you are not planning to sell: a guide to protecting focus and separating initial interest from a serious sale process.",
+   "ar": "محادثات الاستحواذ الاستكشافية ليست بلا تكلفة عندما لا تنوي البيع؛ دليل لحماية التركيز والتمييز بين الاهتمام الأولي ومسار بيع جدي."
+  }
+ },
+ {
+  "title": "The Equity Equation",
+  "category": "funding",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2007",
+  "url": "https://paulgraham.com/equity.html",
+  "tags": {
+   "fa": [
+    "سهام",
+    "جذب سرمایه",
+    "استخدام"
+   ],
+   "en": [
+    "equity",
+    "fundraising",
+    "hiring"
+   ],
+   "ar": [
+    "الملكية",
+    "جمع التمويل",
+    "التوظيف"
+   ]
+  },
+  "summary": {
+   "fa": "معادله سهام: واگذاری بخشی از مالکیت وقتی منطقی است که ارزش سهم باقی‌مانده افزایش یابد؛ چارچوبی برای سنجش سرمایه‌گذار و همکار کلیدی، فراتر از درصدها.",
+   "en": "A framework for equity decisions: dilution makes economic sense when the added value makes your remaining stake worth more, whether you are raising capital or hiring a key colleague.",
+   "ar": "إطار لقرارات الملكية: يصبح التنازل عن حصة منطقيا عندما تجعل القيمة المضافة حصتك المتبقية أكثر قيمة، سواء عند جمع التمويل أو توظيف زميل أساسي."
+  }
+ },
+ {
+  "title": "Startups in 13 Sentences",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2009",
+  "url": "https://paulgraham.com/13sentences.html",
+  "tags": {
+   "fa": [
+    "اجرای استارتاپ",
+    "یادگیری از کاربر",
+    "بقا"
+   ],
+   "en": [
+    "startup execution",
+    "user learning",
+    "survival"
+   ],
+   "ar": [
+    "تنفيذ الشركة الناشئة",
+    "التعلم من المستخدم",
+    "البقاء"
+   ]
+  },
+  "summary": {
+   "fa": "استارتاپ در سیزده جمله: از انتخاب هم‌بنیان‌گذار و عرضه زودهنگام تا شناخت کاربر، سنجش پیشرفت و حفظ نقدینگی؛ چند اصل برای تبدیل توصیه‌های کلی به تصمیم هفتگی.",
+   "en": "From choosing cofounders and launching early to understanding users, measuring progress, and surviving: a compact operating framework for weekly startup decisions.",
+   "ar": "من اختيار شركاء التأسيس والإطلاق المبكر إلى فهم المستخدم وقياس التقدم والبقاء: إطار مختصر لقرارات الشركة الناشئة الأسبوعية."
+  }
+ },
+ {
+  "title": "The Top Idea in Your Mind",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2010",
+  "url": "https://paulgraham.com/top.html",
+  "tags": {
+   "fa": [
+    "تمرکز",
+    "بنیان‌گذار",
+    "تصمیم‌گیری"
+   ],
+   "en": [
+    "focus",
+    "founders",
+    "decision making"
+   ],
+   "ar": [
+    "التركيز",
+    "المؤسسون",
+    "اتخاذ القرار"
+   ]
+  },
+  "summary": {
+   "fa": "موضوعی که ذهن بنیان‌گذار بی‌اختیار به آن برمی‌گردد، ظرفیت حل مسئله تیم را مصرف می‌کند؛ پس باید آگاهانه مراقب باشیم پول، اختلاف یا حاشیه جای مسئله اصلی شرکت را نگیرد.",
+   "en": "The problem that occupies a founder's unprompted attention shapes the company's progress; protect that attention from fundraising, disputes, and other costly distractions.",
+   "ar": "المشكلة التي يعود إليها ذهن المؤسس تلقائيا تؤثر في تقدم الشركة؛ لذلك احم الانتباه من جمع التمويل والنزاعات والمشتتات المكلفة."
+  }
+ },
+ {
+  "title": "A Fundraising Survival Guide",
+  "category": "funding",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/fundraising.html",
+  "tags": {
+   "fa": [
+    "جذب سرمایه",
+    "بقا",
+    "نقدینگی"
+   ],
+   "en": [
+    "fundraising",
+    "survival",
+    "runway"
+   ],
+   "ar": [
+    "جمع التمويل",
+    "البقاء",
+    "السيولة"
+   ]
+  },
+  "summary": {
+   "fa": "جذب سرمایه فقط مسئله ارائه و مذاکره نیست؛ فرایندی است که اگر مرز نداشته باشد می‌تواند تمرکز، روحیه و بقای شرکت را فرسوده کند.",
+   "en": "Fundraising is not only a pitching problem; without boundaries, it can consume a startup's focus, morale, and ability to survive.",
+   "ar": "جمع التمويل ليس مشكلة عرض وتفاوض فقط؛ فمن دون حدود قد يستهلك تركيز الشركة الناشئة ومعنوياتها وقدرتها على البقاء."
+  }
+ },
+ {
+  "title": "Advice for First Time Founders",
+  "category": "building",
+  "author": "Y Combinator",
+  "source": "Y Combinator",
+  "year": "2018",
+  "url": "https://www.ycombinator.com/blog/advice-for-first-time-founders",
+  "tags": {
+   "fa": [
+    "بنیان‌گذار",
+    "یادگیری",
+    "استخدام"
+   ],
+   "en": [
+    "founders",
+    "learning",
+    "hiring"
+   ],
+   "ar": [
+    "المؤسسون",
+    "التعلم",
+    "التوظيف"
+   ]
+  },
+  "summary": {
+   "fa": "چند درس عملی از تجربه بنیان‌گذارهای تازه‌کار: به‌جای تکیه بر قیاس‌های آماده، از مشتری یاد بگیرید، هزینه تصمیم‌ها را بسنجید و هر هفته یک چیز را بهتر کنید.",
+   "en": "Practical lessons from first-time founders: learn from customers instead of borrowed analogies, price decisions by their real cost, and improve one thing every week.",
+   "ar": "دروس عملية من مؤسسين لأول مرة: تعلم من العملاء بدلا من القياسات الجاهزة، واحسب التكلفة الحقيقية للقرارات، وحسن شيئا واحدا كل أسبوع."
+  }
+ },
+ {
+  "title": "How to Make Wealth",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2004",
+  "url": "https://paulgraham.com/wealth.html",
+  "tags": {
+   "fa": [
+    "ارزش‌آفرینی",
+    "اهرم",
+    "بنیان‌گذار"
+   ],
+   "en": [
+    "value creation",
+    "leverage",
+    "founders"
+   ],
+   "ar": [
+    "خلق القيمة",
+    "الرافعة",
+    "المؤسسون"
+   ]
+  },
+  "summary": {
+   "fa": "ثروت در کسب‌وکار از پول شروع نمی‌شود؛ از ساختن چیزی شروع می‌شود که مردم واقعاً می‌خواهند، با تیمی کوچک و اهرمی که اثر تصمیم‌های خوب را چند برابر کند.",
+   "en": "Business wealth starts with creating something people genuinely want, then combining a small team with leverage that multiplies good decisions.",
+   "ar": "تبدأ الثروة في الأعمال بخلق شيء يريده الناس فعلا، ثم جمع فريق صغير مع رافعة تضاعف أثر القرارات الجيدة."
+  }
+ },
+ {
+  "title": "The Fatal Pinch",
+  "category": "funding",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2014",
+  "url": "https://www.paulgraham.com/pinch.html",
+  "tags": {
+   "fa": [
+    "بقای استارتاپ",
+    "نقدینگی",
+    "درآمد"
+   ],
+   "en": [
+    "startup survival",
+    "runway",
+    "revenue"
+   ],
+   "ar": [
+    "بقاء الشركات الناشئة",
+    "السيولة",
+    "الإيرادات"
+   ]
+  },
+  "summary": {
+   "fa": "وقتی هزینه‌ها سریع‌تر از درآمد رشد می‌کنند، امید بستن به دور بعدی سرمایه‌گذاری می‌تواند زمان اصلاح مسیر را از شرکت بگیرد؛ راه خروج را با پول قطعی و تصمیم‌های مشخص بسنجید.",
+   "en": "When spending outruns revenue, hoping for another funding round can consume the time needed to change course; plan survival around committed cash and concrete choices.",
+   "ar": "حين تتجاوز المصروفات نمو الإيرادات، قد يضيع انتظار جولة تمويل جديدة الوقت اللازم لتصحيح المسار؛ خطط للبقاء انطلاقا من النقد المؤكد وقرارات واضحة."
+  }
+ },
+ {
+  "title": "How Not to Die",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2007",
+  "url": "https://paulgraham.com/die.html",
+  "tags": {
+   "fa": [
+    "بقای استارتاپ",
+    "پاسخ‌گویی",
+    "آزمایش محصول"
+   ],
+   "en": [
+    "startup survival",
+    "accountability",
+    "product experiments"
+   ],
+   "ar": [
+    "بقاء الشركات الناشئة",
+    "المساءلة",
+    "تجارب المنتج"
+   ]
+  },
+  "summary": {
+   "fa": "یک چارچوب اجرایی برای هفته‌های سخت: گزارش چهارخانه‌ای، مشاهده کار واقعی مشتری و معیار روشن برای ادامه، تغییر مسیر یا توقف؛ بدون تبدیل پایداری به فرسودگی.",
+   "en": "An operating framework for difficult weeks: a four-field update, observation of real customer tasks, and explicit continue, change, or stop decisions without treating exhaustion as commitment.",
+   "ar": "إطار عملي للأسابيع الصعبة: تقرير بأربع خانات وملاحظة مهام العملاء وقرار واضح بالاستمرار أو التغيير أو التوقف، من دون الخلط بين الالتزام والإرهاق."
+  }
+ },
+ {
+  "title": "Be Good",
+  "category": "product",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2008",
+  "url": "https://paulgraham.com/good.html",
+  "tags": {
+   "fa": [
+    "ارزش برای کاربر",
+    "تصمیم محصول",
+    "اعتماد"
+   ],
+   "en": [
+    "user value",
+    "product decisions",
+    "trust"
+   ],
+   "ar": [
+    "قيمة المستخدم",
+    "قرارات المنتج",
+    "الثقة"
+   ]
+  },
+  "summary": {
+   "fa": "از نیت خوب تا نتیجه قابل مشاهده: تمرینی برای تعریف منفعت کاربر، آزمودن یک وعده محدود و تعیین مرز هزینه و اعتماد در تصمیم‌های محصول.",
+   "en": "From good intentions to observable outcomes: a practical exercise in defining user benefit, testing a narrow promise, and setting cost and trust boundaries for product decisions.",
+   "ar": "من النية الحسنة إلى نتيجة قابلة للملاحظة: تمرين لتحديد منفعة المستخدم واختبار وعد محدود ووضع حدود التكلفة والثقة في قرارات المنتج."
+  }
+ },
+ {
+  "title": "Write Simply",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2021",
+  "url": "https://paulgraham.com/simply.html",
+  "tags": {
+   "fa": [
+    "ارتباطات تیمی",
+    "تحویل کار",
+    "تعهد به مشتری"
+   ],
+   "en": [
+    "team communication",
+    "handoffs",
+    "customer commitments"
+   ],
+   "ar": [
+    "اتصالات الفريق",
+    "تسليم العمل",
+    "التزامات العملاء"
+   ]
+  },
+  "summary": {
+   "fa": "ساده بنویسید: تمرینی برای تبدیل پیام مبهم به درخواست مشخص، تعیین مسئول و موعد، و بررسی برداشتی که مشتری از وعده شما دارد.",
+   "en": "A practical communication exercise: turn a vague update into an explicit request, assign ownership and a review date, and check how customers understand your commitments.",
+   "ar": "تمرين عملي للاتصال: حول التحديث الغامض إلى طلب محدد، وعين المسؤول وموعد المراجعة، وافحص كيف يفهم العميل التزاماتك."
+  }
+ },
+ {
+  "title": "The Lesson to Unlearn",
+  "category": "leadership",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2019",
+  "url": "https://paulgraham.com/lesson.html",
+  "tags": {
+   "fa": [
+    "سنجش پیشرفت",
+    "تصمیم‌گیری",
+    "بنیان‌گذار"
+   ],
+   "en": [
+    "measuring progress",
+    "decision making",
+    "founders"
+   ],
+   "ar": [
+    "قياس التقدم",
+    "اتخاذ القرار",
+    "المؤسسون"
+   ]
+  },
+  "summary": {
+   "fa": "از جلب تأیید تا سنجش نتیجه: تمرینی برای پیدا کردن شاخص‌های قابل‌بازی، تعریف دقیق داده و تبدیل گزارش هفتگی به تصمیم عملی.",
+   "en": "From seeking approval to checking results: an operating exercise in spotting gameable metrics, defining data, and turning a weekly report into a decision.",
+   "ar": "من طلب الاستحسان إلى فحص النتائج: تمرين لاكتشاف المؤشرات القابلة للتلاعب وتعريف البيانات وتحويل التقرير الأسبوعي إلى قرار عملي."
+  }
+ },
+ {
+  "title": "Making Startups Powerful",
+  "category": "building",
+  "author": "Paul Graham",
+  "source": "Paul Graham",
+  "year": "2026",
+  "url": "https://www.paulgraham.com/powerful.html",
+  "tags": {
+   "fa": [
+    "مزیت ساختاری",
+    "رشد پایدار",
+    "تصمیم محصول"
+   ],
+   "en": [
+    "structural advantage",
+    "durable growth",
+    "product decisions"
+   ],
+   "ar": [
+    "الميزة الهيكلية",
+    "النمو المستدام",
+    "قرارات المنتج"
+   ]
+  },
+  "summary": {
+   "fa": "به‌جای پرسیدن «چطور بیشتر بفروشیم؟» بپرسید چه تغییری شرکت را برای مشتری و در بلندمدت قدرتمندتر می‌کند؛ از رابطه با مشتری تا داده، شبکه و ابزارهای قابل توسعه.",
+   "en": "Instead of asking only how to sell more, ask what would make the company more powerful for customers over time—from ownership of the relationship to data, networks, and extensibility.",
+   "ar": "بدلا من سؤال كيف نبيع أكثر فقط، اسأل ما الذي يجعل الشركة أقوى للعميل مع الوقت: من امتلاك العلاقة إلى البيانات والشبكات وقابلية التوسع."
+  }
+ },
+ {
+  "title": "Killing Your Startup By Listening to Customers",
+  "category": "growth",
+  "author": "Steve Blank",
+  "source": "Steve Blank",
+  "year": "2012",
+  "url": "https://steveblank.com/2012/02/27/killing-your-startup-by-listening-to-customers/",
+  "tags": {
+   "fa": [
+    "شناخت مشتری",
+    "مدل درآمد",
+    "قیمت‌گذاری"
+   ],
+   "en": [
+    "customer understanding",
+    "revenue model",
+    "pricing"
+   ],
+   "ar": [
+    "فهم العملاء",
+    "نموذج الإيرادات",
+    "التسعير"
+   ]
+  },
+  "summary": {
+   "fa": "شنیدن درخواست مشتری کافی نیست؛ باید بفهمیم کدام بخش مشتری، با چه مدل درآمدی و با چه قیمت‌گذاری‌ای می‌تواند یک کسب‌وکار تکرارپذیر بسازد.",
+   "en": "Customer conversations are only useful when they sharpen the segment, revenue model, and pricing assumptions behind a repeatable business.",
+   "ar": "لا تكفي محادثات العملاء وحدها؛ يجب أن توضح الشريحة ونموذج الإيرادات وافتراضات التسعير التي تبني عملا قابلا للتكرار."
+  }
+ },
+ {
+  "title": "Blitzscaling — Book Summary",
+  "contentType": "book-summary",
+  "bookTitle": "Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies",
+  "category": "growth",
+  "author": "Reid Hoffman and Chris Yeh",
+  "source": "Currency",
+  "year": "2018",
+  "url": "https://www.blitzscaling.com/",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "رشد سریع",
+    "مقیاس‌پذیری"
+   ],
+   "en": [
+    "book summary",
+    "rapid growth",
+    "scaling"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "نمو سريع",
+    "قابلية التوسع"
+   ]
+  },
+  "summary": {
+   "fa": "خلاصه‌ای اصیل از کتاب بلیتس‌اسکیلینگ: چه وقت سرعت بر کارآمدی مقدم است، چهار عامل رشد، پنج مرحله مقیاس و حدود این رویکرد.",
+   "en": "An original summary of Blitzscaling: when speed beats efficiency, the four growth factors, five stages of scale, and the limits of the approach.",
+   "ar": "ملخص أصيل لكتاب بليتزسكيلينغ: متى تتقدم السرعة على الكفاءة، وعوامل النمو الأربعة، ومراحل التوسع الخمس وحدود هذا النهج."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب بلیتس‌اسکیلینگ؛ وقتی سرعت استراتژی است",
+   "en": "Blitzscaling Book Summary | When Speed Is the Strategy",
+   "ar": "ملخص كتاب بليتزسكيلينغ؛ عندما تكون السرعة هي الاستراتيجية"
+  }
+ },
+ {
+  "author": "Sam Altman",
+  "category": "building",
+  "seoTitle": {
+   "ar": "ملخص Startup Playbook لسام ألتمان: الفكرة والفريق والمنتج والتنفيذ",
+   "en": "Startup Playbook by Sam Altman: Idea, Team, Product, Execution",
+   "fa": "خلاصه Startup Playbook سم آلتمن؛ ایده، تیم، محصول و اجرا"
+  },
+  "source": "Y Combinator / playbook.samaltman.com",
+  "summary": {
+   "ar": "ملخص أصيل لدليل سام ألتمان حول ربط الفكرة والفريق والمنتج والتنفيذ عند بدء شركة ناشئة.",
+   "en": "An original summary of Sam Altman's guide to linking idea, team, product, and execution when starting a startup.",
+   "fa": "خلاصه‌ای اصیل از راهنمای سم آلتمن درباره پیوند ایده، تیم، محصول و اجرا در آغاز یک استارتاپ."
+  },
+  "tags": {
+   "ar": [
+    "الشركات الناشئة",
+    "بناء المنتج",
+    "التنفيذ"
+   ],
+   "en": [
+    "startup",
+    "building",
+    "execution"
+   ],
+   "fa": [
+    "استارتاپ",
+    "ساختن محصول",
+    "اجرا"
+   ]
+  },
+  "title": "Startup Playbook",
+  "url": "https://playbook.samaltman.com/",
+  "year": "2015"
+ },
+ {
+  "author": "Colin Bryar and Bill Carr",
+  "bookTitle": "Working Backwards: Insights, Stories, and Secrets from Inside Amazon",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Working Backwards: آليات المنتج والثقافة في أمازون",
+   "en": "Working Backwards Book Summary: Amazon Product and Culture Mechanisms",
+   "fa": "خلاصه کتاب Working Backwards؛ سازوکارهای محصول و فرهنگ آمازون"
+  },
+  "source": "St. Martin's Press / Pan Macmillan",
+  "summary": {
+   "ar": "تركيب مبني على تقديم الناشر والمؤلفين لكتاب Working Backwards حول آليات أمازون الثقافية والمنتجية، وليس نتيجة قراءة كاملة للكتاب.",
+   "en": "A synthesis based on publisher and author introductions to Working Backwards on Amazon's cultural and product mechanisms; it is not based on a full reading of the book.",
+   "fa": "سنتزی بر اساس معرفی ناشر و نویسندگان از کتاب Working Backwards درباره سازوکارهای فرهنگی و محصولی آمازون؛ این متن حاصل خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "المنتج",
+    "ثقافة المنظمة"
+   ],
+   "en": [
+    "book summary",
+    "product",
+    "organizational culture"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "محصول",
+    "فرهنگ سازمانی"
+   ]
+  },
+  "title": "Working Backwards",
+  "url": "https://www.panmacmillan.com/authors/colin-bryar/working-backwards/9781529033861",
+  "year": "2021"
+ },
+ {
+  "author": "Brian Balfour",
+  "category": "growth",
+  "seoTitle": {
+   "ar": "حلقات النمو من منظور برايان بالفور",
+   "en": "Growth Loops Through Brian Balfour",
+   "fa": "حلقه‌های رشد از نگاه برایان بالفور"
+  },
+  "source": "Brian Balfour — The Universal Growth Loop",
+  "summary": {
+   "ar": "قراءة موجزة في فكرة برايان بالفور عن حلقة يجذب فيها نمو المنتج موارد أقوى، وتتيح تلك الموارد حل مشكلات جديدة وتحقيق نمو لاحق، مع تنبيه إلى إمكان انعكاس الحلقة نفسها.",
+   "en": "A short reading of Brian Balfour on the loop in which product growth attracts stronger resources, and those resources make new problems solvable and further growth possible, with a warning about the same loop reversing.",
+   "fa": "خوانشی کوتاه از یادداشت برایان بالفور درباره حلقه‌ای که در آن رشد محصول، منابع بهتر جذب می‌کند و آن منابع امکان حل مسئله‌های تازه و رشد بعدی را می‌سازند؛ با هشدار درباره برگشت همین حلقه هنگام تخصیص نادرست منابع."
+  },
+  "tags": {
+   "ar": [
+    "حلقات النمو",
+    "نمو المنتج",
+    "تخصيص الموارد"
+   ],
+   "en": [
+    "growth loops",
+    "product growth",
+    "resource allocation"
+   ],
+   "fa": [
+    "حلقه رشد",
+    "رشد محصول",
+    "تخصیص منابع"
+   ]
+  },
+  "title": "Growth Loops",
+  "url": "https://brianbalfour.com/quick-takes/universal-growth-loop",
+  "year": "2020"
+ },
+ {
+  "author": "Kim Scott",
+  "bookTitle": "Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Radical Candor لكيم سكوت",
+   "en": "Radical Candor by Kim Scott: A Short Summary",
+   "fa": "خلاصه کتاب Radical Candor از کیم اسکات"
+  },
+  "source": "Radical Candor official book site; St. Martin's Press",
+  "summary": {
+   "ar": "توليف موجز يستند إلى تعريف المؤلفة والناشر بكتاب Radical Candor لكيم سكوت (2017)، وليس قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، حول الجمع بين الاهتمام الشخصي والتحدي المباشر في تغذية القائد الراجعة.",
+   "en": "A short synthesis based on the author and publisher introductions to Kim Scott Radical Candor (2017), not a full reading of the book and with no direct quotations, on joining personal care with direct challenge in leadership feedback.",
+   "fa": "سنتزی کوتاه بر پایه معرفی رسمی نویسنده و ناشر از کتاب Radical Candor کیم اسکات (۲۰۱۷)، نه حاصل خوانش کامل کتاب و بدون نقل‌قول مستقیم؛ درباره پیوند توجه شخصی و چالش مستقیم در بازخورد رهبری."
+  },
+  "tags": {
+   "ar": [
+    "القيادة",
+    "التغذية الراجعة",
+    "ثقافة الفريق"
+   ],
+   "en": [
+    "leadership",
+    "feedback",
+    "team culture"
+   ],
+   "fa": [
+    "رهبری",
+    "بازخورد",
+    "فرهنگ تیمی"
+   ]
+  },
+  "title": "Radical Candor",
+  "url": "https://www.radicalcandor.com/the-book",
+  "year": "2017"
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "ar": "كيف تفكر بنفسك؟ ملخص مقال بول غراهام",
+   "en": "How to Think for Yourself: A Summary of Paul Graham's Essay",
+   "fa": "چطور برای خودمان فکر کنیم؟ خلاصه جستار پل گراهام"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "ar": "ملخص أصيل لمقال بول غراهام (نوفمبر ٢٠٢٠) عن سبب حاجة العمل القيّم إلى رؤية مختلفة عن الرأي السائد، وكيفية حماية العقل من ضغط الامتثال.",
+   "en": "An original summary of Paul Graham's November 2020 essay on why valuable work requires seeing differently from received opinion, and how to protect the mind from conformity.",
+   "fa": "خلاصه‌ای اصیل از جستار پل گراهام (نوامبر ۲۰۲۰) درباره اینکه چرا کارهای ارزشمند به دیدنی متفاوت از باور رایج نیاز دارند و چطور می‌توان ذهن را از فشار همرنگی محافظت کرد."
+  },
+  "tags": {
+   "ar": [
+    "التفكير المستقل",
+    "الأفكار",
+    "الامتثال"
+   ],
+   "en": [
+    "independent thinking",
+    "ideas",
+    "conformity"
+   ],
+   "fa": [
+    "تفکر مستقل",
+    "ایده",
+    "همرنگی"
+   ]
+  },
+  "title": "How to Think for Yourself",
+  "url": "https://www.paulgraham.com/think.html",
+  "year": "2020"
+ },
+ {
+  "author": "Brad Feld and Jason Mendelson",
+  "bookTitle": "Venture Deals",
+  "category": "funding",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Venture Deals: قراءة ورقة الشروط دون أوهام",
+   "en": "Venture Deals Book Summary: Reading a Term Sheet Without Illusions",
+   "fa": "خلاصه کتاب Venture Deals: خواندن ترم‌شیت بدون توهم"
+  },
+  "source": "Wiley (fourth edition); authors' site venturedeals.com",
+  "summary": {
+   "ar": "ملخص كتاب «Venture Deals» لبراد فيلد وجيسون مندلسون (الطبعة الرابعة، ٢٠١٩؛ نُشر أولًا عام ٢٠١١)، وهو تركيب من تعريف الناشر والمؤلفين لا قراءة كاملة، وبدون اقتباسات مباشرة.",
+   "en": "A summary of Venture Deals by Brad Feld and Jason Mendelson (fourth edition, 2019; first published 2011), synthesized from publisher and author descriptions rather than a full reading, with no direct quotations.",
+   "fa": "خلاصه کتاب «Venture Deals» اثر برد فلد و جیسون مندلسون (ویرایش چهارم، ۲۰۱۹؛ چاپ نخست ۲۰۱۱)؛ سنتزی بر اساس معرفی ناشر و نویسندگان، نه خوانش کامل کتاب و بدون نقل‌قول مستقیم."
+  },
+  "tags": {
+   "ar": [
+    "جمع التمويل",
+    "ورقة الشروط",
+    "رأس المال المغامر"
+   ],
+   "en": [
+    "fundraising",
+    "term sheet",
+    "venture capital"
+   ],
+   "fa": [
+    "جذب سرمایه",
+    "ترم‌شیت",
+    "سرمایه‌گذاری خطرپذیر"
+   ]
+  },
+  "title": "Venture Deals: Reading a Term Sheet Without Illusions",
+  "url": "https://venturedeals.com",
+  "year": "2019"
+ },
+ {
+  "author": "Rob Fitzpatrick",
+  "bookTitle": "The Mom Test",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب The Mom Test: أسئلة لا يستطيع العملاء تزييفها بأدب",
+   "en": "The Mom Test Book Summary: Questions Customers Cannot Politely Fake",
+   "fa": "خلاصه کتاب The Mom Test: پرسش‌هایی که مشتری نمی‌تواند مؤدبانه جعل کند"
+  },
+  "source": "momtestbook.com (official book site)",
+  "summary": {
+   "ar": "ملخص كتاب «The Mom Test» لروب فيتزباتريك (نُشر أولًا عام ٢٠١٣، وتسجل بعض الفهارس طبعة ٢٠١٤)، وهو تركيب من التعريف الرسمي بالكتاب والمؤلف لا قراءة كاملة، وبدون اقتباسات مباشرة.",
+   "en": "A summary of The Mom Test by Rob Fitzpatrick (first published 2013; some catalogs list a 2014 edition), synthesized from the official book and author descriptions rather than a full reading, with no direct quotations.",
+   "fa": "خلاصه کتاب «The Mom Test» اثر راب فیتزپاتریک (نخستین انتشار ۲۰۱۳؛ برخی فهرست‌ها نسخه ۲۰۱۴ را ثبت کرده‌اند)؛ سنتزی بر اساس معرفی رسمی کتاب و نویسنده، نه خوانش کامل و بدون نقل‌قول مستقیم."
+  },
+  "tags": {
+   "ar": [
+    "مقابلات العملاء",
+    "التحقق من الفكرة",
+    "المنتج"
+   ],
+   "en": [
+    "customer interviews",
+    "idea validation",
+    "product"
+   ],
+   "fa": [
+    "گفت‌وگو با مشتری",
+    "اعتبارسنجی ایده",
+    "محصول"
+   ]
+  },
+  "title": "The Mom Test: Questions Customers Cannot Politely Fake",
+  "url": "https://www.momtestbook.com/",
+  "year": "2013"
+ },
+ {
+  "author": "Eric Ries",
+  "bookTitle": "The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب الشركة الناشئة الرشيقة | إريك ريس",
+   "en": "The Lean Startup by Eric Ries: Book Summary",
+   "fa": "خلاصه کتاب استارتاپ ناب | اریک ریس"
+  },
+  "source": "Crown Currency / Penguin Random House (publisher)",
+  "summary": {
+   "ar": "خلاصة أصلية قصيرة لكتاب إريك ريس حول اختبار الفرضيات بتجارب صغيرة وقياس سلوك العملاء الفعلي واتخاذ قرار الاستمرار أو تغيير الاتجاه، استنادا إلى تعريف الناشر لا إلى قراءة كاملة.",
+   "en": "A short, original synthesis of Eric Ries's book on testing assumptions with small experiments, measuring real customer behaviour, and deciding whether to persevere or change direction, based on the publisher's introduction rather than a full reading.",
+   "fa": "خلاصه‌ای اصیل و کوتاه از کتاب اریک ریس درباره آزمودن فرضیه‌ها با آزمایش‌های کوچک، سنجش رفتار واقعی مشتری و تصمیم‌گیری میان ادامه مسیر و تغییر جهت؛ بر پایه معرفی ناشر، نه خوانش کامل کتاب."
+  },
+  "tags": {
+   "ar": [
+    "الشركات الناشئة الرشيقة",
+    "التحقق",
+    "بناء الأعمال"
+   ],
+   "en": [
+    "lean startup",
+    "validated learning",
+    "building"
+   ],
+   "fa": [
+    "استارتاپ ناب",
+    "اعتبارسنجی",
+    "ساختن کسب‌وکار"
+   ]
+  },
+  "title": "The Lean Startup: Learning Before Scaling",
+  "url": "https://www.penguinrandomhouse.com/books/210088/the-lean-startup-by-eric-ries/",
+  "year": "2011"
+ },
+ {
+  "author": "Marty Cagan",
+  "bookTitle": "Inspired: How to Create Tech Products Customers Love",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Inspired | مارتي كاغان",
+   "en": "Inspired by Marty Cagan: Book Summary",
+   "fa": "خلاصه کتاب Inspired | مارتی کاگن"
+  },
+  "source": "Wiley; Silicon Valley Product Group (SVPG)",
+  "summary": {
+   "ar": "خلاصة أصلية قصيرة للطبعة الثانية من كتاب مارتي كاغان حول فرق المنتجات واكتشاف المنتج المناسب قبل التسليم واختبار القيمة وسهولة الاستخدام والجدوى التقنية والتجارية، استنادا إلى تعريف الناشر وSVPG لا إلى قراءة كاملة.",
+   "en": "A short, original synthesis of the second edition of Marty Cagan's book on product teams, discovering the right product before delivery, and testing value, usability, feasibility, and business viability, based on the publisher and SVPG introductions rather than a full reading.",
+   "fa": "خلاصه‌ای اصیل و کوتاه از ویرایش دوم کتاب مارتی کاگن درباره تیم‌های محصول، کشف محصول پیش از تحویل و سنجش ریسک‌های ارزش، کاربردپذیری، امکان‌پذیری و توجیه کسب‌وکاری؛ بر پایه معرفی ناشر و SVPG، نه خوانش کامل کتاب."
+  },
+  "tags": {
+   "ar": [
+    "إدارة المنتجات",
+    "اكتشاف المنتج",
+    "فرق المنتجات"
+   ],
+   "en": [
+    "product management",
+    "product discovery",
+    "product teams"
+   ],
+   "fa": [
+    "مدیریت محصول",
+    "کشف محصول",
+    "تیم محصول"
+   ]
+  },
+  "title": "Inspired: Discovering Products Customers Love",
+  "url": "https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/",
+  "year": "2017"
+ },
+ {
+  "author": "Gabriel Weinberg and Justin Mares",
+  "bookTitle": "Traction: How Any Startup Can Achieve Explosive Customer Growth",
+  "category": "growth",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Traction لغابرييل واينبرغ وجاستن مارس",
+   "en": "Traction by Gabriel Weinberg and Justin Mares: A Short Summary",
+   "fa": "خلاصه کتاب Traction از گابریل واینبرگ و جاستین مارس"
+  },
+  "source": "Penguin Random House / Portfolio (official publisher page)",
+  "summary": {
+   "ar": "توليف موجز يستند إلى تعريف الناشر بكتاب Traction لغابرييل واينبرغ وجاستن مارس (طبعة Portfolio عام 2015)، وليس قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، حول تسع عشرة قناة لاكتساب العملاء واختيار القناة المناسبة لكل مرحلة.",
+   "en": "A short synthesis based on the publisher introduction to Traction by Gabriel Weinberg and Justin Mares (Portfolio edition, 2015), not a full reading of the book and with no direct quotations, on nineteen customer-acquisition channels and choosing the right ones for each stage.",
+   "fa": "سنتزی کوتاه بر پایه معرفی رسمی ناشر از کتاب Traction اثر گابریل واینبرگ و جاستین مارس (نسخه Portfolio در سال ۲۰۱۵)، نه حاصل خوانش کامل کتاب و بدون نقل‌قول مستقیم؛ درباره نوزده کانال جذب مشتری و انتخاب آگاهانه کانال مناسب هر مرحله."
+  },
+  "tags": {
+   "ar": [
+    "نمو الشركات الناشئة",
+    "اكتساب العملاء",
+    "قنوات النمو"
+   ],
+   "en": [
+    "startup growth",
+    "customer acquisition",
+    "growth channels"
+   ],
+   "fa": [
+    "رشد استارتاپ",
+    "جذب مشتری",
+    "کانال‌های رشد"
+   ]
+  },
+  "title": "Traction",
+  "url": "https://www.penguinrandomhouse.com/books/319121/traction-by-gabriel-weinberg-and-justin-mares/9781591848363/",
+  "year": "2015"
+ },
+ {
+  "author": "Andrew S. Grove",
+  "bookTitle": "High Output Management",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب High Output Management لأندرو س. غروف",
+   "en": "High Output Management by Andrew S. Grove: A Short Summary",
+   "fa": "خلاصه کتاب High Output Management از اندرو اس. گروو"
+  },
+  "source": "Penguin Random House / Vintage (official publisher page)",
+  "summary": {
+   "ar": "توليف موجز يستند إلى تعريف الناشر بكتاب High Output Management لأندرو س. غروف (نشر أول مرة عام 1983؛ وطبعة Vintage عام 1995)، وليس قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، حول بناء فرق عالية الإنتاجية ودور المدير في مخرجات المنظمة.",
+   "en": "A short synthesis based on the publisher introduction to High Output Management by Andrew S. Grove (first published in 1983; Vintage edition 1995), not a full reading of the book and with no direct quotations, on building productive teams and the manager role in organizational output.",
+   "fa": "سنتزی کوتاه بر پایه معرفی رسمی ناشر از کتاب High Output Management اثر اندرو اس. گروو (نخستین انتشار ۱۹۸۳؛ نسخه Vintage در ۱۹۹۵)، نه حاصل خوانش کامل کتاب و بدون نقل‌قول مستقیم؛ درباره ساختن تیم‌های پربازده و نقش مدیر در خروجی سازمان."
+  },
+  "tags": {
+   "ar": [
+    "الإدارة",
+    "قيادة الفرق",
+    "إنتاجية المنظمة"
+   ],
+   "en": [
+    "management",
+    "team leadership",
+    "organizational output"
+   ],
+   "fa": [
+    "مدیریت",
+    "رهبری تیم",
+    "بهره‌وری سازمانی"
+   ]
+  },
+  "title": "High Output Management",
+  "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove-former-chairman-and-ceo-of-intel/",
+  "year": "1983"
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "ar": "المدن والطموح: ملخص مقال بول غراهام",
+   "en": "Cities and Ambition: A Summary of Paul Graham's Essay",
+   "fa": "شهرها و جاه‌طلبی؛ خلاصه جستار پل گراهام"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "ar": "ملخص أصيل لمقال بول غراهام (مايو ٢٠٠٨) عن الرسائل المختلفة التي ترسلها المدن الكبرى حول النجاح، وأثر المكان والأقران في توجيه الطموح.",
+   "en": "An original summary of Paul Graham's May 2008 essay on the different messages great cities send about success, and how place and peers steer ambition.",
+   "fa": "خلاصه‌ای اصیل از جستار پل گراهام (مه ۲۰۰۸) درباره پیام‌های متفاوتی که شهرهای بزرگ درباره موفقیت می‌فرستند و اثری که محیط و همتایان بر جهت جاه‌طلبی می‌گذارند."
+  },
+  "tags": {
+   "ar": [
+    "المدن",
+    "الطموح",
+    "البيئة"
+   ],
+   "en": [
+    "cities",
+    "ambition",
+    "environment"
+   ],
+   "fa": [
+    "شهر",
+    "جاه‌طلبی",
+    "محیط"
+   ]
+  },
+  "title": "Cities and Ambition",
+  "url": "https://www.paulgraham.com/cities.html",
+  "year": "2008"
+ },
+ {
+  "author": "Scott Kupor",
+  "bookTitle": "Secrets of Sand Hill Road: Venture Capital and How to Get It",
+  "category": "funding",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Secrets of Sand Hill Road: رأس المال المغامر من الداخل",
+   "en": "Secrets of Sand Hill Road Book Summary: Venture Capital from Inside",
+   "fa": "خلاصه کتاب Secrets of Sand Hill Road؛ سرمایه خطرپذیر از درون"
+  },
+  "source": "Portfolio / Penguin Random House",
+  "summary": {
+   "ar": "تركيب يستند إلى تقديم الناشر والمؤلف لكتاب سكوت كوبر (٢٠١٩) حول منطق قرارات المستثمرين المغامرين وعلاقة المؤسسين بهم؛ وليس نتيجة قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة.",
+   "en": "A synthesis based on publisher and author introductions to Scott Kupor's 2019 book on how venture capitalists decide and how founders relate to them; it is not based on a full reading and contains no direct quotations.",
+   "fa": "سنتزی بر اساس معرفی ناشر و نویسنده از کتاب اسکات کوپر (۲۰۱۹) درباره منطق تصمیم‌گیری سرمایه‌گذاران خطرپذیر و رابطه بنیان‌گذار با آنان؛ این متن حاصل خوانش کامل کتاب نیست و نقل‌قول مستقیم ندارد."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "رأس المال المغامر",
+    "جمع التمويل"
+   ],
+   "en": [
+    "book summary",
+    "venture capital",
+    "fundraising"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "سرمایه خطرپذیر",
+    "جذب سرمایه"
+   ]
+  },
+  "title": "Secrets of Sand Hill Road",
+  "url": "https://www.penguinrandomhouse.com/books/607128/secrets-of-sand-hill-road-by-scott-kupor-foreword-by-eric-ries/",
+  "year": "2019"
+ },
+ {
+  "author": "Richard Rumelt",
+  "bookTitle": "Good Strategy Bad Strategy: The Difference and Why It Matters",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Good Strategy Bad Strategy: ما الاستراتيجية الجيدة؟",
+   "en": "Good Strategy Bad Strategy Book Summary: What Makes Strategy Good?",
+   "fa": "خلاصه کتاب Good Strategy Bad Strategy؛ استراتژی خوب چیست؟"
+  },
+  "source": "Crown Currency / Penguin Random House",
+  "summary": {
+   "ar": "تركيب يستند إلى تقديم الناشر والمؤلف لكتاب ريتشارد روملت (٢٠١١) حول الفرق بين الاستراتيجية الحقيقية والأهداف والشعارات، والأجزاء الثلاثة لنواة الاستراتيجية؛ وليس نتيجة قراءة كاملة ولا يتضمن اقتباسات مباشرة.",
+   "en": "A synthesis based on publisher and author introductions to Richard Rumelt's 2011 book on real strategy versus goals and slogans, and the three parts of the strategy kernel; it is not based on a full reading and contains no direct quotations.",
+   "fa": "سنتزی بر اساس معرفی ناشر و نویسنده از کتاب ریچارد راملت (۲۰۱۱) درباره تفاوت استراتژی واقعی با هدف و شعار و سه بخش هسته استراتژی؛ این متن حاصل خوانش کامل کتاب نیست و نقل‌قول مستقیم ندارد."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "الاستراتيجية",
+    "صنع القرار"
+   ],
+   "en": [
+    "book summary",
+    "strategy",
+    "decision-making"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "استراتژی",
+    "تصمیم‌گیری"
+   ]
+  },
+  "title": "Good Strategy Bad Strategy",
+  "url": "https://www.penguinrandomhouse.com/books/208668/good-strategy-bad-strategy-by-richard-rumelt/",
+  "year": "2011"
+ },
+ {
+  "author": "Peter Thiel with Blake Masters",
+  "bookTitle": "Zero to One: Notes on Startups, or How to Build the Future",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Zero to One: ما معنى الانتقال من صفر إلى واحد؟",
+   "en": "Zero to One Book Summary: What Going from Zero to One Means",
+   "fa": "خلاصه کتاب Zero to One؛ از صفر تا یک یعنی چه؟"
+  },
+  "source": "Crown Business / Penguin Random House",
+  "summary": {
+   "ar": "تركيب يستند إلى تقديم الناشر والمؤلف لكتاب بيتر ثيل وبليك ماسترز (٢٠١٤) حول صنع شيء جديد بدل نسخ الموجود والبحث عن القيمة في أماكن غير متوقعة؛ وليس نتيجة قراءة كاملة ولا يتضمن اقتباسات مباشرة.",
+   "en": "A synthesis based on publisher and author introductions to Peter Thiel and Blake Masters' 2014 book on creating something new rather than copying what exists, and on looking for value in unexpected places; it is not based on a full reading and contains no direct quotations.",
+   "fa": "سنتزی بر اساس معرفی ناشر و نویسنده از کتاب پیتر تیل و بلیک مسترز (۲۰۱۴) درباره تفاوت ساختن چیزی تازه با تکثیر الگوهای موجود و جست‌وجوی ارزش در جاهای کمتر دیده‌شده؛ این متن حاصل خوانش کامل کتاب نیست و نقل‌قول مستقیم ندارد."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "الشركات الناشئة",
+    "الابتكار"
+   ],
+   "en": [
+    "book summary",
+    "startups",
+    "innovation"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "استارتاپ",
+    "نوآوری"
+   ]
+  },
+  "title": "Zero to One",
+  "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+  "year": "2014"
+ },
+ {
+  "author": "Teresa Torres",
+  "bookTitle": "Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Continuous Discovery Habits: اكتشاف مستمر للمنتج",
+   "en": "Continuous Discovery Habits Book Summary: Ongoing Product Discovery",
+   "fa": "خلاصه کتاب Continuous Discovery Habits؛ کشف پیوسته محصول"
+  },
+  "source": "Product Talk LLC",
+  "summary": {
+   "ar": "تركيب يستند إلى تقديم الناشر والمؤلف لكتاب تيريزا توريس (٢٠٢١) حول التواصل الأسبوعي لفريق المنتج مع العملاء والبدء من النتيجة المرغوبة وشجرة الفرص والحلول واختبار الافتراضات؛ وليس نتيجة قراءة كاملة ولا يتضمن اقتباسات مباشرة.",
+   "en": "A synthesis based on publisher and author introductions to Teresa Torres' 2021 book on weekly customer contact by the product team, starting from a desired outcome, the opportunity solution tree, and assumption testing; it is not based on a full reading and contains no direct quotations.",
+   "fa": "سنتزی بر اساس معرفی ناشر و نویسنده از کتاب ترزا تورس (۲۰۲۱) درباره تماس هفتگی تیم محصول با مشتری، شروع از نتیجه مطلوب، درخت فرصت و راه‌حل و آزمون فرضیه‌ها؛ این متن حاصل خوانش کامل کتاب نیست و نقل‌قول مستقیم ندارد."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "اكتشاف المنتج",
+    "مقابلات العملاء"
+   ],
+   "en": [
+    "book summary",
+    "product discovery",
+    "customer interviews"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "کشف محصول",
+    "مصاحبه با مشتری"
+   ]
+  },
+  "title": "Continuous Discovery Habits",
+  "url": "https://www.producttalk.org/continuous-discovery-habits/",
+  "year": "2021"
+ },
+ {
+  "title": "Hacking Growth",
+  "contentType": "book-summary",
+  "bookTitle": "Hacking Growth: How Today's Fastest-Growing Companies Drive Breakout Success",
+  "category": "growth",
+  "author": "Sean Ellis and Morgan Brown",
+  "source": "Crown Currency / Penguin Random House",
+  "year": "2017",
+  "url": "https://www.penguinrandomhouse.com/books/545936/hacking-growth-by-sean-ellis-founder-of-growthhackerscom-and-morgan-brown/",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "رشد محصول",
+    "آزمایش"
+   ],
+   "en": [
+    "book summary",
+    "product growth",
+    "experimentation"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "نمو المنتج",
+    "التجريب"
+   ]
+  },
+  "summary": {
+   "fa": "سنتزی اصیل و کوتاه بر اساس معرفی ناشر و نویسندگان از کتاب Hacking Growth درباره رشد به‌مثابه فرایندی تیمی و آزمایش‌محور؛ این متن حاصل خوانش کامل کتاب نیست.",
+   "en": "A short, original synthesis based on publisher and author introductions to Hacking Growth on growth as a team-based, experiment-driven process; it is not based on a full reading of the book.",
+   "ar": "تركيب أصيل وموجز مبني على تقديم الناشر والمؤلفين لكتاب Hacking Growth حول النمو بوصفه عملية جماعية قائمة على التجريب، وليس نتيجة قراءة كاملة للكتاب."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب Hacking Growth؛ رشد با تیم و آزمایش پیوسته",
+   "en": "Hacking Growth Book Summary: Team-Based, Experiment-Driven Growth",
+   "ar": "ملخص كتاب Hacking Growth: النمو بالفريق والتجريب المستمر"
+  }
+ },
+ {
+  "title": "The Making of a Manager",
+  "contentType": "book-summary",
+  "bookTitle": "The Making of a Manager: What to Do When Everyone Looks to You",
+  "category": "leadership",
+  "author": "Julie Zhuo",
+  "source": "Portfolio / Penguin Random House",
+  "year": "2019",
+  "url": "https://www.penguinrandomhouse.com/books/558155/the-making-of-a-manager-by-julie-zhuo/?ref=PRH04B4C054C430&aid=5020&linkid=PRH04B4C054C430",
+  "tags": {
+   "fa": [
+    "خلاصه کتاب",
+    "رهبری",
+    "مدیر تازه‌کار"
+   ],
+   "en": [
+    "book summary",
+    "leadership",
+    "new manager"
+   ],
+   "ar": [
+    "ملخص كتاب",
+    "القيادة",
+    "المدير الجديد"
+   ]
+  },
+  "summary": {
+   "fa": "سنتزی اصیل و کوتاه بر اساس معرفی ناشر و نویسنده از کتاب The Making of a Manager درباره گذار به مدیریت و ساختن اعتماد و بازخورد؛ این متن حاصل خوانش کامل کتاب نیست.",
+   "en": "A short, original synthesis based on publisher and author introductions to The Making of a Manager on moving into management and building trust and feedback; it is not based on a full reading of the book.",
+   "ar": "تركيب أصيل وموجز مبني على تقديم الناشر والمؤلفة لكتاب The Making of a Manager حول الانتقال إلى الإدارة وبناء الثقة والتغذية الراجعة، وليس نتيجة قراءة كاملة للكتاب."
+  },
+  "seoTitle": {
+   "fa": "خلاصه کتاب The Making of a Manager؛ آغاز مدیریت با اعتماد و بازخورد",
+   "en": "The Making of a Manager Book Summary: Trust and Feedback for New Managers",
+   "ar": "ملخص كتاب The Making of a Manager: الثقة والتغذية الراجعة للمدير الجديد"
+  }
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "ar": "الحياة قصيرة: بول غراهام عن الوقت والأولويات",
+   "en": "Life is Short: Paul Graham on Time and Priorities",
+   "fa": "زندگی کوتاه است؛ خوانشی از جستار پل گراهام درباره زمان و اولویت"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "ar": "قراءة أصلية موجزة في مقال بول غراهام عن محدودية الوقت فعلًا وضرورة حذف الالتزامات قليلة القيمة وعدم تأجيل ما يهم.",
+   "en": "A short original reading of Paul Graham's essay on the real finiteness of time and the need to cut low-value obligations and stop postponing what matters.",
+   "fa": "خوانشی اصیل و کوتاه از جستار پل گراهام درباره محدود بودن واقعی زمان و ضرورت کنار گذاشتن کارهای کم‌ارزش و به‌تعویق‌نینداختن امور مهم."
+  },
+  "tags": {
+   "ar": [
+    "الوقت",
+    "الأولويات",
+    "الحياة"
+   ],
+   "en": [
+    "time",
+    "priorities",
+    "life"
+   ],
+   "fa": [
+    "زمان",
+    "اولویت‌بندی",
+    "زندگی"
+   ]
+  },
+  "title": "Life is Short",
+  "url": "https://paulgraham.com/vb.html",
+  "year": "2016"
+ },
+ {
+  "author": "Jason Calacanis",
+  "bookTitle": "Angel: How to Invest in Technology Startups",
+  "category": "funding",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Angel لجيسون كالاكانيس: الاستثمار الملائكي في الشركات الناشئة",
+   "en": "Angel by Jason Calacanis: A Book Summary on Angel Investing",
+   "fa": "خلاصه کتاب Angel جیسون کالاکانیس؛ سرمایه‌گذاری فرشته در استارتاپ‌های فناوری"
+  },
+  "source": "Harper Business / HarperCollins",
+  "summary": {
+   "ar": "تركيب مبني على تقديم الناشر لكتاب Angel لجيسون كالاكانيس حول تقييم الشركات الناشئة التقنية والوصول إلى الصفقات وتقييم مرحلة البذرة، وليس نتيجة قراءة كاملة للكتاب.",
+   "en": "A synthesis based on the publisher's introduction to Jason Calacanis's Angel, covering evaluation of technology startups, access to deals, and seed-stage valuation; it is not based on a full reading of the book.",
+   "fa": "سنتزی بر اساس معرفی ناشر از کتاب Angel جیسون کالاکانیس درباره ارزیابی استارتاپ‌های فناوری، دسترسی به فرصت‌های سرمایه‌گذاری و ارزش‌گذاری مرحله بذری؛ این متن حاصل خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "الاستثمار الملائكي",
+    "تمويل الشركات الناشئة"
+   ],
+   "en": [
+    "book summary",
+    "angel investing",
+    "startup funding"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "سرمایه‌گذاری فرشته",
+    "تأمین مالی استارتاپ"
+   ]
+  },
+  "title": "Angel",
+  "url": "https://www.harpercollins.com/products/angel-jason-calacanis",
+  "year": "2017"
+ },
+ {
+  "author": "Donella H. Meadows",
+  "bookTitle": "Thinking in Systems: A Primer",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Thinking in Systems لدونيلا ميدوز: التفكير المنظومي",
+   "en": "Thinking in Systems by Donella Meadows: A Book Summary",
+   "fa": "خلاصه کتاب Thinking in Systems دونلا مدوز؛ تفکر سیستمی برای ساختن بهتر"
+  },
+  "source": "Chelsea Green Publishing",
+  "summary": {
+   "ar": "تركيب مبني على تقديم الناشر لكتاب Thinking in Systems لدونيلا إتش. ميدوز حول رؤية المشكلات منظومات مترابطة من النطاق الشخصي إلى العالمي، وليس نتيجة قراءة كاملة للكتاب.",
+   "en": "A synthesis based on the publisher's introduction to Donella H. Meadows's Thinking in Systems, on seeing problems as interconnected systems from personal to global scale; it is not based on a full reading of the book.",
+   "fa": "سنتزی بر اساس معرفی ناشر از کتاب Thinking in Systems دونلا اچ. مدوز درباره دیدن مسئله‌ها در قالب سیستم‌های به‌هم‌پیوسته، از مقیاس شخصی تا جهانی؛ این متن حاصل خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "التفكير المنظومي",
+    "بناء المنظمات"
+   ],
+   "en": [
+    "book summary",
+    "systems thinking",
+    "building organizations"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "تفکر سیستمی",
+    "ساختن سازمان"
+   ]
+  },
+  "title": "Thinking in Systems",
+  "url": "https://www.penguinrandomhouse.com/books/801035/thinking-in-systems-by-donella-meadows/",
+  "year": "2008"
+ },
+ {
+  "author": "Ben Horowitz",
+  "bookTitle": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب The Hard Thing About Hard Things | القيادة في القرارات الصعبة",
+   "en": "The Hard Thing About Hard Things Summary | Leading Through Difficult Decisions",
+   "fa": "خلاصه کتاب The Hard Thing About Hard Things | رهبری در تصمیم‌های دشوار"
+  },
+  "source": "Harper Business (HarperCollins)",
+  "summary": {
+   "ar": "موجز أصيل قصير يستند إلى تقديم الناشر والمؤلف، لا إلى قراءة كاملة، حول قيادة العمل حين لا يوجد جواب جاهز بلا كلفة.",
+   "en": "A short original synthesis, based on the publisher and author presentation rather than a full reading, about leading a business when no ready-made or costless answer exists.",
+   "fa": "سنتزی کوتاه و اصیل بر پایه معرفی ناشر و توضیحات نویسنده درباره رهبری کسب‌وکار در موقعیت‌هایی که پاسخ آماده و بی‌هزینه وجود ندارد؛ این متن گزارش خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "القيادة",
+    "ريادة الأعمال",
+    "اتخاذ القرار"
+   ],
+   "en": [
+    "leadership",
+    "entrepreneurship",
+    "decision-making"
+   ],
+   "fa": [
+    "رهبری",
+    "کارآفرینی",
+    "تصمیم‌گیری"
+   ]
+  },
+  "title": "The Hard Thing About Hard Things",
+  "url": "https://www.harpercollins.com/products/the-hard-thing-about-hard-things-ben-horowitz",
+  "year": "2014"
+ },
+ {
+  "author": "Ryan Singer",
+  "bookTitle": "Shape Up: Stop Running in Circles and Ship Work that Matters",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Shape Up | تشكيل العمل ودورات تطوير المنتج",
+   "en": "Shape Up Summary | Shaping Work and Product Development Cycles",
+   "fa": "خلاصه کتاب Shape Up | شکل‌دادن به کار و چرخه‌های توسعه محصول"
+  },
+  "source": "Basecamp (37signals)",
+  "summary": {
+   "ar": "موجز أصيل قصير يستند إلى تقديم المؤلف وبيسكامب، لا إلى قراءة كاملة، حول تشكيل العمل وتحديد شهية الوقت والبناء في دورات محددة.",
+   "en": "A short original synthesis, based on the author and Basecamp presentation rather than a full reading, of shaping work, setting a time appetite, and building in defined cycles.",
+   "fa": "سنتزی کوتاه و اصیل بر پایه معرفی نویسنده و بیس‌کمپ از روش شکل‌دادن به مسئله، تعیین اشتها برای زمان و ساخت در چرخه‌های مشخص؛ این متن گزارش خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "تطوير المنتج",
+    "إدارة المشاريع",
+    "بيسكامب"
+   ],
+   "en": [
+    "product development",
+    "project management",
+    "Basecamp"
+   ],
+   "fa": [
+    "توسعه محصول",
+    "مدیریت پروژه",
+    "بیس‌کمپ"
+   ]
+  },
+  "title": "Shape Up",
+  "url": "https://basecamp.com/shapeup",
+  "year": "2019"
+ },
+ {
+  "author": "Andrew Chen",
+  "bookTitle": "The Cold Start Problem",
+  "category": "growth",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب مشكلة البداية الباردة لأندرو تشين",
+   "en": "The Cold Start Problem by Andrew Chen: Book Summary",
+   "fa": "خلاصه کتاب مسئله شروع سرد اندرو چن | اثر شبکه‌ای و رشد"
+  },
+  "source": "HarperCollins",
+  "summary": {
+   "ar": "خلاصة تركيبية قصيرة تستند إلى وصف الناشر لكتاب أندرو تشين عن إطلاق المنتجات الشبكية والانتقال من المستخدمين الأوائل إلى نمو مستدام؛ وليست قراءة كاملة للكتاب.",
+   "en": "A short synthesis, based on the publisher description of Andrew Chen book on launching networked products and moving from early users to durable growth; this is not a full reading of the book.",
+   "fa": "سنتزی کوتاه بر پایه معرفی ناشر از کتاب اندرو چن درباره دشواری راه‌اندازی محصول‌های شبکه‌ای و گذار از کاربران نخستین به رشد پایدار؛ این متن خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "تأثيرات الشبكة",
+    "نمو المنتج",
+    "البداية الباردة"
+   ],
+   "en": [
+    "network effects",
+    "product growth",
+    "cold start"
+   ],
+   "fa": [
+    "اثر شبکه‌ای",
+    "رشد محصول",
+    "شروع سرد"
+   ]
+  },
+  "title": "The Cold Start Problem",
+  "url": "https://www.harpercollins.com/products/the-cold-start-problem-andrew-chen?variant=33007723642914",
+  "year": "2021"
+ },
+ {
+  "author": "Will Larson",
+  "bookTitle": "An Elegant Puzzle",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب لغز أنيق لويل لارسون",
+   "en": "An Elegant Puzzle by Will Larson: Book Summary",
+   "fa": "خلاصه کتاب معمای ظریف ویل لارسون | مدیریت مهندسی"
+  },
+  "source": "Stripe Press",
+  "summary": {
+   "ar": "خلاصة تركيبية قصيرة تستند إلى وصف الناشر لكتاب ويل لارسون عن أنظمة إدارة الهندسة، من حجم الفرق والدين التقني إلى نمو الأفراد والخلافة؛ وليست قراءة كاملة.",
+   "en": "A short synthesis, based on the publisher description of Will Larson book on engineering management systems, from team sizing and technical debt to growth and succession; this is not a full reading.",
+   "fa": "سنتزی کوتاه بر پایه معرفی ناشر از کتاب ویل لارسون درباره نظام‌های مدیریت مهندسی، از اندازه تیم و بدهی فنی تا رشد افراد و جانشینی؛ این متن خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "إدارة الهندسة",
+    "قيادة الفرق",
+    "تصميم المنظمات"
+   ],
+   "en": [
+    "engineering management",
+    "team leadership",
+    "organization design"
+   ],
+   "fa": [
+    "مدیریت مهندسی",
+    "رهبری تیم",
+    "طراحی سازمان"
+   ]
+  },
+  "title": "An Elegant Puzzle",
+  "url": "https://press.stripe.com/an-elegant-puzzle?ref=codydjango.com",
+  "year": "2019"
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "ar": "كيف نمارس الفلسفة؟ ملخص مقال بول غراهام",
+   "en": "How to Do Philosophy: A Summary of Paul Graham's Essay",
+   "fa": "چگونه فلسفه بورزیم؟ خلاصه جستار پل گراهام"
+  },
+  "source": "Paul Graham",
+  "summary": {
+   "ar": "يتساءل بول غراهام عن سبب تعثر كثير من النقاشات الفلسفية، ويقترح السعي إلى أعم الأقوال النافعة بدل التجريد لذاته.",
+   "en": "Paul Graham asks why many philosophical debates stall and proposes pursuing the most general useful claims rather than abstract generalities for their own sake.",
+   "fa": "پل گراهام در این جستار می‌پرسد چرا بسیاری از بحث‌های فلسفی به نتیجه نمی‌رسند و پیشنهاد می‌کند به‌جای تعقیب کلی‌ترین حقیقت‌های انتزاعی، کلی‌ترین گزاره‌های مفید را دنبال کنیم."
+  },
+  "tags": {
+   "ar": [
+    "الفلسفة",
+    "وضوح المفاهيم",
+    "التفكير النقدي"
+   ],
+   "en": [
+    "philosophy",
+    "conceptual clarity",
+    "critical thinking"
+   ],
+   "fa": [
+    "فلسفه",
+    "وضوح مفهومی",
+    "تفکر انتقادی"
+   ]
+  },
+  "title": "How to Do Philosophy",
+  "url": "https://www.paulgraham.com/philosophy.html",
+  "year": "2007"
+ },
+ {
+  "author": "Sebastian Mallaby",
+  "bookTitle": "The Power Law",
+  "category": "funding",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب قانون القوة لسباستيان مالابي",
+   "en": "The Power Law by Sebastian Mallaby: Book Summary",
+   "fa": "خلاصه کتاب قانون توان؛ سرمایه‌گذاری خطرپذیر چگونه کار می‌کند؟"
+  },
+  "source": "Penguin Press",
+  "summary": {
+   "ar": "يروي سباستيان مالابي تاريخ رأس المال المغامر ويبين كيف تعوض نجاحات قليلة ضخمة إخفاقات كثيرة في هذه الصناعة.",
+   "en": "Sebastian Mallaby traces the history of venture capital and shows how a very small number of outsized successes offset the industry's many failures.",
+   "fa": "سباستین مالابی تاریخ سرمایه‌گذاری خطرپذیر را روایت می‌کند و نشان می‌دهد چگونه موفقیت‌های انگشت‌شمار و بسیار بزرگ، شکست‌های فراوان این صنعت را جبران می‌کنند."
+  },
+  "tags": {
+   "ar": [
+    "رأس المال المغامر",
+    "قانون القوة",
+    "وادي السيليكون"
+   ],
+   "en": [
+    "venture capital",
+    "power law",
+    "Silicon Valley"
+   ],
+   "fa": [
+    "سرمایه‌گذاری خطرپذیر",
+    "قانون توان",
+    "سیلیکون‌ولی"
+   ]
+  },
+  "title": "The Power Law",
+  "url": "https://www.penguinrandomhouse.com/books/580120/the-power-law-by-sebastian-mallaby/?ref=philomaths.tech",
+  "year": "2022"
+ },
+ {
+  "author": "Tony Fadell",
+  "bookTitle": "Build",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Build لتوني فادل",
+   "en": "Build by Tony Fadell: Book Summary",
+   "fa": "خلاصه کتاب Build تونی فادل؛ ساختن چیزهای ارزشمند"
+  },
+  "source": "Harper Business",
+  "summary": {
+   "ar": "يجمع توني فادل خبرة عقود في بناء المنتجات وقيادة الفرق في إرشاد عملي لمراحل مختلفة من الحياة المهنية.",
+   "en": "Tony Fadell distills decades of product building and team leadership into practical guidance for different stages of a working life.",
+   "fa": "تونی فادل تجربه چند دهه ساختن محصول و رهبری تیم را در راهنمایی عملی برای مراحل گوناگون مسیر حرفه‌ای گرد آورده است."
+  },
+  "tags": {
+   "ar": [
+    "بناء المنتجات",
+    "القيادة",
+    "الإرشاد"
+   ],
+   "en": [
+    "product building",
+    "leadership",
+    "mentorship"
+   ],
+   "fa": [
+    "ساختن محصول",
+    "رهبری",
+    "منتورینگ"
+   ]
+  },
+  "title": "Build",
+  "url": "https://www.harpercollins.com/products/build-tony-fadell?variant=39741204856866",
+  "year": "2022"
+ },
+ {
+  "author": "Clayton M. Christensen",
+  "bookTitle": "The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب معضلة المبتكر | شرح الابتكار المزعزع",
+   "en": "The Innovator's Dilemma Summary | Disruptive Innovation Explained",
+   "fa": "خلاصه کتاب معمای نوآور | نوآوری مخرب و شکست شرکت‌های موفق"
+  },
+  "source": "Harvard Business Review Press",
+  "summary": {
+   "ar": "يشرح كريستنسن لماذا قد تتجاهل الشركات الناجحة، بسبب إصغائها لعملائها الحاليين وتركيزها على منتجاتها الأكثر ربحية، تقنيات ناشئة تبدو صغيرة ومنخفضة الهامش في البداية ثم تعيد تشكيل السوق.",
+   "en": "Christensen explains why successful firms, by listening closely to current customers and favouring their most profitable products, can overlook emerging technologies that first look small and low-margin but later reshape the market.",
+   "fa": "کریستنسن توضیح می‌دهد چرا شرکت‌های موفق، با گوش دادن به مشتریان فعلی و تمرکز بر سودآورترین محصولات، ممکن است فناوری‌های نوظهوری را نادیده بگیرند که ابتدا کوچک و کم‌سود به نظر می‌رسند اما بعد بازار را تغییر می‌دهند."
+  },
+  "tags": {
+   "ar": [
+    "الابتكار المزعزع",
+    "الاستراتيجية",
+    "بناء الشركات"
+   ],
+   "en": [
+    "disruptive innovation",
+    "strategy",
+    "building companies"
+   ],
+   "fa": [
+    "نوآوری مخرب",
+    "استراتژی",
+    "ساختن شرکت"
+   ]
+  },
+  "title": "The Innovator's Dilemma: Why Good Management Can Miss Disruption",
+  "url": "https://store.hbr.org/product/the-innovator-s-dilemma-with-a-new-foreword-when-new-technologies-cause-great-firms-to-fail/10706",
+  "year": "1997"
+ },
+ {
+  "author": "Melissa Perri",
+  "bookTitle": "Escaping the Build Trap: How Effective Product Management Creates Real Value",
+  "category": "product",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب الهروب من فخ البناء | إدارة المنتج والقيمة الحقيقية",
+   "en": "Escaping the Build Trap Summary | Product Management and Real Value",
+   "fa": "خلاصه کتاب گریز از دام ساختن | مدیریت محصول و ارزش واقعی"
+  },
+  "source": "O'Reilly Media",
+  "summary": {
+   "ar": "توضح ميليسا بيري كيف تقع المنظمات في فخ البناء حين تقيس النجاح بعدد المزايا المُطلقة، وكيف تخلق إدارة المنتج الفعالة قيمة حقيقية بالتركيز على مشكلات العملاء ونتائج العمل.",
+   "en": "Melissa Perri shows how organisations fall into the build trap when they measure success by features shipped, and how effective product management creates real value by focusing on customer problems and business outcomes.",
+   "fa": "ملیسا پری نشان می‌دهد سازمان‌ها چگونه با سنجش موفقیت بر اساس تعداد قابلیت‌های عرضه‌شده در دام ساختن می‌افتند و چگونه مدیریت محصول مؤثر، با تمرکز بر مسئله مشتری و پیامدهای کسب‌وکار، ارزش واقعی ایجاد می‌کند."
+  },
+  "tags": {
+   "ar": [
+    "إدارة المنتج",
+    "النتائج بدل المخرجات",
+    "استراتيجية المنتج"
+   ],
+   "en": [
+    "product management",
+    "outcomes over outputs",
+    "product strategy"
+   ],
+   "fa": [
+    "مدیریت محصول",
+    "پیامد به جای خروجی",
+    "استراتژی محصول"
+   ]
+  },
+  "title": "Escaping the Build Trap: From Shipping Features to Creating Value",
+  "url": "https://www.oreilly.com/library/view/escaping-the-build/9781491973783/",
+  "year": "2018"
+ },
+ {
+  "author": "April Dunford",
+  "bookTitle": "Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It",
+  "category": "growth",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "Obviously Awesome: أبريل دانفورد وتموضع المنتج",
+   "en": "Obviously Awesome: April Dunford on Product Positioning",
+   "fa": "Obviously Awesome؛ جایگاه‌یابی محصول از نگاه اپریل دانفورد"
+  },
+  "source": "Ambient Press",
+  "summary": {
+   "ar": "ملخص أصيل وموجز لكتاب أبريل دانفورد عن التموضع بوصفه السياق الذي يوضح قيمة المنتج للعملاء المناسبين؛ وهو تركيب مبني على تقديم المؤلفة والناشر، لا تقرير عن قراءة كاملة.",
+   "en": "A short original summary of April Dunford's book on positioning as the context that makes a product's value clear to the right customers; a synthesis based on the author and publisher presentation, not a report of a full reading.",
+   "fa": "خلاصه‌ای اصیل و کوتاه از کتاب اپریل دانفورد درباره اینکه جایگاه‌یابی، زمینه‌ای است که ارزش محصول را برای مشتری مناسب روشن می‌کند؛ این متن سنتزی بر اساس معرفی نویسنده و ناشر است، نه گزارش خوانش کامل کتاب."
+  },
+  "tags": {
+   "ar": [
+    "تموضع المنتج",
+    "التسويق",
+    "النمو"
+   ],
+   "en": [
+    "product positioning",
+    "marketing",
+    "growth"
+   ],
+   "fa": [
+    "جایگاه‌یابی محصول",
+    "بازاریابی",
+    "رشد"
+   ]
+  },
+  "title": "Obviously Awesome and the Discipline of Positioning",
+  "url": "https://www.aprildunford.com/books",
+  "year": "2019"
+ },
+ {
+  "author": "Camille Fournier",
+  "bookTitle": "The Manager's Path: A Guide for Tech Leaders Navigating Growth and Change",
+  "category": "leadership",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "The Manager's Path: كاميل فورنييه والقيادة التقنية",
+   "en": "The Manager's Path: Camille Fournier on Technical Leadership",
+   "fa": "The Manager's Path؛ مسیر رهبری فنی از نگاه کامیل فورنیه"
+  },
+  "source": "O'Reilly Media",
+  "summary": {
+   "ar": "ملخص أصيل وموجز لكتاب كاميل فورنييه عن النمو من مهندس وقائد تقني إلى مدير للمديرين وقائد تقني رفيع؛ وهو تركيب مبني على تقديم الناشر، لا تقرير عن قراءة كاملة.",
+   "en": "A short original summary of Camille Fournier's book on growing from engineer and tech lead to manager of managers and senior technology leader; a synthesis based on the publisher presentation, not a report of a full reading.",
+   "fa": "خلاصه‌ای اصیل و کوتاه از کتاب کامیل فورنیه درباره مسیر رشد از مهندس و راهبر فنی تا مدیر مدیران و رهبر ارشد فناوری؛ این متن سنتزی بر اساس معرفی ناشر است، نه گزارش خوانش کامل کتاب."
+  },
+  "tags": {
+   "ar": [
+    "القيادة التقنية",
+    "إدارة الهندسة",
+    "النمو المهني"
+   ],
+   "en": [
+    "technical leadership",
+    "engineering management",
+    "career growth"
+   ],
+   "fa": [
+    "رهبری فنی",
+    "مدیریت مهندسی",
+    "رشد حرفه‌ای"
+   ]
+  },
+  "title": "The Manager's Path and Growing Into Technical Leadership",
+  "url": "https://www.oreilly.com/library/view/the-managers-path/9781491973882",
+  "year": "2017"
+ },
+ {
+  "author": "Paul Graham",
+  "category": "ideas",
+  "seoTitle": {
+   "ar": "كيف تبدأ شركة بحجم غوغل؟ قراءة في مقال بول غراهام",
+   "en": "How to Start Google: Paul Graham on Projects, Ideas, and Cofounders",
+   "fa": "چگونه گوگل بعدی ساخته می‌شود؟ خوانش مقاله پل گراهام"
+  },
+  "source": "paulgraham.com",
+  "summary": {
+   "ar": "قراءة موجزة لحديث بول غراهام إلى المراهقين عن الاستعداد لبناء شركة كبرى: المهارة التقنية والأفكار والمؤسسون المشاركون تخرج من مشاريع حقيقية، لا من تخمين المستقبل.",
+   "en": "A short reading of Paul Graham's talk to teenagers on preparing to build a major company: technical skill, ideas, and cofounders emerge from real projects rather than from guessing the future.",
+   "fa": "خوانشی کوتاه از سخنرانی پل گراهام برای نوجوانان درباره آماده‌شدن برای ساخت شرکتی بزرگ: مهارت فناورانه، ایده و هم‌بنیان‌گذار از دل پروژه‌های واقعی بیرون می‌آیند، نه از حدس‌زدن آینده."
+  },
+  "tags": {
+   "ar": [
+    "أفكار الشركات الناشئة",
+    "المشاريع الشخصية",
+    "المؤسسون المشاركون"
+   ],
+   "en": [
+    "startup ideas",
+    "side projects",
+    "cofounders"
+   ],
+   "fa": [
+    "ایده استارتاپی",
+    "پروژه شخصی",
+    "هم‌بنیان‌گذار"
+   ]
+  },
+  "title": "How to Start Google",
+  "url": "https://www.paulgraham.com/google.html",
+  "year": "2024"
+ },
+ {
+  "author": "Tarang Shah and Sheetal Shah",
+  "bookTitle": "Venture Capitalists at Work: How VCs Identify and Build Billion-Dollar Successes",
+  "category": "funding",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Venture Capitalists at Work: كيف يختار المستثمرون الشركات الرابحة",
+   "en": "Venture Capitalists at Work Book Summary: How VCs Pick and Build Winners",
+   "fa": "خلاصه کتاب Venture Capitalists at Work؛ سرمایه‌گذاران خطرپذیر چطور انتخاب می‌کنند"
+  },
+  "source": "Apress / Springer",
+  "summary": {
+   "ar": "تركيب مبني على تقديم الناشر لكتاب Venture Capitalists at Work، وهو مجموعة مقابلات مع مستثمرين في رأس المال المخاطر ورواد أعمال، وليس نتيجة قراءة كاملة للكتاب.",
+   "en": "A synthesis based on the publisher's introduction to Venture Capitalists at Work, a collection of interviews with venture capitalists and entrepreneurs; it is not based on a full reading of the book.",
+   "fa": "سنتزی بر اساس معرفی ناشر از کتاب Venture Capitalists at Work درباره گفت‌وگو با سرمایه‌گذاران خطرپذیر و کارآفرینان؛ این متن حاصل خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "رأس المال المخاطر",
+    "جمع التمويل"
+   ],
+   "en": [
+    "book summary",
+    "venture capital",
+    "fundraising"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "سرمایه‌گذاری خطرپذیر",
+    "جذب سرمایه"
+   ]
+  },
+  "title": "Venture Capitalists at Work",
+  "url": "https://link.springer.com/book/10.1007/978-1-4302-3838-6",
+  "year": "2011"
+ },
+ {
+  "author": "Jason Fried and David Heinemeier Hansson",
+  "bookTitle": "Rework",
+  "category": "building",
+  "contentType": "book-summary",
+  "seoTitle": {
+   "ar": "ملخص كتاب Rework: طريقة أبسط وأخف لبناء الأعمال",
+   "en": "Rework Book Summary: A Simpler, Leaner Way to Build a Business",
+   "fa": "خلاصه کتاب Rework؛ کسب‌وکار ساده‌تر و کم‌هزینه‌تر"
+  },
+  "source": "Crown Currency / Penguin Random House",
+  "summary": {
+   "ar": "تركيب مبني على تقديم الناشر لكتاب Rework عن مقاربة أبسط وأخف لبناء الأعمال، وليس نتيجة قراءة كاملة للكتاب.",
+   "en": "A synthesis based on the publisher's introduction to Rework, on a simpler and leaner approach to building a business; it is not based on a full reading of the book.",
+   "fa": "سنتزی بر اساس معرفی ناشر از کتاب Rework درباره رویکرد ساده‌تر و کم‌هزینه‌تر به ساختن کسب‌وکار؛ این متن حاصل خوانش کامل کتاب نیست."
+  },
+  "tags": {
+   "ar": [
+    "ملخص كتاب",
+    "بناء الشركة",
+    "بساطة الأعمال"
+   ],
+   "en": [
+    "book summary",
+    "building a company",
+    "business simplicity"
+   ],
+   "fa": [
+    "خلاصه کتاب",
+    "ساختن شرکت",
+    "سادگی در کسب‌وکار"
+   ]
+  },
+  "title": "Rework",
+  "url": "https://www.penguinrandomhouse.com/books/56502/rework-by-jason-fried-and-david-heinemeier-hansson/",
+  "year": "2010"
+ }
+]

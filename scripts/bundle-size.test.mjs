@@ -6,5 +6,5 @@ import { gzipSync } from "node:zlib";
 test("script.js gzip size stays within the agreed budget", async () => {
   const script = await readFile(new URL("../script.js", import.meta.url));
   const gzipped = gzipSync(script).length;
-  assert.ok(gzipped < 120_000, `script.js gzip is ${gzipped} bytes; split data before growing further`);
+  assert.ok(gzipped < 60_000, `script.js gzip is ${gzipped} bytes; split data before growing further`);
 });

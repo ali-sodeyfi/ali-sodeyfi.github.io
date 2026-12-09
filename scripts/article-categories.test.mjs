@@ -6,12 +6,13 @@ import vm from "node:vm";
 const root = new URL("../", import.meta.url);
 const source = await readFile(new URL("script.js", root), "utf8");
 const start = source.indexOf("const articleCategories =");
-const end = source.indexOf("const articleEssaysUrl =");
+const end = source.indexOf("const siteScriptUrl =");
 assert(start > 0 && end > start, "Article data declarations must exist");
 const data = vm.runInNewContext(
-  source.slice(start, end) + ";({ articleCategories, articleCatalog })",
+  source.slice(start, end) + ";({ articleCategories })",
 );
-const { articleCategories, articleCatalog } = data;
+const { articleCategories } = data;
+const articleCatalog = JSON.parse(await readFile(new URL("data/article-catalog.json", root), "utf8"));
 const overrides = JSON.parse(await readFile(new URL("content-overrides.json", root), "utf8"));
 const futureSlugs = new Set((overrides.publishing?.queue ?? [])
   .filter((item) => item.channel === "site" && item.status === "scheduled"

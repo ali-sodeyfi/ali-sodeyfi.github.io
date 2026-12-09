@@ -55,7 +55,7 @@ Set `GITHUB_TOKEN`, `GITHUB_OWNER`, `GITHUB_REPO`, `GITHUB_BRANCH`, and `CONTENT
 
 ## Article topics
 
-Every item in `articleCatalog` in `script.js` must have one primary `category`: `ideas`, `product`, `growth`, `funding`, `building`, or `leadership`. Choose the main subject, not every related tag. The multilingual topic labels live in `articleCategories`.
+Every item in `articleCatalog` in `data/article-catalog.json` must have one primary `category`: `ideas`, `product`, `growth`, `funding`, `building`, or `leadership`. Choose the main subject, not every related tag. The multilingual topic labels live in `articleCategories`.
 
 The archive includes all articles, including the featured article, so counts do not change with the daily selection. Runtime and generated homepages share `renderArticleArchiveCards`; do not maintain a second list. Without JavaScript, all categorized article links remain visible.
 
@@ -80,8 +80,9 @@ no new article is created that day; otherwise the article stays unlisted.
 
 ## Article data locations
 
-`articleCatalog` (card/search metadata) lives in `script.js`; the trilingual
-essay bodies live in `data/article-essays.json`, keyed by article title, and
-are fetched lazily by the homepage reader. When adding an article, add the
-catalog entry to `script.js` and the essay to `data/article-essays.json`,
+`articleCatalog` (card/search metadata) lives in `data/article-catalog.json`
+and is fetched at startup; the trilingual essay bodies live in
+`data/article-essays.json`, keyed by article title, and are fetched lazily by
+the homepage reader. When adding an article, add the catalog entry to
+`data/article-catalog.json` and the essay to `data/article-essays.json`,
 then regenerate pages and run all tests.
