@@ -5388,6 +5388,286 @@
         "articleSlug": "the-score-takes-care-of-itself",
         "publishAt": "2027-06-02T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2027-06-03-site-7-powers",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "7-powers",
+        "publishAt": "2027-06-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-04-site-dont-make-me-think-usability-without-friction",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "dont-make-me-think-usability-without-friction",
+        "publishAt": "2027-06-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-05-site-matchmakers",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "matchmakers",
+        "publishAt": "2027-06-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-06-site-the-fearless-organization",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-fearless-organization",
+        "publishAt": "2027-06-06T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-07-site-the-innovators-dilemma",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-innovators-dilemma",
+        "publishAt": "2027-06-07T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-08-site-only-the-paranoid-survive",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "only-the-paranoid-survive",
+        "publishAt": "2027-06-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-09-site-about-face-designing-for-goals-not-features",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "about-face-designing-for-goals-not-features",
+        "publishAt": "2027-06-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-10-site-modern-monopolies",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "modern-monopolies",
+        "publishAt": "2027-06-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-11-site-scaling-people",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "scaling-people",
+        "publishAt": "2027-06-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-12-site-the-most-important-thing-risk-before-return",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-most-important-thing-risk-before-return",
+        "publishAt": "2027-06-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-13-site-disciplined-entrepreneurship",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "disciplined-entrepreneurship",
+        "publishAt": "2027-06-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-14-site-the-elements-of-user-experience-five-layers-of-clarity",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-elements-of-user-experience-five-layers-of-clarity",
+        "publishAt": "2027-06-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-15-site-the-business-of-platforms",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-business-of-platforms",
+        "publishAt": "2027-06-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-16-site-resilient-management",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "resilient-management",
+        "publishAt": "2027-06-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-17-site-a-random-walk-down-wall-street-humility-before-the-market",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "a-random-walk-down-wall-street-humility-before-the-market",
+        "publishAt": "2027-06-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-18-site-the-outsiders",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-outsiders",
+        "publishAt": "2027-06-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-19-site-laws-of-ux-psychology-behind-better-interfaces",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "laws-of-ux-psychology-behind-better-interfaces",
+        "publishAt": "2027-06-19T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-20-site-the-long-tail",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-long-tail",
+        "publishAt": "2027-06-20T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-21-site-turn-the-ship-around",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "turn-the-ship-around",
+        "publishAt": "2027-06-21T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-22-site-common-stocks-and-uncommon-profits-knowing-a-company-deeply",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "common-stocks-and-uncommon-profits-knowing-a-company-deeply",
+        "publishAt": "2027-06-22T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-23-site-no-rules-rules",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "no-rules-rules",
+        "publishAt": "2027-06-23T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-24-site-microinteractions-designing-the-small-moments",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "microinteractions-designing-the-small-moments",
+        "publishAt": "2027-06-24T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-25-site-permission-marketing",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "permission-marketing",
+        "publishAt": "2027-06-25T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-26-site-drive",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "drive",
+        "publishAt": "2027-06-26T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-27-site-decisive-a-process-against-our-own-biases",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "decisive-a-process-against-our-own-biases",
+        "publishAt": "2027-06-27T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-28-site-loonshots",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "loonshots",
+        "publishAt": "2027-06-28T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-29-site-just-enough-research-evidence-without-bureaucracy",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "just-enough-research-evidence-without-bureaucracy",
+        "publishAt": "2027-06-29T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-06-30-site-the-tipping-point",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-tipping-point",
+        "publishAt": "2027-06-30T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-01-site-the-first-90-days",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-first-90-days",
+        "publishAt": "2027-07-01T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-02-site-noise-the-hidden-cost-of-inconsistent-judgment",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "noise-the-hidden-cost-of-inconsistent-judgment",
+        "publishAt": "2027-07-02T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-03-site-great-by-choice",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "great-by-choice",
+        "publishAt": "2027-07-03T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-04-site-emotional-design-why-attractive-products-feel-easier",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "emotional-design-why-attractive-products-feel-easier",
+        "publishAt": "2027-07-04T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-05-site-play-bigger",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "play-bigger",
+        "publishAt": "2027-07-05T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-06-site-first-break-all-the-rules",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "first-break-all-the-rules",
+        "publishAt": "2027-07-06T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-07-07-site-the-signal-and-the-noise-forecasting-with-probabilities",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-signal-and-the-noise-forecasting-with-probabilities",
+        "publishAt": "2027-07-07T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
