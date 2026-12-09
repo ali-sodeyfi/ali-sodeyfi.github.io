@@ -1,0 +1,3 @@
+Contact: mailto:Sodeyfi.ali@gmail.com
+Preferred-Languages: fa, en
+Canonical: https://alisodeyfi.ir/.well-known/security.txt
