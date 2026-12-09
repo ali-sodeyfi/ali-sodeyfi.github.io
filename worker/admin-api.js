@@ -1,7 +1,7 @@
-const DEFAULT_ALLOWED_ORIGIN = "https://ali-sodeyfi.github.io";
+const DEFAULT_ALLOWED_ORIGIN = "https://alisodeyfi.ir,https://ali-sodeyfi.github.io";
 const DEFAULT_CONTENT_PATH = "content-overrides.json";
 const DEFAULT_BRANCH = "main";
-const SESSION_TTL_SECONDS = 60 * 60 * 24;
+const SESSION_TTL_SECONDS = 60 * 60 * 12;
 const OTP_TTL_SECONDS = 5 * 60;
 const OTP_THROTTLE_SECONDS = 60;
 const MAX_CONTENT_BYTES = 500000;
@@ -88,10 +88,6 @@ async function requestLoginCode(request, env, corsHeaders) {
   );
   await env.ADMIN_AUTH.put(throttleKey, "1", { expirationTtl: OTP_THROTTLE_SECONDS });
 
-  if (env.OTP_DEBUG === "true" && (!env.KAVENEGAR_API_KEY || !env.KAVENEGAR_TEMPLATE)) {
-    return json({ ok: true, debugCode: code }, 200, corsHeaders);
-  }
-
   assertConfigured(env, ["KAVENEGAR_API_KEY", "KAVENEGAR_TEMPLATE"]);
   await sendKavenegarOtp(ownerPhone, code, env);
 
@@ -123,9 +119,10 @@ async function verifyLoginCode(request, env, corsHeaders) {
 
   const expectedHash = await hmacHex(env.SESSION_SECRET, `${ownerPhone}:${String(code).trim()}`);
 
-  if (expectedHash !== storedOtp.hash) {
+  if (!timingSafeEqual(expectedHash, storedOtp.hash)) {
     storedOtp.attempts += 1;
-    await env.ADMIN_AUTH.put(otpKey, JSON.stringify(storedOtp), { expirationTtl: OTP_TTL_SECONDS });
+    const remainingTtl = Math.max(1, Math.ceil((storedOtp.expiresAt - Date.now()) / 1000));
+    await env.ADMIN_AUTH.put(otpKey, JSON.stringify(storedOtp), { expirationTtl: remainingTtl });
     throw new HttpError(401, "کد ورود اشتباه است.");
   }
 
@@ -572,4 +569,15 @@ class HttpError extends Error {
     super(message);
     this.status = status;
   }
+}
+
+function timingSafeEqual(first, second) {
+  const a = String(first ?? "");
+  const b = String(second ?? "");
+  let difference = a.length ^ b.length;
+  const length = Math.max(a.length, b.length);
+  for (let index = 0; index < length; index += 1) {
+    difference |= (a.charCodeAt(index) || 0) ^ (b.charCodeAt(index) || 0);
+  }
+  return difference === 0;
 }

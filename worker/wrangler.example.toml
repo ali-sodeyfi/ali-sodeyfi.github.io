@@ -3,7 +3,7 @@ main = "admin-api.js"
 compatibility_date = "2026-08-13"
 
 [vars]
-ALLOWED_ORIGIN = "https://ali-sodeyfi.github.io"
+ALLOWED_ORIGIN = "https://alisodeyfi.ir,https://ali-sodeyfi.github.io"
 GITHUB_OWNER = "ali-sodeyfi"
 GITHUB_REPO = "ali-sodeyfi.github.io"
 GITHUB_BRANCH = "main"

@@ -1,3 +1,4 @@
 Contact: mailto:Sodeyfi.ali@gmail.com
 Preferred-Languages: fa, en
 Canonical: https://alisodeyfi.ir/.well-known/security.txt
+Expires: 2027-12-09T00:00:00.000Z
