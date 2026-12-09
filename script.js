@@ -3624,6 +3624,263 @@ const articleCatalog = [
     "url": "https://www.harpercollins.com/products/build-tony-fadell?variant=39741204856866",
     "year": "2022"
   },
+  {
+    "author": "Clayton M. Christensen",
+    "bookTitle": "The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail",
+    "category": "building",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب معضلة المبتكر | شرح الابتكار المزعزع",
+      "en": "The Innovator's Dilemma Summary | Disruptive Innovation Explained",
+      "fa": "خلاصه کتاب معمای نوآور | نوآوری مخرب و شکست شرکت‌های موفق"
+    },
+    "source": "Harvard Business Review Press",
+    "summary": {
+      "ar": "يشرح كريستنسن لماذا قد تتجاهل الشركات الناجحة، بسبب إصغائها لعملائها الحاليين وتركيزها على منتجاتها الأكثر ربحية، تقنيات ناشئة تبدو صغيرة ومنخفضة الهامش في البداية ثم تعيد تشكيل السوق.",
+      "en": "Christensen explains why successful firms, by listening closely to current customers and favouring their most profitable products, can overlook emerging technologies that first look small and low-margin but later reshape the market.",
+      "fa": "کریستنسن توضیح می‌دهد چرا شرکت‌های موفق، با گوش دادن به مشتریان فعلی و تمرکز بر سودآورترین محصولات، ممکن است فناوری‌های نوظهوری را نادیده بگیرند که ابتدا کوچک و کم‌سود به نظر می‌رسند اما بعد بازار را تغییر می‌دهند."
+    },
+    "tags": {
+      "ar": [
+        "الابتكار المزعزع",
+        "الاستراتيجية",
+        "بناء الشركات"
+      ],
+      "en": [
+        "disruptive innovation",
+        "strategy",
+        "building companies"
+      ],
+      "fa": [
+        "نوآوری مخرب",
+        "استراتژی",
+        "ساختن شرکت"
+      ]
+    },
+    "title": "The Innovator's Dilemma: Why Good Management Can Miss Disruption",
+    "url": "https://store.hbr.org/product/the-innovator-s-dilemma-with-a-new-foreword-when-new-technologies-cause-great-firms-to-fail/10706",
+    "year": "1997"
+  },
+  {
+    "author": "Melissa Perri",
+    "bookTitle": "Escaping the Build Trap: How Effective Product Management Creates Real Value",
+    "category": "product",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب الهروب من فخ البناء | إدارة المنتج والقيمة الحقيقية",
+      "en": "Escaping the Build Trap Summary | Product Management and Real Value",
+      "fa": "خلاصه کتاب گریز از دام ساختن | مدیریت محصول و ارزش واقعی"
+    },
+    "source": "O'Reilly Media",
+    "summary": {
+      "ar": "توضح ميليسا بيري كيف تقع المنظمات في فخ البناء حين تقيس النجاح بعدد المزايا المُطلقة، وكيف تخلق إدارة المنتج الفعالة قيمة حقيقية بالتركيز على مشكلات العملاء ونتائج العمل.",
+      "en": "Melissa Perri shows how organisations fall into the build trap when they measure success by features shipped, and how effective product management creates real value by focusing on customer problems and business outcomes.",
+      "fa": "ملیسا پری نشان می‌دهد سازمان‌ها چگونه با سنجش موفقیت بر اساس تعداد قابلیت‌های عرضه‌شده در دام ساختن می‌افتند و چگونه مدیریت محصول مؤثر، با تمرکز بر مسئله مشتری و پیامدهای کسب‌وکار، ارزش واقعی ایجاد می‌کند."
+    },
+    "tags": {
+      "ar": [
+        "إدارة المنتج",
+        "النتائج بدل المخرجات",
+        "استراتيجية المنتج"
+      ],
+      "en": [
+        "product management",
+        "outcomes over outputs",
+        "product strategy"
+      ],
+      "fa": [
+        "مدیریت محصول",
+        "پیامد به جای خروجی",
+        "استراتژی محصول"
+      ]
+    },
+    "title": "Escaping the Build Trap: From Shipping Features to Creating Value",
+    "url": "https://www.oreilly.com/library/view/escaping-the-build/9781491973783/",
+    "year": "2018"
+  },
+  {
+    "author": "April Dunford",
+    "bookTitle": "Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It",
+    "category": "growth",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "Obviously Awesome: أبريل دانفورد وتموضع المنتج",
+      "en": "Obviously Awesome: April Dunford on Product Positioning",
+      "fa": "Obviously Awesome؛ جایگاه‌یابی محصول از نگاه اپریل دانفورد"
+    },
+    "source": "Ambient Press",
+    "summary": {
+      "ar": "ملخص أصيل وموجز لكتاب أبريل دانفورد عن التموضع بوصفه السياق الذي يوضح قيمة المنتج للعملاء المناسبين؛ وهو تركيب مبني على تقديم المؤلفة والناشر، لا تقرير عن قراءة كاملة.",
+      "en": "A short original summary of April Dunford's book on positioning as the context that makes a product's value clear to the right customers; a synthesis based on the author and publisher presentation, not a report of a full reading.",
+      "fa": "خلاصه‌ای اصیل و کوتاه از کتاب اپریل دانفورد درباره اینکه جایگاه‌یابی، زمینه‌ای است که ارزش محصول را برای مشتری مناسب روشن می‌کند؛ این متن سنتزی بر اساس معرفی نویسنده و ناشر است، نه گزارش خوانش کامل کتاب."
+    },
+    "tags": {
+      "ar": [
+        "تموضع المنتج",
+        "التسويق",
+        "النمو"
+      ],
+      "en": [
+        "product positioning",
+        "marketing",
+        "growth"
+      ],
+      "fa": [
+        "جایگاه‌یابی محصول",
+        "بازاریابی",
+        "رشد"
+      ]
+    },
+    "title": "Obviously Awesome and the Discipline of Positioning",
+    "url": "https://www.aprildunford.com/books",
+    "year": "2019"
+  },
+  {
+    "author": "Camille Fournier",
+    "bookTitle": "The Manager's Path: A Guide for Tech Leaders Navigating Growth and Change",
+    "category": "leadership",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "The Manager's Path: كاميل فورنييه والقيادة التقنية",
+      "en": "The Manager's Path: Camille Fournier on Technical Leadership",
+      "fa": "The Manager's Path؛ مسیر رهبری فنی از نگاه کامیل فورنیه"
+    },
+    "source": "O'Reilly Media",
+    "summary": {
+      "ar": "ملخص أصيل وموجز لكتاب كاميل فورنييه عن النمو من مهندس وقائد تقني إلى مدير للمديرين وقائد تقني رفيع؛ وهو تركيب مبني على تقديم الناشر، لا تقرير عن قراءة كاملة.",
+      "en": "A short original summary of Camille Fournier's book on growing from engineer and tech lead to manager of managers and senior technology leader; a synthesis based on the publisher presentation, not a report of a full reading.",
+      "fa": "خلاصه‌ای اصیل و کوتاه از کتاب کامیل فورنیه درباره مسیر رشد از مهندس و راهبر فنی تا مدیر مدیران و رهبر ارشد فناوری؛ این متن سنتزی بر اساس معرفی ناشر است، نه گزارش خوانش کامل کتاب."
+    },
+    "tags": {
+      "ar": [
+        "القيادة التقنية",
+        "إدارة الهندسة",
+        "النمو المهني"
+      ],
+      "en": [
+        "technical leadership",
+        "engineering management",
+        "career growth"
+      ],
+      "fa": [
+        "رهبری فنی",
+        "مدیریت مهندسی",
+        "رشد حرفه‌ای"
+      ]
+    },
+    "title": "The Manager's Path and Growing Into Technical Leadership",
+    "url": "https://www.oreilly.com/library/view/the-managers-path/9781491973882",
+    "year": "2017"
+  },
+  {
+    "author": "Paul Graham",
+    "category": "ideas",
+    "seoTitle": {
+      "ar": "كيف تبدأ شركة بحجم غوغل؟ قراءة في مقال بول غراهام",
+      "en": "How to Start Google: Paul Graham on Projects, Ideas, and Cofounders",
+      "fa": "چگونه گوگل بعدی ساخته می‌شود؟ خوانش مقاله پل گراهام"
+    },
+    "source": "paulgraham.com",
+    "summary": {
+      "ar": "قراءة موجزة لحديث بول غراهام إلى المراهقين عن الاستعداد لبناء شركة كبرى: المهارة التقنية والأفكار والمؤسسون المشاركون تخرج من مشاريع حقيقية، لا من تخمين المستقبل.",
+      "en": "A short reading of Paul Graham's talk to teenagers on preparing to build a major company: technical skill, ideas, and cofounders emerge from real projects rather than from guessing the future.",
+      "fa": "خوانشی کوتاه از سخنرانی پل گراهام برای نوجوانان درباره آماده‌شدن برای ساخت شرکتی بزرگ: مهارت فناورانه، ایده و هم‌بنیان‌گذار از دل پروژه‌های واقعی بیرون می‌آیند، نه از حدس‌زدن آینده."
+    },
+    "tags": {
+      "ar": [
+        "أفكار الشركات الناشئة",
+        "المشاريع الشخصية",
+        "المؤسسون المشاركون"
+      ],
+      "en": [
+        "startup ideas",
+        "side projects",
+        "cofounders"
+      ],
+      "fa": [
+        "ایده استارتاپی",
+        "پروژه شخصی",
+        "هم‌بنیان‌گذار"
+      ]
+    },
+    "title": "How to Start Google",
+    "url": "https://www.paulgraham.com/google.html",
+    "year": "2024"
+  },
+  {
+    "author": "Tarang Shah and Sheetal Shah",
+    "bookTitle": "Venture Capitalists at Work: How VCs Identify and Build Billion-Dollar Successes",
+    "category": "funding",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Venture Capitalists at Work: كيف يختار المستثمرون الشركات الرابحة",
+      "en": "Venture Capitalists at Work Book Summary: How VCs Pick and Build Winners",
+      "fa": "خلاصه کتاب Venture Capitalists at Work؛ سرمایه‌گذاران خطرپذیر چطور انتخاب می‌کنند"
+    },
+    "source": "Apress / Springer",
+    "summary": {
+      "ar": "تركيب مبني على تقديم الناشر لكتاب Venture Capitalists at Work، وهو مجموعة مقابلات مع مستثمرين في رأس المال المخاطر ورواد أعمال، وليس نتيجة قراءة كاملة للكتاب.",
+      "en": "A synthesis based on the publisher's introduction to Venture Capitalists at Work, a collection of interviews with venture capitalists and entrepreneurs; it is not based on a full reading of the book.",
+      "fa": "سنتزی بر اساس معرفی ناشر از کتاب Venture Capitalists at Work درباره گفت‌وگو با سرمایه‌گذاران خطرپذیر و کارآفرینان؛ این متن حاصل خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "رأس المال المخاطر",
+        "جمع التمويل"
+      ],
+      "en": [
+        "book summary",
+        "venture capital",
+        "fundraising"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "سرمایه‌گذاری خطرپذیر",
+        "جذب سرمایه"
+      ]
+    },
+    "title": "Venture Capitalists at Work",
+    "url": "https://link.springer.com/book/10.1007/978-1-4302-3838-6",
+    "year": "2011"
+  },
+  {
+    "author": "Jason Fried and David Heinemeier Hansson",
+    "bookTitle": "Rework",
+    "category": "building",
+    "contentType": "book-summary",
+    "seoTitle": {
+      "ar": "ملخص كتاب Rework: طريقة أبسط وأخف لبناء الأعمال",
+      "en": "Rework Book Summary: A Simpler, Leaner Way to Build a Business",
+      "fa": "خلاصه کتاب Rework؛ کسب‌وکار ساده‌تر و کم‌هزینه‌تر"
+    },
+    "source": "Crown Currency / Penguin Random House",
+    "summary": {
+      "ar": "تركيب مبني على تقديم الناشر لكتاب Rework عن مقاربة أبسط وأخف لبناء الأعمال، وليس نتيجة قراءة كاملة للكتاب.",
+      "en": "A synthesis based on the publisher's introduction to Rework, on a simpler and leaner approach to building a business; it is not based on a full reading of the book.",
+      "fa": "سنتزی بر اساس معرفی ناشر از کتاب Rework درباره رویکرد ساده‌تر و کم‌هزینه‌تر به ساختن کسب‌وکار؛ این متن حاصل خوانش کامل کتاب نیست."
+    },
+    "tags": {
+      "ar": [
+        "ملخص كتاب",
+        "بناء الشركة",
+        "بساطة الأعمال"
+      ],
+      "en": [
+        "book summary",
+        "building a company",
+        "business simplicity"
+      ],
+      "fa": [
+        "خلاصه کتاب",
+        "ساختن شرکت",
+        "سادگی در کسب‌وکار"
+      ]
+    },
+    "title": "Rework",
+    "url": "https://www.penguinrandomhouse.com/books/56502/rework-by-jason-fried-and-david-heinemeier-hansson/",
+    "year": "2010"
+  },
 ];
 
 const articleEssays = {
@@ -10465,6 +10722,334 @@ const articleEssays = {
         "رهبری، طراحی، تصمیم‌گیری و منتورینگ در کنار هم دیده می‌شوند، نه جدا از هم.",
         "برداشت تحریریه: درس‌های شرکت‌های بزرگ را با شرایط تیم و بازار خودتان بسنجید، نه اینکه عیناً تقلید کنید.",
         "این خلاصه بر معرفی ناشر و نویسنده تکیه دارد، نه خوانش کامل کتاب."
+      ]
+    }
+  },
+  "The Innovator's Dilemma: Why Good Management Can Miss Disruption": {
+    "ar": {
+      "paragraphs": [
+        "يسأل الكتاب لماذا قد تفقد الشركات الرائدة موقعها رغم الإدارة الجيدة والموارد الكافية. إجابة كريستنسن ليست التراخي وحده؛ فكثير من قراراتها كانت منطقية داخل العمل القائم، لكن هذا المنطق نفسه قد يغلق الباب أمام الفرصة التالية.",
+        "يميز بين تحسينات تطوّر المنتج الحالي لعملائه المعروفين، وعروض مزعزعة تبدأ غالباً أبسط أو أرخص أو أضعف وفق المقاييس المألوفة. تجذب هذه العروض أولاً مستخدمين مهملين أو أشخاصاً خارج السوق الحالي، فيبدو تجاهلها منطقياً لأن سوقها صغير وهامشها منخفض وعملاء الشركة الأهم لا يطلبونها.",
+        "ومع الوقت يتحسن العرض الأضعف وينتقل من الهامش إلى مركز السوق، وقد تجد الشركة الرائدة نفسها بلا وقت أو قنوات أو نموذج اقتصادي مناسب للرد. قراءة تحريرية: قيمة الإطار عملياً في سؤالين لأي فريق يبني منتجاً أو شركة: أي عميل مهمل قد يكون بداية سوق جديد، وأي مقياس داخلي قد يخنق تجربة صغيرة قبل إثبات قيمتها؟ هذه قراءتنا، منفصلة عن ادعاءات المؤلف.",
+        "ملاحظة عن التغطية: هذا تركيب قصير وأصيل يستند إلى تعريف الناشر والمؤلف بالكتاب، وليس قراءة كاملة ولا إعادة نشر أو ترجمة قريبة. يبقى الكتاب نفسه مرجع الحجة والأمثلة الكاملة."
+      ],
+      "takeaways": [
+        "قد يوجّه النجاح الحالي قواعد القرار ضد الفرص الجديدة.",
+        "يبدأ الابتكار المزعزع غالباً من سوق صغير لا يجذب الشركات الرائدة.",
+        "الإصغاء إلى أفضل العملاء الحاليين وحده قد يحجب سوق المستقبل.",
+        "تحتاج الخيارات الجديدة أحياناً إلى مساحة ومقاييس تقييم منفصلة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "The book asks why leading companies can lose market leadership despite capable management and ample resources. Christensen's answer is not simple complacency. Many of their choices made sense inside the existing business, yet that same logic could close the door on the next opportunity.",
+        "He distinguishes sustaining improvements, which make current products better for established customers, from disruptive offerings that often begin simpler, cheaper, or weaker on familiar measures. The latter appeal first to overlooked users or to people outside the current market, so incumbents have rational reasons to deprioritise them: the early market is small, margins look thin, and prized customers show little interest.",
+        "Over time, the initially weaker offering improves and moves from the edge toward the centre. By then, the incumbent may still have money and expertise but lack the time, channels, or economics to respond well. Through cases of success and failure at large firms, the book turns that pattern into guidance on when to set aside established management habits.",
+        "Editorial take: the practical value of the framework lies in two questions for any building team — which overlooked customer could seed a new market, and which internal metric might kill a small experiment before it can prove itself? That application is our interpretation, separate from the author's own claims.",
+        "Coverage note: this is a short, original synthesis based on the publisher's and author's public introduction of the book, not a full reading, republication, or close translation. The book itself remains the reference for the complete argument and cases."
+      ],
+      "takeaways": [
+        "Current success can tune decision rules against new opportunities.",
+        "Disruption often starts in a small market incumbents find unattractive.",
+        "Listening only to the best current customers can hide the future market.",
+        "New options may need separate space and separate measures of success."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "پرسش اصلی کتاب این است که چرا برخی شرکت‌های پیشرو، با وجود مدیریت خوب و منابع کافی، رهبری بازار را از دست می‌دهند. پاسخ کریستنسن این نیست که آن‌ها تنبل یا بی‌خبر بوده‌اند؛ برعکس، بسیاری از تصمیم‌هایشان در چارچوب کسب‌وکار موجود منطقی بوده است. همین منطقِ درست برای امروز می‌تواند راه را بر فرصت فردا ببندد.",
+        "او میان نوآوری‌های بهبوددهنده و نوآوری‌های مخرب تمایز می‌گذارد. بهبوددهنده‌ها عملکرد محصول موجود را برای مشتریان اصلی بهتر می‌کنند و معمولاً شرکت‌های جاافتاده در آن‌ها قوی‌اند. اما گزینه مخرب اغلب ابتدا ساده‌تر، ارزان‌تر یا کم‌عملکردتر است و برای مشتریانی جذاب می‌شود که نیازشان کمتر دیده شده یا اصلاً مشتری بازار فعلی نیستند.",
+        "دلیل نادیده گرفتن چنین گزینه‌ای روشن است: بازار اولیه کوچک است، حاشیه سود پایین‌تر به نظر می‌رسد و بهترین مشتریان شرکت آن را نمی‌خواهند. تخصیص منابع هم معمولاً به پروژه‌هایی می‌رسد که بازده روشن‌تر و نزدیک‌تری دارند. بنابراین مسئله فقط فناوری نیست؛ نظام تصمیم‌گیری، معیارهای مالی و ساختار سازمانی نیز شرکت را به سمت حفظ وضع موجود هل می‌دهند.",
+        "با گذشت زمان، همان گزینه ضعیف‌تر بهتر می‌شود و از حاشیه بازار به مرکز آن می‌رسد. در آن نقطه، شرکت پیشرو ممکن است دانش و منابع داشته باشد اما دیگر زمان، کانال فروش یا مدل اقتصادی مناسب برای واکنش سریع نداشته باشد. کتاب با نمونه‌هایی از موفقیت و شکست شرکت‌های بزرگ، این الگو را به قاعده‌ای برای شناخت زمان کنار گذاشتن برخی عادت‌های مدیریتی تبدیل می‌کند.",
+        "برداشت تحریریه: ارزش عملی این چارچوب در پرسش‌هایی است که پیش روی هر تیم سازنده می‌گذارد؛ کدام مشتریِ نادیده‌گرفته‌شده می‌تواند نقطه شروع بازار تازه باشد، و کدام معیار داخلی، آزمایش کوچک امروز را پیش از اثبات ارزشش خفه می‌کند؟ این برداشت، تفسیر ماست و نباید با ادعای مستقیم نویسنده یکی گرفته شود.",
+        "درباره پوشش منابع: این متن سنتزی کوتاه و اصیل بر اساس معرفی ناشر و معرفی شناخته‌شده کتاب است، نه حاصل خوانش کامل کتاب و نه بازنشر یا ترجمه نزدیک آن. برای استدلال کامل و نمونه‌های نویسنده، خود کتاب مرجع است."
+      ],
+      "takeaways": [
+        "موفقیت فعلی می‌تواند معیارهای تصمیم‌گیری را علیه فرصت‌های تازه تنظیم کند.",
+        "نوآوری مخرب اغلب از بازاری کوچک و کم‌جذاب برای شرکت پیشرو شروع می‌شود.",
+        "گوش دادن به بهترین مشتریان همیشه برای دیدن بازار آینده کافی نیست.",
+        "برای آزمایش گزینه‌های تازه، به فضا و معیار ارزیابی جداگانه نیاز است.",
+        "پرسش کلیدی این است که چه زمانی باید از عادت‌های موفق گذشته فاصله گرفت."
+      ]
+    }
+  },
+  "Escaping the Build Trap: From Shipping Features to Creating Value": {
+    "ar": {
+      "paragraphs": [
+        "فخ البناء هو النمط الذي تواصل فيه الفرق إطلاق المزايا دون معرفة ما إذا كانت قد حلت مشكلة حقيقية للعميل أو خدمت هدفاً للعمل. قد تحجب خارطة طريق ممتلئة وسرعة التسليم السؤال الأصعب: لماذا نبني هذا أصلاً؟",
+        "تقدّم بيري إدارة المنتج بوصفها الدور الذي يصل حاجات العملاء باستراتيجية الشركة وعمل الفرق اليومي. فالمنتجات الجيدة لا تأتي من قوائم طلبات طويلة، بل من فهم المشكلة واختيار الفرصة المناسبة واختبار الحلول في دورات قصيرة، ولا تهم المخرجات إلا حين تصنع نتيجة قابلة للملاحظة.",
+        "ينتقل الكتاب في خمسة أجزاء من سبب إطلاق المزايا بدل تنمية القيمة، إلى بناء منظمة منتج قابلة للتوسع وربط استراتيجية المنتج بالرؤية والنتائج الاقتصادية، ثم يقترح طريقة تكرارية لاكتشاف الفرص وثقافة تقيس النجاح بالنتائج لا بحجم العمل. قراءة تحريرية: اختبار بسيط للإطار هو أن يستطيع الفريق، في جملة واحدة لكل ميزة قيد البناء، تحديد سلوك من سيتغير وأي نتيجة عمل ستتحرك؛ وهذه قراءتنا منفصلة عن ادعاءات المؤلفة.",
+        "ملاحظة عن التغطية: هذا تركيب قصير وأصيل يستند إلى تعريف الناشر والمؤلفة بالكتاب، وليس قراءة كاملة ولا إعادة نشر أو ترجمة قريبة. يبقى الكتاب نفسه مرجع الإطار والأمثلة الكاملة."
+      ],
+      "takeaways": [
+        "إطلاق مزايا أكثر ليس وحده دليلاً على خلق القيمة.",
+        "ينبغي قياس نجاح المنتج بنتائجه للعميل وللعمل.",
+        "تربط استراتيجية المنتج رؤية الشركة بعمل الفرق اليومي.",
+        "يساعد الاختبار التكراري على اكتشاف الفرصة المناسبة قبل الاستثمار الكبير."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "The build trap is the pattern in which teams keep shipping features without knowing whether those releases solved a real customer problem or advanced a business goal. A full roadmap and a fast delivery pace can crowd out the harder question of why something is being built at all.",
+        "Perri presents product management as the connective role between customer needs, company strategy, and the daily work of teams. In her account, good products do not come from long lists of requests; they come from understanding the problem, choosing the right opportunity, and testing solutions in short cycles. An output only matters when it produces an observable outcome.",
+        "Across five parts, the book moves from why organisations ship features instead of cultivating value, to scaling a product organisation and connecting product strategy with vision and economic results. It then offers an iterative way to find opportunities and build a culture that judges success by outcomes rather than volume of work.",
+        "Editorial take: a simple test of the framework is whether a team can state, in one sentence for each feature in progress, whose behaviour should change and which business result should move. If that answer is unclear, the problem probably sits in problem definition, before development. That application is our interpretation, separate from the author's claims.",
+        "Coverage note: this is a short, original synthesis based on the publisher's and author's public introduction of the book, not a full reading, republication, or close translation. The book itself remains the reference for the complete framework and examples."
+      ],
+      "takeaways": [
+        "Shipping more features is not, by itself, evidence of value.",
+        "Product success should be measured by customer and business outcomes.",
+        "Product strategy should connect company vision to daily team work.",
+        "Iterative testing helps identify the right opportunity before heavy investment."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "دام ساختن وضعیتی است که در آن تیم‌ها پیوسته قابلیت تازه عرضه می‌کنند، اما معلوم نیست این عرضه‌ها مسئله‌ای واقعی برای مشتری حل کرده‌اند یا به هدف کسب‌وکار کمک رسانده‌اند. در چنین سازمانی، پر بودن نقشه راه و سرعت تحویل جای پرسش دشوارتر را می‌گیرد: چرا اصلاً این چیز را می‌سازیم؟",
+        "پری مدیریت محصول را نقش اتصال‌دهنده میان نیاز مشتری، راهبرد شرکت و کار روزانه تیم‌ها می‌داند. از نگاه او، محصول خوب از فهرست بلند درخواست‌ها ساخته نمی‌شود؛ از فهم مسئله، انتخاب فرصت درست و آزمودن راه‌حل‌ها در چرخه‌های کوتاه پدید می‌آید. خروجی، یعنی چیزی که تحویل داده‌ایم، فقط وقتی ارزش دارد که پیامدی قابل مشاهده بسازد.",
+        "کتاب در پنج بخش، از چرایی عرضه قابلیت به جای پرورش ارزش، تا ساخت سازمان محصول مقیاس‌پذیر و پیوند راهبرد محصول با چشم‌انداز و نتایج اقتصادی پیش می‌رود. سپس چارچوبی تکرارشونده برای شناسایی فرصت‌ها و ساختن فرهنگی پیشنهاد می‌کند که موفقیت را با پیامد می‌سنجد، نه با حجم کار انجام‌شده.",
+        "این جابه‌جایی فقط تغییر یک شاخص نیست؛ نقش مدیر محصول، شیوه همکاری با مهندسی و طراحی، و حتی گفت‌وگوی مدیران ارشد درباره اولویت‌ها را تغییر می‌دهد. وقتی هدف روشن و قابل سنجش باشد، تیم می‌تواند میان راه‌حل‌ها انتخاب کند، برخی ایده‌ها را کنار بگذارد و از نتیجه هر آزمایش برای تصمیم بعدی یاد بگیرد.",
+        "برداشت تحریریه: آزمون ساده این چارچوب برای هر تیم آن است که برای هر قابلیت در دست ساخت، در یک جمله بگوید رفتار کدام کاربر و کدام نتیجه کسب‌وکار باید تغییر کند؛ اگر پاسخ روشن نیست، مسئله احتمالاً پیش از توسعه و در تعریف مسئله است. این کاربرد، تفسیر ماست و جدا از ادعای نویسنده است.",
+        "درباره پوشش منابع: این متن سنتزی کوتاه و اصیل بر اساس معرفی ناشر و نویسنده از کتاب است، نه حاصل خوانش کامل کتاب و نه بازنشر یا ترجمه نزدیک آن. برای چارچوب کامل و نمونه‌ها، خود کتاب مرجع است."
+      ],
+      "takeaways": [
+        "عرضه قابلیت بیشتر، به‌تنهایی نشانه خلق ارزش نیست.",
+        "موفقیت محصول را باید با پیامد برای مشتری و کسب‌وکار سنجید.",
+        "راهبرد محصول باید چشم‌انداز شرکت را به کار روزانه تیم‌ها وصل کند.",
+        "آزمایش تکرارشونده کمک می‌کند فرصت درست پیش از سرمایه‌گذاری سنگین شناخته شود.",
+        "فرهنگ پیامدمحور به تیم اجازه می‌دهد ایده‌های کم‌ارزش را کنار بگذارد."
+      ]
+    }
+  },
+  "Obviously Awesome and the Discipline of Positioning": {
+    "ar": {
+      "paragraphs": [
+        "هذا ملخص أصيل وموجز مبني على تقديم المؤلفة والناشر لكتاب Obviously Awesome، وليس ادعاء بقراءة النص كاملًا. فكرته المركزية أن كثيرًا من المنتجات الجيدة تعاني لا من ضعف ما تقدمه، بل من السياق الذي يراها فيه العملاء ويقارنونها ضمنه. والتموضع هو اختيار هذا السياق بوعي حتى يدرك العملاء المناسبون القيمة بسرعة.",
+        "يبدأ العمل من بدائل العميل الحقيقية، وقد تشمل الحل اليدوي أو أداة عامة أو عدم فعل شيء، لا المنافس المباشر وحده. وبالمقارنة مع هذه البدائل يستطيع الفريق تحديد موضع اختلاف منتجه ولمن يهم هذا الاختلاف، ثم ربط القدرات المميزة بقيمة محسوسة لدى فئة محددة من العملاء.",
+        "كما أن فئة السوق المختارة تشكل توقعات المشترين ومعيار المقارنة؛ فقد تجعل الفئة غير المناسبة منتجًا قويًا يبدو ضعيفًا، بينما تبرز الفئة الملائمة قوته. ويقدم الكتاب بوصفه عملية مرحلية جماعية تحتاج إلى فهم مشترك للبدائل والتميز والقيمة والعملاء الأنسب والفئة، ثم اختبار هذا الفهم في محادثات البيع.",
+        "رأينا التحريري، منفصلًا عن ادعاءات المؤلفة، أن قوة هذا الإطار في إلزام الفريق بالاختيار: لمن، ومقابل أي بديل، وبأي قيمة محددة؟ لكن التموضع لا يعوض ملاءمة المنتج للسوق أو جودة التنفيذ، والفئة الضيقة جدًا قد تقيد النمو لاحقًا."
+      ],
+      "takeaways": [
+        "التموضع اختيار واعٍ للسياق الذي يفهم فيه العملاء المنتج ويقارنونه.",
+        "البدائل الحقيقية تشمل الحلول اليدوية وعدم الفعل، لا المنافسين فقط.",
+        "يجب أن تتحول القدرات المميزة إلى قيمة محسوسة لفئة محددة.",
+        "فئة السوق تشكل التوقعات ومعيار المقارنة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short original summary based on the author and publisher presentation of Obviously Awesome, not a claim to have read the full text. Its central idea is that many good products struggle less with what they do than with the context in which customers see and compare them. Positioning means choosing that context deliberately so the right buyers grasp the value quickly.",
+        "The work starts with the customer's real alternatives, which may include a manual workaround, a generic tool, or doing nothing, not only a direct competitor. Against those alternatives, a team can identify where its product is genuinely different and for whom that difference matters. Without that comparison, product description easily becomes a feature list with no reason to prefer it.",
+        "Distinct capabilities then have to be connected to value a specific group of customers can feel: an outcome gained, a cost avoided, or a risk reduced. The best-fit customer is the one who gets the most from that difference, and the chosen market category shapes what buyers expect and how they judge the offer. A poor category can make a capable product look weak; a fitting one can make its strength obvious.",
+        "The book is presented as a step-by-step, team-based process rather than a slogan owned by marketing. The team needs a shared view of alternatives, differentiation, value, best-fit accounts, and category, and then needs to test that view in sales conversations. Confusion in the market is feedback on context and message, not automatically proof that the product itself has failed.",
+        "Our editorial take, separate from the author's claims, is that the framework's strength is forcing a choice: for whom, against what alternative, and with what specific value? Positioning still cannot replace product-market fit or sound execution, and an overly narrow category can constrain later growth. A clear message works only when the lived product experience confirms it."
+      ],
+      "takeaways": [
+        "Positioning is the deliberate choice of the context in which customers understand and compare a product.",
+        "Real alternatives include workarounds and doing nothing, not only direct competitors.",
+        "Distinct capabilities must translate into felt value for a specific customer group.",
+        "Market category shapes expectations and the basis of comparison."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این نوشته خلاصه‌ای اصیل و کوتاه است که بر اساس معرفی نویسنده و ناشر از کتاب Obviously Awesome تنظیم شده و ادعای خوانش کامل متن را ندارد. ایده محوری کتاب، آن‌گونه که در معرفی رسمی آن آمده، این است که مسئله بسیاری از محصولات خوب، خود محصول نیست؛ زمینه‌ای است که مشتری محصول را در آن می‌بیند و با آن مقایسه می‌کند. جایگاه‌یابی یعنی انتخاب آگاهانه همین زمینه، تا ارزش محصول برای مخاطب درست، سریع و بدون ابهام فهمیده شود.",
+        "نقطه شروع این نگاه، شناخت جایگزین‌های واقعی مشتری است؛ جایگزین همیشه رقیب مستقیم نیست و می‌تواند روش دستی، ابزار عمومی یا حتی انجام ندادن کار باشد. وقتی این جایگزین‌ها روشن شوند، تیم می‌تواند ببیند محصولش دقیقاً کجا متفاوت است و این تفاوت برای چه کسی اهمیت دارد. بدون این مقایسه، توصیف محصول به فهرستی از قابلیت‌ها تبدیل می‌شود که مشتری دلیلی برای ترجیح آن نمی‌بیند.",
+        "گام بعدی، پیوند دادن قابلیت‌های متمایز به ارزشی است که مشتری حس می‌کند. قابلیت به خودی خود پیام نیست؛ باید معلوم شود چه نتیجه‌ای می‌سازد، چه هزینه یا ریسکی را کم می‌کند و چرا این نتیجه برای گروه مشخصی از مشتریان مهم است. در این چارچوب، بهترین مشتری کسی نیست که فقط محصول را می‌خرد، بلکه کسی است که بیشترین ارزش را از تمایز آن می‌گیرد و سریع‌تر به نتیجه می‌رسد.",
+        "انتخاب دسته بازار نیز بخشی از همین تصمیم است، چون دسته، انتظارات مشتری و معیار مقایسه را شکل می‌دهد. قرار گرفتن در دسته‌ای نامناسب می‌تواند محصولی توانمند را ضعیف یا گران نشان دهد، در حالی که زمینه درست همان توانمندی را به مزیت اصلی تبدیل می‌کند. از این رو جایگاه‌یابی کاری صرفاً تبلیغاتی نیست و به تصمیم‌های محصول، فروش و انتخاب بازار گره می‌خورد.",
+        "معرفی کتاب بر فرایندی گام‌به‌گام و کار تیمی تأکید دارد؛ یعنی جایگاه‌یابی نباید سلیقه یک نفر یا جمله‌ای در صفحه فرود باشد. تیم باید بر سر جایگزین‌ها، تمایز، ارزش، مشتری مناسب و دسته بازار به فهم مشترک برسد و سپس این فهم را در روایت فروش و گفت‌وگو با مشتری بیازماید. اگر بازار پیام را نمی‌فهمد، بازبینی زمینه و پیام بخشی از کار است، نه نشانه شکست محصول به تنهایی.",
+        "برداشت تحریریه ما، جدا از ادعای نویسنده، این است که ارزش اصلی این چارچوب در واداشتن تیم به انتخاب است: برای چه کسی، در برابر چه جایگزینی و با چه ارزش مشخصی؟ در عین حال، جایگاه‌یابی جایگزین تناسب محصول و بازار یا کیفیت اجرا نمی‌شود و دسته‌ای بیش از حد باریک می‌تواند رشد بعدی را محدود کند. پیام روشن وقتی اثر دارد که تجربه واقعی محصول نیز آن را تأیید کند."
+      ],
+      "takeaways": [
+        "جایگاه‌یابی انتخاب زمینه‌ای است که مشتری محصول را در آن می‌فهمد و مقایسه می‌کند.",
+        "جایگزین واقعی مشتری ممکن است روش دستی یا انجام ندادن کار باشد، نه فقط رقیب مستقیم.",
+        "قابلیت متمایز باید به ارزش محسوس برای گروه مشخصی از مشتریان پیوند بخورد.",
+        "دسته بازار انتظارات و معیار مقایسه مشتری را شکل می‌دهد.",
+        "پیام روشن بدون تجربه واقعی و تناسب محصول و بازار کافی نیست."
+      ]
+    }
+  },
+  "The Manager's Path and Growing Into Technical Leadership": {
+    "ar": {
+      "paragraphs": [
+        "هذا ملخص أصيل وموجز مبني على تقديم الناشر لكتاب The Manager's Path، وليس ادعاء بقراءة النص كاملًا. يتتبع الكتاب مسار الإدارة التقنية مرحلة بعد مرحلة، من الإرشاد والقيادة التقنية إلى إدارة فريق ثم إدارة المديرين وصولًا إلى القيادة العليا في المنظمة، على أساس أن كل مرحلة وظيفة مختلفة بمهاراتها ومزالقها.",
+        "في البداية يختبر الإرشاد والقيادة التقنية التأثير دون سلطة رسمية، بينما تأتي قيمة الشخص غالبًا من عمله المباشر. ومع إدارة الفريق تنتقل النتائج إلى العمل عبر الآخرين، وتصبح المحادثات المنتظمة والتغذية الراجعة وتحديد الأولويات ودعم نمو الأفراد هي العمل الأساسي.",
+        "في المراحل الأعلى ينتقل التركيز من إدارة الأفراد إلى إدارة الأنظمة؛ إذ يحقق مدير المديرين النتائج عبر مديرين آخرين وينسق بين الفرق ويبني ثقافة وعمليات تعمل دون حضوره الدائم. وتزداد أهمية الاستراتيجية وتصميم المنظمة وتخصيص الموارد، مع الابتعاد عن التفاصيل التقنية اليومية.",
+        "رأينا التحريري، منفصلًا عن ادعاءات المؤلفة، أن هذا المنظور يجعل صعوبة الانتقالات أمرًا طبيعيًا؛ فالحيرة في مستوى جديد قد تعني وظيفة جديدة لا فشلًا شخصيًا. وتختلف المنظمات، لذا تصلح المراحل خريطة لأسئلة أفضل لا سلمًا يجب على الجميع صعوده إلى النهاية."
+      ],
+      "takeaways": [
+        "كل مرحلة في الإدارة التقنية وظيفة جديدة، لا نسخة أكبر من سابقتها.",
+        "إدارة الفريق تعني تحقيق النتائج عبر نمو الآخرين وعملهم.",
+        "إدارة المديرين تتطلب أنظمة وثقافة وتنسيقًا بين الفرق.",
+        "المراحل خريطة للاختيار الواعي، لا سلم إلزامي للجميع."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This is a short original summary based on the publisher presentation of The Manager's Path, not a claim to have read the full text. The book follows the technical management career stage by stage, from mentoring and tech leading through managing a team and managing managers to senior organisational leadership. Its useful premise is that each stage is a different job, with its own skills and traps, rather than a larger version of the previous one.",
+        "Early on, mentoring and tech leadership test influence without formal authority, while much of a person's value still comes from their own direct work. Managing a team shifts the centre of gravity: results now come through other people, and regular conversations, feedback, prioritisation, and support for individual growth become the core work.",
+        "Higher stages move from managing people to managing systems. A manager of managers must get results through other managers, coordinate across teams, and build culture and processes that work without their constant presence. At senior levels, strategy, organisational design, resource allocation, and alignment with the wider business matter more, while distance from daily technical detail grows.",
+        "The publisher presentation stresses that technology management is both a human and a technical discipline. A leader needs enough technical closeness for sound judgement, but not so much immersion in detail that the team cannot grow or decide. Managing oneself and recognising the common pitfalls of each stage are part of the same journey.",
+        "Our editorial take, separate from the author's claims, is that the stage view normalises the difficulty of transitions: confusion at a new level may signal a new job, not personal failure. Real organisations vary, and titles can run ahead of or behind actual responsibility, so the stages work best as a map for better questions rather than a ladder everyone must climb to the top."
+      ],
+      "takeaways": [
+        "Each stage of technical management is a new job, not a larger version of the last.",
+        "Managing a team means producing results through other people's growth and work.",
+        "Managing managers requires systems, culture, and cross-team coordination.",
+        "Technical judgement matters, but leaders must not crowd out their teams' decisions."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این نوشته خلاصه‌ای اصیل و کوتاه است که بر اساس معرفی ناشر از کتاب The Manager's Path تنظیم شده و ادعای خوانش کامل متن را ندارد. کتاب مسیر شغلی مدیریت فنی را مرحله‌به‌مرحله دنبال می‌کند؛ از مهندسی که دیگران را راهنمایی می‌کند تا راهبر فنی، مدیر یک تیم، مدیر مدیران و سرانجام رهبری در سطح سازمان. نکته مهم این ساختار آن است که هر مرحله، شغلی تازه با مهارت‌ها و دام‌های خاص خود است، نه فقط نسخه بزرگ‌تری از مرحله قبل.",
+        "در آغاز مسیر، راهنمایی همکاران و راهبری فنی، فرد را با اثرگذاری بدون اختیار رسمی روبه‌رو می‌کند؛ هماهنگی، تصمیم فنی و کمک به رشد دیگران مهم می‌شود، اما هنوز بخش بزرگی از ارزش فرد از کار مستقیم خودش می‌آید. با ورود به مدیریت تیم، مرکز ثقل عوض می‌شود: نتیجه از مسیر افراد دیگر ساخته می‌شود و گفت‌وگوی منظم، بازخورد، اولویت‌بندی و حمایت از رشد اعضا به کار اصلی تبدیل می‌شود.",
+        "در مرحله‌های بالاتر، مسئله از مدیریت افراد به مدیریت سیستم‌ها می‌رسد. مدیر مدیران باید از راه مدیران دیگر نتیجه بگیرد، میان تیم‌ها هماهنگی بسازد و فرهنگ و فرایندهایی شکل دهد که بدون حضور دائمی او هم کار کنند. در سطح‌های ارشدتر، تصمیم‌ها بیشتر به راهبرد، ساختار سازمان، تخصیص منابع و هم‌راستایی با جهت کلی کسب‌وکار مربوط می‌شوند و فاصله از جزئیات فنی روزمره بیشتر می‌شود.",
+        "معرفی ناشر بر دشواری خاص مدیریت در صنعت فناوری تأکید دارد، جایی که مدیریت هم‌زمان کاری انسانی و فنی است. رهبر فنی باید آن‌قدر به فناوری نزدیک بماند که قضاوت درستی داشته باشد، اما آن‌قدر در جزئیات غرق نشود که تیم از رشد و تصمیم‌گیری بازبماند. مدیریت خود، شناخت نقاط کور و پرهیز از دام‌های رایج هر مرحله نیز بخشی از همین مسیر معرفی شده است.",
+        "از زاویه کاربردی، این نگاه مرحله‌ای به خواننده کمک می‌کند پیش از پذیرفتن نقش بعدی بپرسد آن نقش دقیقاً چه می‌خواهد و چه چیزی را از او می‌گیرد. کسی که از ساختن مستقیم لذت می‌برد شاید در راهبری فنی بدرخشد، اما مدیریت افراد و سپس مدیریت مدیران، رضایت و معیار موفقیت دیگری دارد. شناخت این تفاوت، انتخاب مسیر را آگاهانه‌تر و گفت‌وگو درباره انتظارها را روشن‌تر می‌کند.",
+        "برداشت تحریریه ما، جدا از ادعای نویسنده، این است که ارزش این چارچوب در عادی‌سازی دشواری گذارهاست؛ سردرگمی در هر مرحله لزوماً نشانه ناتوانی نیست و می‌تواند نشانه ورود به شغلی تازه باشد. در عین حال، مسیر واقعی در هر سازمان یکسان نیست و عنوان‌ها گاهی از مسئولیت واقعی جلوتر یا عقب‌ترند. بهتر است این مراحل را نقشه‌ای برای پرسش‌های درست دانست، نه نردبانی که همه باید تا انتهای آن بالا بروند."
+      ],
+      "takeaways": [
+        "هر مرحله مدیریت فنی شغلی تازه است، نه فقط نسخه بزرگ‌تری از مرحله قبل.",
+        "با مدیریت تیم، نتیجه از مسیر رشد و عملکرد افراد دیگر ساخته می‌شود.",
+        "مدیر مدیران باید سیستم، فرهنگ و هماهنگی میان تیم‌ها را مدیریت کند.",
+        "رهبر فنی به قضاوت فنی نیاز دارد، اما نباید جای تصمیم‌گیری تیم را بگیرد.",
+        "این مراحل نقشه‌ای برای انتخاب آگاهانه‌اند، نه نردبانی اجباری برای همه."
+      ]
+    }
+  },
+  "How to Start Google": {
+    "ar": {
+      "paragraphs": [
+        "كُتب هذا النص حديثاً لمراهقين في الرابعة عشرة والخامسة عشرة، ويسأل كيف يستعد طالب اليوم لبناء شركة بحجم غوغل. جواب غراهام ليس تنبؤاً بالمستقبل، بل ثلاثة متطلبات: قدرة حقيقية في تقنية ما، وفكرة تستحق البناء، ومؤسسون مشاركون يُبنى معهم.",
+        "والفكرة الجامعة أن المتطلبات الثلاثة تنمو من العمل على مشاريع شخصية. فالمهارة تأتي من الممارسة على مشكلات حقيقية، واختيار التقنية يقوده الاهتمام الصادق لا توقعات السوق، لأن الاهتمام هو ما يُبقي الإنسان على الممارسة سنوات.",
+        "وينطبق المنطق نفسه على الأفكار والشركاء: الفكرة الجيدة تظهر لمن يعرف مجالاً بعمق فيرى ثغراته، والشريك المناسب يُكتشف في العمل المشترك حيث تُختبر القدرة والثقة عملياً.",
+        "وقراءتنا التحريرية أن النص ينقل التركيز من التخمين إلى الاستعداد: بدلاً من سؤال ما الشركة العملاقة المقبلة، يسأل كيف يصبح الإنسان قادراً على رؤيتها وبنائها حين تأتي الفرصة."
+      ],
+      "takeaways": [
+        "المهارة التقنية تُبنى بالمشاريع الحقيقية لا بالدراسة وحدها.",
+        "الاهتمام دليل أفضل لاختيار مجال الممارسة من توقعات السوق.",
+        "الأفكار تخرج من العمق في مجال ورؤية ثغراته عن قرب.",
+        "المؤسس المشارك يُعرف في العمل المشترك حيث تُختبر الثقة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "Written as a talk for fourteen- and fifteen-year-olds, this essay asks how a student today could prepare to build a company on the scale of Google. Graham's answer is not a forecast. He names three requirements: real ability in some technology, an idea worth building, and cofounders to build it with.",
+        "The unifying claim is that all three grow out of working on your own projects. Skill comes from practice on real problems, and the choice of technology is better driven by genuine interest than by predictions about which field will matter most, because interest is what sustains years of practice.",
+        "Ideas and cofounders follow the same logic. A good idea tends to appear to someone who knows a field deeply enough to see its gaps, and suitable partners are usually discovered through shared work, where ability and trust are tested in practice rather than on paper.",
+        "Our editorial reading is that the essay shifts attention from guessing to readiness. Instead of asking what the next giant company will be, it asks how to become the kind of person who could recognize and build it when the opportunity arrives, a patient, long-horizon view that applies well beyond its teenage audience."
+      ],
+      "takeaways": [
+        "Technical skill is built through real projects, not coursework alone.",
+        "Interest is a better guide to what to practice than market predictions.",
+        "Ideas emerge from depth in a field and seeing its gaps up close.",
+        "Cofounders are found through shared work, where trust is tested."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این متن در اصل سخنرانی برای نوجوانان چهارده و پانزده‌ساله است و پرسش آن ساده اما بلندپروازانه است: کسی که امروز دانش‌آموز است، چطور خود را برای ساختن شرکتی در مقیاس گوگل آماده کند؟ پاسخ گراهام نسخه‌ای برای پیش‌بینی آینده نیست؛ او سه نیاز را کنار هم می‌گذارد: توانایی واقعی در یک فناوری، ایده‌ای برای ساختن، و هم‌بنیان‌گذارانی که بتوان با آن‌ها کار کرد.",
+        "نکته محوری این است که هر سه نیاز از یک مسیر تغذیه می‌شوند: کار روی پروژه‌های خود آدم. مهارت با تمرین روی مسئله‌های واقعی ساخته می‌شود، نه فقط با گذراندن درس. انتخاب فناوری هم بهتر است از علاقه بیاید تا از پیش‌بینی اینکه کدام حوزه در آینده پول‌سازتر می‌شود، چون انگیزه درونی باعث می‌شود آدم سال‌ها پای تمرین بماند.",
+        "درباره ایده هم استدلال مشابهی مطرح می‌شود: ایده خوب معمولاً با نشستن و فکرکردن به ایده به دست نمی‌آید، بلکه وقتی دیده می‌شود که آدم در یک حوزه عمیق شده و کاستی‌ها و امکان‌های آن را از نزدیک می‌شناسد. به همین دلیل، ساختن چیزهای کوچک و حتی ظاهراً بی‌اهمیت می‌تواند زمین تمرین دیدن فرصت‌های بزرگ‌تر باشد.",
+        "هم‌بنیان‌گذار نیز در این نگاه از شبکه‌سازی رسمی بیرون نمی‌آید؛ آدم‌های مناسب معمولاً در جریان کار مشترک شناخته می‌شوند، جایی که توانایی، سلیقه و اعتماد در عمل آزموده می‌شود. پروژه‌های دانشجویی و همکاری‌های کوچک، در واقع آزمونی کم‌هزینه برای شراکت‌های آینده‌اند.",
+        "برداشت تحریریه ما این است که ارزش متن در جابه‌جا کردن تمرکز از حدس به آمادگی است: به جای پرسیدن اینکه شرکت بزرگ بعدی چیست، می‌پرسد چطور باید آدمی شد که وقتی فرصت رسید، توان دیدن و ساختن آن را داشته باشد. این نگاه برای بزرگسالان هم کاربرد دارد، هرچند مخاطب اصلی متن نوجوانان‌اند و مسیر پیشنهادی آن بلندمدت و صبورانه است."
+      ],
+      "takeaways": [
+        "مهارت فناورانه با پروژه واقعی ساخته می‌شود، نه فقط با آموزش رسمی.",
+        "علاقه شخصی معیار بهتری برای انتخاب حوزه تمرین است تا پیش‌بینی بازار آینده.",
+        "ایده‌ها از عمق‌گرفتن در یک حوزه و دیدن کاستی‌های آن بیرون می‌آیند.",
+        "هم‌بنیان‌گذار خوب در کار مشترک شناخته می‌شود، نه در جست‌وجوی رسمی.",
+        "تمرکز درست، آماده‌شدن برای فرصت است، نه حدس‌زدن شکل دقیق آن."
+      ]
+    }
+  },
+  "Venture Capitalists at Work": {
+    "ar": {
+      "paragraphs": [
+        "هذه الملاحظة تركيب مبني على تقديم الناشر والمعلومات الببليوغرافية، لا على قراءة كاملة للكتاب، لذا تصف إطاره العام كما يقدمه الناشر دون ادعاء تفاصيل كل مقابلة.",
+        "يجمع الكتاب مقابلات مع مستثمرين في رأس المال المخاطر وراء نجاحات معروفة في الشركات الناشئة، خاصة في الإنترنت والبرمجيات، إلى جانب رواد أعمال جمعوا تمويلاً مخاطراً وبنوا شركات ناجحة، فيحضر طرفا طاولة الاستثمار معاً.",
+        "ويطرح تقديم الناشر سؤالين: كيف يحدد المستثمرون الفرص الكبيرة، وكيف يساعدون في بناء تلك الشركات بعد الاستثمار. وبالنسبة إلى المؤسس، جمع التمويل اختيار شريك مالي أيضاً، لا مجرد أخذ مال.",
+        "وقراءتنا التحريرية أن مثل هذا الكتاب مرآة أكثر منه دليلاً عملياً: يُظهر للمؤسس كيف يرى الطرف الآخر الفريق والسوق والمخاطر، مع الحذر من اعتبار نجاحات الماضي دليلاً مباشراً لقرارات اليوم."
+      ],
+      "takeaways": [
+        "الكتاب يقابل مستثمرين مخاطرين ورواد أعمال ممولين معاً.",
+        "محوراه رصد الفرص الكبيرة والمساعدة في بناء الشركات.",
+        "جمع التمويل اختيار شريك، لا مجرد أخذ مال.",
+        "هذا التركيب يستند إلى تقديم الناشر لا إلى قراءة كاملة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This note is a synthesis based on the publisher's introduction and bibliographic information, not on a full reading of the book, so it describes the work's overall frame as the publisher presents it rather than the detail of each interview.",
+        "The book collects interviews with venture capitalists behind well-known startup successes, particularly in internet and software investing, alongside entrepreneurs who raised venture money and built successful companies. Both sides of the investment table are therefore represented.",
+        "The publisher frames two questions: how investors identify outsized opportunities, and how they help build those companies after investing. For founders, that pairing matters because raising capital is also choosing a financial partner who will play a role in what gets built.",
+        "Our editorial reading is that such a collection works better as a mirror than as a manual. It can show founders how the other side of the table views team, market, and risk, while past successes should be read cautiously as guides to present decisions."
+      ],
+      "takeaways": [
+        "The book interviews both venture capitalists and funded entrepreneurs.",
+        "Its twin themes are spotting big opportunities and helping build companies.",
+        "Raising capital means choosing a partner, not just taking money.",
+        "This synthesis rests on the publisher's introduction, not a full reading."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این یادداشت سنتزی بر اساس معرفی ناشر و اطلاعات کتاب‌شناختی کتاب است، نه حاصل خوانش کامل آن؛ بنابراین درباره جزئیات هر گفت‌وگو ادعایی ندارد و فقط چارچوب کلی اثر را، آن‌طور که ناشر معرفی می‌کند، بازمی‌گوید.",
+        "کتاب مجموعه‌ای از گفت‌وگو با سرمایه‌گذاران خطرپذیری است که پشت برخی موفقیت‌های شناخته‌شده استارتاپی بوده‌اند، از جمله شرکت‌هایی در حوزه اینترنت و نرم‌افزار. در کنار سرمایه‌گذاران، صدای کارآفرینانی هم آمده که سرمایه خطرپذیر گرفته‌اند و شرکتشان به موفقیت رسیده است؛ یعنی کتاب هر دو سوی میز سرمایه‌گذاری را نشان می‌دهد.",
+        "محور معرفی ناشر دو پرسش است: سرمایه‌گذاران چطور فرصت‌های بزرگ را شناسایی می‌کنند و بعد از سرمایه‌گذاری چطور به ساخته‌شدن آن شرکت‌ها کمک می‌کنند. همین دوگانه برای بنیان‌گذار مهم است، چون جذب سرمایه فقط گرفتن پول نیست؛ انتخاب شریک مالی‌ای است که در مسیر ساخت شرکت نقش خواهد داشت.",
+        "از نظر قالب، کتاب در سنت مجموعه گفت‌وگوهای حرفه‌ای ناشر قرار می‌گیرد و ارزش آن در تجربه دست‌اول آدم‌هایی است که تصمیم‌های سرمایه‌گذاری گرفته‌اند، نه در یک نظریه واحد. خواننده باید انتظار دیدگاه‌های متفاوت و گاه ناسازگار داشته باشد، چون هر سرمایه‌گذار از تجربه و سبک خودش حرف می‌زند.",
+        "برداشت تحریریه ما این است که چنین کتابی برای بنیان‌گذار بیشتر نقش آینه دارد تا دستورالعمل: کمک می‌کند بفهمد طرف مقابل میز چطور به تیم، بازار و ریسک نگاه می‌کند و بعد از امضای قرارداد چه انتظاری از رابطه دارد. اما تجربه‌های گذشته، به‌ویژه موفقیت‌های بزرگ، همیشه راهنمای قابل‌اعتمادی برای تصمیم امروز نیستند و باید با احتیاط خوانده شوند."
+      ],
+      "takeaways": [
+        "کتاب گفت‌وگوهایی با سرمایه‌گذاران خطرپذیر و کارآفرینان سرمایه‌گرفته است.",
+        "دو محور آن شناسایی فرصت‌های بزرگ و کمک به ساخت شرکت پس از سرمایه‌گذاری است.",
+        "جذب سرمایه انتخاب شریک مالی است، نه فقط تأمین پول.",
+        "این سنتز بر معرفی ناشر تکیه دارد و خوانش کامل کتاب نیست."
+      ]
+    }
+  },
+  "Rework": {
+    "ar": {
+      "paragraphs": [
+        "هذه الملاحظة تركيب مبني على تقديم الناشر والمعلومات الببليوغرافية، لا على قراءة كاملة للكتاب، لذا تعرض إطاره العام كما يصفه الناشر دون ادعاء تفاصيل فصوله.",
+        "يكتب جيسون فريد وديفيد هاينماير هانسون من تجربتهما في شركة البرمجيات الخاصة بيسكامب، المعروفة سابقاً باسم 37signals. ويقدم الناشر الكتاب طريقاً أفضل وأسرع وأسهل في الأعمال، بلغة مباشرة ومقاربة ترى الأسهل أفضل.",
+        "وتبرز في هذا التقديم مواقف مخالفة للمألوف: الخطط الطويلة قد تضر، والمستثمرون الخارجيون ليسوا ضروريين دائماً، والانشغال بالمنافسين قد يضلل، مع وعد بإنتاجية وظهور دون إنفاق ثقيل.",
+        "وقراءتنا التحريرية أن قيمة الكتاب في مساءلة المسلمات: كل عادة شائعة في الأعمال، من التخطيط المفصل إلى جمع التمويل، يجب أن تبرر نفسها أو تُحذف، مع أن البساطة نفسها خيار استراتيجي له كلفته ويجب اختباره بحسب السوق ونموذج الإيرادات."
+      ],
+      "takeaways": [
+        "يدعو الكتاب إلى طريقة أبسط وأخف لبناء الأعمال.",
+        "يسائل الخطط الطويلة ورأس المال الخارجي وهوس المنافسين.",
+        "موقفه نابع من تجربة شركة برمجيات خاصة صغيرة.",
+        "هذا التركيب يستند إلى تقديم الناشر لا إلى قراءة كاملة."
+      ]
+    },
+    "en": {
+      "paragraphs": [
+        "This note is a synthesis based on the publisher's introduction and bibliographic information, not on a full reading of the book, so it presents the work's overall frame as the publisher describes it without claiming chapter-level detail.",
+        "Jason Fried and David Heinemeier Hansson write from their experience at Basecamp, formerly 37signals, a privately held software company. The publisher presents the book as a better, faster, and easier path in business, written in straightforward language with an easy-is-better approach.",
+        "Several contrarian positions stand out in that introduction: long-term plans can do harm, outside investors are not always necessary, and fixating on competitors can mislead. Greater productivity and visibility without heavy spending are also among the book's promises.",
+        "Our editorial reading is that the book's value lies in challenging defaults: every common business habit, from elaborate planning to fundraising, should justify itself or be dropped. Simplicity is itself a strategic choice with its own costs, though, and readers should test it against their own market and revenue model."
+      ],
+      "takeaways": [
+        "The book argues for a simpler, leaner way to build a business.",
+        "It questions long-term plans, outside capital, and competitor obsession.",
+        "Its stance grows out of a small, private software company.",
+        "This synthesis rests on the publisher's introduction, not a full reading."
+      ]
+    },
+    "fa": {
+      "paragraphs": [
+        "این یادداشت سنتزی بر اساس معرفی ناشر و اطلاعات کتاب‌شناختی است، نه حاصل خوانش کامل کتاب؛ پس چارچوب کلی اثر را آن‌طور که ناشر معرفی می‌کند بازمی‌گوید و درباره فصل‌های آن ادعای جزئی ندارد.",
+        "نویسندگان کتاب، جیسون فرید و دیوید هاینمایر هانسون، از بنیان‌گذاران و مدیران شرکت نرم‌افزاری بیس‌کمپ‌اند که پیش‌تر با نام ۳۷سیگنالز شناخته می‌شد. معرفی ناشر کتاب را راهی بهتر، سریع‌تر و ساده‌تر برای موفقیت در کسب‌وکار توصیف می‌کند و بر زبان سرراست و رویکرد آسان‌تر-بهتر است آن تأکید دارد.",
+        "در معرفی ناشر چند موضع خلاف عادت برجسته شده است: برنامه‌های بلندمدت می‌توانند زیان‌بار باشند، گرفتن سرمایه بیرونی همیشه لازم نیست، و وسواس نسبت به رقیب می‌تواند گمراه‌کننده باشد. همچنین بهره‌وری بیشتر و دیده‌شدن بدون هزینه‌های سنگین از وعده‌های کتاب شمرده شده است.",
+        "این موضع‌ها را باید در بستر شرکت خود نویسندگان فهمید: یک شرکت نرم‌افزاری خصوصی و سودمحور که با تیمی نسبتاً کوچک و محصول‌های محدود رشد کرده است. نسخه‌ای که برای چنین شرکتی کار می‌کند، لزوماً برای کسب‌وکارهای سرمایه‌بر یا بازارهای به‌شدت رقابتی همان نتیجه را نمی‌دهد.",
+        "برداشت تحریریه ما این است که ارزش اصلی چنین کتابی در به چالش کشیدن پیش‌فرض‌هاست: هر عادت رایج کسب‌وکار، از برنامه مفصل تا جذب سرمایه، باید دلیل خودش را داشته باشد وگرنه حذف شود. اما سادگی هم خودش یک انتخاب راهبردی است با هزینه‌های خاص، نه راه‌حلی همگانی؛ خواننده باید آن را با شرایط بازار و مدل درآمدی خودش بسنجد."
+      ],
+      "takeaways": [
+        "کتاب رویکردی ساده‌تر و کم‌هزینه‌تر به ساختن کسب‌وکار پیشنهاد می‌کند.",
+        "معرفی ناشر برنامه‌های بلندمدت، سرمایه بیرونی و وسواس رقابتی را به پرسش می‌گیرد.",
+        "موضع‌های کتاب از تجربه یک شرکت نرم‌افزاری خصوصی و کوچک می‌آید.",
+        "این سنتز بر معرفی ناشر تکیه دارد و خوانش کامل کتاب نیست."
       ]
     }
   },

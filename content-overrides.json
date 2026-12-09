@@ -4212,6 +4212,62 @@
         "articleSlug": "build",
         "publishAt": "2027-01-06T06:00:00+03:30",
         "status": "scheduled"
+      },
+      {
+        "id": "2027-01-07-site-the-innovators-dilemma-why-good-management-can-miss-disruption",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-innovators-dilemma-why-good-management-can-miss-disruption",
+        "publishAt": "2027-01-07T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-08-site-escaping-the-build-trap-from-shipping-features-to-creating-value",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "escaping-the-build-trap-from-shipping-features-to-creating-value",
+        "publishAt": "2027-01-08T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-09-site-obviously-awesome-and-the-discipline-of-positioning",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "obviously-awesome-and-the-discipline-of-positioning",
+        "publishAt": "2027-01-09T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-10-site-the-managers-path-and-growing-into-technical-leadership",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-managers-path-and-growing-into-technical-leadership",
+        "publishAt": "2027-01-10T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-11-site-how-to-start-google",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "how-to-start-google",
+        "publishAt": "2027-01-11T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-12-site-venture-capitalists-at-work",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "venture-capitalists-at-work",
+        "publishAt": "2027-01-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-01-13-site-rework",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "rework",
+        "publishAt": "2027-01-13T06:00:00+03:30",
+        "status": "scheduled"
       }
     ],
     "history": []
