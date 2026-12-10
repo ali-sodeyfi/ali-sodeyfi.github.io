@@ -94,7 +94,7 @@ export const serviceWorkerRegistration = `<script>
       }
     </script>`;
 
-// Measurement/newsletter tooling. site-config.js ships empty, so these
-// scripts send nothing until a real Worker endpoint is configured.
+// Measurement/newsletter tooling. GA4 is configured in site-config.js;
+// first-party analytics/newsletter stay off until a Worker endpoint is set.
 export const siteToolsScripts = `<script defer src="/site-config.js"></script>
     <script defer src="/js/site-tools.js"></script>`;

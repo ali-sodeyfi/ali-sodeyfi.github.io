@@ -35,7 +35,7 @@ function request(path, { method = "POST", body, origin = ORIGIN, headers = {} } 
   });
 }
 
-test("site config ships empty and site tools send nothing by default", async () => {
+test("site config has the real GA4 id and first-party tools stay off by default", async () => {
   const [config, tools, homepage, article] = await Promise.all([
     readSiteFile("site-config.js"),
     readSiteFile("js/site-tools.js"),
@@ -44,8 +44,7 @@ test("site config ships empty and site tools send nothing by default", async () 
   ]);
   assert.match(config, /apiBase:\s*""/);
   assert.match(config, /analyticsEndpoint:\s*""/);
-  assert.match(config, /ga4MeasurementId:\s*""/);
-  assert.ok(!/G-[A-Z0-9]{6,}/.test(config), "no fabricated GA4 id");
+  assert.match(config, /ga4MeasurementId:\s*"G-N3RPCS3SR4"/);
   assert.match(tools, /if \(!analyticsEndpoint \|\| privacySignalEnabled\(\)\) return;/);
   assert.match(tools, /doNotTrack/);
   assert.match(tools, /globalPrivacyControl/);

@@ -9,5 +9,5 @@ window.SITE_CONFIG = {
   // Optional explicit first-party analytics endpoint. Overrides apiBase.
   analyticsEndpoint: "",
   // Optional GA4 Measurement ID from Ali's Google account.
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-N3RPCS3SR4",
 };

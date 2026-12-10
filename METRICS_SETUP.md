@@ -2,20 +2,21 @@
 
 # راه‌اندازی سنجش و خبرنامه alisodeyfi.ir
 
-کد آماده است، اما تا وقتی Worker روی حساب Cloudflare علی deploy و نشانی آن در
-`site-config.js` ثبت نشود، هیچ داده آماری ارسال و هیچ ایمیلی ذخیره نمی‌شود.
+Google Analytics فعال است. اما تا وقتی Worker روی حساب Cloudflare علی deploy و نشانی آن در
+`site-config.js` ثبت نشود، آمار first-party ارسال و هیچ ایمیلی ذخیره نمی‌شود.
 
 ## چه چیزی ساخته شده است
 
 - `site-config.js`: تنظیم عمومی `apiBase`، `analyticsEndpoint` و
-  `ga4MeasurementId`؛ هر سه در حالت فعلی خالی‌اند و هیچ شناسه جعلی وجود ندارد.
+  `ga4MeasurementId`؛ شناسه واقعی GA4 ثبت شده و `apiBase` و
+  `analyticsEndpoint` هنوز خالی‌اند.
 - `js/site-tools.js`: روی صفحه اصلی، مقاله‌ها، موضوع‌ها، پروفایل نویسندگان،
   صفحه اعتبار تصاویر، 404 و آفلاین بارگذاری می‌شود. فقط وقتی endpoint تنظیم
   شده باشد بازدید، مسیر صفحه، دامنه ارجاع‌دهنده، زبان و برگشتی بودن را با
   شناسه تصادفی ناشناس محلی می‌فرستد. IP، User-Agent و اثر انگشت جمع نمی‌شود و
   سیگنال Do Not Track / Global Privacy Control محترم شمرده می‌شود.
-- اگر `ga4MeasurementId` معتبر در config گذاشته شود، gtag با `anonymize_ip`
-  فعال می‌شود؛ در غیر این صورت هیچ درخواست Google Analytics ارسال نمی‌شود.
+- شناسه واقعی `G-N3RPCS3SR4` در config ثبت شده و gtag با `anonymize_ip`
+  فعال است.
 - Worker موجود سه endpoint تازه دارد:
   - `POST /analytics/event`
   - `POST /newsletter/subscribe`
