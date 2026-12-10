@@ -1,6 +1,6 @@
 import { execFileSync } from "node:child_process";
 
-const pagePaths = ["index.html", "en/index.html", "ar/index.html", "articles", "topics"];
+const pagePaths = ["index.html", "en/index.html", "ar/index.html", "articles", "topics", "authors"];
 
 export function validateSitemapDate(value) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value) ||

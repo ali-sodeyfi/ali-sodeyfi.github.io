@@ -180,6 +180,15 @@ test("structured data parses and carries the required fields per page type", asy
       assert.equal(collection.inLanguage, page.lang, page.path);
       assert.ok(collection.mainEntity?.itemListElement?.length > 0, page.path);
       assert.ok(graph.some((data) => data["@type"] === "BreadcrumbList"), page.path);
+    } else if (page.path.startsWith("authors/")) {
+      const types = page.structuredData.map((data) => data["@type"]);
+      assert.ok(types.includes("ProfilePage"), page.path);
+      assert.ok(types.includes("Person") || types.includes("Organization"), page.path);
+      assert.ok(types.includes("WebSite"), page.path);
+      const profile = page.structuredData.find((data) => data["@type"] === "ProfilePage");
+      assert.equal(profile.url, page.canonical, page.path);
+      assert.equal(profile.inLanguage, page.lang, page.path);
+      assert.ok(profile.mainEntity?.name, page.path);
     } else {
       const types = page.structuredData.map((data) => data["@type"]);
       assert.ok(types.includes("Person") && types.includes("WebSite"), page.path);

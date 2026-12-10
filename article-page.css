@@ -513,3 +513,90 @@ html[dir="rtl"] .article-page-body .article-note {
     white-space: pre-wrap;
   }
 }
+
+/* Author profiles (2026-12-10): initials avatar + clickable byline. */
+.author-avatar {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--accent-strong);
+  color: var(--paper);
+  font-size: 0.9rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+.article-author-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  color: var(--accent-strong);
+  font-weight: 850;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.article-author-link:hover { color: var(--accent-blue-text, #2a5f8a); }
+.article-author-link:focus-visible,
+.author-profile-articles a:focus-visible,
+.author-profile-back a:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 3px;
+}
+.article-page-meta .article-author-link + span::before {
+  content: "/";
+  margin-inline-end: 0.8rem;
+  color: var(--accent-warm-text, #96401d);
+}
+.author-profile-head {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+}
+.author-avatar-large {
+  width: 5.5rem;
+  height: 5.5rem;
+  font-size: 1.7rem;
+}
+.author-profile-head h1 {
+  margin: 0.2rem 0;
+  font-size: clamp(1.9rem, 5vw, 3.2rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.author-profile-count { margin: 0; color: var(--muted); }
+.author-profile-bio {
+  max-width: 720px;
+  margin: 1.6rem 0 0;
+  font-size: 1.05rem;
+  line-height: 2;
+}
+.author-profile-articles { margin-top: 2.4rem; }
+.author-profile-articles h2 { font-size: 1.25rem; }
+.author-profile-articles ul { margin: 0; padding: 0; list-style: none; }
+.author-profile-articles li { padding-block: 0.9rem; }
+.author-profile-articles li + li { border-block-start: 1px solid rgba(17, 38, 45, 0.1); }
+.author-profile-articles a {
+  display: inline-block;
+  padding-block: 0.35rem;
+  color: var(--accent-strong);
+  font-weight: 800;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.author-profile-articles p { margin: 0.25rem 0; color: var(--muted); line-height: 1.9; }
+.author-profile-articles small { color: var(--muted); }
+.author-profile-back { margin-top: 2rem; }
+.author-profile-back a { color: var(--accent-strong); font-weight: 850; }
+@media (max-width: 640px) {
+  .article-page-meta .article-author-link + span::before { display: none; }
+  .author-avatar-large { width: 4.25rem; height: 4.25rem; font-size: 1.35rem; }
+}
+@media print {
+  .author-profile-back { display: none !important; }
+}

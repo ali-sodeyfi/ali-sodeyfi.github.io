@@ -1,5 +1,6 @@
 // Index outputs: sitemap.xml, per-topic listing pages and RSS feeds.
 import { siteUrl, stylesheetVersion } from "./config.mjs";
+import { collectAuthors, getAuthorUrl } from "./authors.mjs";
 import {
   escapeHtml,
   escapeJsonLd,
@@ -37,6 +38,10 @@ export function buildSitemap(data, dates) {
     if (isFutureScheduled(data, article)) return;
     const slug = data.getArticleSlug(article);
     addEntry((language) => getArticleUrl(slug, language));
+  });
+  collectAuthors(data).forEach((author) => {
+    if (!author.published.length) return;
+    addEntry((language) => getAuthorUrl(author.name, language));
   });
 
   const body = entries

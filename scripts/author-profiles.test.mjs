@@ -1,0 +1,91 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import {
+  languages,
+  readSiteFile,
+  readSiteJson,
+  slugifyArticleTitle,
+} from "./test-helpers.mjs";
+import { getAuthorSlug } from "./generator/authors.mjs";
+
+// Guard test for author profiles (2026-12-10): every catalog author has a
+// trilingual profile, article bylines link to it with an initials avatar,
+// profiles list only published articles, and profiles without a published
+// article stay noindex and out of the sitemap.
+
+async function fixtures() {
+  const [catalog, overrides, sitemap] = await Promise.all([
+    readSiteJson("data/article-catalog.json"),
+    readSiteJson("content-overrides.json"),
+    readSiteFile("sitemap.xml"),
+  ]);
+  const now = Date.now();
+  const futureSlugs = new Set(
+    overrides.publishing.queue
+      .filter((item) => item.channel === "site" && item.status === "scheduled"
+        && Date.parse(item.publishAt) > now)
+      .map((item) => item.articleSlug),
+  );
+  const authors = new Map();
+  for (const article of catalog) {
+    const slug = getAuthorSlug(article.author);
+    if (!authors.has(slug)) authors.set(slug, { name: article.author, slug, published: [], future: [] });
+    const entry = authors.get(slug);
+    (futureSlugs.has(slugifyArticleTitle(article.title)) ? entry.future : entry.published).push(article);
+  }
+  return { catalog, sitemap, futureSlugs, authors: [...authors.values()] };
+}
+
+test("every author has a trilingual profile with avatar, bio and article list", async () => {
+  const { authors, sitemap } = await fixtures();
+  assert.ok(authors.length > 100, `only ${authors.length} authors`);
+  for (const author of authors) {
+    for (const language of languages) {
+      const html = await readSiteFile(`authors/${author.slug}/${language}/index.html`);
+      assert.ok(html.includes('class="author-avatar author-avatar-large"'), `${author.slug}/${language} avatar`);
+      assert.ok(html.includes(author.name.replace(/&/g, "&amp;")), `${author.slug}/${language} name`);
+      assert.ok(html.includes('class="author-profile-bio"'), `${author.slug}/${language} bio`);
+      assert.ok(html.includes('"@type":"ProfilePage"'), `${author.slug}/${language} ProfilePage`);
+      assert.ok(
+        html.includes(`<link rel="canonical" href="https://alisodeyfi.ir/authors/${author.slug}/${language}/" />`),
+        `${author.slug}/${language} canonical`,
+      );
+      for (const article of author.published) {
+        assert.ok(
+          html.includes(`/articles/${slugifyArticleTitle(article.title)}/${language}/`),
+          `${author.slug}/${language} missing published ${article.title}`,
+        );
+      }
+      for (const article of author.future) {
+        assert.ok(
+          !html.includes(`/articles/${slugifyArticleTitle(article.title)}/`),
+          `${author.slug}/${language} leaks future ${article.title}`,
+        );
+      }
+      const inSitemap = sitemap.includes(`https://alisodeyfi.ir/authors/${author.slug}/${language}/`);
+      if (author.published.length) {
+        assert.ok(inSitemap, `${author.slug}/${language} should be in sitemap`);
+        assert.ok(!html.includes("noindex"), `${author.slug}/${language} should be indexable`);
+      } else {
+        assert.ok(!inSitemap, `${author.slug}/${language} must stay out of sitemap`);
+        assert.ok(html.includes("noindex, nofollow"), `${author.slug}/${language} must be noindex`);
+      }
+    }
+  }
+});
+
+test("article bylines link avatar and author name to the profile", async () => {
+  const { catalog } = await fixtures();
+  for (const article of catalog) {
+    const slug = slugifyArticleTitle(article.title);
+    const authorSlug = getAuthorSlug(article.author);
+    for (const language of languages) {
+      const html = await readSiteFile(`articles/${slug}/${language}/index.html`);
+      assert.ok(
+        html.includes(`class="article-author-link" href="/authors/${authorSlug}/${language}/"`),
+        `${slug}/${language} author link`,
+      );
+      assert.ok(html.includes('class="author-avatar"'), `${slug}/${language} avatar`);
+    }
+  }
+});

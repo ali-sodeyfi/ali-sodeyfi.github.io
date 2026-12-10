@@ -15,7 +15,7 @@ content-overrides.json ────┼─► scripts/generate-article-pages.mjs
 js/*.js (runtime source) ──┤        │
 index.html (fa template) ──┘        ▼
                     index.html · en/ · ar/ · articles/<slug>/<lang>/
-                    topics/<category>/<lang>/ · sitemap.xml · feed.xml ×3
+                    topics/<category>/<lang>/ · authors/<slug>/<lang>/ · sitemap.xml · feed.xml ×3
 
 Browser: homepage loads js/00…09 (defer, in order), fetches
 data/article-catalog.json at startup and data/article-essays.json lazily
@@ -147,6 +147,7 @@ The entry point is a thin wiring layer; rendering lives in modules:
 | `scripts/generator/homepage.mjs` | Localized homepages and static archive cards |
 | `scripts/generator/article-page.mjs` | Full trilingual article document, related links, feedback |
 | `scripts/generator/indexes.mjs` | `sitemap.xml`, topic pages, RSS feeds |
+| `scripts/generator/authors.mjs` | Trilingual author profiles (`authors/<slug>/<lang>/`), initials avatars, bios; profiles without a published article stay noindex and out of the sitemap |
 
 Supporting scripts: `scripts/sitemap-dates.mjs` (Git-based `lastmod`),
 `scripts/related-articles.mjs` (curated reading groups),
@@ -212,7 +213,7 @@ Node's built-in test runner; shared setup lives in
 node --test scripts/*.test.mjs
 ```
 
-As of 2026-12-09 the suite is 146 tests in 33 files (snapshot kept in
+As of 2026-12-09 the suite is 148 tests in 34 files (snapshot kept in
 sync by `scripts/docs-audit.test.mjs`). Coverage includes:
 catalog/essay completeness and content quality, categories, archive
 search and runtime behavior (filtering, reader fallback/escaping, essay

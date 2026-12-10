@@ -16,6 +16,7 @@ import {
   pwaHeadLinks,
   serviceWorkerRegistration,
 } from "./helpers.mjs";
+import { getAuthorInitials, getAuthorPath, getAuthorUrl } from "./authors.mjs";
 
 function getEssay(data, article, language) {
   const essay =
@@ -359,7 +360,10 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
           </div>
           <p class="article-page-summary">${escapeHtml(description)}</p>
           <div class="article-page-meta">
-            <span>${escapeHtml(article.author)}</span>
+            <a class="article-author-link" href="${getAuthorPath(article.author, language)}" aria-label="${escapeHtml({ fa: `پروفایل ${article.author}`, en: `${article.author} profile`, ar: `ملف ${article.author}` }[language])}">
+              <span class="author-avatar" aria-hidden="true">${escapeHtml(getAuthorInitials(article.author))}</span>
+              <span dir="ltr">${escapeHtml(article.author)}</span>
+            </a>
             <span>${escapeHtml(article.source)}</span>
             <span>${escapeHtml(article.year)}</span>
           </div>

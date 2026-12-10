@@ -14,6 +14,7 @@ import { injectStaticArticleLinks, renderLocalizedHomepage } from "./generator/h
 import { getSiteData } from "./generator/site-data.mjs";
 import { getPageHtml } from "./generator/article-page.mjs";
 import { buildFeed, buildSitemap, getTopicPageHtml } from "./generator/indexes.mjs";
+import { collectAuthors, getAuthorPageHtml } from "./generator/authors.mjs";
 
 const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const scriptPath = join(siteRoot, "js");
@@ -76,12 +77,25 @@ async function main() {
     }
   }
 
+  const authors = collectAuthors(data);
+  for (const author of authors) {
+    for (const language of ["fa", "en", "ar"]) {
+      const directory = join(siteRoot, "authors", author.slug, language);
+      await mkdir(directory, { recursive: true });
+      await writeFile(
+        join(directory, "index.html"),
+        cleanTrailingWhitespace(getAuthorPageHtml(data, author, language)),
+        "utf8",
+      );
+    }
+  }
+
   await writeFile(sitemapPath, buildSitemap(data, getSitemapDates(siteRoot, buildDate)), "utf8");
   for (const language of ["fa", "en", "ar"]) {
     const feedPath = language === "fa" ? join(siteRoot, "feed.xml") : join(siteRoot, language, "feed.xml");
     await writeFile(feedPath, buildFeed(data, language, buildDate), "utf8");
   }
-  console.log(`Generated ${data.articleCatalog.length * 3} article pages and sitemap.xml.`);
+  console.log(`Generated ${data.articleCatalog.length * 3} article pages, ${authors.length * 3} author pages and sitemap.xml.`);
 }
 
 main().catch((error) => {
