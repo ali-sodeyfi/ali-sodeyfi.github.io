@@ -50,7 +50,7 @@ async function intrinsicSize(path) {
 function resolveFromPage(page, url) {
   const clean = url.split("?")[0];
   assert.ok(!/^https?:\/\//.test(clean), `${page}: external image ${url}`);
-  const base = page.includes("/") ? page.slice(0, page.lastIndexOf("/") + 1) : "";
+  const base = clean.startsWith("/") ? "" : page.includes("/") ? page.slice(0, page.lastIndexOf("/") + 1) : "";
   const parts = (base + clean).split("/");
   const resolved = [];
   for (const part of parts) {

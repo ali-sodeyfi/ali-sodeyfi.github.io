@@ -16,7 +16,7 @@ import {
   pwaHeadLinks,
   serviceWorkerRegistration,
 } from "./helpers.mjs";
-import { getAuthorPath, getAuthorUrl, renderAuthorAvatar } from "./authors.mjs";
+import { getAuthorPath, getAuthorUrl, getImageCreditsPath, imageCreditsLabels, renderAuthorAvatar } from "./authors.mjs";
 
 function getEssay(data, article, language) {
   const essay =
@@ -389,6 +389,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
     <footer class="article-page-footer">
       <a href="${getHomepagePath(language)}#articles">Ali Sodeyfi</a>
       <span>${escapeHtml(dictionary.footerText ?? getBrandSubtitle(language))}</span>
+      <a class="image-credits-link" href="${getImageCreditsPath(language)}">${imageCreditsLabels[language].title}</a>
     </footer>
 
     <script>

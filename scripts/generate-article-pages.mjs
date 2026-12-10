@@ -14,7 +14,8 @@ import { injectStaticArticleLinks, renderLocalizedHomepage } from "./generator/h
 import { getSiteData } from "./generator/site-data.mjs";
 import { getPageHtml } from "./generator/article-page.mjs";
 import { buildFeed, buildSitemap, getTopicPageHtml } from "./generator/indexes.mjs";
-import { collectAuthors, getAuthorPageHtml } from "./generator/authors.mjs";
+import { collectAuthors, getAuthorPageHtml, getImageCreditsPageHtml } from "./generator/authors.mjs";
+import { authorPhotos } from "./generator/author-photos.mjs";
 
 const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const scriptPath = join(siteRoot, "js");
@@ -43,6 +44,11 @@ async function main() {
   const buildDate = validateSitemapDate(process.env.SITEMAP_LASTMOD ?? new Date().toISOString().slice(0, 10));
 
   await writeFile(join(siteRoot, "styles.css"), await buildStyleBundle(siteRoot), "utf8");
+  await writeFile(
+    join(siteRoot, "data", "author-photos.json"),
+    `${JSON.stringify(Object.fromEntries(Object.entries(authorPhotos).map(([name, photo]) => [name, photo.file])), null, 1)}\n`,
+    "utf8",
+  );
   await mkdir(articleRoot, { recursive: true });
   await writeFile(homepagePath, injectStaticArticleLinks(homepageSource, data, "fa"), "utf8");
   for (const language of ["en", "ar"]) {
@@ -88,6 +94,12 @@ async function main() {
         "utf8",
       );
     }
+  }
+
+  for (const language of ["fa", "en", "ar"]) {
+    const directory = join(siteRoot, "image-credits", language);
+    await mkdir(directory, { recursive: true });
+    await writeFile(join(directory, "index.html"), cleanTrailingWhitespace(getImageCreditsPageHtml(language)), "utf8");
   }
 
   await writeFile(sitemapPath, buildSitemap(data, getSitemapDates(siteRoot, buildDate)), "utf8");

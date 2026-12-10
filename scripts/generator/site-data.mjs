@@ -2,6 +2,7 @@
 // with a minimal DOM stub, then exposing the pieces the generator needs.
 import vm from "node:vm";
 import { siteUrl } from "./config.mjs";
+import { authorPhotos } from "./author-photos.mjs";
 
 // Evaluates the runtime modules (minus the browser bootstrap) in a VM
 // sandbox with a minimal DOM stub. `trailer` runs inside the sandbox to
@@ -68,6 +69,7 @@ export function runRuntimeSource(source, scriptPath, trailer, extraContext = {})
 export function getSiteData(source, articleEssays, articleCatalog, scriptPath) {
   const trailer = `
 articleCatalog = globalThis.__injectedCatalog;
+authorPhotosByName = globalThis.__injectedAuthorPhotos;
 globalThis.__articlePageData = {
   articleCategories,
   defaultArticleEssay,
@@ -79,6 +81,7 @@ globalThis.__articlePageData = {
 `;
   const context = runRuntimeSource(source, scriptPath, trailer, {
     __injectedCatalog: articleCatalog,
+    __injectedAuthorPhotos: Object.fromEntries(Object.entries(authorPhotos).map(([name, photo]) => [name, photo.file])),
   });
   return { ...context.__articlePageData, articleEssays, articleCatalog };
 }

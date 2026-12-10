@@ -549,7 +549,7 @@ img.author-photo {
 .article-author-link:focus-visible,
 .author-profile-articles a:focus-visible,
 .author-profile-back a:focus-visible,
-.author-photo-credit a:focus-visible {
+.image-credits-list a:focus-visible {
   outline: 2px solid var(--accent-strong);
   outline-offset: 3px;
 }
@@ -631,13 +631,6 @@ img.author-avatar-large {
   font-size: 0.84rem;
   font-weight: 750;
 }
-.author-photo-credit {
-  margin: 0.9rem 0 0;
-  color: var(--muted);
-  font-size: 0.76rem;
-  line-height: 1.8;
-}
-.author-photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; }
 .author-profile-articles { margin-top: 2.6rem; }
 .author-profile-articles h2 { font-size: 1.3rem; margin-bottom: 0.4rem; }
 .author-profile-articles ul { margin: 0; padding: 0; list-style: none; }
@@ -676,3 +669,7 @@ img.author-avatar-large {
   .author-profile-back { display: none !important; }
   .author-profile-head, .author-profile-articles li { box-shadow: none; }
 }
+
+.image-credits-link { font-size: 0.78rem; opacity: 0.72; }
+.image-credits-list { line-height: 2; }
+.image-credits-list a { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; }

@@ -22,6 +22,28 @@ function normalizeSearchText(value) {
     .toLowerCase();
 }
 
+
+function getAuthorSlug(name) {
+  return String(name).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/['’]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "") || "author";
+}
+
+function getAuthorInitials(name) {
+  const words = String(name).replace(/&/g, " ").split(/\s+/)
+    .filter((word) => word && !/^(and|the|of)$/i.test(word));
+  if (!words.length) return "A";
+  return `${words[0][0]}${words.length > 1 ? words.at(-1)[0] : ""}`.toUpperCase();
+}
+
+function renderArticleAuthorLink(article, language) {
+  const photo = typeof authorPhotosByName !== "undefined" ? authorPhotosByName[article.author] : null;
+  const avatar = photo
+    ? `<img class="author-avatar author-photo" src="/assets/authors/${escapeHtml(photo)}" alt="" width="88" height="88" loading="lazy" decoding="async" />`
+    : `<span class="author-avatar" aria-hidden="true">${escapeHtml(getAuthorInitials(article.author))}</span>`;
+  return `<a class="article-card-author" href="/authors/${getAuthorSlug(article.author)}/${language}/">${avatar}<span dir="ltr">${escapeHtml(article.author)}</span></a>`;
+}
+
 function renderArticleArchiveCards(language) {
   const dictionary = getDictionary(language);
   return articleCatalog.map((article) => {
@@ -39,7 +61,7 @@ function renderArticleArchiveCards(language) {
               <p>${escapeHtml(summary)}</p>
             </div>
             <div class="article-card-footer">
-              <span class="article-source">${escapeHtml(getArticleCredit(article))}</span>
+              <span class="article-card-byline">${renderArticleAuthorLink(article, language)}<span class="article-source">${escapeHtml(article.source)} · ${escapeHtml(article.year)}</span></span>
               <div class="article-card-links">
                 <a class="article-card-action article-card-action-primary" href="${escapeHtml(pageUrl)}">${escapeHtml(dictionary.articleArchiveReadOnSiteLabel)}</a>
                 <a class="article-card-action article-card-action-secondary" href="${escapeHtml(article.url)}" target="_blank" rel="noreferrer">${escapeHtml(dictionary.articleReadLabel)}</a>
@@ -131,7 +153,7 @@ function renderArticles(language) {
       </div>
       <div class="article-meta-line">
         <p>
-          <span>${escapeHtml(getArticleCredit(dailyArticle))}</span>
+          ${renderArticleAuthorLink(dailyArticle, language)}
           <span>${escapeHtml(getTehranDate(language))}</span>
         </p>
         <div class="article-actions">

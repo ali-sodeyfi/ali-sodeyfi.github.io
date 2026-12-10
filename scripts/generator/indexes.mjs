@@ -1,6 +1,6 @@
 // Index outputs: sitemap.xml, per-topic listing pages and RSS feeds.
 import { siteUrl, stylesheetVersion } from "./config.mjs";
-import { collectAuthors, getAuthorUrl } from "./authors.mjs";
+import { collectAuthors, getAuthorPath, getAuthorUrl, renderAuthorAvatar } from "./authors.mjs";
 import {
   escapeHtml,
   escapeJsonLd,
@@ -114,7 +114,7 @@ export function getTopicPageHtml(data, category, language) {
     .map((article) => {
       const url = getArticleUrl(data.getArticleSlug(article), language);
       const summary = article.summary?.[language] ?? "";
-      return `      <li><a href="${escapeHtml(url)}">${escapeHtml(article.seoTitle?.[language] ?? article.title)}</a><p>${escapeHtml(summary)}</p></li>`;
+      return `      <li><a href="${escapeHtml(url)}">${escapeHtml(article.seoTitle?.[language] ?? article.title)}</a><p>${escapeHtml(summary)}</p><p class="topic-article-byline"><a class="article-card-author" href="${getAuthorPath(article.author, language)}">${renderAuthorAvatar(article.author, language)}<span dir="ltr">${escapeHtml(article.author)}</span></a></p></li>`;
     }).join("\n");
   const topicsLabel = { fa: "موضوع‌های دیگر", en: "Other topics", ar: "مواضيع أخرى" }[language];
   const languageLabel = { fa: "زبان", en: "Language", ar: "اللغة" }[language];

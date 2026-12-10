@@ -49,8 +49,10 @@ test("every author has a trilingual profile with avatar, bio and article list", 
       const photo = authorPhotos[author.name];
       if (photo) {
         assert.ok(html.includes(`class="author-avatar author-avatar-large author-photo" src="/assets/authors/${photo.file}"`), `${author.slug}/${language} photo`);
-        assert.ok(html.includes(photo.licence), `${author.slug}/${language} photo licence`);
-        assert.ok(html.includes(photo.source), `${author.slug}/${language} photo source`);
+        assert.ok(!html.includes(photo.licence), `${author.slug}/${language} no photo licence on profile`);
+        assert.ok(!html.includes(photo.credit), `${author.slug}/${language} no photo credit on profile`);
+        assert.ok(!html.includes(photo.source), `${author.slug}/${language} no photo source on profile`);
+        assert.ok(html.includes(`class="image-credits-link" href="/image-credits/${language}/"`), `${author.slug}/${language} footer image credits link`);
       } else {
         assert.ok(html.includes('class="author-avatar author-avatar-large"'), `${author.slug}/${language} avatar`);
       }
@@ -114,4 +116,32 @@ test("documented author photos exist locally with source and licence", async () 
     assert.ok(photo.file && photo.source && photo.licence && photo.credit, `${name} photo metadata`);
     await access(new URL(`../assets/authors/${photo.file}`, import.meta.url));
   }
+});
+
+test("photo credits live only on the separate image credits pages", async () => {
+  for (const language of languages) {
+    const html = await readSiteFile(`image-credits/${language}/index.html`);
+    for (const [name, photo] of Object.entries(authorPhotos)) {
+      assert.ok(html.includes(name.replace(/&/g, "&amp;")), `${language} credits ${name}`);
+      assert.ok(html.includes(photo.credit), `${language} credits credit ${name}`);
+      assert.ok(html.includes(photo.licence), `${language} credits licence ${name}`);
+      assert.ok(html.includes(photo.source), `${language} credits source ${name}`);
+    }
+  }
+});
+
+test("homepage, archive cards and topic pages link author avatar and name", async () => {
+  const { catalog, authors } = await fixtures();
+  const published = catalog.find((article) => article.author === "Sam Altman");
+  assert.ok(published, "Sam Altman article fixture");
+  for (const language of languages) {
+    const homepage = language === "fa" ? "index.html" : `${language}/index.html`;
+    const html = await readSiteFile(homepage);
+    assert.ok(html.includes(`class="article-card-author" href="/authors/sam-altman/${language}/"`), `${language} homepage author link`);
+    assert.ok(html.includes(`src="/assets/authors/${authorPhotos["Sam Altman"].file}"`), `${language} homepage author photo`);
+    assert.ok(!html.includes("Village Global"), `${language} homepage no photo credit`);
+  }
+  const topic = await readSiteFile("topics/building/fa/index.html");
+  assert.ok(topic.includes('class="article-card-author" href="/authors/sam-altman/fa/"'), "topic author link");
+  assert.ok(authors.length > 0);
 });

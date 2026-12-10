@@ -190,6 +190,9 @@ test("structured data parses and carries the required fields per page type", asy
       assert.equal(profile.url, page.canonical, page.path);
       assert.equal(profile.inLanguage, page.lang, page.path);
       assert.ok(profile.mainEntity?.name, page.path);
+    } else if (page.path.startsWith("image-credits/")) {
+      const types = page.structuredData.map((data) => data["@type"]);
+      assert.ok(types.includes("WebPage"), page.path);
     } else {
       const types = page.structuredData.map((data) => data["@type"]);
       assert.ok(types.includes("Person") && types.includes("WebSite"), page.path);

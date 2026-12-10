@@ -17,13 +17,21 @@ const siteScriptUrl = currentScriptUrl.includes("/js/")
   ? new URL("../", currentScriptUrl)
   : currentScriptUrl;
 let articleCatalog = [];
+let authorPhotosByName = {};
 
 async function loadArticleCatalog() {
   try {
-    const response = await fetch(new URL("data/article-catalog.json", siteScriptUrl));
+    const [response, photosResponse] = await Promise.all([
+      fetch(new URL("data/article-catalog.json", siteScriptUrl)),
+      fetch(new URL("data/author-photos.json", siteScriptUrl)).catch(() => null),
+    ]);
     if (!response.ok) return;
     const data = await response.json();
     if (Array.isArray(data)) articleCatalog = data;
+    if (photosResponse?.ok) {
+      const photos = await photosResponse.json();
+      if (photos && typeof photos === "object") authorPhotosByName = photos;
+    }
   } catch {
     // Static archive cards stay visible if the catalog file is unavailable.
   }

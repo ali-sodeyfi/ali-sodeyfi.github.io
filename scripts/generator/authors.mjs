@@ -237,11 +237,83 @@ export function getAuthorBio(data, author, language) {
   return `Works by ${author.name} are collected here with a focus on ${topics}; this page lists the summaries and notes from their writing published on Ali Sodeyfi's site.`;
 }
 
+export function getImageCreditsPath(language) {
+  return `/image-credits/${language}/`;
+}
+
+export function getImageCreditsUrl(language) {
+  return `${siteUrl}${getImageCreditsPath(language)}`;
+}
+
+export const imageCreditsLabels = {
+  fa: { title: "اعتبار تصاویر", intro: "منبع و مجوز عکس‌های نویسندگان سایت در این صفحه آمده است." },
+  en: { title: "Image credits", intro: "Sources and licences for author portraits used on this site." },
+  ar: { title: "اعتمادات الصور", intro: "مصادر وتراخيص صور الكتّاب المستخدمة في هذا الموقع." },
+};
+
+export function getImageCreditsPageHtml(language) {
+  const label = imageCreditsLabels[language];
+  const canonicalUrl = getImageCreditsUrl(language);
+  const title = `${label.title} | ${{ fa: "علی سدیفی", en: "Ali Sodeyfi", ar: "علي صديفي" }[language]}`;
+  const alternates = ["fa", "en", "ar", "x-default"]
+    .map((l) => `    <link rel="alternate" hreflang="${l}" href="${getImageCreditsUrl(l === "x-default" ? "fa" : l)}" />`)
+    .join("\n");
+  const items = Object.entries(authorPhotos)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([name, photo]) => `          <li><strong dir="ltr">${escapeHtml(name)}</strong> — <a href="${escapeHtml(photo.source)}" target="_blank" rel="noreferrer">${escapeHtml(photo.credit)}</a> · ${escapeHtml(photo.licence)}</li>`)
+    .join("\n");
+  return `<!doctype html>
+<html lang="${language}" dir="${getDirection(language)}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e7068" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="${escapeHtml(label.intro)}" />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="${canonicalUrl}" />
+${alternates}
+    <title>${escapeHtml(title)}</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    ${pwaHeadLinks}
+    <link rel="stylesheet" href="/styles.css?v=${stylesheetVersion}" />
+    <link rel="stylesheet" href="/article-page.css?v=${stylesheetVersion}" />
+    <script type="application/ld+json">${escapeJsonLd({ "@context": "https://schema.org", "@type": "WebPage", name: title, description: label.intro, url: canonicalUrl, inLanguage: language, isPartOf: { "@type": "WebSite", name: "Ali Sodeyfi", url: `${siteUrl}/` } })}</script>
+  </head>
+  <body class="article-page author-page">
+    <header class="article-page-header">
+      <a class="article-page-brand" href="${getHomepagePath(language)}" aria-label="Ali Sodeyfi">
+        <span class="article-page-brand-mark">AS</span>
+        <span><strong>Ali Sodeyfi</strong></span>
+      </a>
+      <nav class="article-page-languages" aria-label="${{ fa: "زبان", en: "Language", ar: "اللغة" }[language]}">
+        <a href="${getImageCreditsPath("fa")}" lang="fa" hreflang="fa">FA</a>
+        <a href="${getImageCreditsPath("en")}" lang="en" hreflang="en">EN</a>
+        <a href="${getImageCreditsPath("ar")}" lang="ar" hreflang="ar">AR</a>
+      </nav>
+    </header>
+    <main class="article-page-main">
+      <article class="article-page-card author-profile">
+        <h1>${escapeHtml(label.title)}</h1>
+        <p>${escapeHtml(label.intro)}</p>
+        <ul class="image-credits-list">
+${items}
+        </ul>
+      </article>
+    </main>
+    <footer class="article-page-footer">
+      <a href="${getHomepagePath(language)}#articles">Ali Sodeyfi</a>
+    </footer>
+    ${serviceWorkerRegistration}
+  </body>
+</html>
+`;
+}
+
 const labels = {
   fa: {
     articles: "مقاله‌های این نویسنده در سایت",
     topics: "موضوع‌ها",
-    photoCredit: "عکس",
     empty: "هنوز مقاله منتشرشده‌ای از این نویسنده در سایت نیست.",
     count: (n) => `${n.toLocaleString("fa-IR")} مقاله منتشرشده`,
     home: "بازگشت به همه مقاله‌ها",
@@ -250,7 +322,6 @@ const labels = {
   en: {
     articles: "Articles by this author on the site",
     topics: "Topics",
-    photoCredit: "Photo",
     empty: "No published articles by this author on the site yet.",
     count: (n) => `${n} published article${n === 1 ? "" : "s"}`,
     home: "Back to all articles",
@@ -259,7 +330,6 @@ const labels = {
   ar: {
     articles: "مقالات هذا الكاتب في الموقع",
     topics: "الموضوعات",
-    photoCredit: "الصورة",
     empty: "لا توجد بعد مقالات منشورة لهذا الكاتب في الموقع.",
     count: (n) => `${n.toLocaleString("ar-EG")} مقال منشور`,
     home: "العودة إلى كل المقالات",
@@ -406,7 +476,6 @@ ${structuredData.map((entry) => `    <script type="application/ld+json">${escape
               <span class="author-profile-count">${escapeHtml(label.count(author.published.length))}</span>
               ${topicLabels.length ? `<span class="author-profile-topics" aria-label="${escapeHtml(label.topics)}">${topicLabels.map((topic) => `<span>${escapeHtml(topic)}</span>`).join("")}</span>` : ""}
             </div>
-            ${photo ? `<p class="author-photo-credit">${escapeHtml(label.photoCredit)}: <a href="${escapeHtml(photo.source)}" target="_blank" rel="noreferrer">${escapeHtml(photo.credit)}</a> · ${escapeHtml(photo.licence)}</p>` : ""}
           </div>
         </div>
         <section class="author-profile-articles" aria-labelledby="author-articles-title">
@@ -419,6 +488,7 @@ ${structuredData.map((entry) => `    <script type="application/ld+json">${escape
     <footer class="article-page-footer">
       <a href="${getHomepagePath(language)}#articles">Ali Sodeyfi</a>
       <span>${{ fa: "یادداشت‌هایی درباره ساختن", en: "Notes on building", ar: "ملاحظات عن البناء" }[language]}</span>
+      <a class="image-credits-link" href="${getImageCreditsPath(language)}">${imageCreditsLabels[language].title}</a>
     </footer>
     ${serviceWorkerRegistration}
   </body>
