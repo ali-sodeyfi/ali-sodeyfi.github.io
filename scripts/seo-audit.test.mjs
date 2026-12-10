@@ -141,10 +141,11 @@ test("Open Graph and Twitter metadata agree with title, description and canonica
     assert.equal(page.og.url, page.canonical, page.path);
     assert.ok(page.og.type && page.og.site_name && page.og.locale, page.path);
     assert.match(page.og.image ?? "", /^https:\/\/alisodeyfi\.ir\/assets\//, page.path);
-    assert.equal(page.og["image:width"], "1200", page.path);
-    assert.equal(page.og["image:height"], "630", page.path);
+    const isAuthorPhoto = page.path.startsWith("authors/") && page.og.image.includes("/assets/authors/");
+    assert.equal(page.og["image:width"], isAuthorPhoto ? "480" : "1200", page.path);
+    assert.equal(page.og["image:height"], isAuthorPhoto ? "480" : "630", page.path);
     assert.ok(page.og["image:alt"], page.path);
-    assert.equal(page.twitter.card, "summary_large_image", page.path);
+    assert.equal(page.twitter.card, isAuthorPhoto ? "summary" : "summary_large_image", page.path);
     assert.equal(page.twitter.title, page.title, page.path);
     assert.equal(page.twitter.description, page.description, page.path);
     assert.equal(page.twitter.image, page.og.image, page.path);

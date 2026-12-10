@@ -147,7 +147,7 @@ The entry point is a thin wiring layer; rendering lives in modules:
 | `scripts/generator/homepage.mjs` | Localized homepages and static archive cards |
 | `scripts/generator/article-page.mjs` | Full trilingual article document, related links, feedback |
 | `scripts/generator/indexes.mjs` | `sitemap.xml`, topic pages, RSS feeds |
-| `scripts/generator/authors.mjs` | Trilingual author profiles (`authors/<slug>/<lang>/`), initials avatars, bios; profiles without a published article stay noindex and out of the sitemap |
+| `scripts/generator/authors.mjs` | Trilingual author profiles (`authors/<slug>/<lang>/`), licensed real portraits from `scripts/generator/author-photos.mjs` (local copies in `assets/authors/`, credit + licence on the profile) with initials-avatar fallback, bios; profiles without a published article stay noindex and out of the sitemap |
 
 Supporting scripts: `scripts/sitemap-dates.mjs` (Git-based `lastmod`),
 `scripts/related-articles.mjs` (curated reading groups),

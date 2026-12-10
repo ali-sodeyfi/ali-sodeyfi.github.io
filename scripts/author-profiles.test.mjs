@@ -7,11 +7,15 @@ import {
   slugifyArticleTitle,
 } from "./test-helpers.mjs";
 import { getAuthorSlug } from "./generator/authors.mjs";
+import { authorPhotos } from "./generator/author-photos.mjs";
+import { access } from "node:fs/promises";
 
 // Guard test for author profiles (2026-12-10): every catalog author has a
-// trilingual profile, article bylines link to it with an initials avatar,
-// profiles list only published articles, and profiles without a published
-// article stay noindex and out of the sitemap.
+// trilingual profile, article bylines link to it with a licensed real
+// portrait where documented in author-photos.mjs (initials avatar
+// otherwise), no "Author" kicker sits above the name, profiles list only
+// published articles, and profiles without a published article stay
+// noindex and out of the sitemap.
 
 async function fixtures() {
   const [catalog, overrides, sitemap] = await Promise.all([
@@ -42,7 +46,15 @@ test("every author has a trilingual profile with avatar, bio and article list", 
   for (const author of authors) {
     for (const language of languages) {
       const html = await readSiteFile(`authors/${author.slug}/${language}/index.html`);
-      assert.ok(html.includes('class="author-avatar author-avatar-large"'), `${author.slug}/${language} avatar`);
+      const photo = authorPhotos[author.name];
+      if (photo) {
+        assert.ok(html.includes(`class="author-avatar author-avatar-large author-photo" src="/assets/authors/${photo.file}"`), `${author.slug}/${language} photo`);
+        assert.ok(html.includes(photo.licence), `${author.slug}/${language} photo licence`);
+        assert.ok(html.includes(photo.source), `${author.slug}/${language} photo source`);
+      } else {
+        assert.ok(html.includes('class="author-avatar author-avatar-large"'), `${author.slug}/${language} avatar`);
+      }
+      assert.ok(!html.includes('class="article-kicker"'), `${author.slug}/${language} no author kicker`);
       assert.ok(html.includes(author.name.replace(/&/g, "&amp;")), `${author.slug}/${language} name`);
       assert.ok(html.includes('class="author-profile-bio"'), `${author.slug}/${language} bio`);
       assert.ok(html.includes('"@type":"ProfilePage"'), `${author.slug}/${language} ProfilePage`);
@@ -85,7 +97,21 @@ test("article bylines link avatar and author name to the profile", async () => {
         html.includes(`class="article-author-link" href="/authors/${authorSlug}/${language}/"`),
         `${slug}/${language} author link`,
       );
-      assert.ok(html.includes('class="author-avatar"'), `${slug}/${language} avatar`);
+      const photo = authorPhotos[article.author];
+      if (photo) {
+        assert.ok(html.includes(`class="author-avatar author-photo" src="/assets/authors/${photo.file}"`), `${slug}/${language} byline photo`);
+      } else {
+        assert.ok(html.includes('class="author-avatar"'), `${slug}/${language} avatar`);
+      }
     }
+  }
+});
+
+test("documented author photos exist locally with source and licence", async () => {
+  const entries = Object.entries(authorPhotos);
+  assert.ok(entries.length > 0, "expected at least one licensed author photo");
+  for (const [name, photo] of entries) {
+    assert.ok(photo.file && photo.source && photo.licence && photo.credit, `${name} photo metadata`);
+    await access(new URL(`../assets/authors/${photo.file}`, import.meta.url));
   }
 });

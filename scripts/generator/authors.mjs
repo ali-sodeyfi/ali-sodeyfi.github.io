@@ -1,9 +1,11 @@
 // Author profiles: one trilingual page per catalog author/source name.
-// Avatars are initials only — no fabricated faces and no hotlinked photos
-// without a verified licence. Profiles with no published article yet are
+// Real portraits come only from author-photos.mjs (clear licence, local
+// copy, documented credit); everyone else keeps an initials avatar — no
+// fabricated faces. Profiles with no published article yet are
 // generated (so article bylines always resolve) but stay noindex and out
 // of the sitemap until their first article is due.
 import { siteUrl, stylesheetVersion } from "./config.mjs";
+import { authorPhotos } from "./author-photos.mjs";
 import {
   escapeHtml,
   escapeJsonLd,
@@ -191,6 +193,20 @@ export function getAuthorInitials(name) {
   return `${first}${last}`.toUpperCase();
 }
 
+export function getAuthorPhoto(name) {
+  return authorPhotos[name] ?? null;
+}
+
+export function renderAuthorAvatar(name, language, large = false) {
+  const photo = getAuthorPhoto(name);
+  const cls = large ? "author-avatar author-avatar-large" : "author-avatar";
+  if (!photo) {
+    return `<span class="${cls}" aria-hidden="true">${escapeHtml(getAuthorInitials(name))}</span>`;
+  }
+  const alt = { fa: `عکس ${name}`, en: `Photo of ${name}`, ar: `صورة ${name}` }[language];
+  return `<img class="${cls} author-photo" src="/assets/authors/${escapeHtml(photo.file)}" alt="${escapeHtml(alt)}" width="${large ? 320 : 88}" height="${large ? 320 : 88}" loading="${large ? "eager" : "lazy"}" decoding="async" />`;
+}
+
 export function collectAuthors(data) {
   const bySlug = new Map();
   for (const article of data.articleCatalog) {
@@ -223,24 +239,27 @@ export function getAuthorBio(data, author, language) {
 
 const labels = {
   fa: {
-    author: "نویسنده",
     articles: "مقاله‌های این نویسنده در سایت",
+    topics: "موضوع‌ها",
+    photoCredit: "عکس",
     empty: "هنوز مقاله منتشرشده‌ای از این نویسنده در سایت نیست.",
     count: (n) => `${n.toLocaleString("fa-IR")} مقاله منتشرشده`,
     home: "بازگشت به همه مقاله‌ها",
     profileOf: (name) => `پروفایل ${name}`,
   },
   en: {
-    author: "Author",
     articles: "Articles by this author on the site",
+    topics: "Topics",
+    photoCredit: "Photo",
     empty: "No published articles by this author on the site yet.",
     count: (n) => `${n} published article${n === 1 ? "" : "s"}`,
     home: "Back to all articles",
     profileOf: (name) => `${name} profile`,
   },
   ar: {
-    author: "الكاتب",
     articles: "مقالات هذا الكاتب في الموقع",
+    topics: "الموضوعات",
+    photoCredit: "الصورة",
     empty: "لا توجد بعد مقالات منشورة لهذا الكاتب في الموقع.",
     count: (n) => `${n.toLocaleString("ar-EG")} مقال منشور`,
     home: "العودة إلى كل المقالات",
@@ -260,7 +279,7 @@ export function getAuthorPageHtml(data, author, language) {
   const label = labels[language];
   const bio = getAuthorBio(data, author, language);
   const canonicalUrl = getAuthorUrl(author.name, language);
-  const title = `${author.name} | ${label.author} | Ali Sodeyfi`;
+  const title = `${author.name} | ${{ fa: "علی سدیفی", en: "Ali Sodeyfi", ar: "علي صديفي" }[language]}`;
   const description = truncate(
     language === "en"
       ? `${author.name} on Ali Sodeyfi's site: ${bio}`
@@ -269,6 +288,11 @@ export function getAuthorPageHtml(data, author, language) {
         : `${author.name} در سایت علی سدیفی: ${bio}`,
   );
   const indexable = author.published.length > 0;
+  const photo = getAuthorPhoto(author.name);
+  const photoUrl = photo ? `${siteUrl}/assets/authors/${photo.file}` : `${siteUrl}/assets/og-cover.jpg`;
+  const topicLabels = [...new Set(author.published.map((article) =>
+    data.articleCategories.find((category) => category.id === article.category)?.label[language]
+    ?? article.category))];
   const entityType = organizations.has(author.name) ? "Organization" : "Person";
   const alternates = ["fa", "en", "ar", "x-default"]
     .map((l) => `    <link rel="alternate" hreflang="${l}" href="${getAuthorUrl(author.name, l === "x-default" ? "fa" : l)}" />`)
@@ -294,6 +318,7 @@ export function getAuthorPageHtml(data, author, language) {
         name: author.name,
         description: bio,
         url: canonicalUrl,
+        ...(photo ? { image: photoUrl } : {}),
       },
     },
     {
@@ -302,6 +327,7 @@ export function getAuthorPageHtml(data, author, language) {
       name: author.name,
       description: bio,
       url: canonicalUrl,
+      ...(photo ? { image: photoUrl } : {}),
     },
     {
       "@context": "https://schema.org",
@@ -336,16 +362,16 @@ ${alternates}
     <meta property="og:type" content="profile" />
     <meta property="og:url" content="${canonicalUrl}" />
     <meta property="og:site_name" content="Ali Sodeyfi" />
-    <meta property="og:image" content="${siteUrl}/assets/og-cover.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content="${photoUrl}" />
+    <meta property="og:image:width" content="${photo ? 480 : 1200}" />
+    <meta property="og:image:height" content="${photo ? 480 : 630}" />
     <meta property="og:image:alt" content="${escapeHtml(author.name)}" />
     <meta property="og:locale" content="${locale}" />
 ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== locale).map((l) => `    <meta property="og:locale:alternate" content="${l}" />`).join("\n")}
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="${photo ? "summary" : "summary_large_image"}" />
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
-    <meta name="twitter:image" content="${siteUrl}/assets/og-cover.jpg" />
+    <meta name="twitter:image" content="${photoUrl}" />
     <title>${escapeHtml(title)}</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     ${pwaHeadLinks}
@@ -371,15 +397,18 @@ ${structuredData.map((entry) => `    <script type="application/ld+json">${escape
     </header>
     <main class="article-page-main" id="top" tabindex="-1">
       <article class="article-page-card author-profile" aria-labelledby="author-profile-name">
-        <div class="author-profile-head">
-          <span class="author-avatar author-avatar-large" aria-hidden="true">${escapeHtml(getAuthorInitials(author.name))}</span>
-          <div>
-            <p class="article-kicker">${escapeHtml(label.author)}</p>
+        <div class="author-profile-head${photo ? " has-photo" : ""}">
+          ${renderAuthorAvatar(author.name, language, true)}
+          <div class="author-profile-intro">
             <h1 id="author-profile-name" dir="ltr">${escapeHtml(author.name)}</h1>
-            <p class="author-profile-count">${escapeHtml(label.count(author.published.length))}</p>
+            <p class="author-profile-bio">${escapeHtml(bio)}</p>
+            <div class="author-profile-stats">
+              <span class="author-profile-count">${escapeHtml(label.count(author.published.length))}</span>
+              ${topicLabels.length ? `<span class="author-profile-topics" aria-label="${escapeHtml(label.topics)}">${topicLabels.map((topic) => `<span>${escapeHtml(topic)}</span>`).join("")}</span>` : ""}
+            </div>
+            ${photo ? `<p class="author-photo-credit">${escapeHtml(label.photoCredit)}: <a href="${escapeHtml(photo.source)}" target="_blank" rel="noreferrer">${escapeHtml(photo.credit)}</a> · ${escapeHtml(photo.licence)}</p>` : ""}
           </div>
         </div>
-        <p class="author-profile-bio">${escapeHtml(bio)}</p>
         <section class="author-profile-articles" aria-labelledby="author-articles-title">
           <h2 id="author-articles-title">${escapeHtml(label.articles)}</h2>
           ${author.published.length ? `<ul>\n${items}\n          </ul>` : `<p>${escapeHtml(label.empty)}</p>`}
