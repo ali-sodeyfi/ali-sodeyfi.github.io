@@ -35,14 +35,14 @@ function request(path, { method = "POST", body, origin = ORIGIN, headers = {} } 
   });
 }
 
-test("site config has the real GA4 id and first-party tools stay off by default", async () => {
+test("site config has the real GA4 id and deployed first-party worker", async () => {
   const [config, tools, homepage, article] = await Promise.all([
     readSiteFile("site-config.js"),
     readSiteFile("js/site-tools.js"),
     readSiteFile("index.html"),
     readSiteFile("articles/startup-playbook/fa/index.html"),
   ]);
-  assert.match(config, /apiBase:\s*""/);
+  assert.match(config, /apiBase:\s*"https:\/\/ali-sodeyfi-site-admin\.ali-sodeyfi\.workers\.dev"/);
   assert.match(config, /analyticsEndpoint:\s*""/);
   assert.match(config, /ga4MeasurementId:\s*"G-N3RPCS3SR4"/);
   assert.match(tools, /if \(!analyticsEndpoint \|\| privacySignalEnabled\(\)\) return;/);
