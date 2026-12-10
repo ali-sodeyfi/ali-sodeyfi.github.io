@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://alisodeyfi.ir/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/en/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/ar/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/building/fa/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/building/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/building/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/building/ar/" />
@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/building/en/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/building/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/building/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/building/ar/" />
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/building/ar/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/building/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/building/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/building/ar/" />
@@ -2399,5 +2399,29 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/blitzscaling-book-summary/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/blitzscaling-book-summary/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/blitzscaling-book-summary/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/articles/startup-playbook/fa/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/startup-playbook/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/startup-playbook/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/startup-playbook/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/startup-playbook/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/articles/startup-playbook/en/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/startup-playbook/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/startup-playbook/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/startup-playbook/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/startup-playbook/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/articles/startup-playbook/ar/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/startup-playbook/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/startup-playbook/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/startup-playbook/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/startup-playbook/fa/" />
   </url>
 </urlset>
