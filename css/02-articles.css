@@ -898,3 +898,12 @@ img.author-photo {
 }
 .article-card-byline .article-source { color: var(--muted); font-size: 0.78rem; }
 .topic-article-byline { margin-top: 0.35rem; }
+
+/* Ali's own take in the homepage reader (approved aliTake data only) */
+.article-ali-take {
+  margin-block: 1.5rem;
+  padding: 1.1rem 1.25rem;
+  border-inline-start: 4px solid var(--accent, #007263);
+  background: var(--accent-soft, #dcefe8);
+  border-radius: 8px;
+}

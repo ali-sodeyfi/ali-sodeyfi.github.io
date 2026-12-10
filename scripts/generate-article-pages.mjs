@@ -75,7 +75,7 @@ async function main() {
     }
   }
 
-  for (const category of data.articleCategories) {
+  for (const category of [...data.articleCategories, { id: "marketplace-trust", label: {} }]) {
     for (const language of ["fa", "en", "ar"]) {
       const directory = join(siteRoot, "topics", category.id, language);
       await mkdir(directory, { recursive: true });

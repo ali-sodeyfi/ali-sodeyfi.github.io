@@ -119,7 +119,12 @@ digits and zero-width non-joiner coverage depend on it.
   `author`, `source`, `year` (string), `url`, localized `tags` and
   `summary` (`{fa, en, ar}`), and optional localized `seoTitle` /
   `seoDescription`. Book
-  summaries add `contentType: "book-summary"` and `bookTitle`.
+  summaries add `contentType: "book-summary"` and `bookTitle`. Optional
+  `aliTake` carries Ali's own approved view ("برداشت من"):
+  `{ "status": "approved", "fa": ["..."], "en": ["..."], "ar": ["..."] }`.
+  The section renders only when `status` is `"approved"` and that language
+  has non-empty paragraphs; absent/draft data renders nothing. Never
+  synthesize a personal view for Ali from the essay or summary.
 - `data/article-essays.json` — an object keyed by the exact catalog
   `title`; each value has `fa`, `en`, `ar`, each with `paragraphs`,
   `takeaways`, and `advice` arrays. Every catalog article must have its own
@@ -134,6 +139,31 @@ digits and zero-width non-joiner coverage depend on it.
 The article slug is derived from the English `title` (lowercased,
 non-alphanumerics collapsed to `-`); queue items reference it as
 `articleSlug`.
+
+## Homepage growth layout, topic hubs, newsletter
+
+Homepage order (all three languages): clear introduction of Ali Sodeyfi
+("یادداشت‌هایی درباره ساختن"), selected notes, a short work path
+(Basalam, 100Startups, Hamyan, Tekanesh Academy, Hayat), newsletter/RSS,
+then the article library as a secondary section, then contact. The three
+selected titles are upcoming-note topics, explicitly labelled as not yet
+published; their links go to the related topic archives, never to a
+fabricated article page.
+
+Topic hubs (`topicHubs` in `scripts/generator/indexes.mjs`) strengthen the
+reference topics: startup building (`topics/building/`), growth
+(`topics/growth/`), team & leadership (`topics/leadership/`), investing
+(`topics/funding/`), plus the cross-category marketplace-and-trust archive
+(`topics/marketplace-trust/`, articles whose title/tags/summaries actually
+mention marketplaces, platforms or trust; scheduled articles excluded).
+Hub pages carry an intro, a "start here" list, internal links to sibling
+hubs, canonical/hreflang, and sitemap entries; article pages link back to
+their topic hub (and to marketplace-trust when they belong there).
+
+Newsletter: there is no email-collection backend, so the homepage form is
+deliberately disabled and labelled as not active yet — it receives and
+stores nothing. RSS (`feed.xml`, `en/feed.xml`, `ar/feed.xml`) is the
+active subscription path until a real, safe newsletter service is chosen.
 
 ## Generator (`scripts/generate-article-pages.mjs`, `scripts/generator/`)
 
@@ -213,7 +243,7 @@ Node's built-in test runner; shared setup lives in
 node --test scripts/*.test.mjs
 ```
 
-As of 2026-12-09 the suite is 148 tests in 34 files (snapshot kept in
+As of 2026-12-10 the suite is 156 tests in 35 files (snapshot kept in
 sync by `scripts/docs-audit.test.mjs`). Coverage includes:
 catalog/essay completeness and content quality, categories, archive
 search and runtime behavior (filtering, reader fallback/escaping, essay

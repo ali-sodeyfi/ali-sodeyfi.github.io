@@ -673,3 +673,14 @@ img.author-avatar-large {
 .image-credits-link { font-size: 0.78rem; opacity: 0.72; }
 .image-credits-list { line-height: 2; }
 .image-credits-list a { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; }
+
+/* Ali's own take (only rendered from approved aliTake data) + topic links */
+.article-ali-take {
+  margin-block: 1.5rem;
+  padding: 1.1rem 1.25rem;
+  border-inline-start: 4px solid #007263;
+  background: #dcefe8;
+  border-radius: 8px;
+}
+.article-topic-links { margin-block: 1.25rem; line-height: 1.9; }
+.article-topic-links a { font-weight: 800; }

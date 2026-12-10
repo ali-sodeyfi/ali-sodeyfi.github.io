@@ -13,6 +13,7 @@ import {
   getHomepageUrl,
   getTopicUrl,
   isFutureScheduled,
+  isMarketplaceTrustArticle,
   pwaHeadLinks,
   serviceWorkerRegistration,
 } from "./helpers.mjs";
@@ -105,6 +106,44 @@ function renderArticleFeedback(data, article, language) {
         </section>`;
 }
 
+
+// "برداشت من" (Ali's own take): rendered ONLY from explicit, approved
+// editorial data on the catalog entry:
+//   "aliTake": { "status": "approved",
+//                "fa": ["..."], "en": ["..."], "ar": ["..."] }
+// No aliTake, a non-approved status, or no paragraphs for the language
+// means no section at all. Never synthesize a personal view for Ali from
+// the essay, summary or takeaways. See ARCHITECTURE.md / CONTENT_AUTOMATION.md.
+export function renderAliTake(article, language, label) {
+  const take = article.aliTake;
+  if (!take || take.status !== "approved") return "";
+  const paragraphs = (Array.isArray(take[language]) ? take[language] : [])
+    .map((item) => String(item).trim()).filter(Boolean);
+  if (!paragraphs.length) return "";
+  return `
+        <section class="article-ali-take" aria-labelledby="article-ali-take-title">
+          <p class="article-section-label" id="article-ali-take-title">${escapeHtml(label)}</p>
+          ${paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("\n          ")}
+        </section>`;
+}
+
+function renderTopicLinks(data, article, language) {
+  const dictionary = getDictionary(data, language);
+  const category = data.articleCategories.find((item) => item.id === article.category);
+  const links = [];
+  if (category) {
+    links.push(`<a href="/topics/${category.id}/${language}/">${escapeHtml(category.label[language] ?? category.label.fa)}</a>`);
+  }
+  if (isMarketplaceTrustArticle(article)) {
+    const hubLabel = { fa: "بازارگاه و اعتماد", en: "Marketplaces & trust", ar: "الأسواق والثقة" }[language];
+    links.push(`<a href="/topics/marketplace-trust/${language}/">${escapeHtml(hubLabel)}</a>`);
+  }
+  if (!links.length) return "";
+  return `
+        <nav class="article-topic-links" aria-label="${escapeHtml(dictionary.articleTopicLabel ?? "Related topic")}">
+          <span>${escapeHtml(dictionary.articleTopicLabel ?? "Related topic")}:</span> ${links.join(" · ")}
+        </nav>`;
+}
 
 function renderRelatedArticles(data, article, language) {
   const slug = data.getArticleSlug(article);
@@ -380,9 +419,10 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
           ${renderParagraphs(essay.paragraphs)}
           ${renderAdvice(essay.advice, dictionary.articleAdviceLabel ?? "")}
           ${renderTakeaways(essay.takeaways, dictionary.articleTakeawaysLabel ?? "")}
+          ${renderAliTake(article, language, dictionary.aliTakeLabel ?? "برداشت من")}
           ${renderArticleFeedback(data, article, language)}
           <p class="article-note">${escapeHtml(dictionary.articleCopyrightNote ?? "")}</p>
-        </section>${relatedArticles}
+        </section>${relatedArticles}${renderTopicLinks(data, article, language)}
       </article>
     </main>
 

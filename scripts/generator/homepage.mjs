@@ -23,10 +23,12 @@ function renderStaticArticleLinks(data, language) {
 
 function renderStaticTopicLinks(data, language) {
   const dictionary = getDictionary(data, language);
-  const links = (data.articleCategories ?? [])
-    .map((category) =>
-      `            <a class="article-topic-filter" href="/topics/${category.id}/${language}/">${escapeHtml(category.label[language] ?? category.label.fa)}</a>`)
-    .join("\n");
+  const hubLabel = { fa: "بازارگاه و اعتماد", en: "Marketplaces & trust", ar: "الأسواق والثقة" }[language];
+  const links = [
+    ...(data.articleCategories ?? []).map((category) =>
+      `            <a class="article-topic-filter" href="/topics/${category.id}/${language}/">${escapeHtml(category.label[language] ?? category.label.fa)}</a>`),
+    `            <a class="article-topic-filter" href="/topics/marketplace-trust/${language}/">${escapeHtml(hubLabel)}</a>`,
+  ].join("\n");
   return `<!-- STATIC_TOPIC_LINKS_START -->
           <nav class="article-topic-filters article-topic-links" aria-label="${escapeHtml(dictionary.articleBrowseTopicsLabel ?? "Topics")}">
 ${links}
@@ -105,6 +107,16 @@ export function renderLocalizedHomepage(source, data, language) {
   if (dictionary.articleSearchPlaceholder) {
     html = html.replace(/(<input[^>]*data-article-search[^>]*placeholder=")[^"]*(")/,
       `$1${escapeHtml(dictionary.articleSearchPlaceholder)}$2`);
+  }
+  // Selected-note cards link to the Persian topic archive in the fa
+  // template; point them (and the RSS button) at this language instead.
+  html = html
+    .replace(/href="\/topics\/([a-z-]+)\/fa\/"/g, `href="/topics/$1/${language}/"`)
+    .replace(/(<a[^>]*data-rss-link[^>]*href=")[^"]*(")/, `$1/${language}/feed.xml$2`)
+    .replace(/(<a[^>]*href=")[^"]*("[^>]*data-rss-link)/, `$1/${language}/feed.xml$2`);
+  if (dictionary.newsletterPlaceholder) {
+    html = html.replace(/(<input[^>]*id="newsletter-email"[^>]*placeholder=")[^"]*(")/,
+      `$1${escapeHtml(dictionary.newsletterPlaceholder)}$2`);
   }
   const skipLabels = { fa: "رد شدن از ناوبری", en: "Skip to content", ar: "تخطَّ إلى المحتوى" };
   const ariaLabels = {

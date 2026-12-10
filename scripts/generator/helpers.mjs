@@ -60,6 +60,21 @@ export function getTopicUrl(categoryId, language) {
   return `${siteUrl}/topics/${categoryId}/${language}/`;
 }
 
+// The marketplace-and-trust hub is a cross-category topic archive: an
+// article belongs there when its title, tags or summaries actually talk
+// about marketplaces, platforms or trust (not merely because it is about
+// product in general). Scheduled articles are filtered by callers.
+const marketplaceTrustKeywords = [
+  "اعتماد", "بازارگاه", "پلتفرم", "شهرت",
+  "trust", "marketplace", "platform", "reputation",
+];
+export function isMarketplaceTrustArticle(article) {
+  const haystack = JSON.stringify([
+    article.title, article.tags, article.summary, article.seoTitle,
+  ]).toLowerCase();
+  return marketplaceTrustKeywords.some((keyword) => haystack.includes(keyword));
+}
+
 
 // PWA install/offline wiring shared by generated pages. The homepage
 // registers the same worker from js/09-app.js; article/topic pages use

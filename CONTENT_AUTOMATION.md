@@ -11,7 +11,7 @@ For the overall system map (runtime/style modules, generator, tests), see
 
 ## Current queue snapshot (2026-12-10)
 
-<!-- docs-snapshot: catalog=583 book-summaries=458 scheduled-site=489 scheduled-from=2026-12-11 scheduled-through=2028-04-12 test-files=34 -->
+<!-- docs-snapshot: catalog=583 book-summaries=458 scheduled-site=489 scheduled-from=2026-12-11 scheduled-through=2028-04-12 test-files=35 -->
 
 The catalog holds 583 articles (458 book summaries). The queue holds 739
 items: 577 site items (88 published, 489 scheduled daily at 06:00
@@ -75,6 +75,25 @@ Every entry in the catalog array in `data/article-catalog.json` must have one pr
 The archive lists published/due articles, including the featured article; future scheduled articles stay hidden until due (see "Scheduled visibility"). Runtime and generated homepages share `renderArticleArchiveCards`; do not maintain a second list. Without JavaScript, all listed categorized article links remain visible.
 
 After adding an article, run `node scripts/generate-article-pages.mjs` and `node --test scripts/article-categories.test.mjs`. The generator rejects articles with missing or unknown categories.
+
+## Ali's own take ("برداشت من") and topic hubs
+
+To publish Ali's personal view on an article, add `aliTake` to its catalog
+entry with text Ali has explicitly approved:
+`{ "status": "approved", "fa": ["..."], "en": ["..."], "ar": ["..."] }`.
+Only `status: "approved"` with non-empty paragraphs for a language renders
+the "برداشت من" section (generated article page and homepage reader);
+anything else renders nothing. Do not draft a personal view in Ali's voice
+from the source essay.
+
+Reference topic hubs map to categories — building = ساخت استارتاپ,
+growth = رشد, leadership = تیم و رهبری, funding = سرمایه‌گذاری — plus the
+cross-category `topics/marketplace-trust/` archive (بازارگاه و اعتماد),
+filled by keyword match over title/tags/summaries with scheduled articles
+excluded. Hub copy lives in `topicHubs` in `scripts/generator/indexes.mjs`.
+
+The homepage newsletter form is intentionally inactive (disabled, stores
+nothing) until a safe newsletter service exists; RSS is the active path.
 
 ## Sitemap dates
 

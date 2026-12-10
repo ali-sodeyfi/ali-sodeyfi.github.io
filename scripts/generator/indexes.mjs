@@ -11,6 +11,7 @@ import {
   getHomepageUrl,
   getTopicUrl,
   isFutureScheduled,
+  isMarketplaceTrustArticle,
   pwaHeadLinks,
   serviceWorkerRegistration,
 } from "./helpers.mjs";
@@ -34,6 +35,7 @@ export function buildSitemap(data, dates) {
   data.articleCategories.forEach((category) => {
     addEntry((language) => getTopicUrl(category.id, language));
   });
+  addEntry((language) => getTopicUrl("marketplace-trust", language));
   data.articleCatalog.forEach((article) => {
     if (isFutureScheduled(data, article)) return;
     const slug = data.getArticleSlug(article);
@@ -66,10 +68,84 @@ ${body}
 `;
 }
 
+
+// Topic hubs: the five reference topics (startup building, marketplaces &
+// trust, growth, team, investing) map onto the existing categories, plus
+// one cross-category marketplace-trust archive. Labels/intros here are
+// the hub copy; category labels stay as they are in filters and cards.
+export const topicHubs = {
+  building: {
+    label: { fa: "ساخت استارتاپ", en: "Building startups", ar: "بناء الشركات الناشئة" },
+    intro: {
+      fa: "صفحه مرجع ساخت استارتاپ: از انتخاب مسئله و اعتبارسنجی ایده تا ساخت شرکت، ریتم اجرا و تصمیم‌هایی که مسیر رشد را تعیین می‌کنند.",
+      en: "The reference page for building startups: from choosing the problem and validating the idea to building the company, execution rhythm, and decisions that shape growth.",
+      ar: "الصفحة المرجعية لبناء الشركات الناشئة: من اختيار المشكلة والتحقق من الفكرة إلى بناء الشركة وإيقاع التنفيذ والقرارات التي تشكل النمو.",
+    },
+  },
+  "marketplace-trust": {
+    label: { fa: "بازارگاه و اعتماد", en: "Marketplaces & trust", ar: "الأسواق والثقة" },
+    intro: {
+      fa: "صفحه مرجع بازارگاه و اعتماد: سازوکارهایی که خریدار و فروشنده را به معامله بعدی برمی‌گردانند و اعتماد را به محصول اصلی پلتفرم تبدیل می‌کنند.",
+      en: "The reference page for marketplaces and trust: the mechanisms that bring buyers and sellers back for the next transaction and make trust the platform's core product.",
+      ar: "الصفحة المرجعية للأسواق والثقة: الآليات التي تعيد المشترين والبائعين إلى المعاملة التالية وتجعل الثقة المنتج الأساسي للمنصة.",
+    },
+  },
+  growth: {
+    label: { fa: "رشد", en: "Growth", ar: "النمو" },
+    intro: {
+      fa: "صفحه مرجع رشد: جذب و نگه‌داشتن مشتری، معیارهای واقعی رشد و تصمیم‌هایی که رشد پایدار را از هیجان کوتاه‌مدت جدا می‌کنند.",
+      en: "The reference page for growth: acquiring and keeping customers, real growth metrics, and the decisions that separate sustainable growth from short-term excitement.",
+      ar: "الصفحة المرجعية للنمو: اكتساب العملاء والاحتفاظ بهم ومقاييس النمو الحقيقية والقرارات التي تفصل النمو المستدام عن الحماس قصير المدى.",
+    },
+  },
+  leadership: {
+    label: { fa: "تیم و رهبری", en: "Team & leadership", ar: "الفريق والقيادة" },
+    intro: {
+      fa: "صفحه مرجع تیم و رهبری: انتخاب هم‌تیمی، ساختن تیم خوب، تمرکز و تصمیم‌های رهبری که کیفیت اجرای شرکت را تعیین می‌کنند.",
+      en: "The reference page for team and leadership: choosing teammates, building a good team, focus, and the leadership decisions that determine execution quality.",
+      ar: "الصفحة المرجعية للفريق والقيادة: اختيار أعضاء الفريق وبناء فريق جيد والتركيز وقرارات القيادة التي تحدد جودة التنفيذ.",
+    },
+  },
+  funding: {
+    label: { fa: "سرمایه‌گذاری", en: "Investing & funding", ar: "الاستثمار والتمويل" },
+    intro: {
+      fa: "صفحه مرجع سرمایه‌گذاری: جذب سرمایه، سهام و ارزش‌گذاری، و اینکه چرا سرمایه فقط پول نیست و کیفیت رابطه و تصمیم هم بخشی از آن است.",
+      en: "The reference page for investing and funding: raising capital, equity and valuation, and why capital is not only money but also relationship and decision quality.",
+      ar: "الصفحة المرجعية للاستثمار والتمويل: جمع رأس المال والأسهم والتقييم، ولماذا لا يكون رأس المال مالا فقط بل علاقة وجودة قرار أيضا.",
+    },
+  },
+  ideas: {
+    label: { fa: "ایده و اعتبارسنجی", en: "Ideas & validation", ar: "الأفكار والتحقق" },
+    intro: {
+      fa: "یادداشت‌هایی درباره پیدا کردن ایده خوب، اعتبارسنجی مسئله و تشخیص فرصت واقعی از هیجان اولیه.",
+      en: "Notes on finding good ideas, validating the problem, and telling a real opportunity from early excitement.",
+      ar: "ملاحظات عن إيجاد أفكار جيدة والتحقق من المشكلة وتمييز الفرصة الحقيقية عن الحماس الأولي.",
+    },
+  },
+  product: {
+    label: { fa: "محصول و شناخت کاربر", en: "Product & users", ar: "المنتج وفهم المستخدم" },
+    intro: {
+      fa: "یادداشت‌هایی درباره ساخت محصول، شناخت کاربر و رسیدن به تناسب محصول با بازار بر اساس شواهد واقعی.",
+      en: "Notes on building products, understanding users, and reaching product-market fit based on real evidence.",
+      ar: "ملاحظات عن بناء المنتجات وفهم المستخدم والوصول إلى ملاءمة المنتج للسوق بناء على أدلة حقيقية.",
+    },
+  },
+};
+
+export function getTopicArticles(data, categoryId) {
+  return data.articleCatalog.filter((article) =>
+    !isFutureScheduled(data, article)
+    && (categoryId === "marketplace-trust"
+      ? isMarketplaceTrustArticle(article)
+      : article.category === categoryId));
+}
+
 export function getTopicPageHtml(data, category, language) {
-  const label = category.label[language];
+  const hub = topicHubs[category.id];
+  const label = hub?.label[language] ?? category.label[language];
+  const intro = hub?.intro[language] ?? "";
   const locale = language === "fa" ? "fa_IR" : language === "ar" ? "ar_EG" : "en_US";
-  const description = {
+  const description = intro || {
     fa: `مجموعه یادداشت‌های علی سدیفی درباره ${label}؛ خلاصه‌ها و برداشت‌های کاربردی برای ساختن شرکت و محصول بهتر.`,
     en: `Ali Sodeyfi's notes on ${label}: concise, practical summaries and takeaways for building better companies and products.`,
     ar: `ملاحظات علي صديفي حول ${label}: ملخصات موجزة وعملية لبناء شركات ومنتجات أفضل.`,
@@ -78,8 +154,7 @@ export function getTopicPageHtml(data, category, language) {
   const canonicalUrl = getTopicUrl(category.id, language);
   const alternates = ["fa", "en", "ar", "x-default"].map((l) =>
     `    <link rel="alternate" hreflang="${l}" href="${getTopicUrl(category.id, l === "x-default" ? "fa" : l)}" />`).join("\n");
-  const topicArticles = data.articleCatalog
-    .filter((article) => article.category === category.id && !isFutureScheduled(data, article));
+  const topicArticles = getTopicArticles(data, category.id);
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -118,10 +193,14 @@ export function getTopicPageHtml(data, category, language) {
     }).join("\n");
   const topicsLabel = { fa: "موضوع‌های دیگر", en: "Other topics", ar: "مواضيع أخرى" }[language];
   const languageLabel = { fa: "زبان", en: "Language", ar: "اللغة" }[language];
-  const otherTopics = data.articleCategories
-    .filter((item) => item.id !== category.id)
-    .map((item) => `<a href="/topics/${item.id}/${language}/">${escapeHtml(item.label[language] ?? item.label.fa)}</a>`)
+  const otherTopicIds = [...data.articleCategories.map((item) => item.id), "marketplace-trust"]
+    .filter((id) => id !== category.id);
+  const otherTopics = otherTopicIds
+    .map((id) => `<a href="/topics/${id}/${language}/">${escapeHtml(topicHubs[id]?.label[language] ?? id)}</a>`)
     .join(" · ");
+  const startHereLabel = { fa: "شروع از اینجا", en: "Start here", ar: "ابدأ من هنا" }[language];
+  const featured = topicArticles.slice(0, 3).map((article) =>
+    `        <li><a href="${escapeHtml(getArticleUrl(data.getArticleSlug(article), language))}">${escapeHtml(article.seoTitle?.[language] ?? article.title)}</a></li>`).join("\n");
   const languageNames = { fa: "فارسی", en: "English", ar: "العربية" };
   const languageLinks = ["fa", "en", "ar"]
     .filter((item) => item !== language)
@@ -164,6 +243,13 @@ ${alternates}
     <main class="topic-page-main" id="top" tabindex="-1" style="max-width: 46rem; margin: 8vh auto; padding: 1.5rem;">
       <p><a href="${getHomepagePath(language)}">Ali Sodeyfi</a></p>
       <h1>${escapeHtml(label)}</h1>
+      ${intro ? `<p class="topic-intro">${escapeHtml(intro)}</p>` : ""}
+      ${featured ? `<section class="topic-start-here" aria-label="${escapeHtml(startHereLabel)}">
+        <h2>${escapeHtml(startHereLabel)}</h2>
+        <ul>
+${featured}
+        </ul>
+      </section>` : ""}
       <ul>
 ${items}
       </ul>

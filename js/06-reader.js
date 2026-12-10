@@ -86,6 +86,24 @@ function renderArticleAdvice(advice, label) {
   `;
 }
 
+// "برداشت من": only explicit approved editorial data (article.aliTake
+// with status "approved"); absent data renders nothing. Never synthesize
+// a personal view for Ali. Mirrors scripts/generator/article-page.mjs.
+function renderAliTake(article, language) {
+  const take = article.aliTake;
+  if (!take || take.status !== "approved") return "";
+  const paragraphs = (Array.isArray(take[language]) ? take[language] : [])
+    .map((item) => String(item).trim()).filter(Boolean);
+  if (!paragraphs.length) return "";
+  const dictionary = getDictionary(language);
+  return `
+    <section class="article-ali-take" aria-label="${escapeHtml(dictionary.aliTakeLabel)}">
+      <p class="article-section-label">${escapeHtml(dictionary.aliTakeLabel)}</p>
+      ${paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}
+    </section>
+  `;
+}
+
 function getArticleFeedbackKey(article, language) {
   return `article-feedback:${getArticleSlug(article)}:${language}`;
 }

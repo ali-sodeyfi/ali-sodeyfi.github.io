@@ -172,6 +172,7 @@ function renderArticles(language) {
           <p class="article-section-label">${escapeHtml(dictionary.articleTakeawaysLabel)}</p>
           <ul>${renderTakeaways(dailyEssay.takeaways)}</ul>
         </div>
+        ${renderAliTake(dailyArticle, language)}
         ${renderArticleFeedback(dailyArticle, language)}
         <p class="article-note">${escapeHtml(dictionary.articleCopyrightNote)}</p>
       </div>
