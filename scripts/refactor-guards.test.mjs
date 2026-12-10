@@ -22,7 +22,8 @@ test("homepages load runtime modules deferred and in manifest order", async () =
     const loaded = [...html.matchAll(/<script defer src="([^"]+)"><\/script>/g)].map((m) => m[1]);
     assert.deepEqual(
       loaded,
-      runtimeModulePaths.map((modulePath) => `${prefix}${modulePath}?v=20261209-modules`),
+      [...runtimeModulePaths.map((modulePath) => `${prefix}${modulePath}?v=20261209-modules`),
+       "/site-config.js", "/js/site-tools.js"],
       path,
     );
   }

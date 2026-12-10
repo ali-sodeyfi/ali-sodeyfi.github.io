@@ -16,6 +16,7 @@ import {
   isMarketplaceTrustArticle,
   pwaHeadLinks,
   serviceWorkerRegistration,
+  siteToolsScripts,
 } from "./helpers.mjs";
 import { getAuthorPath, getAuthorUrl, getImageCreditsPath, imageCreditsLabels, renderAuthorAvatar } from "./authors.mjs";
 
@@ -502,6 +503,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
       });
     </script>
     ${serviceWorkerRegistration}
+    ${siteToolsScripts}
   </body>
 </html>
 `;

@@ -93,3 +93,8 @@ export const serviceWorkerRegistration = `<script>
         });
       }
     </script>`;
+
+// Measurement/newsletter tooling. site-config.js ships empty, so these
+// scripts send nothing until a real Worker endpoint is configured.
+export const siteToolsScripts = `<script defer src="/site-config.js"></script>
+    <script defer src="/js/site-tools.js"></script>`;

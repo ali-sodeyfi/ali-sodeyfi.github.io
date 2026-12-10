@@ -9,6 +9,8 @@ GITHUB_REPO = "ali-sodeyfi.github.io"
 GITHUB_BRANCH = "main"
 CONTENT_PATH = "content-overrides.json"
 KAVENEGAR_TEMPLATE = "LoginOtp"
+# Secrets (wrangler secret put): OWNER_PHONE, SESSION_SECRET, GITHUB_TOKEN,
+# KAVENEGAR_API_KEY, REPORT_TOKEN. Never put secret values in this file.
 
 [[kv_namespaces]]
 binding = "ADMIN_AUTH"

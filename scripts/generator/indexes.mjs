@@ -14,6 +14,7 @@ import {
   isMarketplaceTrustArticle,
   pwaHeadLinks,
   serviceWorkerRegistration,
+  siteToolsScripts,
 } from "./helpers.mjs";
 
 export function buildSitemap(data, dates) {
@@ -261,6 +262,7 @@ ${items}
       </nav>
     </main>
     ${serviceWorkerRegistration}
+    ${siteToolsScripts}
   </body>
 </html>
 `;

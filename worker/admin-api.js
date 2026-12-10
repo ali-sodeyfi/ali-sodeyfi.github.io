@@ -7,6 +7,10 @@ const OTP_THROTTLE_SECONDS = 60;
 const OTP_DAILY_LIMIT = 10;
 const MAX_CONTENT_BYTES = 500000;
 const MAX_REQUEST_BYTES = 600000;
+const SITE_ORIGIN = "https://alisodeyfi.ir";
+const ANALYTICS_RATE_LIMIT = 120;
+const NEWSLETTER_RATE_LIMIT = 5;
+const MAX_TRACKED_VISITORS_PER_DAY = 10000;
 
 export default {
   async fetch(request, env) {
@@ -52,6 +56,18 @@ export default {
         return await saveContent(request, env, corsHeaders);
       }
 
+      if (route === "POST /analytics/event") {
+        return await recordAnalyticsEvent(request, env, corsHeaders);
+      }
+
+      if (route === "POST /newsletter/subscribe") {
+        return await subscribeNewsletter(request, env, corsHeaders);
+      }
+
+      if (route === "GET /metrics/report") {
+        return await metricsReport(request, env, corsHeaders, url);
+      }
+
       if (route === "POST /publishing/run") {
         await requireSession(request, env);
         const result = await runScheduledPublishing(env);
@@ -77,6 +93,169 @@ export default {
     ctx.waitUntil(runScheduledPublishing(env, new Date(event.scheduledTime)));
   },
 };
+
+
+// --- First-party analytics, newsletter, and aggregate metrics ---
+// Storage reuses the existing ADMIN_AUTH KV namespace with separate key
+// prefixes. Analytics stores only daily aggregates and HMAC hashes of the
+// browser's random anonymous ID: no IP address, user agent, or fingerprint.
+
+function requireSiteOrigin(request) {
+  if ((request.headers.get("Origin") ?? "") !== SITE_ORIGIN) {
+    throw new HttpError(403, "Origin مجاز نیست.");
+  }
+}
+
+async function readSmallJson(request, { allowTextPlain = false } = {}) {
+  const contentType = (request.headers.get("Content-Type") ?? "")
+    .split(";")[0].trim().toLowerCase();
+  if (contentType !== "application/json" && !(allowTextPlain && contentType === "text/plain")) {
+    throw new HttpError(415, "Content-Type معتبر نیست.");
+  }
+  const text = await request.text();
+  if (new TextEncoder().encode(text).length > 4096) {
+    throw new HttpError(413, "حجم درخواست بیش از حد بزرگ است.");
+  }
+  let parsed;
+  try { parsed = JSON.parse(text); } catch { throw new HttpError(400, "بدنه درخواست JSON معتبر نیست."); }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    throw new HttpError(400, "بدنه درخواست JSON معتبر نیست.");
+  }
+  return parsed;
+}
+
+async function enforceRateLimit(env, key, limit, ttlSeconds) {
+  const count = Number((await env.ADMIN_AUTH.get(key)) ?? 0) || 0;
+  if (count >= limit) throw new HttpError(429, "تعداد درخواست‌ها زیاد شد. کمی بعد دوباره تلاش کن.");
+  await env.ADMIN_AUTH.put(key, String(count + 1), { expirationTtl: ttlSeconds });
+}
+
+async function recordAnalyticsEvent(request, env, corsHeaders) {
+  assertConfigured(env, ["ADMIN_AUTH", "SESSION_SECRET"]);
+  requireSiteOrigin(request);
+  const body = await readSmallJson(request, { allowTextPlain: true });
+  const path = String(body.path ?? "");
+  const visitorId = String(body.visitorId ?? "");
+  const referrerHost = String(body.referrerHost ?? "").toLowerCase();
+  const language = String(body.language ?? "");
+  if (
+    body.event !== "pageview" ||
+    !/^\/[A-Za-z0-9/_%.-]{0,239}$/.test(path) ||
+    path.includes("..") ||
+    !/^[A-Za-z0-9_-]{16,80}$/.test(visitorId) ||
+    typeof body.returning !== "boolean" ||
+    (referrerHost && !/^[a-z0-9.-]{1,120}$/.test(referrerHost)) ||
+    !["fa", "en", "ar"].includes(language)
+  ) {
+    throw new HttpError(400, "رویداد آمار معتبر نیست.");
+  }
+  const visitorHash = await hmacHex(env.SESSION_SECRET, `visitor:${visitorId}`);
+  const minute = new Date().toISOString().slice(0, 16);
+  await enforceRateLimit(env, `rate:analytics:${visitorHash}:${minute}`, ANALYTICS_RATE_LIMIT, 120);
+  const day = new Date().toISOString().slice(0, 10);
+  const key = `analytics:day:${day}`;
+  const aggregate = (await env.ADMIN_AUTH.get(key, "json")) ?? {
+    views: 0, returningViews: 0, visitors: [], pages: {}, referrers: {}, languages: {},
+  };
+  aggregate.views = (Number(aggregate.views) || 0) + 1;
+  if (body.returning) aggregate.returningViews = (Number(aggregate.returningViews) || 0) + 1;
+  if (!Array.isArray(aggregate.visitors)) aggregate.visitors = [];
+  if (!aggregate.visitors.includes(visitorHash) &&
+      aggregate.visitors.length < MAX_TRACKED_VISITORS_PER_DAY) {
+    aggregate.visitors.push(visitorHash);
+  }
+  for (const [field, value] of [["pages", path], ["referrers", referrerHost || "(direct)"], ["languages", language]]) {
+    if (!aggregate[field] || typeof aggregate[field] !== "object") aggregate[field] = {};
+    aggregate[field][value] = (Number(aggregate[field][value]) || 0) + 1;
+  }
+  await env.ADMIN_AUTH.put(key, JSON.stringify(aggregate), {
+    expirationTtl: 400 * 24 * 60 * 60,
+  });
+  return json({ ok: true }, 202, corsHeaders);
+}
+
+async function subscribeNewsletter(request, env, corsHeaders) {
+  assertConfigured(env, ["ADMIN_AUTH", "SESSION_SECRET"]);
+  requireSiteOrigin(request);
+  const body = await readSmallJson(request);
+  if (String(body.website ?? "")) return json({ ok: true }, 200, corsHeaders); // honeypot
+  const email = String(body.email ?? "").trim().toLowerCase();
+  const language = ["fa", "en", "ar"].includes(body.language) ? body.language : "fa";
+  if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    throw new HttpError(400, "نشانی ایمیل معتبر نیست.");
+  }
+  const emailHash = await hmacHex(env.SESSION_SECRET, `newsletter:${email}`);
+  const day = new Date().toISOString().slice(0, 10);
+  await enforceRateLimit(
+    env, `rate:newsletter:${emailHash}:${day}`, NEWSLETTER_RATE_LIMIT, 24 * 60 * 60,
+  );
+  const key = `newsletter:${emailHash}`;
+  const existing = await env.ADMIN_AUTH.get(key);
+  if (!existing) {
+    await env.ADMIN_AUTH.put(key, JSON.stringify({
+      email, language, subscribedAt: new Date().toISOString(), status: "subscribed",
+    }));
+    const month = day.slice(0, 7);
+    for (const counterKey of ["newsletter:count", `newsletter:month:${month}`]) {
+      const count = Number((await env.ADMIN_AUTH.get(counterKey)) ?? 0) || 0;
+      await env.ADMIN_AUTH.put(counterKey, String(count + 1));
+    }
+  }
+  return json({ ok: true, alreadySubscribed: Boolean(existing) }, 200, corsHeaders);
+}
+
+async function requireMetricsAccess(request, env) {
+  const reportToken = request.headers.get("X-Report-Token") ?? "";
+  if (env.REPORT_TOKEN && reportToken && timingSafeEqual(reportToken, String(env.REPORT_TOKEN))) {
+    return;
+  }
+  await requireSession(request, env);
+}
+
+async function metricsReport(request, env, corsHeaders, url) {
+  assertConfigured(env, ["ADMIN_AUTH", "SESSION_SECRET"]);
+  await requireMetricsAccess(request, env);
+  const month = url.searchParams.get("month") ?? new Date().toISOString().slice(0, 7);
+  if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)) throw new HttpError(400, "ماه معتبر نیست.");
+  const [year, monthNumber] = month.split("-").map(Number);
+  const daysInMonth = new Date(Date.UTC(year, monthNumber, 0)).getUTCDate();
+  let views = 0;
+  let returningViews = 0;
+  const visitorDays = new Map();
+  const pages = {};
+  const referrers = {};
+  for (let day = 1; day <= daysInMonth; day += 1) {
+    const date = `${month}-${String(day).padStart(2, "0")}`;
+    const aggregate = await env.ADMIN_AUTH.get(`analytics:day:${date}`, "json");
+    if (!aggregate) continue;
+    views += Number(aggregate.views) || 0;
+    returningViews += Number(aggregate.returningViews) || 0;
+    for (const visitor of aggregate.visitors ?? []) {
+      visitorDays.set(visitor, (visitorDays.get(visitor) ?? 0) + 1);
+    }
+    for (const [target, source] of [[pages, aggregate.pages], [referrers, aggregate.referrers]]) {
+      for (const [name, count] of Object.entries(source ?? {})) {
+        target[name] = (target[name] ?? 0) + (Number(count) || 0);
+      }
+    }
+  }
+  const top = (values) => Object.entries(values)
+    .sort((a, b) => b[1] - a[1]).slice(0, 20)
+    .map(([name, count]) => ({ name, views: count }));
+  return json({
+    ok: true,
+    month,
+    views,
+    returningViews,
+    uniqueVisitors: visitorDays.size,
+    returningVisitors: [...visitorDays.values()].filter((days) => days > 1).length,
+    newsletterSubscribers: Number((await env.ADMIN_AUTH.get("newsletter:count")) ?? 0) || 0,
+    newsletterNewThisMonth:
+      Number((await env.ADMIN_AUTH.get(`newsletter:month:${month}`)) ?? 0) || 0,
+    topPages: top(pages),
+    topReferrers: top(referrers),
+  }, 200, corsHeaders);
+}
 
 async function requestLoginCode(request, env, corsHeaders) {
   assertConfigured(env, [
@@ -589,7 +768,7 @@ function getCorsHeaders(request, env) {
     .map((item) => item.trim())
     .filter(Boolean);
   const headers = {
-    "Access-Control-Allow-Headers": "Authorization, Content-Type",
+    "Access-Control-Allow-Headers": "Authorization, Content-Type, X-Report-Token",
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
     "Access-Control-Max-Age": "86400",
     Vary: "Origin",

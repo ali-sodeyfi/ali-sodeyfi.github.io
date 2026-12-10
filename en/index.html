@@ -334,6 +334,7 @@
           <form class="newsletter-form" data-newsletter-form aria-describedby="newsletter-inactive">
             <label for="newsletter-email" data-i18n="newsletterFormLabel">Email for the newsletter</label>
             <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="Email address" aria-describedby="newsletter-inactive" disabled />
+            <input name="website" type="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <button class="button" type="submit" disabled data-i18n="newsletterSubmit">Join the newsletter</button>
           </form>
         </div>
@@ -1747,5 +1748,7 @@
   <script defer src="../js/07-archive.js?v=20261209-modules"></script>
   <script defer src="../js/08-advisor.js?v=20261209-modules"></script>
   <script defer src="../js/09-app.js?v=20261209-modules"></script>
+  <script defer src="/site-config.js"></script>
+  <script defer src="/js/site-tools.js"></script>
   </body>
 </html>

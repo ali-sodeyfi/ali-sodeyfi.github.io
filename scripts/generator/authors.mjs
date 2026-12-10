@@ -18,6 +18,7 @@ import {
   isFutureScheduled,
   pwaHeadLinks,
   serviceWorkerRegistration,
+  siteToolsScripts,
 } from "./helpers.mjs";
 
 const organizations = new Set([
@@ -305,6 +306,7 @@ ${items}
       <a href="${getHomepagePath(language)}#articles">Ali Sodeyfi</a>
     </footer>
     ${serviceWorkerRegistration}
+    ${siteToolsScripts}
   </body>
 </html>
 `;
@@ -491,6 +493,7 @@ ${structuredData.map((entry) => `    <script type="application/ld+json">${escape
       <a class="image-credits-link" href="${getImageCreditsPath(language)}">${imageCreditsLabels[language].title}</a>
     </footer>
     ${serviceWorkerRegistration}
+    ${siteToolsScripts}
   </body>
 </html>
 `;
