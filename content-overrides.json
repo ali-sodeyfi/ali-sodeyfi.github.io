@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T02:30:03.851Z",
+  "updatedAt": "2026-12-11T02:30:02.588Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4082,7 +4082,8 @@
         "target": "site",
         "articleSlug": "working-backwards",
         "publishAt": "2026-12-11T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-11T06:00:00+03:30"
       },
       {
         "id": "2026-12-12-site-growth-loops",
