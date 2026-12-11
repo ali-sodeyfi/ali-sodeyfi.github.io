@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://alisodeyfi.ir/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/en/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/ar/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/product/fa/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/product/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/product/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/product/ar/" />
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/product/en/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/product/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/product/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/product/ar/" />
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/product/ar/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/product/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/product/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/product/ar/" />
@@ -2449,6 +2449,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/startup-playbook/fa/" />
   </url>
   <url>
+    <loc>https://alisodeyfi.ir/articles/working-backwards/fa/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/working-backwards/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/working-backwards/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/working-backwards/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/working-backwards/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/articles/working-backwards/en/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/working-backwards/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/working-backwards/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/working-backwards/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/working-backwards/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/articles/working-backwards/ar/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/working-backwards/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/working-backwards/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/working-backwards/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/working-backwards/fa/" />
+  </url>
+  <url>
     <loc>https://alisodeyfi.ir/authors/andrew-chen/fa/</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/authors/andrew-chen/fa/" />
@@ -2495,6 +2519,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/authors/ben-horowitz/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/authors/ben-horowitz/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/authors/ben-horowitz/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/fa/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/en/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/ar/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/authors/colin-bryar-and-bill-carr/fa/" />
   </url>
   <url>
     <loc>https://alisodeyfi.ir/authors/david-booth/fa/</loc>
