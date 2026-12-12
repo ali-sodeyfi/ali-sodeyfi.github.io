@@ -6,7 +6,16 @@
   <description>ملاحظات وتجارب ميدانية عن بناء الأعمال والمنتجات والفرق: من تعريف المشكلة والتعلم من المستخدم إلى قرارات النمو الصعبة.</description>
   <atom:link href="https://alisodeyfi.ir/ar/feed.xml" rel="self" type="application/rss+xml" />
   <language>ar</language>
-  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>حلقات النمو من منظور برايان بالفور</title>
+    <link>https://alisodeyfi.ir/articles/growth-loops/ar/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/growth-loops/ar/</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>قراءة موجزة في فكرة برايان بالفور عن حلقة يجذب فيها نمو المنتج موارد أقوى، وتتيح تلك الموارد حل مشكلات جديدة وتحقيق نمو لاحق، مع تنبيه إلى إمكان انعكاس الحلقة نفسها.</description>
+    <category>النمو والعملاء</category>
+  </item>
   <item>
     <title>ملخص كتاب Working Backwards: آليات المنتج والثقافة في أمازون</title>
     <link>https://alisodeyfi.ir/articles/working-backwards/ar/</link>
