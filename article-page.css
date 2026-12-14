@@ -684,3 +684,46 @@ img.author-avatar-large {
 }
 .article-topic-links { margin-block: 1.25rem; line-height: 1.9; }
 .article-topic-links a { font-weight: 800; }
+
+/* Books section: detailed book pages, separate from articles */
+.book-list { margin: 1.6rem 0 0; padding: 0; list-style: none; display: grid; gap: 1rem; }
+.book-card {
+  padding: 1.2rem 1.3rem;
+  border: 1px solid rgba(17, 38, 45, 0.09);
+  border-radius: 16px;
+  background: rgba(255, 253, 248, 0.72);
+  box-shadow: 0 8px 22px rgba(17, 38, 45, 0.06);
+}
+.book-card-featured {
+  border-color: rgba(14, 112, 104, 0.45);
+  background: linear-gradient(145deg, rgba(237, 247, 244, 0.95), rgba(255, 253, 248, 0.9) 60%, rgba(253, 228, 214, 0.7));
+}
+.book-featured-badge {
+  display: inline-block; padding: 0.2rem 0.8rem; border-radius: 999px;
+  background: var(--accent-strong); color: var(--paper);
+  font-size: 0.82rem; font-weight: 850;
+}
+.book-card h2 { margin: 0.5rem 0 0.3rem; font-size: 1.35rem; line-height: 1.6; }
+.book-card h2 a { color: var(--accent-strong); text-decoration: none; }
+.book-card h2 a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.book-card p { margin: 0.3rem 0; line-height: 1.95; color: var(--muted); }
+.book-card-byline { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.book-breadcrumb { margin: 0 0 0.6rem; font-weight: 850; }
+.book-breadcrumb a { color: var(--accent-strong); }
+.book-subtitle { font-size: 1.15rem; color: var(--muted); margin: 0.4rem 0 0.8rem; }
+.book-section { margin-top: 2.2rem; }
+.book-section h2 { font-size: 1.35rem; margin-bottom: 0.6rem; }
+.book-section p { line-height: 2.05; }
+.book-parts { padding-inline-start: 1.4rem; display: grid; gap: 1rem; }
+.book-parts h3 { margin: 0 0 0.25rem; font-size: 1.08rem; }
+.book-parts p { margin: 0; color: var(--muted); }
+.book-key-ideas { padding-inline-start: 1.4rem; display: grid; gap: 0.55rem; line-height: 1.95; }
+.book-ali-take {
+  padding: 1.1rem 1.25rem;
+  border-inline-start: 4px solid #007263;
+  background: #dcefe8;
+  border-radius: 8px;
+}
+.book-pending-note { color: var(--muted); font-style: italic; }
+.book-links { margin-top: 2rem; font-weight: 800; }
+.book-related { padding-inline-start: 1.4rem; display: grid; gap: 0.5rem; line-height: 1.9; }

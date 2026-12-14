@@ -15,6 +15,7 @@ import { getSiteData } from "./generator/site-data.mjs";
 import { getPageHtml } from "./generator/article-page.mjs";
 import { buildFeed, buildSitemap, getTopicPageHtml } from "./generator/indexes.mjs";
 import { collectAuthors, getAuthorPageHtml, getImageCreditsPageHtml } from "./generator/authors.mjs";
+import { collectBooks, getBookPageHtml, getBooksIndexHtml } from "./generator/books.mjs";
 import { authorPhotos } from "./generator/author-photos.mjs";
 
 const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
@@ -31,6 +32,7 @@ async function main() {
   const articleEssays = JSON.parse(await readFile(essaysPath, "utf8"));
   const articleCatalog = JSON.parse(await readFile(catalogPath, "utf8"));
   const data = getSiteData(source, articleEssays, articleCatalog, scriptPath);
+  data.bookDetails = JSON.parse(await readFile(join(siteRoot, "data", "book-details.json"), "utf8"));
   const overrides = JSON.parse(await readFile(join(siteRoot, "content-overrides.json"), "utf8"));
   const queue = overrides?.publishing?.queue ?? [];
   const now = Date.now();
@@ -83,23 +85,18 @@ async function main() {
     }
   }
 
+  const writePage = async (parts, html) => {
+    await mkdir(join(siteRoot, ...parts), { recursive: true });
+    await writeFile(join(siteRoot, ...parts, "index.html"), cleanTrailingWhitespace(html), "utf8");
+  };
   const authors = collectAuthors(data);
-  for (const author of authors) {
-    for (const language of ["fa", "en", "ar"]) {
-      const directory = join(siteRoot, "authors", author.slug, language);
-      await mkdir(directory, { recursive: true });
-      await writeFile(
-        join(directory, "index.html"),
-        cleanTrailingWhitespace(getAuthorPageHtml(data, author, language)),
-        "utf8",
-      );
-    }
-  }
-
+  for (const author of authors) for (const language of ["fa", "en", "ar"])
+    await writePage(["authors", author.slug, language], getAuthorPageHtml(data, author, language));
+  const books = collectBooks(data);
   for (const language of ["fa", "en", "ar"]) {
-    const directory = join(siteRoot, "image-credits", language);
-    await mkdir(directory, { recursive: true });
-    await writeFile(join(directory, "index.html"), cleanTrailingWhitespace(getImageCreditsPageHtml(language)), "utf8");
+    await writePage(["books", language], getBooksIndexHtml(data, language));
+    for (const book of books) await writePage(["books", book.slug, language], getBookPageHtml(data, book, language));
+    await writePage(["image-credits", language], getImageCreditsPageHtml(language));
   }
 
   await writeFile(sitemapPath, buildSitemap(data, getSitemapDates(siteRoot, buildDate)), "utf8");
@@ -107,7 +104,7 @@ async function main() {
     const feedPath = language === "fa" ? join(siteRoot, "feed.xml") : join(siteRoot, language, "feed.xml");
     await writeFile(feedPath, buildFeed(data, language, buildDate), "utf8");
   }
-  console.log(`Generated ${data.articleCatalog.length * 3} article pages, ${authors.length * 3} author pages and sitemap.xml.`);
+  console.log(`Generated ${data.articleCatalog.length * 3} article pages, ${authors.length * 3} author pages, ${books.length * 3} book pages and sitemap.xml.`);
 }
 
 main().catch((error) => {

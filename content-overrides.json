@@ -5088,12 +5088,13 @@
         "status": "scheduled"
       },
       {
-        "id": "2027-04-16-site-antifragile",
+        "id": "2026-12-14-site-antifragile",
         "channel": "site",
         "target": "site",
         "articleSlug": "antifragile",
-        "publishAt": "2027-04-16T06:00:00+03:30",
-        "status": "scheduled"
+        "publishAt": "2026-12-14T06:00:00+03:30",
+        "status": "published",
+        "publishedAt": "2026-12-14T06:00:00+03:30"
       },
       {
         "id": "2027-04-17-site-the-business-of-venture-capital",

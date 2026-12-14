@@ -19,6 +19,7 @@ import {
   siteToolsScripts,
 } from "./helpers.mjs";
 import { getAuthorPath, getAuthorUrl, getImageCreditsPath, imageCreditsLabels, renderAuthorAvatar } from "./authors.mjs";
+import { getBookPath, isBook } from "./books.mjs";
 
 function getEssay(data, article, language) {
   const essay =
@@ -409,7 +410,7 @@ ${["fa_IR", "en_US", "ar_EG"].filter((l) => l !== (language === "fa" ? "fa_IR" :
           </div>
           <div class="article-page-actions">
             <a class="button primary" href="${escapeHtml(article.url)}" target="_blank" rel="noreferrer">${escapeHtml(sourceLabel)}</a>
-            <a class="button" href="${getHomepagePath(language)}#articles">${escapeHtml(homeLabel)}</a>
+            <a class="button" href="${getHomepagePath(language)}#articles">${escapeHtml(homeLabel)}</a>${isBook(article) && !isFutureScheduled(data, article) ? `<a class="button" href="${getBookPath(slug, language)}">${escapeHtml({ fa: "صفحه مفصل کتاب", en: "Detailed book page", ar: "صفحة الكتاب المفصلة" }[language])}</a>` : ""}
           </div>
           <p class="article-page-status" aria-live="polite"></p>
         </header>

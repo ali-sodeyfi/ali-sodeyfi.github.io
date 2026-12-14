@@ -112,6 +112,7 @@ export function renderLocalizedHomepage(source, data, language) {
   // template; point them (and the RSS button) at this language instead.
   html = html
     .replace(/href="\/topics\/([a-z-]+)\/fa\/"/g, `href="/topics/$1/${language}/"`)
+    .replace(/href="\/books\/fa\/"/g, `href="/books/${language}/"`)
     .replace(/(<a[^>]*data-rss-link[^>]*href=")[^"]*(")/, `$1/${language}/feed.xml$2`)
     .replace(/(<a[^>]*href=")[^"]*("[^>]*data-rss-link)/, `$1/${language}/feed.xml$2`);
   if (dictionary.newsletterPlaceholder) {

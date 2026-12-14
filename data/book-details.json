@@ -1,0 +1,153 @@
+{
+ "antifragile": {
+  "featured": true,
+  "subtitle": {
+   "fa": "چیزهایی که از بی‌نظمی سود می‌برند",
+   "en": "Things That Gain from Disorder",
+   "ar": "أشياء تستفيد من الاضطراب"
+  },
+  "about": {
+   "fa": [
+    "«پادشکننده» (۲۰۱۲) چهارمین جلد مجموعه Incerto نسیم نیکلاس طالب است؛ بعد از «فریفته تصادف» و «قوی سیاه» و پیش از «پوست در بازی». پرسش مرکزی کتاب ساده است: چرا بعضی چیزها با شوک، خطا و بی‌نظمی می‌شکنند، بعضی فقط دوام می‌آورند و بعضی از همان بی‌نظمی بهتر می‌شوند؟ طالب برای دسته سوم واژه «پادشکننده» را می‌سازد و کل کتاب را به شناخت و ساختن چنین نظام‌هایی اختصاص می‌دهد.",
+    "استدلال کتاب بر یک عدم تقارن بنا شده است: نظام پادشکننده زیان محدود و سود نامحدود دارد؛ یعنی در برابر خطا و نوسان، downside آن بسته و upside آن باز است. نتیجه عملی‌اش این است که به‌جای پیش‌بینی آینده ــ که در دنیای واقعی اغلب ناممکن است ــ باید ساختار را طوری چید که از ناشناخته‌ها سود ببرد: آزمایش‌های کوچک و ارزان، گزینه‌های متعدد، ذخیره و حاشیه امنیت، و پرهیز از وابستگی به یک پیش‌بینی یا یک مسیر واحد.",
+    "طالب این منطق را از سرمایه‌گذاری و کسب‌وکار تا سیاست، شهرسازی، پزشکی، آموزش و زندگی شخصی می‌کشاند و با «شکننده‌سازها» می‌جنگد: کسانی که با مداخله و سرکوب نوسان‌های کوچک، خطر را پنهان و انباشته می‌کنند تا روزی در مقیاس بزرگ برگردد. کتاب پر از مثال تاریخی و جدل است و خواندنش آسان نیست، اما چارچوبش ــ سه‌گانه شکننده/مقاوم/پادشکننده ــ ابزاری ماندگار برای تصمیم‌گیری در عدم قطعیت می‌دهد."
+   ],
+   "en": [
+    "Antifragile (2012) is the fourth volume of Nassim Nicholas Taleb's Incerto, after Fooled by Randomness and The Black Swan and before Skin in the Game. Its central question is simple: why do some things break under shock, error and disorder, some merely survive them, and some actually improve because of them? Taleb coins 'antifragile' for the third kind and devotes the book to recognising and building such systems.",
+    "The argument rests on an asymmetry: an antifragile system has limited downside and open upside, so volatility and error work for it rather than against it. The practical consequence is to stop trying to predict the future — usually impossible — and instead structure things to gain from the unknown: small cheap experiments, many options, reserves and margins of safety, and no dependence on a single forecast or path.",
+    "Taleb carries this logic from investing and business into politics, urban design, medicine, education and personal life, arguing against the 'fragilistas' who suppress small fluctuations and thereby hide and accumulate risk until it returns at a larger scale. The book is dense and combative, but its triad — fragile, robust, antifragile — is a durable tool for deciding under uncertainty."
+   ],
+   "ar": [
+    "«مضاد الهشاشة» (2012) هو المجلد الرابع من سلسلة Incerto لنسيم نيكولاس طالب، بعد «مخدوع بالعشوائية» و«البجعة السوداء» وقبل «الجلد في اللعبة». سؤاله المركزي بسيط: لماذا تنكسر بعض الأشياء بالصدمات والأخطاء والاضطراب، وتصمد أخرى فقط، بينما تتحسن ثالثة بفضل الاضطراب نفسه؟ يبتكر طالب لهذه الفئة مصطلح «مضاد الهشاشة» ويخصص الكتاب للتعرف على هذه الأنظمة وبنائها.",
+    "يقوم الاستدلال على عدم تماثل: للنظام المضاد للهشاشة خسارة محدودة ومكسب مفتوح، فتعمل التقلبات والأخطاء لصالحه لا ضده. والنتيجة العملية هي التوقف عن محاولة التنبؤ بالمستقبل — وهو غالباً مستحيل — وبناء الهيكل بحيث يستفيد من المجهول: تجارب صغيرة رخيصة، وخيارات متعددة، واحتياطيات وهوامش أمان، وعدم الاعتماد على توقع أو مسار واحد.",
+    "يمد طالب هذا المنطق من الاستثمار والأعمال إلى السياسة وتخطيط المدن والطب والتعليم والحياة الشخصية، ويهاجم «صانعي الهشاشة» الذين يقمعون التقلبات الصغيرة فيخفون الخطر ويراكمونه حتى يعود بحجم أكبر. الكتاب كثيف وجدلي، لكن ثلاثيته — الهش والصلب ومضاد الهشاشة — أداة دائمة لاتخاذ القرار في ظل عدم اليقين."
+   ]
+  },
+  "parts": [
+   {
+    "title": {
+     "fa": "کتاب یکم: پادشکننده؛ یک مقدمه",
+     "en": "Book I: The Antifragile — An Introduction",
+     "ar": "الكتاب الأول: مضاد الهشاشة — مقدمة"
+    },
+    "text": {
+     "fa": "تعریف سه‌گانه با مثال داموکلس، ققنوس و هیدرا؛ جبران افراطی در بدن و طبیعت؛ تفاوت نظام زنده با ماشین؛ و اینکه پادشکنندگی کل اغلب به شکنندگی اجزایش وابسته است.",
+     "en": "The triad defined through Damocles, the Phoenix and the Hydra; overcompensation in body and nature; living systems versus machines; and how a whole's antifragility often depends on the fragility of its parts.",
+     "ar": "تعريف الثلاثية عبر داموكليس والعنقاء والهيدرا؛ والتعويض المفرط في الجسم والطبيعة؛ والفرق بين الأنظمة الحية والآلات؛ وكيف تعتمد مضادة هشاشة الكل غالباً على هشاشة أجزائه."
+    }
+   },
+   {
+    "title": {
+     "fa": "کتاب دوم: مدرنیته و انکار پادشکنندگی",
+     "en": "Book II: Modernity and the Denial of Antifragility",
+     "ar": "الكتاب الثاني: الحداثة وإنكار مضادة الهشاشة"
+    },
+    "text": {
+     "fa": "چرا مداخله ساده‌لوحانه و سرکوب نوسان، نظام‌ها را شکننده‌تر می‌کند؛ از سیاست و اقتصاد تا تربیت و مدیریت، با تمایز بازار و اداره.",
+     "en": "Why naive intervention and suppressing volatility make systems more fragile, from politics and economics to parenting and management.",
+     "ar": "لماذا يجعل التدخل الساذج وقمع التقلبات الأنظمة أكثر هشاشة، من السياسة والاقتصاد إلى التربية والإدارة."
+    }
+   },
+   {
+    "title": {
+     "fa": "کتاب سوم: نگاهی غیرپیش‌بینانه به جهان",
+     "en": "Book III: A Nonpredictive View of the World",
+     "ar": "الكتاب الثالث: نظرة غير تنبؤية إلى العالم"
+    },
+    "text": {
+     "fa": "به‌جای پیش‌بینی، شکنندگی را بشناس؛ سنکا و عدم تقارن سود و زیان، و راهبرد دمبل: ترکیب دو سر افراطی و پرهیز از میانه.",
+     "en": "Instead of predicting, detect fragility: Seneca's asymmetry of upside and downside, and the barbell strategy of combining extremes and avoiding the middle.",
+     "ar": "بدل التنبؤ، اكشف الهشاشة: عدم تماثل سينيكا بين المكسب والخسارة، واستراتيجية الدمبل بجمع الطرفين وتجنب الوسط."
+    }
+   },
+   {
+    "title": {
+     "fa": "کتاب چهارم: اختیار، فناوری و هوش پادشکنندگی",
+     "en": "Book IV: Optionality, Technology, and the Intelligence of Antifragility",
+     "ar": "الكتاب الرابع: الخيارية والتقنية وذكاء مضادة الهشاشة"
+    },
+    "text": {
+     "fa": "اختیار به‌مثابه موتور کشف و نوآوری؛ چرا عمل و آزمون‌وخطا از نظریه جلوترند و آموزش و فناوری چگونه از بی‌نظمی یاد می‌گیرند.",
+     "en": "Optionality as the engine of discovery and innovation; why practice and trial-and-error run ahead of theory, and how education and technology learn from disorder.",
+     "ar": "الخيارية محركاً للاكتشاف والابتكار؛ ولماذا تتقدم الممارسة والتجربة والخطأ على النظرية، وكيف يتعلم التعليم والتقنية من الاضطراب."
+    }
+   },
+   {
+    "title": {
+     "fa": "کتاب پنجم: خطی و غیرخطی",
+     "en": "Book V: The Nonlinear and the Nonlinear",
+     "ar": "الكتاب الخامس: الخطي وغير الخطي"
+    },
+    "text": {
+     "fa": "محدبیت و مقعریت: چرا اندازه و مقیاس شکننده می‌کند و یک سنگ بزرگ با هزار سنگریزه یکی نیست.",
+     "en": "Convexity and concavity: why size fragilises, and why one large stone is not the same as a thousand pebbles.",
+     "ar": "التحدب والتقعر: لماذا يجعل الحجم النظام هشاً، ولماذا لا يساوي حجر كبير ألف حصاة."
+    }
+   },
+   {
+    "title": {
+     "fa": "کتاب ششم: راه منفی (Via Negativa)",
+     "en": "Book VI: Via Negativa",
+     "ar": "الكتاب السادس: الطريق السلبي"
+    },
+    "text": {
+     "fa": "دانش کاهشی: حذف کردن پیش از افزودن؛ اثر لیندی و اینکه آنچه زمان را تاب آورده احتمالاً باز هم می‌ماند؛ و نقد نوسازی‌زدگی در پزشکی و فناوری.",
+     "en": "Subtractive knowledge: removing before adding; the Lindy effect — what has survived time is likely to keep surviving — and a critique of neomania in medicine and technology.",
+     "ar": "المعرفة الطرحية: الحذف قبل الإضافة؛ وتأثير ليندي — ما صمد أمام الزمن يرجح أن يصمد أكثر — ونقد هوس الجدة في الطب والتقنية."
+    }
+   },
+   {
+    "title": {
+     "fa": "کتاب هفتم: اخلاق شکنندگی و پادشکنندگی",
+     "en": "Book VII: The Ethics of Fragility and Antifragility",
+     "ar": "الكتاب السابع: أخلاقيات الهشاشة ومضادة الهشاشة"
+    },
+    "text": {
+     "fa": "مسئله نمایندگی و اینکه چه کسی هزینه خطا را می‌دهد؛ پیش‌درآمد ایده «پوست در بازی» که بعدها کتاب مستقلی شد.",
+     "en": "The agency problem — who pays for being wrong — as the seed of the 'skin in the game' idea that later became its own book.",
+     "ar": "مشكلة الوكالة — من يدفع ثمن الخطأ — بذرةً لفكرة «الجلد في اللعبة» التي صارت لاحقاً كتاباً مستقلاً."
+    }
+   }
+  ],
+  "keyIdeas": {
+   "fa": [
+    "سه‌گانه شکننده، مقاوم، پادشکننده: اول مشخص کن در برابر بی‌نظمی چه رفتاری داری، بعد تصمیم بگیر.",
+    "عدم تقارن: زیان را محدود و سود را باز نگه دار؛ این قلب پادشکنندگی است.",
+    "راهبرد دمبل: دو سر افراطی ــ امنیت کامل و ریسک کامل ــ و پرهیز از میانه ظاهراً متعادل.",
+    "اختیار (Optionality): گزینه‌های زیاد و ارزان بساز تا از شانس خوب سود ببری و از بدش در امان بمانی.",
+    "راه منفی: پیش از افزودن، حذف کن؛ کم کردن شکننده‌سازها اغلب از افزودن راه‌حل مؤثرتر است.",
+    "اثر لیندی: برای چیزهای نامیرا، سن نشانه امید به زندگی است؛ کهنه آزموده را به نوی نیازموده ترجیح بده.",
+    "نوسان کوچک را سرکوب نکن؛ خطای کوچک و زودهنگام اطلاعات می‌سازد و از فاجعه بزرگ جلوگیری می‌کند.",
+    "پوست در بازی: هر که تصمیم می‌گیرد باید سهمی از پیامدش را هم بپردازد، وگرنه نظام شکننده می‌شود."
+   ],
+   "en": [
+    "The triad — fragile, robust, antifragile: first know how you respond to disorder, then decide.",
+    "Asymmetry: cap the downside, keep the upside open; this is the heart of antifragility.",
+    "The barbell strategy: combine both extremes — total safety and total risk — and avoid the seemingly balanced middle.",
+    "Optionality: build many cheap options so good luck helps you and bad luck cannot hurt you much.",
+    "Via negativa: subtract before you add; removing fragilisers often beats adding solutions.",
+    "The Lindy effect: for the non-perishable, age signals life expectancy; prefer the time-tested to the untested new.",
+    "Do not suppress small volatility: small, early errors create information and prevent large blow-ups.",
+    "Skin in the game: whoever decides must share in the consequences, or the system turns fragile."
+   ],
+   "ar": [
+    "الثلاثية — الهش والصلب ومضاد الهشاشة: اعرف أولاً كيف تستجيب للاضطراب، ثم قرر.",
+    "عدم التماثل: حدّد الخسارة واترك المكسب مفتوحاً؛ هذا قلب مضادة الهشاشة.",
+    "استراتيجية الدمبل: اجمع الطرفين — الأمان الكامل والمخاطرة الكاملة — وتجنب الوسط الذي يبدو متوازناً.",
+    "الخيارية: ابنِ خيارات كثيرة رخيصة ليستفيدك الحظ الجيد ولا يؤذيك السيئ كثيراً.",
+    "الطريق السلبي: احذف قبل أن تضيف؛ إزالة صانعي الهشاشة غالباً أنفع من إضافة الحلول.",
+    "تأثير ليندي: لما لا يفنى، العمر علامة على طول البقاء؛ فضّل المجرّب عبر الزمن على الجديد غير المجرّب.",
+    "لا تقمع التقلبات الصغيرة: الأخطاء الصغيرة المبكرة تصنع المعلومات وتمنع الكوارث الكبيرة.",
+    "الجلد في اللعبة: من يقرر يجب أن يشارك في العواقب، وإلا صار النظام هشاً."
+   ]
+  },
+  "whoShouldRead": {
+   "fa": "برای بنیان‌گذار و سرمایه‌گذاری که در عدم قطعیت تصمیم می‌گیرد، برای مدیری که سازمانش به ثبات و پیش‌بینی گره خورده، و برای هر کسی که می‌خواهد به‌جای ترس از شوک بعدی، ساختارش را برای سود بردن از آن بچیند. اگر با لحن جدلی طالب کنار می‌آیی و دنبال چارچوب تصمیم‌گیری هستی نه دستورالعمل آماده، این کتاب را بخوان.",
+   "en": "For founders and investors deciding under uncertainty, for managers whose organisation is tied to stability and forecasts, and for anyone who wants to structure for gaining from the next shock instead of fearing it. Read it if you can live with Taleb's combative tone and want a decision framework rather than a ready-made recipe.",
+   "ar": "للمؤسس والمستثمر الذي يقرر في ظل عدم اليقين، وللمدير الذي ترتبط منظمته بالاستقرار والتوقعات، ولكل من يريد أن يبني هيكله ليستفيد من الصدمة التالية بدل الخوف منها. اقرأه إن تقبلت نبرة طالب الجدلية وبحثت عن إطار للقرار لا وصفة جاهزة."
+  },
+  "aliTake": {
+   "status": "pending"
+  }
+ }
+}
