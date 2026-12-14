@@ -202,6 +202,62 @@ const bios = {
     en: "Tom Blomfield is a British fintech entrepreneur, co-founder of GoCardless and the digital bank Monzo, and has also worked with Y Combinator as a partner.",
     ar: "توم بلومفيلد رائد أعمال بريطاني في التقنية المالية، شارك في تأسيس GoCardless وبنك Monzo الرقمي، وعمل أيضاً شريكاً مع Y Combinator.",
   },
+
+  "Brad Feld and Jason Mendelson": {
+    fa: "برد فلد و جیسون مندلسون سرمایه‌گذاران خطرپذیر و هم‌بنیان‌گذاران Foundry Group هستند؛ کتاب «Venture Deals» آن‌ها راهنمای عملی بنیان‌گذاران برای فهم ترم‌شیت و مذاکره با سرمایه‌گذار است.",
+    en: "Brad Feld and Jason Mendelson are venture capitalists and co-founders of Foundry Group; their book Venture Deals is a practical guide for founders on term sheets and negotiating with investors.",
+    ar: "براد فيلد وجيسون مندلسون مستثمران في رأس المال الجريء وشريكان مؤسسان في Foundry Group؛ وكتابهما Venture Deals دليل عملي للمؤسسين لفهم أوراق الشروط والتفاوض مع المستثمرين.",
+  },
+  "Rob Fitzpatrick": {
+    fa: "راب فیتزپاتریک کارآفرین و نویسنده «The Mom Test» است؛ کتابی درباره اینکه چطور با مشتری حرف بزنیم تا به‌جای تعارف و تأیید کاذب، حقیقتِ نیاز او را بشنویم.",
+    en: "Rob Fitzpatrick is an entrepreneur and author of The Mom Test, a book on how to talk to customers so you hear the truth about their needs instead of polite false validation.",
+    ar: "روب فيتزباتريك رائد أعمال ومؤلف The Mom Test، كتاب عن كيفية الحديث مع العملاء لسماع حقيقة احتياجاتهم بدلاً من المجاملة والتأكيد الزائف.",
+  },
+  "Marty Cagan": {
+    fa: "مارتی کیگن بنیان‌گذار Silicon Valley Product Group و نویسنده «Inspired» و «Empowered» است و سال‌ها درباره ساخت تیم‌های محصول توانمند و کشف محصولی که مشتری دوستش دارد آموزش داده است.",
+    en: "Marty Cagan is the founder of Silicon Valley Product Group and author of Inspired and Empowered, known for teaching how empowered product teams discover products customers love.",
+    ar: "مارتي كاغان مؤسس Silicon Valley Product Group ومؤلف Inspired وEmpowered، ويُعرف بتعليم كيفية اكتشاف فرق المنتج الممكّنة لمنتجات يحبها العملاء.",
+  },
+  "Gabriel Weinberg and Justin Mares": {
+    fa: "گابریل واینبرگ بنیان‌گذار موتور جست‌وجوی DuckDuckGo و جاستین مارز کارآفرین است؛ کتاب مشترکشان «Traction» کانال‌های جذب مشتری و رسیدن استارتاپ به کشش بازار را چارچوب‌بندی می‌کند.",
+    en: "Gabriel Weinberg founded the DuckDuckGo search engine and Justin Mares is an entrepreneur; their book Traction frames the customer-acquisition channels startups use to gain market traction.",
+    ar: "غابرييل واينبرغ أسس محرك بحث DuckDuckGo وجاستين مارز رائد أعمال؛ وكتابهما Traction يضع إطاراً لقنوات اكتساب العملاء التي تستخدمها الشركات الناشئة لتحقيق الجذب في السوق.",
+  },
+  "Andrew S. Grove": {
+    fa: "اندرو گروو هم‌بنیان‌گذار و مدیرعامل پیشین Intel بود؛ کتاب «High Output Management» او از متن‌های کلاسیک مدیریت، با تمرکز بر خروجی تیم و اهرم تصمیم‌های مدیر، است.",
+    en: "Andrew S. Grove was co-founder and former CEO of Intel; his book High Output Management is a management classic focused on team output and the leverage of a manager's decisions.",
+    ar: "أندرو غروف شريك مؤسس والرئيس التنفيذي السابق لشركة Intel؛ وكتابه High Output Management من كلاسيكيات الإدارة ويركز على إنتاجية الفريق وأثر قرارات المدير.",
+  },
+  "Scott Kupor": {
+    fa: "اسکات کوپور شریک مدیریتی Andreessen Horowitz است؛ کتاب «Secrets of Sand Hill Road» او دنیای سرمایه خطرپذیر را از نگاه سرمایه‌گذار برای بنیان‌گذاران توضیح می‌دهد.",
+    en: "Scott Kupor is a managing partner at Andreessen Horowitz; his book Secrets of Sand Hill Road explains the venture capital world to founders from the investor's side.",
+    ar: "سكوت كوبور شريك إداري في Andreessen Horowitz؛ وكتابه Secrets of Sand Hill Road يشرح عالم رأس المال الجريء للمؤسسين من جانب المستثمر.",
+  },
+  "Richard Rumelt": {
+    fa: "ریچارد روملت استاد استراتژی در UCLA Anderson و نویسنده «Good Strategy Bad Strategy» است؛ تمایز او میان استراتژی خوبِ مبتنی بر تشخیص مسئله و شعارهای توخالی شناخته شده است.",
+    en: "Richard Rumelt is a strategy professor at UCLA Anderson and author of Good Strategy Bad Strategy, known for distinguishing real strategy grounded in diagnosis from empty slogans.",
+    ar: "ريتشارد روملت أستاذ الاستراتيجية في UCLA Anderson ومؤلف Good Strategy Bad Strategy، ويُعرف بتمييزه بين الاستراتيجية الحقيقية القائمة على التشخيص والشعارات الفارغة.",
+  },
+  "Peter Thiel with Blake Masters": {
+    fa: "پیتر تیل هم‌بنیان‌گذار PayPal و Palantir و بنیان‌گذار Founders Fund است؛ «Zero to One» با همکاری بلیک مسترز از درس‌های او در استنفورد درباره ساختن شرکت‌های نو و انحصار خلاق شکل گرفت.",
+    en: "Peter Thiel co-founded PayPal and Palantir and founded Founders Fund; Zero to One, written with Blake Masters, grew out of his Stanford lectures on building new companies and creative monopoly.",
+    ar: "بيتر ثيل شارك في تأسيس PayPal وPalantir وأسس Founders Fund؛ وكتاب Zero to One مع بليك ماسترز نشأ من محاضراته في ستانفورد عن بناء شركات جديدة والاحتكار الإبداعي.",
+  },
+  "Teresa Torres": {
+    fa: "ترزا تورس مربی کشف محصول و نویسنده «Continuous Discovery Habits» است؛ روش او گفت‌وگوی هفتگی و مستمر تیم محصول با مشتری برای تصمیم‌های بهتر است.",
+    en: "Teresa Torres is a product discovery coach and author of Continuous Discovery Habits; her method is weekly, continuous customer conversations by the product team for better decisions.",
+    ar: "تيريزا توريس مدربة اكتشاف منتجات ومؤلفة Continuous Discovery Habits؛ وطريقتها هي محادثات أسبوعية مستمرة لفريق المنتج مع العملاء لاتخاذ قرارات أفضل.",
+  },
+  "Sean Ellis and Morgan Brown": {
+    fa: "شان الیس از پیشگامان رشد استارتاپی و مبدع اصطلاح «هک رشد» و مورگان براون متخصص رشد است؛ کتاب «Hacking Growth» آن‌ها فرایند آزمایش سریع برای رشد پایدار را توضیح می‌دهد.",
+    en: "Sean Ellis is a startup growth pioneer who coined the term growth hacking, and Morgan Brown is a growth specialist; their book Hacking Growth explains rapid experimentation for sustainable growth.",
+    ar: "شون إليس من رواد نمو الشركات الناشئة وصاحب مصطلح اختراق النمو، ومورغان براون متخصص في النمو؛ وكتابهما Hacking Growth يشرح التجريب السريع من أجل نمو مستدام.",
+  },
+  "Julie Zhuo": {
+    fa: "جولی ژو مدیر طراحی محصول پیشین فیس‌بوک و نویسنده «The Making of a Manager» است؛ کتابی عملی برای کسانی که تازه مدیر شده‌اند و باید از انجام‌دهنده به رهبر تیم تبدیل شوند.",
+    en: "Julie Zhuo is a former VP of product design at Facebook and author of The Making of a Manager, a practical book for new managers moving from maker to team leader.",
+    ar: "جولي تشو نائبة رئيس تصميم المنتجات سابقاً في فيسبوك ومؤلفة The Making of a Manager، كتاب عملي للمديرين الجدد في انتقالهم من منفّذ إلى قائد فريق.",
+  },
 };
 
 // Display names in fa/ar for authors with a known localised name; the
@@ -238,6 +294,17 @@ const localizedNames = {
   "Jon Xu": { fa: "جان شو", ar: "جون شو" },
   "Rahul Vohra": { fa: "راهول وهرا", ar: "راهول فوهرا" },
   "Tom Blomfield": { fa: "تام بلومفیلد", ar: "توم بلومفيلد" },
+  "Brad Feld and Jason Mendelson": { fa: "برد فلد و جیسون مندلسون", ar: "براد فيلد وجيسون مندلسون" },
+  "Rob Fitzpatrick": { fa: "راب فیتزپاتریک", ar: "روب فيتزباتريك" },
+  "Marty Cagan": { fa: "مارتی کیگن", ar: "مارتي كاغان" },
+  "Gabriel Weinberg and Justin Mares": { fa: "گابریل واینبرگ و جاستین مارز", ar: "غابرييل واينبرغ وجاستين مارز" },
+  "Andrew S. Grove": { fa: "اندرو گروو", ar: "أندرو غروف" },
+  "Scott Kupor": { fa: "اسکات کوپور", ar: "سكوت كوبور" },
+  "Richard Rumelt": { fa: "ریچارد روملت", ar: "ريتشارد روملت" },
+  "Peter Thiel with Blake Masters": { fa: "پیتر تیل و بلیک مسترز", ar: "بيتر ثيل وبليك ماسترز" },
+  "Teresa Torres": { fa: "ترزا تورس", ar: "تيريزا توريس" },
+  "Sean Ellis and Morgan Brown": { fa: "شان الیس و مورگان براون", ar: "شون إليس ومورغان براون" },
+  "Julie Zhuo": { fa: "جولی ژو", ar: "جولي تشو" },
 };
 
 export function getAuthorDisplayName(name, language) {
