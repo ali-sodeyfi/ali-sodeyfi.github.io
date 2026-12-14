@@ -162,6 +162,46 @@ const bios = {
     en: "Lenny Rachitsky writes about product and growth and runs a well-known newsletter and podcast in the field.",
     ar: "ليني راتشيتسكي يكتب عن المنتج والنمو ويدير نشرة وبودكاست معروفين في المجال.",
   },
+  "Kim Scott": {
+    fa: "کیم اسکات نویسنده و مربی مدیران است؛ در گوگل تیم‌های AdSense، یوتیوب و DoubleClick را رهبری کرد و در Apple University مدیریت تدریس کرد. کتاب «Radical Candor» او (۲۰۱۷) چارچوب بازخورد صریح و هم‌زمان انسانی را معرفی کرد و کتاب «Just Work» و هم‌بنیان‌گذاری شرکت Radical Candor ادامه همین مسیرند.",
+    en: "Kim Scott is an author and executive coach who led the AdSense, YouTube and DoubleClick teams at Google and taught management at Apple University. Her book Radical Candor (2017) introduced a framework for feedback that is both direct and humane; she later wrote Just Work and co-founded the Radical Candor company.",
+    ar: "كيم سكوت كاتبة ومدربة تنفيذية قادت فرق AdSense ويوتيوب وDoubleClick في غوغل ودرّست الإدارة في Apple University. قدّم كتابها «Radical Candor» (2017) إطاراً لتغذية راجعة مباشرة وإنسانية في آن، ثم كتبت «Just Work» وشاركت في تأسيس شركة Radical Candor.",
+  },
+  "Brian Balfour": {
+    fa: "برایان بالفور کارآفرین و متخصص رشد محصول است؛ معاون رشد HubSpot بود و Reforge، پلتفرم آموزش حرفه‌ای حوزه محصول و رشد، را بنیان گذاشت. چارچوب‌های او درباره حلقه‌های رشد و تناسب‌های چهارگانه شناخته شده‌اند.",
+    en: "Brian Balfour is an entrepreneur and product-growth specialist who was VP of Growth at HubSpot and founded Reforge, the professional education platform for product and growth. He is known for his frameworks on growth loops and the four fits.",
+    ar: "براين بالفور رائد أعمال ومتخصص في نمو المنتجات؛ كان نائب رئيس النمو في HubSpot وأسس Reforge، منصة التعليم المهني في المنتج والنمو. ويُعرف بأطره عن حلقات النمو والملاءمات الأربع.",
+  },
+  "Colin Bryar and Bill Carr": {
+    fa: "کالین برایر و بیل کار از مدیران ارشد پیشین آمازون‌اند؛ برایر دو سال رئیس دفتر جف بزوس بود و کار کسب‌وکارهای موسیقی و ویدیوی آمازون را راه انداخت. کتاب مشترک آن‌ها «Working Backwards» سازوکارهای مدیریت و نوآوری آمازون را از درون روایت می‌کند.",
+    en: "Colin Bryar and Bill Carr are former senior Amazon executives; Bryar spent two years as Jeff Bezos's chief of staff and Carr launched Amazon's digital music and video businesses. Their joint book Working Backwards tells how Amazon's management and innovation mechanisms work from the inside.",
+    ar: "كولين براير وبيل كار من كبار مديري أمازون السابقين؛ كان براير رئيس مكتب جيف بيزوس لعامين، وأطلق كار أعمال الموسيقى والفيديو الرقمية في أمازون. وكتابهما المشترك «Working Backwards» يروي من الداخل كيف تعمل آليات الإدارة والابتكار في أمازون.",
+  },
+  "David Booth": {
+    fa: "دیوید بوث هم‌بنیان‌گذار و مدیرعامل پیشین On Deck، جامعه کارآفرینان، است و اکنون شریک و رئیس اکوسیستم در Andreessen Horowitz است؛ تمرکزش ساختن شبکه‌هایی است که بنیان‌گذاران، سرمایه‌گذاران و مدیران را به هم وصل می‌کنند.",
+    en: "David Booth co-founded and led On Deck, the entrepreneur community, and is now a partner and head of ecosystem at Andreessen Horowitz, focused on building networks that connect founders, investors and operators.",
+    ar: "ديفيد بوث شارك في تأسيس وقيادة On Deck، مجتمع رواد الأعمال، وهو الآن شريك ورئيس المنظومة في Andreessen Horowitz، ويركز على بناء شبكات تصل المؤسسين والمستثمرين والمشغّلين.",
+  },
+  "Harj Taggar": {
+    fa: "هارج تاگار کارآفرین و سرمایه‌گذار و از مدیران Y Combinator است؛ نخستین شریک غیربنیان‌گذار YC بود، Initialized Capital را هم‌بنیان گذاشت و مدیرعامل Triplebyte، پلتفرم ارزیابی و استخدام مهندسان، شد.",
+    en: "Harj Taggar is an entrepreneur, investor and managing partner at Y Combinator; he was YC's first non-founding partner, co-founded Initialized Capital and served as CEO of Triplebyte, the technical hiring platform.",
+    ar: "هارج تاغار رائد أعمال ومستثمر وشريك إداري في Y Combinator؛ كان أول شريك غير مؤسس فيها، وشارك في تأسيس Initialized Capital، وتولى إدارة Triplebyte، منصة التوظيف التقني.",
+  },
+  "Jon Xu": {
+    fa: "جان شو از مدیران Y Combinator و هم‌بنیان‌گذار و مدیر فناوری پیشین FutureAdvisor، از نخستین مشاوران سرمایه‌گذاری خودکار، است که BlackRock آن را خرید.",
+    en: "Jon Xu is a general partner at Y Combinator and co-founder and former CTO of FutureAdvisor, one of the first robo-advisors, which BlackRock acquired.",
+    ar: "جون شو شريك عام في Y Combinator وشريك مؤسس والمدير التقني السابق في FutureAdvisor، من أوائل المستشارين الآليين للاستثمار، التي استحوذت عليها BlackRock.",
+  },
+  "Rahul Vohra": {
+    fa: "راهول وهرا کارآفرین و بنیان‌گذار Superhuman، کلاینت ایمیل سریع، است؛ پیش از آن Rapportive را ساخت که LinkedIn خرید. روش او برای سنجش و رساندن محصول به تناسب محصول و بازار شناخته شده است.",
+    en: "Rahul Vohra is an entrepreneur and the founder of Superhuman, the fast email client; before that he built Rapportive, which LinkedIn acquired. He is known for his method of measuring and reaching product-market fit.",
+    ar: "راهول فوهرا رائد أعمال ومؤسس Superhuman، عميل البريد السريع؛ وقبلها بنى Rapportive التي استحوذت عليها LinkedIn. ويُعرف بطريقته في قياس ملاءمة المنتج للسوق والوصول إليها.",
+  },
+  "Tom Blomfield": {
+    fa: "تام بلومفیلد کارآفرین فین‌تک بریتانیایی و هم‌بنیان‌گذار GoCardless و بانک دیجیتال Monzo است و با Y Combinator نیز به‌عنوان شریک همکاری کرده است.",
+    en: "Tom Blomfield is a British fintech entrepreneur, co-founder of GoCardless and the digital bank Monzo, and has also worked with Y Combinator as a partner.",
+    ar: "توم بلومفيلد رائد أعمال بريطاني في التقنية المالية، شارك في تأسيس GoCardless وبنك Monzo الرقمي، وعمل أيضاً شريكاً مع Y Combinator.",
+  },
 };
 
 export function getAuthorSlug(name) {
