@@ -96,7 +96,7 @@ function filterArticleArchive(categoryId, language) {
   const queryTokens = normalizeSearchText(articleSearchQuery).trim().split(/\s+/).filter(Boolean);
   articleListContainer?.querySelectorAll("[data-article-topic]").forEach((card) => {
     const matchesCategory = categoryId === "all" || card.dataset.articleTopic === categoryId;
-    const searchText = normalizeSearchText(card.dataset.searchText ?? "");
+    const searchText = normalizeSearchText(card.dataset.searchText ?? card.textContent ?? "");
     const matchesQuery = queryTokens.every((token) => searchText.includes(token));
     card.hidden = !(matchesCategory && matchesQuery);
     if (!card.hidden) count += 1;

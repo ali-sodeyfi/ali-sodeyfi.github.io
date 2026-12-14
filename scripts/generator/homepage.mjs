@@ -10,7 +10,13 @@ import {
 } from "./helpers.mjs";
 
 function renderStaticArticleLinks(data, language) {
-  let cards = data.renderArticleArchiveCards(language);
+  // Static cards are the no-JS fallback; the runtime re-renders them with
+  // the full cross-language data-search-text once the catalog loads.
+  // Keeping that attribute out of the static HTML roughly halves the
+  // homepage gzip size, and search falls back to the card's visible text
+  // if the catalog fetch fails (see filterArticleArchive).
+  let cards = data.renderArticleArchiveCards(language)
+    .replace(/ data-search-text="[^"]*"/g, "");
   for (const slug of data.futureScheduledSlugs ?? []) {
     cards = cards.replace(
       new RegExp(`\\s*<article class="article-card"[^>]*>(?:(?!</article>)[\\s\\S])*?/articles/${slug}/(?:(?!</article>)[\\s\\S])*?</article>`, "g"),
