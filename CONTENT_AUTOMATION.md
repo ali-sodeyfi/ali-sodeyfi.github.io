@@ -9,12 +9,12 @@ For the overall system map (runtime/style modules, generator, tests), see
 - `translations`: editable site copy.
 - `publishing.queue`: dated items with `publishAt`, `channel`, `target`, `articleSlug`, and `status`.
 
-## Current queue snapshot (2026-12-13)
+## Current queue snapshot (2026-12-14)
 
-<!-- docs-snapshot: catalog=583 book-summaries=458 scheduled-site=486 scheduled-from=2026-12-14 scheduled-through=2028-04-12 test-files=36 -->
+<!-- docs-snapshot: catalog=583 book-summaries=458 scheduled-site=485 scheduled-from=2026-12-14 scheduled-through=2028-04-12 test-files=37 -->
 
 The catalog holds 583 articles (458 book summaries). The queue holds 739
-items: 577 site items (91 published, 486 scheduled daily at 06:00
+items: 577 site items (92 published, 485 scheduled daily at 06:00
 Asia/Tehran from 2026-12-14 through 2028-04-12) and 162 external items
 (81 LinkedIn, 81 Instagram story) held as `blocked/needs-login` — no
 social account is connected, so they are preparation only and the cron
@@ -33,6 +33,20 @@ Pending requests are not publication-ready items and must not be promoted by the
 The request list also accepts `contentType: "book-summary"`; existing requests without a type are articles. A book summary is distinct from an article or interview about that book: preserve both requests, use distinct titles, source URLs and slugs, and deduplicate within the source work rather than rejecting a book because its subject appeared in an article.
 
 When preparing a book request, retain `bookTitle`, author(s), publisher, publication year and ISBN when available. Display the localized content label (`خلاصهٔ کتاب` / `Book summary` / `ملخص كتاب`) on its card and reading page. Keep topic categories such as `growth` separate from the content type. Include the central argument, main concepts, useful applications and limits of the approach, with links to the book/publisher and supporting primary sources. Clearly distinguish editorial analysis from the authors' ideas. State the coverage basis honestly — full reading versus publisher/author material and other public sources — when it is not a full-book reading. Use original concise prose, not a replacement translation or chapter-by-chapter reproduction. Prepare the supported languages and validate the generated pages through the normal workflow before marking a request completed.
+
+## Books section (separate from articles)
+
+Books are no longer presented merely as ordinary articles. Catalog entries
+with `bookTitle` / `contentType: "book-summary"` get a dedicated section:
+`/books/<language>/` index and a detailed `/books/<slug>/<language>/` page
+per published book (future-scheduled books join when their slot arrives),
+linked from the homepage navigation and from the old summary page, which
+keeps working at `/articles/<slug>/<language>/`. Rich per-book detail —
+about, part-by-part breakdown, key ideas, who should read it, and Ali's
+take (only when explicitly approved; otherwise marked pending) — lives in
+`data/book-details.json` keyed by slug and is filled in book by book.
+Antifragile was brought forward from 2027-04-16 and featured first on
+2026-12-14 at Ali's direction.
 
 ## Primary scheduler
 
