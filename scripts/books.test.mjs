@@ -4,8 +4,9 @@ import { languages, readSiteFile, readSiteJson, slugifyArticleTitle } from "./te
 
 // Guard test for the books section (2026-12-14): books are separate from
 // articles — a trilingual /books/ index, a detailed page per published
-// book, Antifragile featured first with its full breakdown, pending
-// sections marked instead of fabricated, old article URLs intact.
+// book, Antifragile featured first with its full breakdown, sections
+// without real content omitted (no placeholder text), old article
+// URLs intact.
 
 async function fixtures() {
   const [catalog, overrides, details, sitemap] = await Promise.all([
@@ -53,14 +54,17 @@ test("every published book has a detailed trilingual page; article URL intact", 
       assert.ok(sitemap.includes(`https://alisodeyfi.ir/books/${book.slug}/${language}/`));
       assert.ok(html.includes('"@type":"Book"'), `${book.slug}/${language} Book schema`);
       assert.ok(html.includes(`/authors/`), `${book.slug}/${language} author link`);
-      assert.ok(html.includes(`/articles/${book.slug}/${language}/`), `${book.slug}/${language} summary link`);
+      assert.ok(!html.includes("book-pending-note"), `${book.slug}/${language} no placeholder note`);
+      assert.ok(!html.includes("هنوز منتشر نشده") && !html.includes("در نوبت تکمیل")
+        && !html.includes("خلاصه کوتاه در کتابخانه") && !html.includes("منبع و صفحه ناشر"),
+        `${book.slug}/${language} no placeholder wording`);
       const articleHtml = await readSiteFile(`articles/${book.slug}/${language}/index.html`);
       assert.ok(articleHtml.includes(`/books/${book.slug}/${language}/`), `${book.slug}/${language} article links to book page`);
     }
   }
 });
 
-test("Antifragile detail is complete and Ali's take is marked pending", async () => {
+test("Antifragile detail is complete and empty Ali take section is omitted", async () => {
   const { details } = await fixtures();
   assert.equal(details.antifragile.featured, true);
   assert.equal(details.antifragile.parts.length, 7);
@@ -70,9 +74,9 @@ test("Antifragile detail is complete and Ali's take is marked pending", async ()
     const html = await readSiteFile(`books/antifragile/${language}/index.html`);
     assert.ok(html.includes("book-parts"), `${language} parts rendered`);
     assert.ok(html.includes("book-key-ideas"), `${language} key ideas rendered`);
-    assert.ok(html.includes("book-ali-take"), `${language} ali take section`);
+    assert.ok(!html.includes("book-ali-take"), `${language} no empty ali take section`);
   }
   const fa = await readSiteFile("books/antifragile/fa/index.html");
   assert.ok(fa.includes("پادشکننده"));
-  assert.ok(fa.includes("برداشت علی از این کتاب هنوز منتشر نشده است"));
+  assert.ok(!fa.includes("برداشت من"), "no empty برداشت من heading");
 });

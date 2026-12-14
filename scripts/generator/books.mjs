@@ -5,15 +5,14 @@
 // join automatically when their daily slot arrives. Rich per-book detail
 // (about, part-by-part breakdown, key ideas, who should read it, Ali's
 // take) lives in data/book-details.json keyed by slug and is filled in
-// book by book; books without detail yet render the structured model
-// from catalog data with the pending sections clearly marked. The old
+// book by book; sections without real content (including Ali's take)
+// simply do not render — no placeholder text for readers. The old
 // /articles/<slug>/ summary URL keeps working and links here.
 import { siteUrl, stylesheetVersion } from "./config.mjs";
 import { getAuthorPath, renderAuthorAvatar } from "./authors.mjs";
 import {
   escapeHtml,
   escapeJsonLd,
-  getArticleUrl,
   getDirection,
   getFeedUrl,
   getHomepagePath,
@@ -61,51 +60,39 @@ export function collectBooks(data) {
 const labels = {
   fa: {
     books: "کتاب‌ها",
-    intro: "بخش کتاب‌ها از مقاله‌ها جداست: هر کتاب صفحه مفصل خودش را دارد؛ درباره کتاب، ساختار بخش‌به‌بخش، ایده‌های کلیدی و برداشت علی.",
+    intro: "بخش کتاب‌ها از مقاله‌ها جداست: هر کتاب صفحه مفصل خودش را دارد؛ درباره کتاب، ساختار بخش‌به‌بخش، ایده‌های کلیدی.",
     featured: "کتاب در اولویت",
     about: "درباره کتاب",
     parts: "ساختار کتاب، بخش‌به‌بخش",
     keyIdeas: "ایده‌های کلیدی",
     whoShouldRead: "این کتاب برای چه کسی است؟",
     aliTake: "برداشت من",
-    aliTakePending: "برداشت علی از این کتاب هنوز منتشر نشده است؛ وقتی نوشته شود، همین‌جا جدا و روشن می‌آید.",
-    detailPending: "صفحه مفصل این کتاب در نوبت تکمیل است؛ فعلاً خلاصه کوتاه آن در دسترس است.",
-    summaryLink: "خلاصه کوتاه در کتابخانه",
-    sourceLink: "منبع و صفحه ناشر",
     related: "کتاب‌های دیگر این بخش",
     backToBooks: "بازگشت به همه کتاب‌ها",
     count: (n) => `${n.toLocaleString("fa-IR")} کتاب منتشرشده`,
   },
   en: {
     books: "Books",
-    intro: "Books are separate from articles here: each book has a detailed page — about it, its structure, key ideas, who should read it, and Ali's take.",
+    intro: "Books are separate from articles here: each book has a detailed page — about it, its structure, key ideas, and who should read it.",
     featured: "Priority book",
     about: "About the book",
     parts: "Structure, part by part",
     keyIdeas: "Key ideas",
     whoShouldRead: "Who should read it?",
     aliTake: "My take",
-    aliTakePending: "Ali's take on this book is not published yet; when written, it will appear here, clearly marked.",
-    detailPending: "The detailed page for this book is still being completed; for now the short summary is available.",
-    summaryLink: "Short summary in the library",
-    sourceLink: "Source / publisher page",
     related: "More books in this section",
     backToBooks: "Back to all books",
     count: (n) => `${n} published book${n === 1 ? "" : "s"}`,
   },
   ar: {
     books: "الكتب",
-    intro: "قسم الكتب منفصل عن المقالات: لكل كتاب صفحته المفصلة — موضوعه وبنيته وأفكاره الأساسية ولمن يناسب وملاحظة علي.",
+    intro: "قسم الكتب منفصل عن المقالات: لكل كتاب صفحته المفصلة — موضوعه وبنيته وأفكاره الأساسية ولمن يناسب.",
     featured: "كتاب في الأولوية",
     about: "عن الكتاب",
     parts: "بنية الكتاب، جزءاً جزءاً",
     keyIdeas: "الأفكار الأساسية",
     whoShouldRead: "لمن هذا الكتاب؟",
     aliTake: "ملاحظتي",
-    aliTakePending: "ملاحظة علي على هذا الكتاب لم تُنشر بعد؛ وحين تُكتب ستظهر هنا بوضوح.",
-    detailPending: "الصفحة المفصلة لهذا الكتاب ما تزال قيد الاستكمال؛ والملخص القصير متاح الآن.",
-    summaryLink: "الملخص القصير في المكتبة",
-    sourceLink: "المصدر / صفحة الناشر",
     related: "كتب أخرى في هذا القسم",
     backToBooks: "العودة إلى كل الكتب",
     count: (n) => `${n.toLocaleString("ar-EG")} كتاب منشور`,
@@ -302,7 +289,6 @@ ${keyIdeas.map((idea) => `            <li>${escapeHtml(idea)}</li>`).join("\n")}
         <h1>${escapeHtml(title)}</h1>
         ${detail?.subtitle?.[language] ? `<p class="book-subtitle">${escapeHtml(detail.subtitle[language])}</p>` : ""}
         <p class="book-card-byline"><a class="article-card-author" href="${getAuthorPath(article.author, language)}">${renderAuthorAvatar(article.author, language)}<span dir="ltr">${escapeHtml(article.author)}</span></a> <small>${escapeHtml(article.year)} · ${escapeHtml(article.source)}</small></p>
-        ${detail ? "" : `<p class="book-pending-note">${escapeHtml(label.detailPending)}</p>`}
         <section class="book-section" aria-labelledby="book-about-title">
           <h2 id="book-about-title">${escapeHtml(label.about)}</h2>
 ${about.map((paragraph) => `          <p>${escapeHtml(paragraph)}</p>`).join("\n")}
@@ -311,14 +297,10 @@ ${about.map((paragraph) => `          <p>${escapeHtml(paragraph)}</p>`).join("\n
           <h2 id="book-who-title">${escapeHtml(label.whoShouldRead)}</h2>
           <p>${escapeHtml(who)}</p>
         </section>` : ""}
-        <section class="book-section book-ali-take" aria-labelledby="book-take-title">
+        ${aliTake?.length ? `<section class="book-section book-ali-take" aria-labelledby="book-take-title">
           <h2 id="book-take-title">${escapeHtml(label.aliTake)}</h2>
-          ${aliTake ? aliTake.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("\n") : `<p class="book-pending-note">${escapeHtml(label.aliTakePending)}</p>`}
-        </section>
-        <p class="book-links">
-          <a href="${escapeHtml(getArticleUrl(slug, language))}">${escapeHtml(label.summaryLink)}</a>
-          ${article.url ? ` · <a href="${escapeHtml(article.url)}" target="_blank" rel="noreferrer">${escapeHtml(label.sourceLink)}</a>` : ""}
-        </p>
+          ${aliTake.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("\n")}
+        </section>` : ""}
         ${related.length ? `<section class="book-section" aria-labelledby="book-related-title">
           <h2 id="book-related-title">${escapeHtml(label.related)}</h2>
           <ul class="book-related">
