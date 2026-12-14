@@ -65,8 +65,12 @@ test("every author has a trilingual profile with avatar, bio and article list", 
         `${author.slug}/${language} canonical`,
       );
       for (const article of author.published) {
+        const isBook = Boolean(article.bookTitle) || article.contentType === "book-summary";
+        const expected = isBook
+          ? `/books/${slugifyArticleTitle(article.title)}/${language}/`
+          : `/articles/${slugifyArticleTitle(article.title)}/${language}/`;
         assert.ok(
-          html.includes(`/articles/${slugifyArticleTitle(article.title)}/${language}/`),
+          html.includes(expected),
           `${author.slug}/${language} missing published ${article.title}`,
         );
       }

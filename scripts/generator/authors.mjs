@@ -113,9 +113,9 @@ const bios = {
     ar: "سيث غودين كاتب ومسوّق يكتب عن التسويق والقيادة وبناء الجمهور.",
   },
   "Nassim Nicholas Taleb": {
-    fa: "نسیم نیکلاس طالب نویسنده و پژوهشگر ریسک و عدم قطعیت است.",
-    en: "Nassim Nicholas Taleb is a writer and researcher of risk and uncertainty.",
-    ar: "نسيم نيكولاس طالب كاتب وباحث في المخاطر وعدم اليقين.",
+    fa: "نسیم نیکلاس طالب مقاله‌نویس و آماردان لبنانی‌ـ‌آمریکایی و معامله‌گر پیشین است که سال‌ها در بازارهای مالی روی رویدادهای نادر و دنباله‌های توزیع کار کرد. مجموعه «Incerto» او — «فریب‌خورده تصادف»، «قوی سیاه»، «پادشکننده» و «پوست در بازی» — چارچوبی برای تصمیم‌گیری زیر عدم قطعیت می‌سازد. ایده‌های محوری‌اش پادشکنندگی، راه منفی (بهبود از راه حذف) و پوست در بازی است: اینکه تصمیم‌گیرنده باید در پیامد تصمیمش شریک باشد.",
+    en: "Nassim Nicholas Taleb is a Lebanese-American essayist and statistician and a former trader who spent years in financial markets working on rare events and fat tails. His Incerto series — Fooled by Randomness, The Black Swan, Antifragile and Skin in the Game — builds a framework for deciding under uncertainty. His central ideas are antifragility, via negativa (improvement by removal) and skin in the game: decision-makers should share in the consequences of their decisions.",
+    ar: "نسيم نيكولاس طالب كاتب مقالات وإحصائي لبناني أمريكي ومتداول سابق عمل سنوات في الأسواق المالية على الأحداث النادرة والذيول السمينة. تبني سلسلته «Incerto» — «مخدوع بالعشوائية» و«البجعة السوداء» و«ضد الهشاشة» و«الجلد في اللعبة» — إطاراً لاتخاذ القرار في ظل عدم اليقين. وأفكاره المحورية هي ضد الهشاشة والطريق السلبي (التحسن بالإزالة) والجلد في اللعبة: أن يشارك صاحب القرار في عواقب قراره.",
   },
   "Malcolm Gladwell": {
     fa: "مالکوم گلدول نویسنده و روزنامه‌نگار است و درباره رفتار انسانی و پدیده‌های اجتماعی می‌نویسد.",
@@ -203,6 +203,46 @@ const bios = {
     ar: "توم بلومفيلد رائد أعمال بريطاني في التقنية المالية، شارك في تأسيس GoCardless وبنك Monzo الرقمي، وعمل أيضاً شريكاً مع Y Combinator.",
   },
 };
+
+// Display names in fa/ar for authors with a known localised name; the
+// fa/ar profile heading uses it, with the English name secondary.
+const localizedNames = {
+  "Paul Graham": { fa: "پل گراهام", ar: "بول غراهام" },
+  "Steve Blank": { fa: "استیو بلنک", ar: "ستيف بلانك" },
+  "Sam Altman": { fa: "سم آلتمن", ar: "سام ألتمان" },
+  "Andrew Chen": { fa: "اندرو چن", ar: "أندرو تشين" },
+  "Ben Horowitz": { fa: "بن هوروویتز", ar: "بن هورويتز" },
+  "Gustaf Alstromer": { fa: "گوستاف آلسترومر", ar: "غوستاف ألسترومر" },
+  "Michael Seibel": { fa: "مایکل سیبل", ar: "مايكل سايبل" },
+  "Kevin Kelly": { fa: "کوین کلی", ar: "كيفن كيلي" },
+  "Marc Andreessen": { fa: "مارک اندریسن", ar: "مارك أندريسن" },
+  "Reid Hoffman and Chris Yeh": { fa: "رید هافمن و کریس یه", ar: "ريد هوفمان وكريس يه" },
+  "Chip Heath and Dan Heath": { fa: "چیپ هیث و دن هیث", ar: "تشيب هيث ودان هيث" },
+  "Cal Newport": { fa: "کال نیوپورت", ar: "كال نيوبورت" },
+  "Seth Godin": { fa: "ست گادین", ar: "سيث غودين" },
+  "Nassim Nicholas Taleb": { fa: "نسیم نیکلاس طالب", ar: "نسيم نيكولاس طالب" },
+  "Malcolm Gladwell": { fa: "مالکوم گلدول", ar: "مالكوم غلادويل" },
+  "Walter Isaacson": { fa: "والتر آیزاکسون", ar: "والتر إيزاكسون" },
+  "Michael Lewis": { fa: "مایکل لوئیس", ar: "مايكل لويس" },
+  "Simon Sinek": { fa: "سایمون سینک", ar: "سايمون سينك" },
+  "Adam Grant": { fa: "آدام گرانت", ar: "آدم غرانت" },
+  "Yuval Noah Harari": { fa: "یووال نوح هراری", ar: "يوفال نوح هراري" },
+  "Eric Ries": { fa: "اریک ریس", ar: "إريك ريس" },
+  "Peter F. Drucker": { fa: "پیتر دراکر", ar: "بيتر دراكر" },
+  "Lenny Rachitsky": { fa: "لنی راچیتسکی", ar: "ليني راتشيتسكي" },
+  "Kim Scott": { fa: "کیم اسکات", ar: "كيم سكوت" },
+  "Brian Balfour": { fa: "برایان بالفور", ar: "براين بالفور" },
+  "Colin Bryar and Bill Carr": { fa: "کالین برایر و بیل کار", ar: "كولين براير وبيل كار" },
+  "David Booth": { fa: "دیوید بوث", ar: "ديفيد بوث" },
+  "Harj Taggar": { fa: "هارج تاگار", ar: "هارج تاغار" },
+  "Jon Xu": { fa: "جان شو", ar: "جون شو" },
+  "Rahul Vohra": { fa: "راهول وهرا", ar: "راهول فوهرا" },
+  "Tom Blomfield": { fa: "تام بلومفیلد", ar: "توم بلومفيلد" },
+};
+
+export function getAuthorDisplayName(name, language) {
+  return localizedNames[name]?.[language] ?? name;
+}
 
 export function getAuthorSlug(name) {
   return String(name)
@@ -355,6 +395,8 @@ ${items}
 const labels = {
   fa: {
     articles: "مقاله‌های این نویسنده در سایت",
+    books: "کتاب‌های این نویسنده در سایت",
+    countBooks: (n) => `${n.toLocaleString("fa-IR")} کتاب منتشرشده`,
     topics: "موضوع‌ها",
     empty: "هنوز مقاله منتشرشده‌ای از این نویسنده در سایت نیست.",
     count: (n) => `${n.toLocaleString("fa-IR")} مقاله منتشرشده`,
@@ -363,6 +405,8 @@ const labels = {
   },
   en: {
     articles: "Articles by this author on the site",
+    books: "Books by this author on the site",
+    countBooks: (n) => `${n} published book${n === 1 ? "" : "s"}`,
     topics: "Topics",
     empty: "No published articles by this author on the site yet.",
     count: (n) => `${n} published article${n === 1 ? "" : "s"}`,
@@ -371,6 +415,8 @@ const labels = {
   },
   ar: {
     articles: "مقالات هذا الكاتب في الموقع",
+    books: "كتب هذا الكاتب في الموقع",
+    countBooks: (n) => `${n.toLocaleString("ar-EG")} كتاب منشور`,
     topics: "الموضوعات",
     empty: "لا توجد بعد مقالات منشورة لهذا الكاتب في الموقع.",
     count: (n) => `${n.toLocaleString("ar-EG")} مقال منشور`,
@@ -391,13 +437,14 @@ export function getAuthorPageHtml(data, author, language) {
   const label = labels[language];
   const bio = getAuthorBio(data, author, language);
   const canonicalUrl = getAuthorUrl(author.name, language);
-  const title = `${author.name} | ${{ fa: "علی سدیفی", en: "Ali Sodeyfi", ar: "علي صديفي" }[language]}`;
+  const displayName = getAuthorDisplayName(author.name, language);
+  const title = `${displayName} | ${{ fa: "علی سدیفی", en: "Ali Sodeyfi", ar: "علي صديفي" }[language]}`;
   const description = truncate(
     language === "en"
-      ? `${author.name} on Ali Sodeyfi's site: ${bio}`
+      ? `${displayName} on Ali Sodeyfi's site: ${bio}`
       : language === "ar"
-        ? `${author.name} في موقع علي صديفي: ${bio}`
-        : `${author.name} در سایت علی سدیفی: ${bio}`,
+        ? `${displayName} في موقع علي صديفي: ${bio}`
+        : `${displayName} در سایت علی سدیفی: ${bio}`,
   );
   const indexable = author.published.length > 0;
   const photo = getAuthorPhoto(author.name);
@@ -409,14 +456,18 @@ export function getAuthorPageHtml(data, author, language) {
   const alternates = ["fa", "en", "ar", "x-default"]
     .map((l) => `    <link rel="alternate" hreflang="${l}" href="${getAuthorUrl(author.name, l === "x-default" ? "fa" : l)}" />`)
     .join("\n");
-  const items = author.published.map((article) => {
-    const url = getArticleUrl(data.getArticleSlug(article), language);
-    return `          <li>
-            <a href="${escapeHtml(url)}">${escapeHtml(article.seoTitle?.[language] ?? article.title)}</a>
+  const isBookEntry = (article) => Boolean(article.bookTitle) || article.contentType === "book-summary";
+  const publishedBooks = author.published.filter(isBookEntry);
+  const publishedArticles = author.published.filter((article) => !isBookEntry(article));
+  const renderItems = (entries, urlFor) => entries.map((article) => `          <li>
+            <a href="${escapeHtml(urlFor(article))}">${escapeHtml(article.seoTitle?.[language] ?? article.title)}</a>
             <p>${escapeHtml(article.summary?.[language] ?? "")}</p>
             <small>${escapeHtml(article.source)} · ${escapeHtml(article.year)}</small>
-          </li>`;
-  }).join("\n");
+          </li>`).join("\n");
+  const bookItems = renderItems(publishedBooks,
+    (article) => `/books/${data.getArticleSlug(article)}/${language}/`);
+  const items = renderItems(publishedArticles,
+    (article) => getArticleUrl(data.getArticleSlug(article), language));
   const structuredData = [
     {
       "@context": "https://schema.org",
@@ -512,18 +563,26 @@ ${structuredData.map((entry) => `    <script type="application/ld+json">${escape
         <div class="author-profile-head${photo ? " has-photo" : ""}">
           ${renderAuthorAvatar(author.name, language, true)}
           <div class="author-profile-intro">
-            <h1 id="author-profile-name" dir="ltr">${escapeHtml(author.name)}</h1>
-            <p class="author-profile-bio">${escapeHtml(bio)}</p>
+            <h1 id="author-profile-name"${displayName === author.name ? ' dir="ltr"' : ""}>${escapeHtml(displayName)}</h1>
+${displayName !== author.name ? `            <p class="author-profile-alt-name" dir="ltr">${escapeHtml(author.name)}</p>
+` : ""}            <p class="author-profile-bio">${escapeHtml(bio)}</p>
             <div class="author-profile-stats">
-              <span class="author-profile-count">${escapeHtml(label.count(author.published.length))}</span>
+${publishedBooks.length ? `              <span class="author-profile-count">${escapeHtml(label.countBooks(publishedBooks.length))}</span>
+` : ""}${publishedArticles.length || !publishedBooks.length ? `              <span class="author-profile-count">${escapeHtml(label.count(publishedArticles.length))}</span>` : ""}
               ${topicLabels.length ? `<span class="author-profile-topics" aria-label="${escapeHtml(label.topics)}">${topicLabels.map((topic) => `<span>${escapeHtml(topic)}</span>`).join("")}</span>` : ""}
             </div>
           </div>
         </div>
-        <section class="author-profile-articles" aria-labelledby="author-articles-title">
+${publishedBooks.length ? `        <section class="author-profile-articles" aria-labelledby="author-books-title">
+          <h2 id="author-books-title">${escapeHtml(label.books)}</h2>
+          <ul>\n${bookItems}\n          </ul>
+        </section>` : ""}${publishedBooks.length && publishedArticles.length ? "\n" : ""}${publishedArticles.length ? `        <section class="author-profile-articles" aria-labelledby="author-articles-title">
           <h2 id="author-articles-title">${escapeHtml(label.articles)}</h2>
-          ${author.published.length ? `<ul>\n${items}\n          </ul>` : `<p>${escapeHtml(label.empty)}</p>`}
-        </section>
+          <ul>\n${items}\n          </ul>
+        </section>` : ""}${author.published.length ? "" : `        <section class="author-profile-articles" aria-labelledby="author-articles-title">
+          <h2 id="author-articles-title">${escapeHtml(label.articles)}</h2>
+          <p>${escapeHtml(label.empty)}</p>
+        </section>`}
         <p class="author-profile-back"><a href="${getHomepagePath(language)}#articles">${escapeHtml(label.home)}</a></p>
       </article>
     </main>

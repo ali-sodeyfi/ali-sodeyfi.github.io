@@ -595,6 +595,14 @@ img.author-avatar-large {
   text-align: start;
 }
 [dir="rtl"] .author-profile-head h1 { text-align: right; }
+.author-profile-alt-name {
+  margin: 0.35rem 0 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent-strong);
+  text-align: start;
+}
+[dir="rtl"] .author-profile-alt-name { text-align: right; }
 .author-profile-bio {
   max-width: 640px;
   margin: 0.9rem 0 0;
