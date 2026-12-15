@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T02:30:03.639Z",
+  "updatedAt": "2026-12-15T02:30:03.156Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4118,7 +4118,8 @@
         "target": "site",
         "articleSlug": "venture-deals-reading-a-term-sheet-without-illusions",
         "publishAt": "2026-12-15T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-15T06:00:00+03:30"
       },
       {
         "id": "2026-12-16-site-the-mom-test-questions-customers-cannot-politely-fake",
