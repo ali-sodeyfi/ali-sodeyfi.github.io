@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:30:03.156Z",
+  "updatedAt": "2026-12-16T02:30:02.729Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4127,7 +4127,8 @@
         "target": "site",
         "articleSlug": "the-mom-test-questions-customers-cannot-politely-fake",
         "publishAt": "2026-12-16T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-16T06:00:00+03:30"
       },
       {
         "id": "2026-12-17-site-the-lean-startup-learning-before-scaling",
