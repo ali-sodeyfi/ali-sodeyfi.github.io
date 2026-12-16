@@ -274,7 +274,14 @@ export function getBookPageHtml(data, book, language) {
         <section class="book-section" aria-labelledby="book-parts-title">
           <h2 id="book-parts-title">${escapeHtml(label.parts)}</h2>
           <ol class="book-parts">
-${parts.map((part) => `            <li><h3>${escapeHtml(part.title[language] ?? part.title.en)}</h3><p>${escapeHtml(part.text[language] ?? part.text.en)}</p></li>`).join("\n")}
+${parts.map((part) => {
+    const partTitle = escapeHtml(part.title[language] ?? part.title.en);
+    const partText = escapeHtml(part.text[language] ?? part.text.en);
+    const detail = part.detail?.[language] ?? part.detail?.en ?? [];
+    if (!detail.length) return `            <li><h3>${partTitle}</h3><p>${partText}</p></li>`;
+    const detailHtml = detail.map((paragraph) => `              <p>${escapeHtml(paragraph)}</p>`).join("\n");
+    return `            <li><details class="book-part"><summary><span class="book-part-title">${partTitle}</span><span class="book-part-short">${partText}</span></summary><div class="book-part-detail">\n${detailHtml}\n            </div></details></li>`;
+  }).join("\n")}
           </ol>
         </section>` : "";
   const keyIdeasHtml = keyIdeas.length ? `

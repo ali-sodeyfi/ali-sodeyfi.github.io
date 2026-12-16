@@ -79,4 +79,16 @@ test("Antifragile detail is complete and empty Ali take section is omitted", asy
   const fa = await readSiteFile("books/antifragile/fa/index.html");
   assert.ok(fa.includes("پادشکننده"));
   assert.ok(!fa.includes("برداشت من"), "no empty برداشت من heading");
+  // Parts are labelled بخش اول…بخش هفتم (never کتاب یکم…) and each opens
+  // to a detailed summary while the one-line summary stays visible closed.
+  for (const part of details.antifragile.parts) {
+    for (const language of languages) {
+      assert.ok(part.detail[language].length >= 3, `${language} part detail paragraphs`);
+      assert.ok(part.detail[language].join(" ").length > 400, `${language} part detail is detailed`);
+    }
+  }
+  assert.equal((fa.match(/<details class="book-part">/g) ?? []).length, 7, "seven expandable parts");
+  assert.ok(fa.includes("بخش اول"), "first part labelled بخش اول");
+  assert.ok(fa.includes("بخش هفتم"), "last part labelled بخش هفتم");
+  assert.ok(!fa.includes("کتاب یکم"), "no کتاب یکم label");
 });

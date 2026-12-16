@@ -735,3 +735,19 @@ img.author-avatar-large {
 .book-pending-note { color: var(--muted); font-style: italic; }
 .book-links { margin-top: 2rem; font-weight: 800; }
 .book-related { padding-inline-start: 1.4rem; display: grid; gap: 0.5rem; line-height: 1.9; }
+
+/* Expandable book parts: closed shows title + one-line summary,
+   opening reveals the detailed part summary (native details/summary) */
+.book-part summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 0.35rem 0.2rem;
+  border-radius: 8px;
+}
+.book-part summary::marker { color: var(--accent-strong); }
+.book-part summary:hover .book-part-title { text-decoration: underline; text-underline-offset: 0.2em; }
+.book-part summary:focus-visible { outline: 3px solid var(--accent-strong); outline-offset: 2px; }
+.book-part-title { display: block; font-size: 1.08rem; font-weight: 800; line-height: 1.7; }
+.book-part-short { display: block; color: var(--muted); line-height: 1.95; }
+.book-part-detail { margin-top: 0.6rem; padding-inline-start: 0.4rem; }
+.book-part-detail p { margin: 0 0 0.9rem; color: inherit; line-height: 2.05; }

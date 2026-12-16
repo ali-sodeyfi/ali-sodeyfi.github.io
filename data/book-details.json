@@ -26,86 +26,205 @@
   "parts": [
    {
     "title": {
-     "fa": "کتاب یکم: پادشکننده؛ یک مقدمه",
-     "en": "Book I: The Antifragile — An Introduction",
-     "ar": "الكتاب الأول: مضاد الهشاشة — مقدمة"
+     "fa": "بخش اول: پادشکننده؛ یک مقدمه",
+     "en": "Part 1: The Antifragile — An Introduction",
+     "ar": "الجزء الأول: مضاد الهشاشة — مقدمة"
     },
     "text": {
      "fa": "تعریف سه‌گانه با مثال داموکلس، ققنوس و هیدرا؛ جبران افراطی در بدن و طبیعت؛ تفاوت نظام زنده با ماشین؛ و اینکه پادشکنندگی کل اغلب به شکنندگی اجزایش وابسته است.",
      "en": "The triad defined through Damocles, the Phoenix and the Hydra; overcompensation in body and nature; living systems versus machines; and how a whole's antifragility often depends on the fragility of its parts.",
      "ar": "تعريف الثلاثية عبر داموكليس والعنقاء والهيدرا؛ والتعويض المفرط في الجسم والطبيعة؛ والفرق بين الأنظمة الحية والآلات؛ وكيف تعتمد مضادة هشاشة الكل غالباً على هشاشة أجزائه."
+    },
+    "detail": {
+     "fa": [
+      "مسئله این بخش، نبودِ واژه‌ای برای نقطه مقابل شکنندگی است. طالب می‌گوید «مقاوم» یا «تاب‌آور» نقطه مقابل شکننده نیست؛ چیزی که فقط دوام می‌آورد از بی‌نظمی سود نمی‌برد. برای همین سه‌گانه‌ای می‌سازد: شکننده از شوک و نوسان آسیب می‌بیند، مقاوم تقریباً همان می‌ماند، و پادشکننده با همان شوک و خطا بهتر می‌شود. مثال‌های اسطوره‌ای این تمایز را روشن می‌کنند: داموکلس زیر شمشیر آویخته زندگی می‌کند، ققنوس از خاکسترش برمی‌خیزد، و هیدرا با بریده‌شدن هر سر، سرهای تازه می‌رویاند.",
+      "استدلال اصلی این است که پادشکنندگی ویژگی نظام‌های زنده و پیچیده است، نه ماشین‌ها. بدن با فشار سنجیده قوی‌تر می‌شود، عضله و استخوان به بار پاسخ می‌دهند و جبران افراطی می‌کنند؛ اما ماشین با فشار فقط فرسوده می‌شود. نکته ظریف‌تر این است که پادشکنندگیِ کل اغلب به شکنندگی اجزا وابسته است: رستوران‌ها ورشکست می‌شوند تا صنعت غذا یاد بگیرد، و سلول‌ها می‌میرند تا بدن زنده بماند. پس نباید شکنندگی هر جزء را با شکنندگی کل نظام یکی گرفت.",
+      "نتیجه عملی بخش اول یک پرسش تشخیصی است: پیش از هر تصمیم بپرس در برابر بی‌نظمی کجای این سه‌گانه ایستاده‌ای. اگر زیان تو نامحدود و سودت محدود است، شکننده‌ای؛ اگر برعکس، از ناشناخته‌ها سود می‌بری. طالب از همین‌جا نتیجه می‌گیرد که هدف، حذف همه نوسان‌ها نیست؛ ساختن ساختاری است که خطای کوچک برایش اطلاعات و سوخت رشد باشد، نه تهدید بقا."
+     ],
+     "en": [
+      "The problem of this part is a missing word: 'robust' is not the opposite of fragile, because what merely survives does not gain from disorder. Taleb builds a triad — the fragile is harmed by shock and volatility, the robust stays roughly the same, and the antifragile improves because of them. Myth carries the distinction: Damocles lives under a hanging sword, the Phoenix rises from its ashes, and the Hydra grows new heads when one is cut off.",
+      "The core argument is that antifragility belongs to living, complex systems, not machines. A body overcompensates for measured stress — muscle and bone answer load by growing stronger — while a machine only wears out. A subtler point follows: the antifragility of the whole often depends on the fragility of the parts. Restaurants fail so the food industry learns; cells die so the body lives. The fragility of a part must not be confused with the fragility of the system.",
+      "The practical result is a diagnostic question: before any decision, ask where you stand in the triad. If your downside is open and your upside capped, you are fragile; if the reverse, you gain from the unknown. The goal is not to eliminate volatility but to build a structure where small errors become information and fuel rather than a threat to survival."
+     ],
+     "ar": [
+      "مشكلة هذا الجزء غياب كلمة: «الصلب» ليس نقيض الهش، لأن ما يصمد فقط لا يستفيد من الاضطراب. يبني طالب ثلاثية: الهش يتضرر من الصدمات والتقلبات، والصلب يبقى كما هو تقريباً، والمضاد للهشاشة يتحسن بفضلها. وتوضح الأسطورة الفرق: داموكليس يعيش تحت سيف معلق، والعنقاء تنهض من رمادها، والهيدرا تنبت رؤوساً جديدة كلما قُطع رأس.",
+      "الحجة الأساسية أن مضادة الهشاشة صفة الأنظمة الحية المعقدة لا الآلات. فالجسم يعوّض بإفراط عن الضغط المحسوب — العضلات والعظام تقوى بالحمل — بينما الآلة لا تفعل إلا أن تبلى. وهناك نقطة أدق: مضادة هشاشة الكل تعتمد غالباً على هشاشة الأجزاء؛ تفلس المطاعم ليتعلم قطاع الطعام، وتموت الخلايا ليحيا الجسم. فلا ينبغي الخلط بين هشاشة الجزء وهشاشة النظام.",
+      "النتيجة العملية سؤال تشخيصي: قبل أي قرار اسأل أين تقف في الثلاثية. إن كانت خسارتك مفتوحة ومكسبك محدوداً فأنت هش، وإن كان العكس فأنت تستفيد من المجهول. الهدف ليس إلغاء التقلبات بل بناء هيكل تصبح فيه الأخطاء الصغيرة معلومات ووقوداً لا تهديداً للبقاء."
+     ]
     }
    },
    {
     "title": {
-     "fa": "کتاب دوم: مدرنیته و انکار پادشکنندگی",
-     "en": "Book II: Modernity and the Denial of Antifragility",
-     "ar": "الكتاب الثاني: الحداثة وإنكار مضادة الهشاشة"
+     "fa": "بخش دوم: مدرنیته و انکار پادشکنندگی",
+     "en": "Part 2: Modernity and the Denial of Antifragility",
+     "ar": "الجزء الثاني: الحداثة وإنكار مضادة الهشاشة"
     },
     "text": {
      "fa": "چرا مداخله ساده‌لوحانه و سرکوب نوسان، نظام‌ها را شکننده‌تر می‌کند؛ از سیاست و اقتصاد تا تربیت و مدیریت، با تمایز بازار و اداره.",
      "en": "Why naive intervention and suppressing volatility make systems more fragile, from politics and economics to parenting and management.",
      "ar": "لماذا يجعل التدخل الساذج وقمع التقلبات الأنظمة أكثر هشاشة، من السياسة والاقتصاد إلى التربية والإدارة."
+    },
+    "detail": {
+     "fa": [
+      "این بخش به جنگ با چیزی می‌رود که طالب «شکننده‌سازها» می‌نامد: مدیر، سیاست‌گذار یا متخصصی که با مداخله پیوسته و سرکوب نوسان‌های کوچک، ظاهر آرامش می‌سازد اما خطر را پنهان و انباشته می‌کند. مسئله از نگاه او مدرنیته‌ای است که به‌جای پذیرفتن تصادف و خطا، می‌خواهد همه‌چیز را طراحی، پیش‌بینی و کنترل کند؛ از اقتصاد و سیاست تا تربیت فرزند و مدیریت سازمان.",
+      "استدلال طالب این است که نظام‌های پیچیده به نوسان نیاز دارند تا خودشان را اصلاح کنند. بازار با ورشکستگی‌های کوچک خطا را آشکار می‌کند، اما اداره و بوروکراسی خطا را پنهان می‌کند تا روزی در مقیاس بزرگ برگردد. او میان «سازنده» و «اداره‌کننده» فرق می‌گذارد: کسی که پوستش در بازی نیست، انگیزه دارد ریسک را به آینده و دیگران منتقل کند و در کوتاه‌مدت موفق به نظر برسد. سرکوب آتش‌سوزی‌های کوچک جنگل، مثال کلاسیک اوست: نتیجه، آتش‌سوزی بزرگ‌تری است که دیگر مهار نمی‌شود.",
+      "نتیجه عملی این بخش، بدبینی سالم به مداخله است: پیش از هر دخالت بپرس آیا این کار نوسان سالم را حذف می‌کند یا خطر واقعی را کم. در کسب‌وکار یعنی اجازه دادن به شکست‌های کوچک و ارزان، شنیدن خبر بد زودهنگام، و نساختن آرامش ظاهری با گزارش‌های زیبا. ثباتی که با سرکوب اطلاعات ساخته شود، از نگاه طالب شکننده‌ترین نوع ثبات است."
+     ],
+     "en": [
+      "This part declares war on what Taleb calls the fragilistas: managers, policymakers and experts who suppress small fluctuations and intervene constantly, manufacturing an appearance of calm while hiding and accumulating risk. The target is a modernity that wants to design, predict and control everything — from economies and politics to parenting and management — instead of accepting randomness and error.",
+      "Complex systems, Taleb argues, need volatility to correct themselves. Markets reveal error through small bankruptcies; bureaucracies hide error until it returns at a larger scale. He separates the maker from the administrator: whoever has no skin in the game is incentivised to transfer risk to the future and to others while looking successful in the short term. Suppressing small forest fires is his classic example — the result is the one large fire that can no longer be contained.",
+      "The practical result is a healthy suspicion of intervention: before intervening, ask whether you are removing healthy volatility or actual danger. In business that means allowing small, cheap failures, hearing bad news early, and refusing to manufacture calm with beautiful reports. Stability built by suppressing information is, for Taleb, the most fragile stability of all."
+     ],
+     "ar": [
+      "يعلن هذا الجزء الحرب على من يسميهم طالب «صانعي الهشاشة»: المديرين وصناع السياسة والخبراء الذين يقمعون التقلبات الصغيرة ويتدخلون باستمرار، فيصنعون مظهر الهدوء بينما يخفون الخطر ويراكمونه. الهدف حداثة تريد تصميم كل شيء والتنبؤ به والسيطرة عليه — من الاقتصاد والسياسة إلى تربية الأطفال والإدارة — بدل قبول العشوائية والخطأ.",
+      "يرى طالب أن الأنظمة المعقدة تحتاج التقلبات لتصحح نفسها. فالأسواق تكشف الخطأ بإفلاسات صغيرة، بينما تخفيه البيروقراطيات حتى يعود بحجم أكبر. ويميز بين الصانع والإداري: من لا جلد له في اللعبة له حافز لنقل الخطر إلى المستقبل والآخرين مع الظهور ناجحاً في المدى القصير. وقمع حرائق الغابات الصغيرة مثاله الكلاسيكي: النتيجة هي الحريق الكبير الواحد الذي لا يمكن احتواؤه.",
+      "النتيجة العملية شك صحي في التدخل: قبل أن تتدخل اسأل هل تزيل تقلباً صحياً أم خطراً حقيقياً. في الأعمال يعني ذلك السماح بفشل صغير رخيص، وسماع الأخبار السيئة مبكراً، ورفض صناعة الهدوء بتقارير جميلة. فالاستقرار المبني على قمع المعلومات هو عند طالب أهش أنواع الاستقرار."
+     ]
     }
    },
    {
     "title": {
-     "fa": "کتاب سوم: نگاهی غیرپیش‌بینانه به جهان",
-     "en": "Book III: A Nonpredictive View of the World",
-     "ar": "الكتاب الثالث: نظرة غير تنبؤية إلى العالم"
+     "fa": "بخش سوم: نگاهی غیرپیش‌بینانه به جهان",
+     "en": "Part 3: A Nonpredictive View of the World",
+     "ar": "الجزء الثالث: نظرة غير تنبؤية إلى العالم"
     },
     "text": {
      "fa": "به‌جای پیش‌بینی، شکنندگی را بشناس؛ سنکا و عدم تقارن سود و زیان، و راهبرد دمبل: ترکیب دو سر افراطی و پرهیز از میانه.",
      "en": "Instead of predicting, detect fragility: Seneca's asymmetry of upside and downside, and the barbell strategy of combining extremes and avoiding the middle.",
      "ar": "بدل التنبؤ، اكشف الهشاشة: عدم تماثل سينيكا بين المكسب والخسارة، واستراتيجية الدمبل بجمع الطرفين وتجنب الوسط."
+    },
+    "detail": {
+     "fa": [
+      "مسئله این بخش این است که ما آینده را پیش‌بینی نمی‌توانیم، اما شکنندگی را همین امروز می‌توانیم ببینیم. طالب می‌گوید به‌جای تلاش برای حدس رویداد بعدی، باید ساختارها را بر اساس واکنش‌شان به خطا سنجید: چه کسی از اشتباه بزرگ آسیب نامتناسب می‌بیند و چه کسی از آن سود می‌برد. این نگاه «غیرپیش‌بینانه» است، چون برای عمل‌کردن به دانستن آینده نیاز ندارد.",
+      "مفهوم مرکزی بخش، عدم تقارن سود و زیان است که طالب آن را با مثال سنکا توضیح می‌دهد: ثروتمند رومی‌ای که زیانش را از پیش محدود کرده بود تا از دست‌دادن دارایی برایش فاجعه نباشد و سودش باز بماند. از همین‌جا راهبرد «دمبل» بیرون می‌آید: ترکیب دو سر افراطی ــ بخش بزرگ دارایی در امنیت کامل و بخش کوچک در ریسک‌های پراکنده با سود احتمالی بزرگ ــ و پرهیز از میانه‌ای که ظاهراً متعادل است اما در بحران هم‌زمان آسیب می‌بیند. طالب همچنین هشدار می‌دهد که بدهی، اهرم و وابستگی به یک مسیر، زیان را نامحدود می‌کنند.",
+      "نتیجه عملی: به‌جای پرسیدن «چه اتفاقی می‌افتد؟» بپرس «اگر اشتباه کنم چه بر سرم می‌آید؟». زیان هر آزمایش را از پیش ببند، ذخیره و حاشیه امنیت نگه دار، و طوری بچین که خبر بد برایت ارزان و خبر خوب برایت گران‌بها باشد. این بخش قلب کاربردی کتاب است: پادشکنندگی از پیش‌بینی بهتر نمی‌آید، از چیدمان بهتر می‌آید."
+     ],
+     "en": [
+      "The problem here is that we cannot predict the future, but we can see fragility today. Instead of guessing the next event, Taleb says, judge structures by how they respond to error: who is disproportionately harmed by being wrong, and who gains from it. The view is nonpredictive because acting on it requires no knowledge of what comes next.",
+      "The central concept is the asymmetry of upside and downside, illustrated by Seneca, the wealthy Roman who capped his downside in advance so that losing his fortune would not destroy him, while keeping his upside open. From this comes the barbell strategy: combine both extremes — most resources in complete safety, a small part in scattered risks with large possible gains — and avoid the seemingly balanced middle that suffers in every crisis. Debt, leverage and dependence on a single path, he warns, are what make downside unlimited.",
+      "The practical result: instead of asking 'what will happen?', ask 'what happens to me if I am wrong?'. Cap the loss of every experiment in advance, keep reserves and margins of safety, and arrange things so bad news is cheap for you and good news is precious. Antifragility comes not from better prediction but from better arrangement."
+     ],
+     "ar": [
+      "المشكلة هنا أننا لا نستطيع التنبؤ بالمستقبل، لكننا نستطيع رؤية الهشاشة اليوم. فبدل تخمين الحدث التالي، يقول طالب، احكم على الهياكل من استجابتها للخطأ: من يتضرر بشكل غير متناسب إن أخطأ، ومن يستفيد. هذه نظرة غير تنبؤية لأن العمل بها لا يحتاج معرفة ما سيأتي.",
+      "المفهوم المركزي عدم تماثل المكسب والخسارة، يوضحه سينيكا، الروماني الثري الذي حدّد خسارته مسبقاً حتى لا يدمره فقدان ثروته، مع إبقاء مكسبه مفتوحاً. ومن هنا تأتي استراتيجية الدمبل: جمع الطرفين — معظم الموارد في أمان كامل وجزء صغير في مخاطر متفرقة بمكاسب محتملة كبيرة — وتجنب الوسط الذي يبدو متوازناً ويتضرر في كل أزمة. ويحذر من أن الدين والرافعة والاعتماد على مسار واحد هي ما يجعل الخسارة غير محدودة.",
+      "النتيجة العملية: بدل سؤال «ماذا سيحدث؟» اسأل «ماذا يحدث لي إن أخطأت؟». حدّد خسارة كل تجربة مسبقاً، واحتفظ باحتياطيات وهوامش أمان، ورتب الأمور بحيث تكون الأخبار السيئة رخيصة عليك والجيدة ثمينة. فمضادة الهشاشة لا تأتي من تنبؤ أفضل بل من ترتيب أفضل."
+     ]
     }
    },
    {
     "title": {
-     "fa": "کتاب چهارم: اختیار، فناوری و هوش پادشکنندگی",
-     "en": "Book IV: Optionality, Technology, and the Intelligence of Antifragility",
-     "ar": "الكتاب الرابع: الخيارية والتقنية وذكاء مضادة الهشاشة"
+     "fa": "بخش چهارم: اختیار، فناوری و هوش پادشکنندگی",
+     "en": "Part 4: Optionality, Technology, and the Intelligence of Antifragility",
+     "ar": "الجزء الرابع: الخيارية والتقنية وذكاء مضادة الهشاشة"
     },
     "text": {
      "fa": "اختیار به‌مثابه موتور کشف و نوآوری؛ چرا عمل و آزمون‌وخطا از نظریه جلوترند و آموزش و فناوری چگونه از بی‌نظمی یاد می‌گیرند.",
      "en": "Optionality as the engine of discovery and innovation; why practice and trial-and-error run ahead of theory, and how education and technology learn from disorder.",
      "ar": "الخيارية محركاً للاكتشاف والابتكار؛ ولماذا تتقدم الممارسة والتجربة والخطأ على النظرية، وكيف يتعلم التعليم والتقنية من الاضطراب."
+    },
+    "detail": {
+     "fa": [
+      "این بخش می‌پرسد نوآوری و کشف واقعاً از کجا می‌آیند. پاسخ طالب: نه از نظریه و برنامه‌ریزی مرکزی، بلکه از «اختیار» ــ داشتن گزینه‌های زیاد و ارزان که زیان هرکدام محدود و سود یکی از آن‌ها می‌تواند نامحدود باشد. هر آزمایش کوچک یک گزینه است؛ وقتی هزینه امتحان‌کردن پایین باشد، لازم نیست از پیش بدانی کدام جواب می‌دهد.",
+      "استدلال او تاریخی است: فناوری‌های بزرگ اغلب از عمل و آزمون‌وخطا آمده‌اند و نظریه بعداً برایشان توضیح ساخته است. طالب این را «هوش پادشکنندگی» می‌نامد؛ دانشی که در عمل انباشته شده، نه در مقاله و مدل. او به آموزش رسمی هم می‌تازد و می‌گوید ثروت و آموزش بیشتر نتیجه رشدند تا علت آن، و دانشگاه‌ها اغلب اعتبار کشف‌هایی را می‌گیرند که بیرون از آن‌ها رخ داده است. در مقابل، کارآفرین و صنعتگر با خطای ارزان و بازخورد واقعی جلو می‌روند.",
+      "نتیجه عملی برای ساختن کسب‌وکار روشن است: به‌جای یک شرط بزرگ روی یک ایده، سبدی از آزمایش‌های کوچک بچین؛ سریع و ارزان امتحان کن، بازنده‌ها را زود رها کن و روی برنده‌ها سوار شو. اختیار یعنی حق انتخاب داشته باشی بدون اینکه مجبور باشی؛ همین حق، وقتی ارزان خریده شود، موتور اصلی رشد در عدم قطعیت است."
+     ],
+     "en": [
+      "This part asks where innovation and discovery really come from. Taleb's answer: not from theory and central planning, but from optionality — holding many cheap options whose individual downside is limited while one of them can pay off without limit. Every small experiment is an option; when trying is cheap, you do not need to know in advance which one will work.",
+      "His argument is historical: major technologies usually came from practice and trial-and-error, with theory written afterwards to explain them. He calls this the intelligence of antifragility — knowledge accumulated in doing, not in papers and models. He also attacks formal education, arguing that wealth and schooling are more often results of growth than causes of it, and that universities claim credit for discoveries made outside them. Entrepreneurs and artisans, by contrast, advance through cheap error and real feedback.",
+      "The practical result for building a business is clear: instead of one large bet on one idea, hold a portfolio of small experiments; try quickly and cheaply, abandon losers early and ride the winners. Optionality means having the right to choose without the obligation — and bought cheaply, that right is the main engine of growth under uncertainty."
+     ],
+     "ar": [
+      "يسأل هذا الجزء من أين يأتي الابتكار والاكتشاف فعلاً. جواب طالب: لا من النظرية والتخطيط المركزي، بل من الخيارية — امتلاك خيارات كثيرة رخيصة خسارتها الفردية محدودة بينما يمكن لأحدها أن يدر مكسباً بلا حدود. كل تجربة صغيرة خيار؛ وحين تكون التجربة رخيصة لا تحتاج أن تعرف مسبقاً أيها سينجح.",
+      "حجته تاريخية: التقنيات الكبرى جاءت غالباً من الممارسة والتجربة والخطأ، وكُتبت النظرية بعدها لتفسيرها. يسمي هذا ذكاء مضادة الهشاشة — معرفة تراكمت في الفعل لا في الأوراق والنماذج. ويهاجم التعليم الرسمي قائلاً إن الثروة والتعليم غالباً نتيجة للنمو لا سبب له، وإن الجامعات تنسب لنفسها اكتشافات حدثت خارجها. أما رواد الأعمال والحرفيون فيتقدمون بخطأ رخيص وتغذية راجعة حقيقية.",
+      "النتيجة العملية لبناء الأعمال واضحة: بدل رهان كبير واحد على فكرة واحدة، امتلك محفظة تجارب صغيرة؛ جرّب بسرعة ورخص، وتخلَّ عن الخاسرين مبكراً واركب الرابحين. الخيارية تعني حق الاختيار دون إلزام — وهذا الحق، إن اشتري رخيصاً، هو محرك النمو الرئيسي في ظل عدم اليقين."
+     ]
     }
    },
    {
     "title": {
-     "fa": "کتاب پنجم: خطی و غیرخطی",
-     "en": "Book V: The Nonlinear and the Nonlinear",
-     "ar": "الكتاب الخامس: الخطي وغير الخطي"
+     "fa": "بخش پنجم: خطی و غیرخطی",
+     "en": "Part 5: The Nonlinear and the Nonlinear",
+     "ar": "الجزء الخامس: الخطي وغير الخطي"
     },
     "text": {
      "fa": "محدبیت و مقعریت: چرا اندازه و مقیاس شکننده می‌کند و یک سنگ بزرگ با هزار سنگریزه یکی نیست.",
      "en": "Convexity and concavity: why size fragilises, and why one large stone is not the same as a thousand pebbles.",
      "ar": "التحدب والتقعر: لماذا يجعل الحجم النظام هشاً، ولماذا لا يساوي حجر كبير ألف حصاة."
+    },
+    "detail": {
+     "fa": [
+      "مسئله این بخش «غیرخطی‌بودن» جهان است: اثر یک فشار با اندازه‌اش متناسب نیست. یک سنگ بزرگ با هزار سنگریزه هم‌وزن یکی نیست؛ اولی می‌کشد و دومی فقط آزار می‌دهد. طالب این را با دو مفهوم توضیح می‌دهد: مقعریت، که در آن آسیب با بزرگ‌شدن فشار شتاب می‌گیرد و نشانه شکنندگی است؛ و محدبیت، که در آن سود با بزرگ‌شدن فرصت شتاب می‌گیرد و نشانه پادشکنندگی است.",
+      "استدلال اصلی این است که اندازه، خودش شکننده می‌سازد. شرکت، شهر یا دولت هرچه بزرگ‌تر شود، خطاهایش پرهزینه‌تر و واکنشش کندتر می‌شود؛ درحالی‌که واحدهای کوچک سریع‌تر یاد می‌گیرند و ارزان‌تر می‌میرند. طالب از همین‌جا به دفاع از کوچکی، تمرکززدایی و واحدهای خودگردان می‌رسد و می‌گوید بسیاری از «صرفه‌های مقیاس» در واقع انتقال ریسک به آینده‌اند: سود خطی امروز، زیان غیرخطی فردا.",
+      "نتیجه عملی: در هر تصمیم بپرس منحنی پیامدش محدب است یا مقعر. اگر با دوبرابرشدن فشار، زیان بیش از دوبرابر می‌شود، داری شکنندگی می‌خری؛ کوچکش کن، تقسیمش کن یا حاشیه امنیت بگذار. و برعکس، جاهایی را پیدا کن که با هزینه ثابت و محدود، سودت می‌تواند چندبرابر شود؛ همان‌جا جای شرط‌بندی است."
+     ],
+     "en": [
+      "The problem of this part is nonlinearity: the effect of a stress is not proportional to its size. One large stone is not the same as a thousand pebbles of equal weight; the first kills, the second merely annoys. Taleb explains this with two concepts: concavity, where harm accelerates as stress grows and signals fragility, and convexity, where gain accelerates as opportunity grows and signals antifragility.",
+      "The main argument is that size itself fragilises. The larger a company, city or state, the costlier its errors and the slower its reactions, while small units learn faster and die cheaper. From this Taleb defends smallness, decentralisation and autonomous units, arguing that many economies of scale merely transfer risk into the future: linear gains today, nonlinear losses tomorrow.",
+      "The practical result: in every decision, ask whether the payoff curve is convex or concave. If doubling the stress more than doubles the loss, you are buying fragility — shrink it, split it or add a margin of safety. And find the places where a fixed, limited cost can multiply your gain; that is where bets belong."
+     ],
+     "ar": [
+      "مشكلة هذا الجزء اللاخطية: أثر الضغط لا يتناسب مع حجمه. فحجر كبير واحد لا يساوي ألف حصاة بالوزن نفسه؛ الأول يقتل والثانية تزعج فقط. يشرح طالب هذا بمفهومين: التقعر، حيث يتسارع الضرر مع كبر الضغط ويدل على الهشاشة، والتحدب، حيث يتسارع المكسب مع كبر الفرصة ويدل على مضادة الهشاشة.",
+      "الحجة الرئيسية أن الحجم نفسه يصنع الهشاشة. فكلما كبرت الشركة أو المدينة أو الدولة غلت أخطاؤها وبطؤت ردودها، بينما الوحدات الصغيرة تتعلم أسرع وتموت أرخص. ومن هنا يدافع طالب عن الصِّغر واللامركزية والوحدات المستقلة، قائلاً إن كثيراً من وفورات الحجم لا تفعل إلا نقل الخطر إلى المستقبل: مكاسب خطية اليوم وخسائر لاخطية غداً.",
+      "النتيجة العملية: في كل قرار اسأل هل منحنى العائد محدب أم مقعر. إن كان مضاعفة الضغط تضاعف الخسارة أكثر من مرتين فأنت تشتري الهشاشة — صغّره أو قسّمه أو ضع هامش أمان. وابحث عن المواضع التي يمكن فيها لكلفة ثابتة محدودة أن تضاعف مكسبك؛ هناك مكان الرهانات."
+     ]
     }
    },
    {
     "title": {
-     "fa": "کتاب ششم: راه منفی (Via Negativa)",
-     "en": "Book VI: Via Negativa",
-     "ar": "الكتاب السادس: الطريق السلبي"
+     "fa": "بخش ششم: راه منفی (Via Negativa)",
+     "en": "Part 6: Via Negativa",
+     "ar": "الجزء السادس: الطريق السلبي"
     },
     "text": {
      "fa": "دانش کاهشی: حذف کردن پیش از افزودن؛ اثر لیندی و اینکه آنچه زمان را تاب آورده احتمالاً باز هم می‌ماند؛ و نقد نوسازی‌زدگی در پزشکی و فناوری.",
      "en": "Subtractive knowledge: removing before adding; the Lindy effect — what has survived time is likely to keep surviving — and a critique of neomania in medicine and technology.",
      "ar": "المعرفة الطرحية: الحذف قبل الإضافة؛ وتأثير ليندي — ما صمد أمام الزمن يرجح أن يصمد أكثر — ونقد هوس الجدة في الطب والتقنية."
+    },
+    "detail": {
+     "fa": [
+      "این بخش راه «منفی» را معرفی می‌کند: دانش و بهبود اغلب از حذف‌کردن می‌آیند، نه افزودن. طالب می‌گوید می‌دانیم چه چیزی غلط است خیلی مطمئن‌تر از اینکه می‌دانیم چه چیزی درست است؛ پس کم‌کردن شکننده‌سازها، عادت‌های بد و مداخله‌های اضافی، مطمئن‌ترین راه بهترشدن است. پزشکی مثال اصلی اوست: درمان اضافی برای بیمار سالم می‌تواند از خود بیماری خطرناک‌تر باشد، و هر مداخله باید هزینه و عارضه‌اش را توجیه کند.",
+      "مفهوم دوم بخش «اثر لیندی» است: برای چیزهای نامیرا مثل کتاب، فناوری و ایده، سن نشانه امید به زندگی است؛ آنچه دهه‌ها دوام آورده احتمالاً باز هم می‌ماند، و تازه‌ترین مد روز شکننده‌ترین است. طالب از این نتیجه می‌گیرد که در برابر نوآوری باید گزینشی بود: هر چیز تازه‌ای را با همان سرعتی که آمده نپذیر، بگذار زمان غربالش کند، و کهنه آزموده را به نوی نیازموده ترجیح بده ــ مگر آنکه زیان امتحانش محدود باشد.",
+      "نتیجه عملی دوگانه است: اول حذف کن، بعد اضافه کن. در زندگی و کسب‌وکار فهرست «نبایدها» اغلب از فهرست «بایدها» ارزشمندتر است: مشتری بد، جلسه اضافی، بدهی، وابستگی تک‌نقطه‌ای. و در انتخاب ابزار و روش، به سابقه بقا وزن بده؛ زمان، ارزان‌ترین و صادق‌ترین آزمون کیفیت است."
+     ],
+     "en": [
+      "This part introduces the negative way: knowledge and improvement often come from subtraction, not addition. We know what is wrong far more reliably than we know what is right, so removing fragilisers, bad habits and unnecessary interventions is the surest route to improvement. Medicine is his main example: extra treatment for a healthy patient can be more dangerous than the illness, and every intervention must justify its cost and side effects.",
+      "The second concept is the Lindy effect: for the non-perishable — books, technologies, ideas — age signals life expectancy. What has survived for decades will probably keep surviving, and the newest fashion is the most fragile. Taleb concludes that we should be selective about novelty: do not adopt every new thing at the speed it arrives, let time filter it, and prefer the time-tested to the untested new — unless the cost of trying it is limited.",
+      "The practical result is twofold: subtract first, then add. In life and business the list of things to avoid is often worth more than the list of things to do — the bad client, the extra meeting, the debt, the single point of dependence. And when choosing tools and methods, weight the record of survival; time is the cheapest and most honest test of quality."
+     ],
+     "ar": [
+      "يقدم هذا الجزء الطريق السلبي: المعرفة والتحسن يأتيان غالباً من الحذف لا الإضافة. فنحن نعرف ما هو خاطئ بثقة أكبر بكثير مما نعرف ما هو صواب، لذا فإن إزالة صانعي الهشاشة والعادات السيئة والتدخلات الزائدة هي الطريق الأضمن للتحسن. والطب مثاله الرئيسي: العلاج الزائد لمريض سليم قد يكون أخطر من المرض، وكل تدخل يجب أن يبرر كلفته وآثاره الجانبية.",
+      "المفهوم الثاني تأثير ليندي: لما لا يفنى — الكتب والتقنيات والأفكار — العمر علامة على طول البقاء. فما صمد عقوداً يرجح أن يصمد أكثر، وأحدث صيحة هي الأهش. ويستنتج طالب أن علينا الانتقاء أمام الجدة: لا تتبنَّ كل جديد بالسرعة التي وصل بها، ودع الزمن يغربله، وفضّل المجرّب عبر الزمن على الجديد غير المجرّب — ما لم تكن كلفة تجربته محدودة.",
+      "النتيجة العملية مزدوجة: احذف أولاً ثم أضف. ففي الحياة والأعمال قائمة ما يجب تجنبه غالباً أثمن من قائمة ما يجب فعله — العميل السيئ والاجتماع الزائد والدين ونقطة الاعتماد الواحدة. وعند اختيار الأدوات والأساليب، أعطِ وزناً لسجل البقاء؛ فالزمن أرخص اختبار للجودة وأصدقه."
+     ]
     }
    },
    {
     "title": {
-     "fa": "کتاب هفتم: اخلاق شکنندگی و پادشکنندگی",
-     "en": "Book VII: The Ethics of Fragility and Antifragility",
-     "ar": "الكتاب السابع: أخلاقيات الهشاشة ومضادة الهشاشة"
+     "fa": "بخش هفتم: اخلاق شکنندگی و پادشکنندگی",
+     "en": "Part 7: The Ethics of Fragility and Antifragility",
+     "ar": "الجزء السابع: أخلاقيات الهشاشة ومضادة الهشاشة"
     },
     "text": {
      "fa": "مسئله نمایندگی و اینکه چه کسی هزینه خطا را می‌دهد؛ پیش‌درآمد ایده «پوست در بازی» که بعدها کتاب مستقلی شد.",
      "en": "The agency problem — who pays for being wrong — as the seed of the 'skin in the game' idea that later became its own book.",
      "ar": "مشكلة الوكالة — من يدفع ثمن الخطأ — بذرةً لفكرة «الجلد في اللعبة» التي صارت لاحقاً كتاباً مستقلاً."
+    },
+    "detail": {
+     "fa": [
+      "بخش پایانی کتاب اخلاقی است: پادشکنندگی بدون اخلاق کامل نمی‌شود. مسئله «نمایندگی» است؛ وقتی تصمیم‌گیرنده سود را می‌برد و هزینه خطا را دیگران می‌دهند، نظام شکننده می‌شود، هرچند در ظاهر موفق باشد. طالب این آدم‌ها را شکننده‌ساز می‌داند: مدیر، بانکدار یا سیاست‌مداری که با ریسک دیگران بازی می‌کند و هنگام بحران، صورت‌حساب را به جامعه می‌فرستد.",
+      "استدلال او این است که در نظام‌های سالم، هر کس سهمی از پیامد تصمیمش را خودش می‌پردازد؛ همین «پوست در بازی» است که بعدها کتاب مستقلی شد. طالب از شجاعت و شرافت حرفه‌ای دفاع می‌کند و می‌گوید قهرمان واقعی کسی است که هزینه باورش را خودش می‌دهد، نه کسی که با پول و اعتبار دیگران قمار می‌کند. او همچنین به نابرابریِ پنهان در انتقال ریسک حمله می‌کند: سود خصوصی و زیان عمومی، از نگاه او هم غیراخلاقی است هم شکننده‌ساز.",
+      "نتیجه عملی برای هر رهبر و سرمایه‌گذار ساده و سخت است: طوری بچین که اگر اشتباه کردی، خودت هم دردش را حس کنی؛ و از هر ساختاری که در آن سود یک طرف و زیان طرف دیگر است دوری کن. کتاب با این پیام بسته می‌شود که پادشکنندگی فقط راهبرد بقا نیست، شیوه‌ای برای زندگی شرافتمندانه در جهانی نامطمئن است."
+     ],
+     "en": [
+      "The closing part is ethical: antifragility is incomplete without ethics. The problem is agency — when the decision-maker keeps the gain and others pay for the error, the system becomes fragile however successful it looks. Taleb calls such people fragilistas: the manager, banker or politician who gambles with other people's risk and sends society the bill in a crisis.",
+      "In healthy systems, he argues, everyone pays a share of the consequences of their own decisions — the skin in the game that later became its own book. Taleb defends professional honour and courage: the real hero bears the cost of his own beliefs instead of gambling with other people's money and reputation. He also attacks the hidden inequality of risk transfer — private gains and public losses are, for him, both unethical and fragilising.",
+      "The practical result for any leader or investor is simple and hard: arrange things so that if you are wrong, you feel the pain yourself, and avoid every structure where one side takes the gain and the other takes the loss. The book closes by presenting antifragility not just as a survival strategy but as a way of living honourably in an uncertain world."
+     ],
+     "ar": [
+      "الجزء الختامي أخلاقي: مضادة الهشاشة لا تكتمل بلا أخلاق. المشكلة مشكلة الوكالة — حين يحتفظ صانع القرار بالمكسب ويدفع الآخرون ثمن الخطأ يصبح النظام هشاً مهما بدا ناجحاً. يسمي طالب هؤلاء صانعي الهشاشة: المدير أو المصرفي أو السياسي الذي يقامر بمخاطر الآخرين ويرسل الفاتورة إلى المجتمع في الأزمة.",
+      "يرى طالب أن في الأنظمة السليمة يدفع كل شخص حصة من عواقب قراراته — الجلد في اللعبة الذي صار لاحقاً كتاباً مستقلاً. ويدافع عن الشرف المهني والشجاعة: البطل الحقيقي يتحمل كلفة قناعاته بدل المقامرة بأموال الآخرين وسمعتهم. ويهاجم أيضاً الظلم الخفي في نقل الخطر — المكاسب الخاصة والخسائر العامة عنده غير أخلاقية وصانعة للهشاشة معاً.",
+      "النتيجة العملية لأي قائد أو مستثمر بسيطة وصعبة: رتب الأمور بحيث إن أخطأت شعرت بالألم بنفسك، وتجنب كل هيكل يأخذ فيه طرف المكسب وآخر الخسارة. ويختم الكتاب بتقديم مضادة الهشاشة لا كاستراتيجية بقاء فقط بل كطريقة للعيش بشرف في عالم غير مؤكد."
+     ]
     }
    }
   ],
