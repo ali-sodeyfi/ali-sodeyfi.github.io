@@ -6,7 +6,7 @@
   <description>ملاحظات وتجارب ميدانية عن بناء الأعمال والمنتجات والفرق: من تعريف المشكلة والتعلم من المستخدم إلى قرارات النمو الصعبة.</description>
   <atom:link href="https://alisodeyfi.ir/ar/feed.xml" rel="self" type="application/rss+xml" />
   <language>ar</language>
-  <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
   <item>
     <title>ملخص كتاب مضاد الهشاشة: الاستفادة من الاضطراب</title>
     <link>https://alisodeyfi.ir/articles/antifragile/ar/</link>
@@ -15,6 +15,15 @@
     <dc:creator>Ali Sodeyfi</dc:creator>
     <description>يميز طالب بين الهش والصلب ومضاد الهشاشة، ويبين كيف تقوى بعض الأنظمة بالصدمات بدل الاكتفاء بالنجاة منها.</description>
     <category>الأفكار والتحقق</category>
+  </item>
+  <item>
+    <title>ملخص كتاب The Mom Test: أسئلة لا يستطيع العملاء تزييفها بأدب</title>
+    <link>https://alisodeyfi.ir/articles/the-mom-test-questions-customers-cannot-politely-fake/ar/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-mom-test-questions-customers-cannot-politely-fake/ar/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>ملخص كتاب «The Mom Test» لروب فيتزباتريك (نُشر أولًا عام ٢٠١٣، وتسجل بعض الفهارس طبعة ٢٠١٤)، وهو تركيب من التعريف الرسمي بالكتاب والمؤلف لا قراءة كاملة، وبدون اقتباسات مباشرة.</description>
+    <category>المنتج وفهم المستخدم</category>
   </item>
   <item>
     <title>ملخص كتاب Venture Deals: قراءة ورقة الشروط دون أوهام</title>
