@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T02:30:02.729Z",
+  "updatedAt": "2026-12-17T02:30:03.117Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4136,7 +4136,8 @@
         "target": "site",
         "articleSlug": "the-lean-startup-learning-before-scaling",
         "publishAt": "2026-12-17T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-17T06:00:00+03:30"
       },
       {
         "id": "2026-12-18-site-inspired-discovering-products-customers-love",
