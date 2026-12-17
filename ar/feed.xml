@@ -6,7 +6,7 @@
   <description>ملاحظات وتجارب ميدانية عن بناء الأعمال والمنتجات والفرق: من تعريف المشكلة والتعلم من المستخدم إلى قرارات النمو الصعبة.</description>
   <atom:link href="https://alisodeyfi.ir/ar/feed.xml" rel="self" type="application/rss+xml" />
   <language>ar</language>
-  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
   <item>
     <title>ملخص كتاب مضاد الهشاشة: الاستفادة من الاضطراب</title>
     <link>https://alisodeyfi.ir/articles/antifragile/ar/</link>
@@ -15,6 +15,15 @@
     <dc:creator>Ali Sodeyfi</dc:creator>
     <description>يميز طالب بين الهش والصلب ومضاد الهشاشة، ويبين كيف تقوى بعض الأنظمة بالصدمات بدل الاكتفاء بالنجاة منها.</description>
     <category>الأفكار والتحقق</category>
+  </item>
+  <item>
+    <title>ملخص كتاب الشركة الناشئة الرشيقة | إريك ريس</title>
+    <link>https://alisodeyfi.ir/articles/the-lean-startup-learning-before-scaling/ar/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-lean-startup-learning-before-scaling/ar/</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>خلاصة أصلية قصيرة لكتاب إريك ريس حول اختبار الفرضيات بتجارب صغيرة وقياس سلوك العملاء الفعلي واتخاذ قرار الاستمرار أو تغيير الاتجاه، استنادا إلى تعريف الناشر لا إلى قراءة كاملة.</description>
+    <category>بناء الشركة</category>
   </item>
   <item>
     <title>ملخص كتاب The Mom Test: أسئلة لا يستطيع العملاء تزييفها بأدب</title>

@@ -6,7 +6,7 @@
   <description>Notes and field lessons on building businesses, products, and teams: from problem definition and user learning to hard growth decisions.</description>
   <atom:link href="https://alisodeyfi.ir/en/feed.xml" rel="self" type="application/rss+xml" />
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
   <item>
     <title>Antifragile Summary: Gaining from Disorder</title>
     <link>https://alisodeyfi.ir/articles/antifragile/en/</link>
@@ -15,6 +15,15 @@
     <dc:creator>Ali Sodeyfi</dc:creator>
     <description>Taleb distinguishes the fragile, the robust, and the antifragile, showing how some systems grow stronger from shocks rather than merely surviving them.</description>
     <category>Ideas &amp; validation</category>
+  </item>
+  <item>
+    <title>The Lean Startup by Eric Ries: Book Summary</title>
+    <link>https://alisodeyfi.ir/articles/the-lean-startup-learning-before-scaling/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-lean-startup-learning-before-scaling/en/</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>A short, original synthesis of Eric Ries&#039;s book on testing assumptions with small experiments, measuring real customer behaviour, and deciding whether to persevere or change direction, based on the publisher&#039;s introduction rather than a full reading.</description>
+    <category>Company building</category>
   </item>
   <item>
     <title>The Mom Test Book Summary: Questions Customers Cannot Politely Fake</title>
