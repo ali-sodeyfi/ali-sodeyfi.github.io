@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:30:03.117Z",
+  "updatedAt": "2026-12-18T02:30:02.740Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4145,7 +4145,8 @@
         "target": "site",
         "articleSlug": "inspired-discovering-products-customers-love",
         "publishAt": "2026-12-18T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-18T06:00:00+03:30"
       },
       {
         "id": "2026-12-19-site-traction",
