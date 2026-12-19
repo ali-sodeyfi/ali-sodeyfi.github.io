@@ -28552,5 +28552,217 @@
     "مهار متقابل می‌تواند پاسخگویی را تقویت کند."
    ]
   }
+ },
+ "The Hybrid Start-Up": {
+  "fa": {
+   "paragraphs": [
+    "شرکت‌های بزرگ مشتری، کانال توزیع، داده، مجوز، برند و سرمایه دارند، اما معمولاً توان تبدیل ایده کوچک به کسب‌وکار بزرگ را ندارند. ونچر داخلی در فرایندهای گروه گرفتار می‌شود و شرکت جداشده هم به همان دارایی‌هایی دسترسی ندارد که قرار بود مزیتش باشد. پاسخ مقاله، استارتاپ هیبریدی است: تیمی کارآفرین که به دارایی‌های گروه وصل است ولی مثل استارتاپ حرکت می‌کند.",
+    "شواهد مقاله از بررسی بیش از دویست ونچر ساخته‌شده با کمک BCG X می‌آید؛ بیشترشان هنوز فعال‌اند و بخشی هم فروخته شده‌اند. نمونه‌ها از پلتفرم داده ماهواره‌ای ایرباس تا تعمیر در محل مرسدس‌بنز را در بر می‌گیرد. نکته مشترک این است که دارایی خفته گروه، مثل داده یا رابطه با مشتری، به کسب‌وکار تازه تبدیل شده است.",
+    "تعادل اصلی میان نزدیکی و آزادی است. نزدیکی بیشتر یعنی دسترسی آسان‌تر به دارایی و اثرگذاری بر هسته گروه، اما سرعت کمتر و فرایند سنگین‌تر. رهبر ونچر هم باید کارآفرین واقعی باشد، نه مدیر داخلی؛ و نیروهای داخل گروه باید هم‌تیمی او باشند، نه رئیسش."
+   ],
+   "takeaways": [
+    "دارایی غیرنقدی گروه وقتی ارزش دارد که تیمی چابک آن را به کسب‌وکار تبدیل کند.",
+    "نزدیکی به هسته و آزادی عمل باید آگاهانه و بر اساس هدف ونچر تنظیم شود.",
+    "رهبر ونچر کارآفرین است و نیروهای گروه پل دسترسی به دارایی‌ها هستند."
+   ],
+   "advice": [
+    "دارایی‌های خفته گروه را فهرست کنید و برای هر کدام یک فرصت ونچر بنویسید.",
+    "قبل از شروع، میزان آزادی ونچر و قواعد دسترسی به مشتری و برند را مکتوب کنید.",
+    "برای رهبری ونچر دنبال سازنده بگردید، نه مدیر باتجربه همان صنعت."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Large companies hold customers, distribution, data, licences, brand and capital, yet often lack the muscle to turn a small idea into a big business. The hybrid start-up connects an entrepreneurial team to those assets while letting it move like a start-up.",
+    "Evidence from more than two hundred ventures built with BCG X suggests success odds two to three times those of independent start-ups, from Airbus's satellite-data platform to Mercedes-Benz's on-site repair venture.",
+    "The core balance is closeness versus freedom, and the venture leader should be a true entrepreneur, with insiders as teammates and bridges to corporate assets, not bosses."
+   ],
+   "takeaways": [
+    "Dormant corporate assets create value when a fast team builds on them.",
+    "Set the closeness-freedom balance deliberately, by the venture's goal.",
+    "The leader is an entrepreneur; insiders open access to assets."
+   ],
+   "advice": [
+    "List dormant group assets and draft a venture opportunity for each.",
+    "Write down venture freedom and brand/customer access rules before launch.",
+    "Hire a builder to lead, not an industry veteran manager."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "تمتلك الشركات الكبيرة العملاء وقنوات التوزيع والبيانات والتراخيص والعلامة ورأس المال، لكنها غالباً تفتقر إلى القدرة على تحويل فكرة صغيرة إلى عمل كبير. الشركة الناشئة الهجينة تصل فريقاً ريادياً بتلك الأصول وتتركه يتحرك بسرعة الشركات الناشئة.",
+    "تشير أدلة أكثر من مئتي مشروع بُني بمساعدة BCG X إلى فرص نجاح أعلى بمرتين إلى ثلاث من الشركات الناشئة المستقلة.",
+    "التوازن الأساسي بين القرب والحرية، وقائد المشروع يجب أن يكون رائد أعمال حقيقياً، وأبناء المجموعة زملاء وجسوراً إلى الأصول لا رؤساء."
+   ],
+   "takeaways": [
+    "الأصول الخاملة تخلق قيمة حين يبني عليها فريق سريع.",
+    "حدد توازن القرب والحرية بوعي وفق هدف المشروع.",
+    "القائد رائد أعمال، وأبناء المجموعة يفتحون باب الأصول."
+   ],
+   "advice": [
+    "اجرد أصول المجموعة الخاملة واكتب فرصة مشروع لكل منها.",
+    "وثّق حرية المشروع وقواعد الوصول إلى العملاء والعلامة قبل الإطلاق.",
+    "ابحث عن بنّاء للقيادة لا مدير مخضرم في القطاع."
+   ]
+  }
+ },
+ "Is a Venture Studio Right for Your Company?": {
+  "fa": {
+   "paragraphs": [
+    "استودیوی ونچر برخلاف سرمایه‌گذاری شرکتی که سهم اقلیت در استارتاپ‌های بیرونی می‌گیرد، خودش هم‌بنیان‌گذار می‌شود: فرصت را پیدا می‌کند، کارآفرین جذب می‌کند، چند ونچر را موازی با آزمایش پیش می‌برد و در پایان هر کدام را یا می‌بندد، یا نگه می‌دارد، یا جدا می‌کند. مقاله بر پایه پنج سال پژوهش و گفت‌وگو با رهبران شصت‌وپنج استودیو نوشته شده است.",
+    "شرط اول این است که گروه دست‌کم یکی از سه منبع را به‌صورت واقعی و متمایز داشته باشد: استعداد تخصصی، مالکیت فکری و فناوری، یا بینش و داده‌ای که بیرونی‌ها ندارند. اگر هیچ‌کدام نیست، استودیو به احتمال زیاد شکست می‌خورد و بهتر است گروه سراغ مدل‌های سبک‌تر برود.",
+    "سه شرط دیگر ترکیب دارایی داخلی با توان بیرونی، حاکمیت درست و تعهد بلندمدت است. استودیو سرمایه و زمان زیادی می‌خواهد و بازده‌اش دیر می‌رسد؛ سهم بالای استودیو هم اگر درست طراحی نشود، بنیان‌گذار خوب و سرمایه‌گذار بعدی را فراری می‌دهد. نمونه‌های موفق مثل Google X و SC Ventures در کنار نمونه‌های بسته‌شده نشان می‌دهند حاکمیت و صبر گروه تعیین‌کننده است."
+   ],
+   "takeaways": [
+    "بدون منبع داخلی متمایز، استودیوی ونچر نسازید.",
+    "حاکمیت و تعهد بلندمدت گروه به اندازه ایده‌ها مهم است.",
+    "سهم استودیو باید طوری باشد که بنیان‌گذار و سرمایه‌گذار بعدی را فراری ندهد."
+   ],
+   "advice": [
+    "سه منبع استعداد، فناوری و بینش را در گروه خودتان صادقانه بسنجید.",
+    "بودجه و افق زمانی استودیو را قبل از شروع، چندساله و مکتوب ببندید.",
+    "قواعد بستن ونچر ضعیف را از روز اول تعیین کنید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Unlike corporate venture capital, a venture studio co-founds: it finds opportunities, recruits entrepreneurs, runs several ventures in parallel through structured experiments, then closes, keeps or spins out each one. The article draws on five years of research and leaders of sixty-five studios.",
+    "The first condition is a real internal edge in at least one of three resources: specialised talent, intellectual property, or proprietary insight and data. Without one, the studio is unlikely to work.",
+    "The other conditions are combining internal assets with external capability, sound governance, and long-term commitment. Studios are capital-hungry and slow to pay back, and an oversized studio stake can deter strong founders and follow-on investors."
+   ],
+   "takeaways": [
+    "Do not build a studio without a distinctive internal resource.",
+    "Governance and the group's patience matter as much as ideas.",
+    "Size the studio stake so founders and later investors still come."
+   ],
+   "advice": [
+    "Assess your talent, IP and insight honestly before starting.",
+    "Commit a multi-year budget in writing before launch.",
+    "Set kill criteria for weak ventures from day one."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "بخلاف رأس المال المؤسسي، استوديو المشاريع شريك مؤسس: يجد الفرص ويجذب رواد الأعمال ويدير مشاريع عدة بالتوازي ثم يغلق كلاً منها أو يبقيه أو يفصله. يستند المقال إلى خمس سنوات بحث وقادة خمسة وستين استوديو.",
+    "الشرط الأول ميزة داخلية حقيقية في واحد من ثلاثة موارد: موهبة متخصصة، أو ملكية فكرية، أو بصيرة وبيانات خاصة. من دونها لن ينجح الاستوديو غالباً.",
+    "الشروط الأخرى جمع الأصول الداخلية مع القدرة الخارجية، وحوكمة سليمة، والتزام طويل الأمد؛ فالاستوديو يستهلك رأس مال ووقتاً وحصة مبالغ فيها تُنفّر المؤسسين والمستثمرين اللاحقين."
+   ],
+   "takeaways": [
+    "لا تبنِ استوديو من دون مورد داخلي متميز.",
+    "الحوكمة وصبر المجموعة بأهمية الأفكار.",
+    "اجعل حصة الاستوديو لا تُنفّر المؤسسين والمستثمرين."
+   ],
+   "advice": [
+    "قيّم موهبتك وملكيتك الفكرية وبصيرتك بصدق قبل البدء.",
+    "التزم بميزانية متعددة السنوات كتابة قبل الإطلاق.",
+    "ضع معايير إغلاق المشاريع الضعيفة من اليوم الأول."
+   ]
+  }
+ },
+ "A Practical Guide to New-Business Building": {
+  "fa": {
+   "paragraphs": [
+    "فقط بخش کوچکی از مدیران می‌گویند کسب‌وکارهای جدید گروهشان به موفقیت بزرگ رسیده است. مک‌کینزی از تجربه ساختن ونچر برای گروه‌های بزرگ پنج درس بیرون می‌کشد. درس اول مشتری است: محصول را حول «چه کسی» بسازید نه «چه چیزی» و از هفته اول خودتان با مشتری حرف بزنید؛ این کار با رشد ونچر تمام نمی‌شود.",
+    "درس دوم این است که گروه نباید ادای استارتاپ دربیاورد؛ باید روی قوت‌های خودش سوار شود: برند، شبکه توزیع، داده مشتری و قدرت تأمین. درس سوم یادگیری به جای کمال است: نسخه کمینه قابل استفاده را زود بیرون بدهید و با داده و آزمایش اصلاح کنید، چون فرض‌های اولیه معمولاً غلط از آب درمی‌آیند.",
+    "درس چهارم ساختن برای مقیاس از همان روز اول است تا موفقیت اولیه به سقف نخورد. درس پنجم فرهنگ است: ونچر به هویت جدا، تیم چندمهارته، سلسله‌مراتب تخت و تصمیم‌گیری در پایین‌ترین سطح ممکن نیاز دارد؛ جلسه راهبری باید گره باز کند، نه فقط گزارش بگیرد."
+   ],
+   "takeaways": [
+    "مشتری محور محصول است، نه فهرست قابلیت‌ها.",
+    "مزیت گروه در دارایی‌هایش است، نه تقلید از استارتاپ‌ها.",
+    "یادگیری سریع و فرهنگ جدا، شرط سرعت ونچر است."
+   ],
+   "advice": [
+    "از هفته اول مصاحبه مستقیم با مشتری را در برنامه تیم بگذارید.",
+    "قوت‌های گروه را که ونچر می‌تواند سوارشان شود مکتوب کنید.",
+    "تصمیم‌ها را به پایین‌ترین سطح ممکن بسپارید و جلسه‌ها را گره‌گشا کنید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "Only a small share of executives report blockbuster success from corporate builds. McKinsey distils five lessons, starting with the customer: build around who, not what, and talk to customers from the first week onward.",
+    "Second, do not imitate start-ups; ride the parent's strengths such as brand, distribution, customer data and sourcing power. Third, learn rather than perfect: ship a usable minimum product early and iterate with data and experiments.",
+    "Fourth, build for scale from day one. Fifth, culture: the venture needs its own identity, cross-functional teams, flat hierarchy and decisions at the lowest possible level, with steering sessions that unblock rather than merely oversee."
+   ],
+   "takeaways": [
+    "The customer, not the feature list, anchors the product.",
+    "The parent's edge is its assets, not start-up imitation.",
+    "Fast learning and a distinct culture keep venture speed."
+   ],
+   "advice": [
+    "Put direct customer interviews in the team's first week.",
+    "Write down which parent strengths the venture will ride.",
+    "Push decisions to the lowest level and make steering unblock."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "قلة من المديرين يقولون إن أعمال مجموعاتهم الجديدة حققت نجاحاً كبيراً. تستخلص ماكينزي خمسة دروس، أولها العميل: ابنِ حول «من» لا «ماذا» وتحدث مع العملاء من الأسبوع الأول.",
+    "ثانياً لا تقلد الشركات الناشئة؛ اركب قوى المجموعة كالعلامة والتوزيع وبيانات العملاء وقوة التوريد. ثالثاً تعلّم بدل الكمال: أطلق نسخة أولية قابلة للاستخدام مبكراً وحسّنها بالبيانات والتجارب.",
+    "رابعاً ابنِ للتوسع من اليوم الأول. خامساً الثقافة: يحتاج المشروع هوية مستقلة وفريقاً متعدد المهارات وتسلسلاً مسطحاً وقرارات في أدنى مستوى ممكن."
+   ],
+   "takeaways": [
+    "العميل محور المنتج لا قائمة المزايا.",
+    "ميزة المجموعة في أصولها لا في تقليد الشركات الناشئة.",
+    "التعلم السريع والثقافة المستقلة يحفظان سرعة المشروع."
+   ],
+   "advice": [
+    "ضع مقابلات العملاء المباشرة في أسبوع الفريق الأول.",
+    "وثّق قوى المجموعة التي سيركبها المشروع.",
+    "ادفع القرارات إلى أدنى مستوى واجعل الاجتماعات تفك العقد."
+   ]
+  }
+ },
+ "How to Build Businesses Faster and Better with AI": {
+  "fa": {
+   "paragraphs": [
+    "در نظرسنجی مک‌کینزی، سهم ونچرهای شرکتی با درآمد بالای ده میلیون دلار در سال ۲۰۲۵ به شصت‌ویک درصد رسیده و زمان رسیدن به این سطح از سی‌وهشت ماه به سی‌ویک ماه کم شده است. هوش مصنوعی در سه جهت ارزش می‌سازد: چرخه ایده و اعتبارسنجی را بزرگ‌تر و سریع‌تر می‌کند، بهره‌وری تیم کوچک را بالا می‌برد و فاصله ایده تا محصول و بازار را کوتاه می‌کند.",
+    "سه تغییر راهبردی پیشنهاد می‌شود. اول سقف انتظار را از بهبود کوچک به جهش بزرگ ببرید، چون هزینه آزمایش پایین آمده است. دوم برای ونچرها ستون فقرات هوش مصنوعی بسازید: لایه‌ای مشترک از داده، ابزار و ایجنت که هر ونچر از روز اول روی آن سوار شود، به جای اینکه هر تیم از صفر شروع کند.",
+    "سوم تیم را انسان و ایجنت طراحی کنید: تخصص بهترین آدم‌ها را به سامانه ایجنتی تبدیل کنید تا در همه ونچرها تکثیر شود. حصارکشی ونچر از بوروکراسی گروه همچنان لازم است، اما حالا مزیت اصلی سرعت یادگیری و کیفیت تصمیم است، نه اندازه تیم و سرمایه."
+   ],
+   "takeaways": [
+    "هوش مصنوعی هزینه آزمایش را پایین آورده و سقف انتظار باید بالا برود.",
+    "ستون فقرات مشترک هوش مصنوعی، شروع هر ونچر را ارزان و سریع می‌کند.",
+    "تخصص آدم‌های کلیدی باید به ایجنت تبدیل و تکثیر شود."
+   ],
+   "advice": [
+    "برای ونچرها لایه مشترک داده و ایجنت بسازید، نه ابزار جدا برای هر تیم.",
+    "هدف هر ونچر را جهشی تعریف کنید و با آزمایش ارزان بیازمایید.",
+    "دانش بهترین اپراتورها را مستند و ایجنتی کنید."
+   ]
+  },
+  "en": {
+   "paragraphs": [
+    "In McKinsey's survey, the share of corporate ventures above ten million dollars in revenue reached sixty-one percent in 2025, and time to that level fell from thirty-eight to thirty-one months. AI creates value by widening idea and validation cycles, raising small-team productivity, and shortening concept to market.",
+    "Three shifts follow. Raise expectations from incremental gains to step changes, since experimentation is cheaper. Build an AI backbone, a shared layer of data, tools and agents every venture rides from day one instead of starting from zero.",
+    "Design human-agent teams: encode top performers' expertise into agentic systems that replicate across ventures. Ring-fencing from corporate bureaucracy still matters, but the edge is now learning speed and decision quality, not team size or capital."
+   ],
+   "takeaways": [
+    "Cheaper experimentation means expectations should jump, not inch.",
+    "A shared AI backbone makes every venture start faster.",
+    "Encode key operators' expertise into agents and replicate it."
+   ],
+   "advice": [
+    "Build one shared data and agent layer for all ventures.",
+    "Set step-change venture goals and test them cheaply.",
+    "Document and agentify your best operators' know-how."
+   ]
+  },
+  "ar": {
+   "paragraphs": [
+    "في استطلاع ماكينزي بلغت حصة مشاريع الشركات فوق عشرة ملايين دولار إيراداً واحداً وستين بالمئة في ٢٠٢٥، وانخفض زمن بلوغ هذا المستوى من ثمانية وثلاثين شهراً إلى واحد وثلاثين. يخلق الذكاء الاصطناعي قيمة بتوسيع دورات الفكرة والتحقق ورفع إنتاجية الفرق الصغيرة وتقصير الطريق إلى السوق.",
+    "تتبع ذلك ثلاثة تحولات: ارفع التوقعات من تحسين صغير إلى قفزة كبيرة لأن التجريب أرخص، وابنِ عموداً فقرياً مشتركاً من البيانات والأدوات والوكلاء يركبه كل مشروع من اليوم الأول.",
+    "وصمم فرقاً من البشر والوكلاء: حوّل خبرة أفضل الأشخاص إلى أنظمة وكيلة تتكرر عبر المشاريع. يبقى عزل المشروع عن بيروقراطية المجموعة مهماً، لكن الميزة الآن سرعة التعلم وجودة القرار."
+   ],
+   "takeaways": [
+    "التجريب الأرخص يعني توقعات تقفز لا تزحف.",
+    "عمود فقري مشترك يجعل كل مشروع يبدأ أسرع.",
+    "حوّل خبرة المشغلين الأساسيين إلى وكلاء وكررها."
+   ],
+   "advice": [
+    "ابنِ طبقة بيانات ووكلاء واحدة لكل المشاريع.",
+    "ضع أهداف قفزة للمشاريع واختبرها بثمن رخيص.",
+    "وثّق خبرة أفضل المشغلين وحوّلها إلى وكلاء."
+   ]
+  }
  }
 }
