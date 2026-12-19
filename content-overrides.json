@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T02:30:03.172Z",
+  "updatedAt": "2026-12-19T15:38:56+03:30",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4158,939 +4158,971 @@
         "publishedAt": "2026-12-19T06:00:00+03:30"
       },
       {
-        "id": "2026-12-20-site-high-output-management",
+        "id": "2026-12-20-site-the-hybrid-start-up",
         "channel": "site",
         "target": "site",
-        "articleSlug": "high-output-management",
+        "articleSlug": "the-hybrid-start-up",
         "publishAt": "2026-12-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-21-site-cities-and-ambition",
+        "id": "2026-12-21-site-is-a-venture-studio-right-for-your-company",
         "channel": "site",
         "target": "site",
-        "articleSlug": "cities-and-ambition",
+        "articleSlug": "is-a-venture-studio-right-for-your-company",
         "publishAt": "2026-12-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-22-site-secrets-of-sand-hill-road",
+        "id": "2026-12-22-site-a-practical-guide-to-new-business-building",
         "channel": "site",
         "target": "site",
-        "articleSlug": "secrets-of-sand-hill-road",
+        "articleSlug": "a-practical-guide-to-new-business-building",
         "publishAt": "2026-12-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-23-site-good-strategy-bad-strategy",
+        "id": "2026-12-23-site-how-to-build-businesses-faster-and-better-with-ai",
         "channel": "site",
         "target": "site",
-        "articleSlug": "good-strategy-bad-strategy",
+        "articleSlug": "how-to-build-businesses-faster-and-better-with-ai",
         "publishAt": "2026-12-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-24-site-zero-to-one",
+        "id": "2026-12-24-site-high-output-management",
         "channel": "site",
         "target": "site",
-        "articleSlug": "zero-to-one",
+        "articleSlug": "high-output-management",
         "publishAt": "2026-12-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-25-site-continuous-discovery-habits",
+        "id": "2026-12-25-site-cities-and-ambition",
         "channel": "site",
         "target": "site",
-        "articleSlug": "continuous-discovery-habits",
+        "articleSlug": "cities-and-ambition",
         "publishAt": "2026-12-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-26-site-hacking-growth",
+        "id": "2026-12-26-site-secrets-of-sand-hill-road",
         "channel": "site",
         "target": "site",
-        "articleSlug": "hacking-growth",
+        "articleSlug": "secrets-of-sand-hill-road",
         "publishAt": "2026-12-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-27-site-the-making-of-a-manager",
+        "id": "2026-12-27-site-good-strategy-bad-strategy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-making-of-a-manager",
+        "articleSlug": "good-strategy-bad-strategy",
         "publishAt": "2026-12-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-28-site-life-is-short",
+        "id": "2026-12-28-site-zero-to-one",
         "channel": "site",
         "target": "site",
-        "articleSlug": "life-is-short",
+        "articleSlug": "zero-to-one",
         "publishAt": "2026-12-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-29-site-angel",
+        "id": "2026-12-29-site-continuous-discovery-habits",
         "channel": "site",
         "target": "site",
-        "articleSlug": "angel",
+        "articleSlug": "continuous-discovery-habits",
         "publishAt": "2026-12-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-30-site-thinking-in-systems",
+        "id": "2026-12-30-site-hacking-growth",
         "channel": "site",
         "target": "site",
-        "articleSlug": "thinking-in-systems",
+        "articleSlug": "hacking-growth",
         "publishAt": "2026-12-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2026-12-31-site-the-hard-thing-about-hard-things",
+        "id": "2026-12-31-site-the-making-of-a-manager",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-hard-thing-about-hard-things",
+        "articleSlug": "the-making-of-a-manager",
         "publishAt": "2026-12-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-01-site-shape-up",
+        "id": "2027-01-01-site-life-is-short",
         "channel": "site",
         "target": "site",
-        "articleSlug": "shape-up",
+        "articleSlug": "life-is-short",
         "publishAt": "2027-01-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-02-site-the-cold-start-problem",
+        "id": "2027-01-02-site-angel",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-cold-start-problem",
+        "articleSlug": "angel",
         "publishAt": "2027-01-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-03-site-an-elegant-puzzle",
+        "id": "2027-01-03-site-thinking-in-systems",
         "channel": "site",
         "target": "site",
-        "articleSlug": "an-elegant-puzzle",
+        "articleSlug": "thinking-in-systems",
         "publishAt": "2027-01-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-04-site-how-to-do-philosophy",
+        "id": "2027-01-04-site-the-hard-thing-about-hard-things",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-to-do-philosophy",
+        "articleSlug": "the-hard-thing-about-hard-things",
         "publishAt": "2027-01-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-05-site-the-power-law",
+        "id": "2027-01-05-site-shape-up",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-power-law",
+        "articleSlug": "shape-up",
         "publishAt": "2027-01-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-06-site-build",
+        "id": "2027-01-06-site-the-cold-start-problem",
         "channel": "site",
         "target": "site",
-        "articleSlug": "build",
+        "articleSlug": "the-cold-start-problem",
         "publishAt": "2027-01-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-07-site-the-innovators-dilemma-why-good-management-can-miss-disruption",
+        "id": "2027-01-07-site-an-elegant-puzzle",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-innovators-dilemma-why-good-management-can-miss-disruption",
+        "articleSlug": "an-elegant-puzzle",
         "publishAt": "2027-01-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-08-site-escaping-the-build-trap-from-shipping-features-to-creating-value",
+        "id": "2027-01-08-site-how-to-do-philosophy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "escaping-the-build-trap-from-shipping-features-to-creating-value",
+        "articleSlug": "how-to-do-philosophy",
         "publishAt": "2027-01-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-09-site-obviously-awesome-and-the-discipline-of-positioning",
+        "id": "2027-01-09-site-the-power-law",
         "channel": "site",
         "target": "site",
-        "articleSlug": "obviously-awesome-and-the-discipline-of-positioning",
+        "articleSlug": "the-power-law",
         "publishAt": "2027-01-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-10-site-the-managers-path-and-growing-into-technical-leadership",
+        "id": "2027-01-10-site-build",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-managers-path-and-growing-into-technical-leadership",
+        "articleSlug": "build",
         "publishAt": "2027-01-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-11-site-how-to-start-google",
+        "id": "2027-01-11-site-the-innovators-dilemma-why-good-management-can-miss-disruption",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-to-start-google",
+        "articleSlug": "the-innovators-dilemma-why-good-management-can-miss-disruption",
         "publishAt": "2027-01-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-12-site-venture-capitalists-at-work",
+        "id": "2027-01-12-site-escaping-the-build-trap-from-shipping-features-to-creating-value",
         "channel": "site",
         "target": "site",
-        "articleSlug": "venture-capitalists-at-work",
+        "articleSlug": "escaping-the-build-trap-from-shipping-features-to-creating-value",
         "publishAt": "2027-01-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-13-site-rework",
+        "id": "2027-01-13-site-obviously-awesome-and-the-discipline-of-positioning",
         "channel": "site",
         "target": "site",
-        "articleSlug": "rework",
+        "articleSlug": "obviously-awesome-and-the-discipline-of-positioning",
         "publishAt": "2027-01-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-14-site-crossing-the-chasm",
+        "id": "2027-01-14-site-the-managers-path-and-growing-into-technical-leadership",
         "channel": "site",
         "target": "site",
-        "articleSlug": "crossing-the-chasm",
+        "articleSlug": "the-managers-path-and-growing-into-technical-leadership",
         "publishAt": "2027-01-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-15-site-competing-against-luck",
+        "id": "2027-01-15-site-how-to-start-google",
         "channel": "site",
         "target": "site",
-        "articleSlug": "competing-against-luck",
+        "articleSlug": "how-to-start-google",
         "publishAt": "2027-01-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-16-site-blue-ocean-strategy",
+        "id": "2027-01-16-site-venture-capitalists-at-work",
         "channel": "site",
         "target": "site",
-        "articleSlug": "blue-ocean-strategy",
+        "articleSlug": "venture-capitalists-at-work",
         "publishAt": "2027-01-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-17-site-the-lean-product-playbook",
+        "id": "2027-01-17-site-rework",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-lean-product-playbook",
+        "articleSlug": "rework",
         "publishAt": "2027-01-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-18-site-hooked",
+        "id": "2027-01-18-site-crossing-the-chasm",
         "channel": "site",
         "target": "site",
-        "articleSlug": "hooked",
+        "articleSlug": "crossing-the-chasm",
         "publishAt": "2027-01-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-19-site-influence-the-psychology-of-persuasion",
+        "id": "2027-01-19-site-competing-against-luck",
         "channel": "site",
         "target": "site",
-        "articleSlug": "influence-the-psychology-of-persuasion",
+        "articleSlug": "competing-against-luck",
         "publishAt": "2027-01-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-20-site-thinking-fast-and-slow",
+        "id": "2027-01-20-site-blue-ocean-strategy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "thinking-fast-and-slow",
+        "articleSlug": "blue-ocean-strategy",
         "publishAt": "2027-01-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-21-site-the-design-of-everyday-things",
+        "id": "2027-01-21-site-the-lean-product-playbook",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-design-of-everyday-things",
+        "articleSlug": "the-lean-product-playbook",
         "publishAt": "2027-01-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-22-site-sprint",
+        "id": "2027-01-22-site-hooked",
         "channel": "site",
         "target": "site",
-        "articleSlug": "sprint",
+        "articleSlug": "hooked",
         "publishAt": "2027-01-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-23-site-measure-what-matters",
+        "id": "2027-01-23-site-influence-the-psychology-of-persuasion",
         "channel": "site",
         "target": "site",
-        "articleSlug": "measure-what-matters",
+        "articleSlug": "influence-the-psychology-of-persuasion",
         "publishAt": "2027-01-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-24-site-the-five-dysfunctions-of-a-team",
+        "id": "2027-01-24-site-thinking-fast-and-slow",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-five-dysfunctions-of-a-team",
+        "articleSlug": "thinking-fast-and-slow",
         "publishAt": "2027-01-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-25-site-crucial-conversations",
+        "id": "2027-01-25-site-the-design-of-everyday-things",
         "channel": "site",
         "target": "site",
-        "articleSlug": "crucial-conversations",
+        "articleSlug": "the-design-of-everyday-things",
         "publishAt": "2027-01-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-26-site-never-split-the-difference",
+        "id": "2027-01-26-site-sprint",
         "channel": "site",
         "target": "site",
-        "articleSlug": "never-split-the-difference",
+        "articleSlug": "sprint",
         "publishAt": "2027-01-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-27-site-getting-to-yes",
+        "id": "2027-01-27-site-measure-what-matters",
         "channel": "site",
         "target": "site",
-        "articleSlug": "getting-to-yes",
+        "articleSlug": "measure-what-matters",
         "publishAt": "2027-01-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-28-site-the-checklist-manifesto",
+        "id": "2027-01-28-site-the-five-dysfunctions-of-a-team",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-checklist-manifesto",
+        "articleSlug": "the-five-dysfunctions-of-a-team",
         "publishAt": "2027-01-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-29-site-atomic-habits",
+        "id": "2027-01-29-site-crucial-conversations",
         "channel": "site",
         "target": "site",
-        "articleSlug": "atomic-habits",
+        "articleSlug": "crucial-conversations",
         "publishAt": "2027-01-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-30-site-deep-work",
+        "id": "2027-01-30-site-never-split-the-difference",
         "channel": "site",
         "target": "site",
-        "articleSlug": "deep-work",
+        "articleSlug": "never-split-the-difference",
         "publishAt": "2027-01-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-01-31-site-essentialism",
+        "id": "2027-01-31-site-getting-to-yes",
         "channel": "site",
         "target": "site",
-        "articleSlug": "essentialism",
+        "articleSlug": "getting-to-yes",
         "publishAt": "2027-01-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-01-site-the-effective-executive",
+        "id": "2027-02-01-site-the-checklist-manifesto",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-effective-executive",
+        "articleSlug": "the-checklist-manifesto",
         "publishAt": "2027-02-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-02-site-good-to-great",
+        "id": "2027-02-02-site-atomic-habits",
         "channel": "site",
         "target": "site",
-        "articleSlug": "good-to-great",
+        "articleSlug": "atomic-habits",
         "publishAt": "2027-02-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-03-site-built-to-last",
+        "id": "2027-02-03-site-deep-work",
         "channel": "site",
         "target": "site",
-        "articleSlug": "built-to-last",
+        "articleSlug": "deep-work",
         "publishAt": "2027-02-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-04-site-the-art-of-the-start-2-0",
+        "id": "2027-02-04-site-essentialism",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-art-of-the-start-2-0",
+        "articleSlug": "essentialism",
         "publishAt": "2027-02-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-05-site-the-100-startup",
+        "id": "2027-02-05-site-the-effective-executive",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-100-startup",
+        "articleSlug": "the-effective-executive",
         "publishAt": "2027-02-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-06-site-company-of-one",
+        "id": "2027-02-06-site-good-to-great",
         "channel": "site",
         "target": "site",
-        "articleSlug": "company-of-one",
+        "articleSlug": "good-to-great",
         "publishAt": "2027-02-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-07-site-the-e-myth-revisited",
+        "id": "2027-02-07-site-built-to-last",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-e-myth-revisited",
+        "articleSlug": "built-to-last",
         "publishAt": "2027-02-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-08-site-profit-first",
+        "id": "2027-02-08-site-the-art-of-the-start-2-0",
         "channel": "site",
         "target": "site",
-        "articleSlug": "profit-first",
+        "articleSlug": "the-art-of-the-start-2-0",
         "publishAt": "2027-02-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-09-site-the-psychology-of-money",
+        "id": "2027-02-09-site-the-100-startup",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-psychology-of-money",
+        "articleSlug": "the-100-startup",
         "publishAt": "2027-02-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-10-site-the-intelligent-investor",
+        "id": "2027-02-10-site-company-of-one",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-intelligent-investor",
+        "articleSlug": "company-of-one",
         "publishAt": "2027-02-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-11-site-mastering-the-vc-game",
+        "id": "2027-02-11-site-the-e-myth-revisited",
         "channel": "site",
         "target": "site",
-        "articleSlug": "mastering-the-vc-game",
+        "articleSlug": "the-e-myth-revisited",
         "publishAt": "2027-02-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-12-site-term-sheets-and-valuations",
+        "id": "2027-02-12-site-profit-first",
         "channel": "site",
         "target": "site",
-        "articleSlug": "term-sheets-and-valuations",
+        "articleSlug": "profit-first",
         "publishAt": "2027-02-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-13-site-the-startup-owners-manual",
+        "id": "2027-02-13-site-the-psychology-of-money",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-startup-owners-manual",
+        "articleSlug": "the-psychology-of-money",
         "publishAt": "2027-02-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-14-site-the-four-steps-to-the-epiphany",
+        "id": "2027-02-14-site-the-intelligent-investor",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-four-steps-to-the-epiphany",
+        "articleSlug": "the-intelligent-investor",
         "publishAt": "2027-02-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-15-site-intercom-on-product-management",
+        "id": "2027-02-15-site-mastering-the-vc-game",
         "channel": "site",
         "target": "site",
-        "articleSlug": "intercom-on-product-management",
+        "articleSlug": "mastering-the-vc-game",
         "publishAt": "2027-02-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-16-site-product-roadmaps-relaunched",
+        "id": "2027-02-16-site-term-sheets-and-valuations",
         "channel": "site",
         "target": "site",
-        "articleSlug": "product-roadmaps-relaunched",
+        "articleSlug": "term-sheets-and-valuations",
         "publishAt": "2027-02-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-17-site-when-coffee-and-kale-compete",
+        "id": "2027-02-17-site-the-startup-owners-manual",
         "channel": "site",
         "target": "site",
-        "articleSlug": "when-coffee-and-kale-compete",
+        "articleSlug": "the-startup-owners-manual",
         "publishAt": "2027-02-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-18-site-taste-for-makers",
+        "id": "2027-02-18-site-the-four-steps-to-the-epiphany",
         "channel": "site",
         "target": "site",
-        "articleSlug": "taste-for-makers",
+        "articleSlug": "the-four-steps-to-the-epiphany",
         "publishAt": "2027-02-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-19-site-how-the-biggest-consumer-apps-got-their-first-1-000-users",
+        "id": "2027-02-19-site-intercom-on-product-management",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-the-biggest-consumer-apps-got-their-first-1-000-users",
+        "articleSlug": "intercom-on-product-management",
         "publishAt": "2027-02-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-20-site-netflix-culture-freedom-and-responsibility",
+        "id": "2027-02-20-site-product-roadmaps-relaunched",
         "channel": "site",
         "target": "site",
-        "articleSlug": "netflix-culture-freedom-and-responsibility",
+        "articleSlug": "product-roadmaps-relaunched",
         "publishAt": "2027-02-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-21-site-how-to-get-meetings-with-investors-and-raise-money-by-aaron-harris",
+        "id": "2027-02-21-site-when-coffee-and-kale-compete",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-to-get-meetings-with-investors-and-raise-money-by-aaron-harris",
+        "articleSlug": "when-coffee-and-kale-compete",
         "publishAt": "2027-02-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-22-site-made-to-stick",
+        "id": "2027-02-22-site-taste-for-makers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "made-to-stick",
+        "articleSlug": "taste-for-makers",
         "publishAt": "2027-02-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-23-site-what-youll-wish-youd-known",
+        "id": "2027-02-23-site-how-the-biggest-consumer-apps-got-their-first-1-000-users",
         "channel": "site",
         "target": "site",
-        "articleSlug": "what-youll-wish-youd-known",
+        "articleSlug": "how-the-biggest-consumer-apps-got-their-first-1-000-users",
         "publishAt": "2027-02-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-24-site-why-retention-is-king-of-growth-strategy",
+        "id": "2027-02-24-site-netflix-culture-freedom-and-responsibility",
         "channel": "site",
         "target": "site",
-        "articleSlug": "why-retention-is-king-of-growth-strategy",
+        "articleSlug": "netflix-culture-freedom-and-responsibility",
         "publishAt": "2027-02-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-25-site-the-25-micro-habits-of-high-impact-managers",
+        "id": "2027-02-25-site-how-to-get-meetings-with-investors-and-raise-money-by-aaron-harris",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-25-micro-habits-of-high-impact-managers",
+        "articleSlug": "how-to-get-meetings-with-investors-and-raise-money-by-aaron-harris",
         "publishAt": "2027-02-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-26-site-16-startup-metrics",
+        "id": "2027-02-26-site-made-to-stick",
         "channel": "site",
         "target": "site",
-        "articleSlug": "16-startup-metrics",
+        "articleSlug": "made-to-stick",
         "publishAt": "2027-02-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-27-site-switch",
+        "id": "2027-02-27-site-what-youll-wish-youd-known",
         "channel": "site",
         "target": "site",
-        "articleSlug": "switch",
+        "articleSlug": "what-youll-wish-youd-known",
         "publishAt": "2027-02-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-02-28-site-the-age-of-the-essay",
+        "id": "2027-02-28-site-why-retention-is-king-of-growth-strategy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-age-of-the-essay",
+        "articleSlug": "why-retention-is-king-of-growth-strategy",
         "publishAt": "2027-02-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-01-site-the-hierarchy-of-engagement",
+        "id": "2027-03-01-site-the-25-micro-habits-of-high-impact-managers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-hierarchy-of-engagement",
+        "articleSlug": "the-25-micro-habits-of-high-impact-managers",
         "publishAt": "2027-03-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-02-site-stop-softening-tough-feedback",
+        "id": "2027-03-02-site-16-startup-metrics",
         "channel": "site",
         "target": "site",
-        "articleSlug": "stop-softening-tough-feedback",
+        "articleSlug": "16-startup-metrics",
         "publishAt": "2027-03-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-03-site-writing-a-business-plan",
+        "id": "2027-03-03-site-switch",
         "channel": "site",
         "target": "site",
-        "articleSlug": "writing-a-business-plan",
+        "articleSlug": "switch",
         "publishAt": "2027-03-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-04-site-positioning-the-battle-for-your-mind",
+        "id": "2027-03-04-site-the-age-of-the-essay",
         "channel": "site",
         "target": "site",
-        "articleSlug": "positioning-the-battle-for-your-mind",
+        "articleSlug": "the-age-of-the-essay",
         "publishAt": "2027-03-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-05-site-founder-control",
+        "id": "2027-03-05-site-the-hierarchy-of-engagement",
         "channel": "site",
         "target": "site",
-        "articleSlug": "founder-control",
+        "articleSlug": "the-hierarchy-of-engagement",
         "publishAt": "2027-03-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-06-site-the-next-feature-fallacy-the-fallacy-that-the-next-new-feature-will-suddenly-make-people-use-your-product",
+        "id": "2027-03-06-site-stop-softening-tough-feedback",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-next-feature-fallacy-the-fallacy-that-the-next-new-feature-will-suddenly-make-people-use-your-product",
+        "articleSlug": "stop-softening-tough-feedback",
         "publishAt": "2027-03-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-07-site-multipliers-how-the-best-leaders-make-everyone-smarter",
+        "id": "2027-03-07-site-writing-a-business-plan",
         "channel": "site",
         "target": "site",
-        "articleSlug": "multipliers-how-the-best-leaders-make-everyone-smarter",
+        "articleSlug": "writing-a-business-plan",
         "publishAt": "2027-03-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-08-site-how-to-build-a-good-board",
+        "id": "2027-03-08-site-positioning-the-battle-for-your-mind",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-to-build-a-good-board",
+        "articleSlug": "positioning-the-battle-for-your-mind",
         "publishAt": "2027-03-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-09-site-the-bullseye-framework",
+        "id": "2027-03-09-site-founder-control",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-bullseye-framework",
+        "articleSlug": "founder-control",
         "publishAt": "2027-03-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-10-site-hackers-and-painters",
+        "id": "2027-03-10-site-the-next-feature-fallacy-the-fallacy-that-the-next-new-feature-will-suddenly-make-people-use-your-product",
         "channel": "site",
         "target": "site",
-        "articleSlug": "hackers-and-painters",
+        "articleSlug": "the-next-feature-fallacy-the-fallacy-that-the-next-new-feature-will-suddenly-make-people-use-your-product",
         "publishAt": "2027-03-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-11-site-the-law-of-shitty-clickthroughs",
+        "id": "2027-03-11-site-multipliers-how-the-best-leaders-make-everyone-smarter",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-law-of-shitty-clickthroughs",
+        "articleSlug": "multipliers-how-the-best-leaders-make-everyone-smarter",
         "publishAt": "2027-03-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-12-site-turn-the-ship-around-a-true-story-of-turning-followers-into-leaders",
+        "id": "2027-03-12-site-how-to-build-a-good-board",
         "channel": "site",
         "target": "site",
-        "articleSlug": "turn-the-ship-around-a-true-story-of-turning-followers-into-leaders",
+        "articleSlug": "how-to-build-a-good-board",
         "publishAt": "2027-03-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-13-site-cac-saas-a-guide-for-businesses",
+        "id": "2027-03-13-site-the-bullseye-framework",
         "channel": "site",
         "target": "site",
-        "articleSlug": "cac-saas-a-guide-for-businesses",
+        "articleSlug": "the-bullseye-framework",
         "publishAt": "2027-03-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-14-site-customer-development",
+        "id": "2027-03-14-site-hackers-and-painters",
         "channel": "site",
         "target": "site",
-        "articleSlug": "customer-development",
+        "articleSlug": "hackers-and-painters",
         "publishAt": "2027-03-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-15-site-why-nerds-are-unpopular",
+        "id": "2027-03-15-site-the-law-of-shitty-clickthroughs",
         "channel": "site",
         "target": "site",
-        "articleSlug": "why-nerds-are-unpopular",
+        "articleSlug": "the-law-of-shitty-clickthroughs",
         "publishAt": "2027-03-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-16-site-product-strategy-means-saying-no",
+        "id": "2027-03-16-site-turn-the-ship-around-a-true-story-of-turning-followers-into-leaders",
         "channel": "site",
         "target": "site",
-        "articleSlug": "product-strategy-means-saying-no",
+        "articleSlug": "turn-the-ship-around-a-true-story-of-turning-followers-into-leaders",
         "publishAt": "2027-03-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-17-site-the-condensed-guide-to-running-meetings",
+        "id": "2027-03-17-site-cac-saas-a-guide-for-businesses",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-condensed-guide-to-running-meetings",
+        "articleSlug": "cac-saas-a-guide-for-businesses",
         "publishAt": "2027-03-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-18-site-lean-analytics-use-data-to-build-a-better-startup-faster",
+        "id": "2027-03-18-site-customer-development",
         "channel": "site",
         "target": "site",
-        "articleSlug": "lean-analytics-use-data-to-build-a-better-startup-faster",
+        "articleSlug": "customer-development",
         "publishAt": "2027-03-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-19-site-the-innovators-solution",
+        "id": "2027-03-19-site-why-nerds-are-unpopular",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-innovators-solution",
+        "articleSlug": "why-nerds-are-unpopular",
         "publishAt": "2027-03-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-20-site-what-business-can-learn-from-open-source",
+        "id": "2027-03-20-site-product-strategy-means-saying-no",
         "channel": "site",
         "target": "site",
-        "articleSlug": "what-business-can-learn-from-open-source",
+        "articleSlug": "product-strategy-means-saying-no",
         "publishAt": "2027-03-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-21-site-how-to-know-if-youve-got-product-market-fit",
+        "id": "2027-03-21-site-the-condensed-guide-to-running-meetings",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-to-know-if-youve-got-product-market-fit",
+        "articleSlug": "the-condensed-guide-to-running-meetings",
         "publishAt": "2027-03-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-22-site-amazon-2023-letter-to-shareholders",
+        "id": "2027-03-22-site-lean-analytics-use-data-to-build-a-better-startup-faster",
         "channel": "site",
         "target": "site",
-        "articleSlug": "amazon-2023-letter-to-shareholders",
+        "articleSlug": "lean-analytics-use-data-to-build-a-better-startup-faster",
         "publishAt": "2027-03-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-23-site-running-lean-iterate-from-plan-a-to-a-plan-that-works",
+        "id": "2027-03-23-site-the-innovators-solution",
         "channel": "site",
         "target": "site",
-        "articleSlug": "running-lean-iterate-from-plan-a-to-a-plan-that-works",
+        "articleSlug": "the-innovators-solution",
         "publishAt": "2027-03-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-24-site-platform-revolution",
+        "id": "2027-03-24-site-what-business-can-learn-from-open-source",
         "channel": "site",
         "target": "site",
-        "articleSlug": "platform-revolution",
+        "articleSlug": "what-business-can-learn-from-open-source",
         "publishAt": "2027-03-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-25-site-the-messy-middle",
+        "id": "2027-03-25-site-how-to-know-if-youve-got-product-market-fit",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-messy-middle",
+        "articleSlug": "how-to-know-if-youve-got-product-market-fit",
         "publishAt": "2027-03-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-26-site-empowered",
+        "id": "2027-03-26-site-amazon-2023-letter-to-shareholders",
         "channel": "site",
         "target": "site",
-        "articleSlug": "empowered",
+        "articleSlug": "amazon-2023-letter-to-shareholders",
         "publishAt": "2027-03-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-27-site-contagious",
+        "id": "2027-03-27-site-running-lean-iterate-from-plan-a-to-a-plan-that-works",
         "channel": "site",
         "target": "site",
-        "articleSlug": "contagious",
+        "articleSlug": "running-lean-iterate-from-plan-a-to-a-plan-that-works",
         "publishAt": "2027-03-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-28-site-the-culture-code",
+        "id": "2027-03-28-site-platform-revolution",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-culture-code",
+        "articleSlug": "platform-revolution",
         "publishAt": "2027-03-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-29-site-range",
+        "id": "2027-03-29-site-the-messy-middle",
         "channel": "site",
         "target": "site",
-        "articleSlug": "range",
+        "articleSlug": "the-messy-middle",
         "publishAt": "2027-03-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-30-site-startup-boards",
+        "id": "2027-03-30-site-empowered",
         "channel": "site",
         "target": "site",
-        "articleSlug": "startup-boards",
+        "articleSlug": "empowered",
         "publishAt": "2027-03-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-03-31-site-creativity-inc",
+        "id": "2027-03-31-site-contagious",
         "channel": "site",
         "target": "site",
-        "articleSlug": "creativity-inc",
+        "articleSlug": "contagious",
         "publishAt": "2027-03-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-01-site-the-right-it",
+        "id": "2027-04-01-site-the-culture-code",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-right-it",
+        "articleSlug": "the-culture-code",
         "publishAt": "2027-04-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-02-site-diffusion-of-innovations",
+        "id": "2027-04-02-site-range",
         "channel": "site",
         "target": "site",
-        "articleSlug": "diffusion-of-innovations",
+        "articleSlug": "range",
         "publishAt": "2027-04-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-03-site-trillion-dollar-coach",
+        "id": "2027-04-03-site-startup-boards",
         "channel": "site",
         "target": "site",
-        "articleSlug": "trillion-dollar-coach",
+        "articleSlug": "startup-boards",
         "publishAt": "2027-04-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-04-site-thinking-in-bets",
+        "id": "2027-04-04-site-creativity-inc",
         "channel": "site",
         "target": "site",
-        "articleSlug": "thinking-in-bets",
+        "articleSlug": "creativity-inc",
         "publishAt": "2027-04-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-05-site-the-venture-mindset",
+        "id": "2027-04-05-site-the-right-it",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-venture-mindset",
+        "articleSlug": "the-right-it",
         "publishAt": "2027-04-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-06-site-what-you-do-is-who-you-are",
+        "id": "2027-04-06-site-diffusion-of-innovations",
         "channel": "site",
         "target": "site",
-        "articleSlug": "what-you-do-is-who-you-are",
+        "articleSlug": "diffusion-of-innovations",
         "publishAt": "2027-04-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-07-site-value-proposition-design",
+        "id": "2027-04-07-site-trillion-dollar-coach",
         "channel": "site",
         "target": "site",
-        "articleSlug": "value-proposition-design",
+        "articleSlug": "trillion-dollar-coach",
         "publishAt": "2027-04-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-08-site-building-a-storybrand",
+        "id": "2027-04-08-site-thinking-in-bets",
         "channel": "site",
         "target": "site",
-        "articleSlug": "building-a-storybrand",
+        "articleSlug": "thinking-in-bets",
         "publishAt": "2027-04-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-09-site-team-of-teams",
+        "id": "2027-04-09-site-the-venture-mindset",
         "channel": "site",
         "target": "site",
-        "articleSlug": "team-of-teams",
+        "articleSlug": "the-venture-mindset",
         "publishAt": "2027-04-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-10-site-superforecasting",
+        "id": "2027-04-10-site-what-you-do-is-who-you-are",
         "channel": "site",
         "target": "site",
-        "articleSlug": "superforecasting",
+        "articleSlug": "what-you-do-is-who-you-are",
         "publishAt": "2027-04-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-11-site-do-more-faster",
+        "id": "2027-04-11-site-value-proposition-design",
         "channel": "site",
         "target": "site",
-        "articleSlug": "do-more-faster",
+        "articleSlug": "value-proposition-design",
         "publishAt": "2027-04-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-12-site-shoe-dog",
+        "id": "2027-04-12-site-building-a-storybrand",
         "channel": "site",
         "target": "site",
-        "articleSlug": "shoe-dog",
+        "articleSlug": "building-a-storybrand",
         "publishAt": "2027-04-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-13-site-testing-business-ideas",
+        "id": "2027-04-13-site-team-of-teams",
         "channel": "site",
         "target": "site",
-        "articleSlug": "testing-business-ideas",
+        "articleSlug": "team-of-teams",
         "publishAt": "2027-04-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-14-site-purple-cow",
+        "id": "2027-04-14-site-superforecasting",
         "channel": "site",
         "target": "site",
-        "articleSlug": "purple-cow",
+        "articleSlug": "superforecasting",
         "publishAt": "2027-04-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-15-site-the-coaching-habit",
+        "id": "2027-04-15-site-do-more-faster",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "do-more-faster",
+        "publishAt": "2027-04-15T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-16-site-shoe-dog",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "shoe-dog",
+        "publishAt": "2027-04-16T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-17-site-testing-business-ideas",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "testing-business-ideas",
+        "publishAt": "2027-04-17T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-18-site-purple-cow",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "purple-cow",
+        "publishAt": "2027-04-18T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2027-04-19-site-the-coaching-habit",
         "channel": "site",
         "target": "site",
         "articleSlug": "the-coaching-habit",
-        "publishAt": "2027-04-15T06:00:00+03:30",
+        "publishAt": "2027-04-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
@@ -5103,2899 +5135,2899 @@
         "publishedAt": "2026-12-14T06:00:00+03:30"
       },
       {
-        "id": "2027-04-17-site-the-business-of-venture-capital",
+        "id": "2027-04-20-site-the-business-of-venture-capital",
         "channel": "site",
         "target": "site",
         "articleSlug": "the-business-of-venture-capital",
-        "publishAt": "2027-04-17T06:00:00+03:30",
-        "status": "scheduled"
-      },
-      {
-        "id": "2027-04-18-site-the-ride-of-a-lifetime",
-        "channel": "site",
-        "target": "site",
-        "articleSlug": "the-ride-of-a-lifetime",
-        "publishAt": "2027-04-18T06:00:00+03:30",
-        "status": "scheduled"
-      },
-      {
-        "id": "2027-04-19-site-business-model-generation",
-        "channel": "site",
-        "target": "site",
-        "articleSlug": "business-model-generation",
-        "publishAt": "2027-04-19T06:00:00+03:30",
-        "status": "scheduled"
-      },
-      {
-        "id": "2027-04-20-site-the-challenger-sale",
-        "channel": "site",
-        "target": "site",
-        "articleSlug": "the-challenger-sale",
         "publishAt": "2027-04-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-21-site-powerful",
+        "id": "2027-04-21-site-the-ride-of-a-lifetime",
         "channel": "site",
         "target": "site",
-        "articleSlug": "powerful",
+        "articleSlug": "the-ride-of-a-lifetime",
         "publishAt": "2027-04-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-22-site-the-almanack-of-naval-ravikant",
+        "id": "2027-04-22-site-business-model-generation",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-almanack-of-naval-ravikant",
+        "articleSlug": "business-model-generation",
         "publishAt": "2027-04-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-23-site-what-it-takes",
+        "id": "2027-04-23-site-the-challenger-sale",
         "channel": "site",
         "target": "site",
-        "articleSlug": "what-it-takes",
+        "articleSlug": "the-challenger-sale",
         "publishAt": "2027-04-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-24-site-delivering-happiness",
+        "id": "2027-04-24-site-powerful",
         "channel": "site",
         "target": "site",
-        "articleSlug": "delivering-happiness",
+        "articleSlug": "powerful",
         "publishAt": "2027-04-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-25-site-transformed",
+        "id": "2027-04-25-site-the-almanack-of-naval-ravikant",
         "channel": "site",
         "target": "site",
-        "articleSlug": "transformed",
+        "articleSlug": "the-almanack-of-naval-ravikant",
         "publishAt": "2027-04-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-26-site-this-is-marketing",
+        "id": "2027-04-26-site-what-it-takes",
         "channel": "site",
         "target": "site",
-        "articleSlug": "this-is-marketing",
+        "articleSlug": "what-it-takes",
         "publishAt": "2027-04-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-27-site-work-rules",
+        "id": "2027-04-27-site-delivering-happiness",
         "channel": "site",
         "target": "site",
-        "articleSlug": "work-rules",
+        "articleSlug": "delivering-happiness",
         "publishAt": "2027-04-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-28-site-principles",
+        "id": "2027-04-28-site-transformed",
         "channel": "site",
         "target": "site",
-        "articleSlug": "principles",
+        "articleSlug": "transformed",
         "publishAt": "2027-04-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-29-site-scaling-up",
+        "id": "2027-04-29-site-this-is-marketing",
         "channel": "site",
         "target": "site",
-        "articleSlug": "scaling-up",
+        "articleSlug": "this-is-marketing",
         "publishAt": "2027-04-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-04-30-site-growth-hacker-marketing",
+        "id": "2027-04-30-site-work-rules",
         "channel": "site",
         "target": "site",
-        "articleSlug": "growth-hacker-marketing",
+        "articleSlug": "work-rules",
         "publishAt": "2027-04-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-01-site-leaders-eat-last",
+        "id": "2027-05-01-site-principles",
         "channel": "site",
         "target": "site",
-        "articleSlug": "leaders-eat-last",
+        "articleSlug": "principles",
         "publishAt": "2027-05-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-02-site-originals",
+        "id": "2027-05-02-site-scaling-up",
         "channel": "site",
         "target": "site",
-        "articleSlug": "originals",
+        "articleSlug": "scaling-up",
         "publishAt": "2027-05-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-03-site-the-startup-way",
+        "id": "2027-05-03-site-growth-hacker-marketing",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-startup-way",
+        "articleSlug": "growth-hacker-marketing",
         "publishAt": "2027-05-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-04-site-founders-at-work",
+        "id": "2027-05-04-site-leaders-eat-last",
         "channel": "site",
         "target": "site",
-        "articleSlug": "founders-at-work",
+        "articleSlug": "leaders-eat-last",
         "publishAt": "2027-05-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-05-site-product-led-growth",
+        "id": "2027-05-05-site-originals",
         "channel": "site",
         "target": "site",
-        "articleSlug": "product-led-growth",
+        "articleSlug": "originals",
         "publishAt": "2027-05-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-06-site-playing-to-win",
+        "id": "2027-05-06-site-the-startup-way",
         "channel": "site",
         "target": "site",
-        "articleSlug": "playing-to-win",
+        "articleSlug": "the-startup-way",
         "publishAt": "2027-05-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-07-site-the-black-swan",
+        "id": "2027-05-07-site-founders-at-work",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-black-swan",
+        "articleSlug": "founders-at-work",
         "publishAt": "2027-05-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-08-site-blue-ocean-shift",
+        "id": "2027-05-08-site-product-led-growth",
         "channel": "site",
         "target": "site",
-        "articleSlug": "blue-ocean-shift",
+        "articleSlug": "product-led-growth",
         "publishAt": "2027-05-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-09-site-startup-communities",
+        "id": "2027-05-09-site-playing-to-win",
         "channel": "site",
         "target": "site",
-        "articleSlug": "startup-communities",
+        "articleSlug": "playing-to-win",
         "publishAt": "2027-05-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-10-site-from-impossible-to-inevitable",
+        "id": "2027-05-10-site-the-black-swan",
         "channel": "site",
         "target": "site",
-        "articleSlug": "from-impossible-to-inevitable",
+        "articleSlug": "the-black-swan",
         "publishAt": "2027-05-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-11-site-dare-to-lead",
+        "id": "2027-05-11-site-blue-ocean-shift",
         "channel": "site",
         "target": "site",
-        "articleSlug": "dare-to-lead",
+        "articleSlug": "blue-ocean-shift",
         "publishAt": "2027-05-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-12-site-where-good-ideas-come-from",
+        "id": "2027-05-12-site-startup-communities",
         "channel": "site",
         "target": "site",
-        "articleSlug": "where-good-ideas-come-from",
+        "articleSlug": "startup-communities",
         "publishAt": "2027-05-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-13-site-the-innovators-dna",
+        "id": "2027-05-13-site-from-impossible-to-inevitable",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-innovators-dna",
+        "articleSlug": "from-impossible-to-inevitable",
         "publishAt": "2027-05-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-14-site-the-alliance",
+        "id": "2027-05-14-site-dare-to-lead",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-alliance",
+        "articleSlug": "dare-to-lead",
         "publishAt": "2027-05-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-15-site-predictable-revenue",
+        "id": "2027-05-15-site-where-good-ideas-come-from",
         "channel": "site",
         "target": "site",
-        "articleSlug": "predictable-revenue",
+        "articleSlug": "where-good-ideas-come-from",
         "publishAt": "2027-05-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-16-site-extreme-ownership",
+        "id": "2027-05-16-site-the-innovators-dna",
         "channel": "site",
         "target": "site",
-        "articleSlug": "extreme-ownership",
+        "articleSlug": "the-innovators-dna",
         "publishAt": "2027-05-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-17-site-steal-like-an-artist",
+        "id": "2027-05-17-site-the-alliance",
         "channel": "site",
         "target": "site",
-        "articleSlug": "steal-like-an-artist",
+        "articleSlug": "the-alliance",
         "publishAt": "2027-05-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-18-site-prediction-machines",
+        "id": "2027-05-18-site-predictable-revenue",
         "channel": "site",
         "target": "site",
-        "articleSlug": "prediction-machines",
+        "articleSlug": "predictable-revenue",
         "publishAt": "2027-05-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-19-site-strong-product-people",
+        "id": "2027-05-19-site-extreme-ownership",
         "channel": "site",
         "target": "site",
-        "articleSlug": "strong-product-people",
+        "articleSlug": "extreme-ownership",
         "publishAt": "2027-05-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-20-site-fundraising",
+        "id": "2027-05-20-site-steal-like-an-artist",
         "channel": "site",
         "target": "site",
-        "articleSlug": "fundraising",
+        "articleSlug": "steal-like-an-artist",
         "publishAt": "2027-05-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-21-site-the-advantage",
+        "id": "2027-05-21-site-prediction-machines",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-advantage",
+        "articleSlug": "prediction-machines",
         "publishAt": "2027-05-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-22-site-the-war-of-art",
+        "id": "2027-05-22-site-strong-product-people",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-war-of-art",
+        "articleSlug": "strong-product-people",
         "publishAt": "2027-05-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-23-site-the-everything-store",
+        "id": "2027-05-23-site-fundraising",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-everything-store",
+        "articleSlug": "fundraising",
         "publishAt": "2027-05-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-24-site-product-management-in-practice",
+        "id": "2027-05-24-site-the-advantage",
         "channel": "site",
         "target": "site",
-        "articleSlug": "product-management-in-practice",
+        "articleSlug": "the-advantage",
         "publishAt": "2027-05-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-25-site-pitch-anything",
+        "id": "2027-05-25-site-the-war-of-art",
         "channel": "site",
         "target": "site",
-        "articleSlug": "pitch-anything",
+        "articleSlug": "the-war-of-art",
         "publishAt": "2027-05-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-26-site-the-founders-dilemmas",
+        "id": "2027-05-26-site-the-everything-store",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-founders-dilemmas",
+        "articleSlug": "the-everything-store",
         "publishAt": "2027-05-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-27-site-nudge",
+        "id": "2027-05-27-site-product-management-in-practice",
         "channel": "site",
         "target": "site",
-        "articleSlug": "nudge",
+        "articleSlug": "product-management-in-practice",
         "publishAt": "2027-05-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-28-site-thanks-for-the-feedback",
+        "id": "2027-05-28-site-pitch-anything",
         "channel": "site",
         "target": "site",
-        "articleSlug": "thanks-for-the-feedback",
+        "articleSlug": "pitch-anything",
         "publishAt": "2027-05-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-29-site-build-what-matters",
+        "id": "2027-05-29-site-the-founders-dilemmas",
         "channel": "site",
         "target": "site",
-        "articleSlug": "build-what-matters",
+        "articleSlug": "the-founders-dilemmas",
         "publishAt": "2027-05-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-30-site-get-backed",
+        "id": "2027-05-30-site-nudge",
         "channel": "site",
         "target": "site",
-        "articleSlug": "get-backed",
+        "articleSlug": "nudge",
         "publishAt": "2027-05-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-05-31-site-the-culture-map",
+        "id": "2027-05-31-site-thanks-for-the-feedback",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-culture-map",
+        "articleSlug": "thanks-for-the-feedback",
         "publishAt": "2027-05-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-01-site-factfulness",
+        "id": "2027-06-01-site-build-what-matters",
         "channel": "site",
         "target": "site",
-        "articleSlug": "factfulness",
+        "articleSlug": "build-what-matters",
         "publishAt": "2027-06-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-02-site-the-score-takes-care-of-itself",
+        "id": "2027-06-02-site-get-backed",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-score-takes-care-of-itself",
+        "articleSlug": "get-backed",
         "publishAt": "2027-06-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-03-site-7-powers",
+        "id": "2027-06-03-site-the-culture-map",
         "channel": "site",
         "target": "site",
-        "articleSlug": "7-powers",
+        "articleSlug": "the-culture-map",
         "publishAt": "2027-06-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-04-site-dont-make-me-think-usability-without-friction",
+        "id": "2027-06-04-site-factfulness",
         "channel": "site",
         "target": "site",
-        "articleSlug": "dont-make-me-think-usability-without-friction",
+        "articleSlug": "factfulness",
         "publishAt": "2027-06-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-05-site-matchmakers",
+        "id": "2027-06-05-site-the-score-takes-care-of-itself",
         "channel": "site",
         "target": "site",
-        "articleSlug": "matchmakers",
+        "articleSlug": "the-score-takes-care-of-itself",
         "publishAt": "2027-06-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-06-site-the-fearless-organization",
+        "id": "2027-06-06-site-7-powers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-fearless-organization",
+        "articleSlug": "7-powers",
         "publishAt": "2027-06-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-07-site-the-innovators-dilemma",
+        "id": "2027-06-07-site-dont-make-me-think-usability-without-friction",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-innovators-dilemma",
+        "articleSlug": "dont-make-me-think-usability-without-friction",
         "publishAt": "2027-06-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-08-site-only-the-paranoid-survive",
+        "id": "2027-06-08-site-matchmakers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "only-the-paranoid-survive",
+        "articleSlug": "matchmakers",
         "publishAt": "2027-06-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-09-site-about-face-designing-for-goals-not-features",
+        "id": "2027-06-09-site-the-fearless-organization",
         "channel": "site",
         "target": "site",
-        "articleSlug": "about-face-designing-for-goals-not-features",
+        "articleSlug": "the-fearless-organization",
         "publishAt": "2027-06-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-10-site-modern-monopolies",
+        "id": "2027-06-10-site-the-innovators-dilemma",
         "channel": "site",
         "target": "site",
-        "articleSlug": "modern-monopolies",
+        "articleSlug": "the-innovators-dilemma",
         "publishAt": "2027-06-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-11-site-scaling-people",
+        "id": "2027-06-11-site-only-the-paranoid-survive",
         "channel": "site",
         "target": "site",
-        "articleSlug": "scaling-people",
+        "articleSlug": "only-the-paranoid-survive",
         "publishAt": "2027-06-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-12-site-the-most-important-thing-risk-before-return",
+        "id": "2027-06-12-site-about-face-designing-for-goals-not-features",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-most-important-thing-risk-before-return",
+        "articleSlug": "about-face-designing-for-goals-not-features",
         "publishAt": "2027-06-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-13-site-disciplined-entrepreneurship",
+        "id": "2027-06-13-site-modern-monopolies",
         "channel": "site",
         "target": "site",
-        "articleSlug": "disciplined-entrepreneurship",
+        "articleSlug": "modern-monopolies",
         "publishAt": "2027-06-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-14-site-the-elements-of-user-experience-five-layers-of-clarity",
+        "id": "2027-06-14-site-scaling-people",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-elements-of-user-experience-five-layers-of-clarity",
+        "articleSlug": "scaling-people",
         "publishAt": "2027-06-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-15-site-the-business-of-platforms",
+        "id": "2027-06-15-site-the-most-important-thing-risk-before-return",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-business-of-platforms",
+        "articleSlug": "the-most-important-thing-risk-before-return",
         "publishAt": "2027-06-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-16-site-resilient-management",
+        "id": "2027-06-16-site-disciplined-entrepreneurship",
         "channel": "site",
         "target": "site",
-        "articleSlug": "resilient-management",
+        "articleSlug": "disciplined-entrepreneurship",
         "publishAt": "2027-06-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-17-site-a-random-walk-down-wall-street-humility-before-the-market",
+        "id": "2027-06-17-site-the-elements-of-user-experience-five-layers-of-clarity",
         "channel": "site",
         "target": "site",
-        "articleSlug": "a-random-walk-down-wall-street-humility-before-the-market",
+        "articleSlug": "the-elements-of-user-experience-five-layers-of-clarity",
         "publishAt": "2027-06-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-18-site-the-outsiders",
+        "id": "2027-06-18-site-the-business-of-platforms",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-outsiders",
+        "articleSlug": "the-business-of-platforms",
         "publishAt": "2027-06-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-19-site-laws-of-ux-psychology-behind-better-interfaces",
+        "id": "2027-06-19-site-resilient-management",
         "channel": "site",
         "target": "site",
-        "articleSlug": "laws-of-ux-psychology-behind-better-interfaces",
+        "articleSlug": "resilient-management",
         "publishAt": "2027-06-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-20-site-the-long-tail",
+        "id": "2027-06-20-site-a-random-walk-down-wall-street-humility-before-the-market",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-long-tail",
+        "articleSlug": "a-random-walk-down-wall-street-humility-before-the-market",
         "publishAt": "2027-06-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-21-site-turn-the-ship-around",
+        "id": "2027-06-21-site-the-outsiders",
         "channel": "site",
         "target": "site",
-        "articleSlug": "turn-the-ship-around",
+        "articleSlug": "the-outsiders",
         "publishAt": "2027-06-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-22-site-common-stocks-and-uncommon-profits-knowing-a-company-deeply",
+        "id": "2027-06-22-site-laws-of-ux-psychology-behind-better-interfaces",
         "channel": "site",
         "target": "site",
-        "articleSlug": "common-stocks-and-uncommon-profits-knowing-a-company-deeply",
+        "articleSlug": "laws-of-ux-psychology-behind-better-interfaces",
         "publishAt": "2027-06-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-23-site-no-rules-rules",
+        "id": "2027-06-23-site-the-long-tail",
         "channel": "site",
         "target": "site",
-        "articleSlug": "no-rules-rules",
+        "articleSlug": "the-long-tail",
         "publishAt": "2027-06-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-24-site-microinteractions-designing-the-small-moments",
+        "id": "2027-06-24-site-turn-the-ship-around",
         "channel": "site",
         "target": "site",
-        "articleSlug": "microinteractions-designing-the-small-moments",
+        "articleSlug": "turn-the-ship-around",
         "publishAt": "2027-06-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-25-site-permission-marketing",
+        "id": "2027-06-25-site-common-stocks-and-uncommon-profits-knowing-a-company-deeply",
         "channel": "site",
         "target": "site",
-        "articleSlug": "permission-marketing",
+        "articleSlug": "common-stocks-and-uncommon-profits-knowing-a-company-deeply",
         "publishAt": "2027-06-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-26-site-drive",
+        "id": "2027-06-26-site-no-rules-rules",
         "channel": "site",
         "target": "site",
-        "articleSlug": "drive",
+        "articleSlug": "no-rules-rules",
         "publishAt": "2027-06-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-27-site-decisive-a-process-against-our-own-biases",
+        "id": "2027-06-27-site-microinteractions-designing-the-small-moments",
         "channel": "site",
         "target": "site",
-        "articleSlug": "decisive-a-process-against-our-own-biases",
+        "articleSlug": "microinteractions-designing-the-small-moments",
         "publishAt": "2027-06-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-28-site-loonshots",
+        "id": "2027-06-28-site-permission-marketing",
         "channel": "site",
         "target": "site",
-        "articleSlug": "loonshots",
+        "articleSlug": "permission-marketing",
         "publishAt": "2027-06-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-29-site-just-enough-research-evidence-without-bureaucracy",
+        "id": "2027-06-29-site-drive",
         "channel": "site",
         "target": "site",
-        "articleSlug": "just-enough-research-evidence-without-bureaucracy",
+        "articleSlug": "drive",
         "publishAt": "2027-06-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-06-30-site-the-tipping-point",
+        "id": "2027-06-30-site-decisive-a-process-against-our-own-biases",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-tipping-point",
+        "articleSlug": "decisive-a-process-against-our-own-biases",
         "publishAt": "2027-06-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-01-site-the-first-90-days",
+        "id": "2027-07-01-site-loonshots",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-first-90-days",
+        "articleSlug": "loonshots",
         "publishAt": "2027-07-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-02-site-noise-the-hidden-cost-of-inconsistent-judgment",
+        "id": "2027-07-02-site-just-enough-research-evidence-without-bureaucracy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "noise-the-hidden-cost-of-inconsistent-judgment",
+        "articleSlug": "just-enough-research-evidence-without-bureaucracy",
         "publishAt": "2027-07-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-03-site-great-by-choice",
+        "id": "2027-07-03-site-the-tipping-point",
         "channel": "site",
         "target": "site",
-        "articleSlug": "great-by-choice",
+        "articleSlug": "the-tipping-point",
         "publishAt": "2027-07-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-04-site-emotional-design-why-attractive-products-feel-easier",
+        "id": "2027-07-04-site-the-first-90-days",
         "channel": "site",
         "target": "site",
-        "articleSlug": "emotional-design-why-attractive-products-feel-easier",
+        "articleSlug": "the-first-90-days",
         "publishAt": "2027-07-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-05-site-play-bigger",
+        "id": "2027-07-05-site-noise-the-hidden-cost-of-inconsistent-judgment",
         "channel": "site",
         "target": "site",
-        "articleSlug": "play-bigger",
+        "articleSlug": "noise-the-hidden-cost-of-inconsistent-judgment",
         "publishAt": "2027-07-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-06-site-first-break-all-the-rules",
+        "id": "2027-07-06-site-great-by-choice",
         "channel": "site",
         "target": "site",
-        "articleSlug": "first-break-all-the-rules",
+        "articleSlug": "great-by-choice",
         "publishAt": "2027-07-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-07-site-the-signal-and-the-noise-forecasting-with-probabilities",
+        "id": "2027-07-07-site-emotional-design-why-attractive-products-feel-easier",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-signal-and-the-noise-forecasting-with-probabilities",
+        "articleSlug": "emotional-design-why-attractive-products-feel-easier",
         "publishAt": "2027-07-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-08-site-the-goal",
+        "id": "2027-07-08-site-play-bigger",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-goal",
+        "articleSlug": "play-bigger",
         "publishAt": "2027-07-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-09-site-the-phoenix-project",
+        "id": "2027-07-09-site-first-break-all-the-rules",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-phoenix-project",
+        "articleSlug": "first-break-all-the-rules",
         "publishAt": "2027-07-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-10-site-accelerate",
+        "id": "2027-07-10-site-the-signal-and-the-noise-forecasting-with-probabilities",
         "channel": "site",
         "target": "site",
-        "articleSlug": "accelerate",
+        "articleSlug": "the-signal-and-the-noise-forecasting-with-probabilities",
         "publishAt": "2027-07-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-11-site-team-topologies",
+        "id": "2027-07-11-site-the-goal",
         "channel": "site",
         "target": "site",
-        "articleSlug": "team-topologies",
+        "articleSlug": "the-goal",
         "publishAt": "2027-07-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-12-site-designing-data-intensive-applications",
+        "id": "2027-07-12-site-the-phoenix-project",
         "channel": "site",
         "target": "site",
-        "articleSlug": "designing-data-intensive-applications",
+        "articleSlug": "the-phoenix-project",
         "publishAt": "2027-07-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-13-site-the-pragmatic-programmer",
+        "id": "2027-07-13-site-accelerate",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-pragmatic-programmer",
+        "articleSlug": "accelerate",
         "publishAt": "2027-07-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-14-site-refactoring",
+        "id": "2027-07-14-site-team-topologies",
         "channel": "site",
         "target": "site",
-        "articleSlug": "refactoring",
+        "articleSlug": "team-topologies",
         "publishAt": "2027-07-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-15-site-domain-driven-design",
+        "id": "2027-07-15-site-designing-data-intensive-applications",
         "channel": "site",
         "target": "site",
-        "articleSlug": "domain-driven-design",
+        "articleSlug": "designing-data-intensive-applications",
         "publishAt": "2027-07-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-16-site-release-it",
+        "id": "2027-07-16-site-the-pragmatic-programmer",
         "channel": "site",
         "target": "site",
-        "articleSlug": "release-it",
+        "articleSlug": "the-pragmatic-programmer",
         "publishAt": "2027-07-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-17-site-site-reliability-engineering",
+        "id": "2027-07-17-site-refactoring",
         "channel": "site",
         "target": "site",
-        "articleSlug": "site-reliability-engineering",
+        "articleSlug": "refactoring",
         "publishAt": "2027-07-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-18-site-user-story-mapping",
+        "id": "2027-07-18-site-domain-driven-design",
         "channel": "site",
         "target": "site",
-        "articleSlug": "user-story-mapping",
+        "articleSlug": "domain-driven-design",
         "publishAt": "2027-07-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-19-site-pre-suasion",
+        "id": "2027-07-19-site-release-it",
         "channel": "site",
         "target": "site",
-        "articleSlug": "pre-suasion",
+        "articleSlug": "release-it",
         "publishAt": "2027-07-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-20-site-predictably-irrational",
+        "id": "2027-07-20-site-site-reliability-engineering",
         "channel": "site",
         "target": "site",
-        "articleSlug": "predictably-irrational",
+        "articleSlug": "site-reliability-engineering",
         "publishAt": "2027-07-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-21-site-misbehaving",
+        "id": "2027-07-21-site-user-story-mapping",
         "channel": "site",
         "target": "site",
-        "articleSlug": "misbehaving",
+        "articleSlug": "user-story-mapping",
         "publishAt": "2027-07-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-22-site-scarcity",
+        "id": "2027-07-22-site-pre-suasion",
         "channel": "site",
         "target": "site",
-        "articleSlug": "scarcity",
+        "articleSlug": "pre-suasion",
         "publishAt": "2027-07-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-23-site-grit",
+        "id": "2027-07-23-site-predictably-irrational",
         "channel": "site",
         "target": "site",
-        "articleSlug": "grit",
+        "articleSlug": "predictably-irrational",
         "publishAt": "2027-07-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-24-site-mindset",
+        "id": "2027-07-24-site-misbehaving",
         "channel": "site",
         "target": "site",
-        "articleSlug": "mindset",
+        "articleSlug": "misbehaving",
         "publishAt": "2027-07-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-25-site-peak",
+        "id": "2027-07-25-site-scarcity",
         "channel": "site",
         "target": "site",
-        "articleSlug": "peak",
+        "articleSlug": "scarcity",
         "publishAt": "2027-07-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-26-site-outliers",
+        "id": "2027-07-26-site-grit",
         "channel": "site",
         "target": "site",
-        "articleSlug": "outliers",
+        "articleSlug": "grit",
         "publishAt": "2027-07-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-27-site-blink",
+        "id": "2027-07-27-site-mindset",
         "channel": "site",
         "target": "site",
-        "articleSlug": "blink",
+        "articleSlug": "mindset",
         "publishAt": "2027-07-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-28-site-the-undoing-project",
+        "id": "2027-07-28-site-peak",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-undoing-project",
+        "articleSlug": "peak",
         "publishAt": "2027-07-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-29-site-sapiens",
+        "id": "2027-07-29-site-outliers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "sapiens",
+        "articleSlug": "outliers",
         "publishAt": "2027-07-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-30-site-scale",
+        "id": "2027-07-30-site-blink",
         "channel": "site",
         "target": "site",
-        "articleSlug": "scale",
+        "articleSlug": "blink",
         "publishAt": "2027-07-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-07-31-site-why-we-sleep",
+        "id": "2027-07-31-site-the-undoing-project",
         "channel": "site",
         "target": "site",
-        "articleSlug": "why-we-sleep",
+        "articleSlug": "the-undoing-project",
         "publishAt": "2027-07-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-01-site-mans-search-for-meaning",
+        "id": "2027-08-01-site-sapiens",
         "channel": "site",
         "target": "site",
-        "articleSlug": "mans-search-for-meaning",
+        "articleSlug": "sapiens",
         "publishAt": "2027-08-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-02-site-on-writing-well",
+        "id": "2027-08-02-site-scale",
         "channel": "site",
         "target": "site",
-        "articleSlug": "on-writing-well",
+        "articleSlug": "scale",
         "publishAt": "2027-08-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-03-site-bird-by-bird",
+        "id": "2027-08-03-site-why-we-sleep",
         "channel": "site",
         "target": "site",
-        "articleSlug": "bird-by-bird",
+        "articleSlug": "why-we-sleep",
         "publishAt": "2027-08-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-04-site-the-creative-act",
+        "id": "2027-08-04-site-mans-search-for-meaning",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-creative-act",
+        "articleSlug": "mans-search-for-meaning",
         "publishAt": "2027-08-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-05-site-flow",
+        "id": "2027-08-05-site-on-writing-well",
         "channel": "site",
         "target": "site",
-        "articleSlug": "flow",
+        "articleSlug": "on-writing-well",
         "publishAt": "2027-08-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-06-site-life-3-0",
+        "id": "2027-08-06-site-bird-by-bird",
         "channel": "site",
         "target": "site",
-        "articleSlug": "life-3-0",
+        "articleSlug": "bird-by-bird",
         "publishAt": "2027-08-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-07-site-human-compatible",
+        "id": "2027-08-07-site-the-creative-act",
         "channel": "site",
         "target": "site",
-        "articleSlug": "human-compatible",
+        "articleSlug": "the-creative-act",
         "publishAt": "2027-08-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-08-site-the-alignment-problem",
+        "id": "2027-08-08-site-flow",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-alignment-problem",
+        "articleSlug": "flow",
         "publishAt": "2027-08-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-09-site-algorithms-to-live-by",
+        "id": "2027-08-09-site-life-3-0",
         "channel": "site",
         "target": "site",
-        "articleSlug": "algorithms-to-live-by",
+        "articleSlug": "life-3-0",
         "publishAt": "2027-08-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-10-site-weapons-of-math-destruction",
+        "id": "2027-08-10-site-human-compatible",
         "channel": "site",
         "target": "site",
-        "articleSlug": "weapons-of-math-destruction",
+        "articleSlug": "human-compatible",
         "publishAt": "2027-08-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-11-site-co-intelligence",
+        "id": "2027-08-11-site-the-alignment-problem",
         "channel": "site",
         "target": "site",
-        "articleSlug": "co-intelligence",
+        "articleSlug": "the-alignment-problem",
         "publishAt": "2027-08-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-12-site-competitive-strategy",
+        "id": "2027-08-12-site-algorithms-to-live-by",
         "channel": "site",
         "target": "site",
-        "articleSlug": "competitive-strategy",
+        "articleSlug": "algorithms-to-live-by",
         "publishAt": "2027-08-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-13-site-lean-thinking",
+        "id": "2027-08-13-site-weapons-of-math-destruction",
         "channel": "site",
         "target": "site",
-        "articleSlug": "lean-thinking",
+        "articleSlug": "weapons-of-math-destruction",
         "publishAt": "2027-08-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-14-site-the-toyota-way",
+        "id": "2027-08-14-site-co-intelligence",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-toyota-way",
+        "articleSlug": "co-intelligence",
         "publishAt": "2027-08-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-15-site-the-fifth-discipline",
+        "id": "2027-08-15-site-competitive-strategy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-fifth-discipline",
+        "articleSlug": "competitive-strategy",
         "publishAt": "2027-08-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-16-site-managing-oneself",
+        "id": "2027-08-16-site-lean-thinking",
         "channel": "site",
         "target": "site",
-        "articleSlug": "managing-oneself",
+        "articleSlug": "lean-thinking",
         "publishAt": "2027-08-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-17-site-the-balanced-scorecard",
+        "id": "2027-08-17-site-the-toyota-way",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-balanced-scorecard",
+        "articleSlug": "the-toyota-way",
         "publishAt": "2027-08-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-18-site-the-design-of-business",
+        "id": "2027-08-18-site-the-fifth-discipline",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-design-of-business",
+        "articleSlug": "the-fifth-discipline",
         "publishAt": "2027-08-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-19-site-the-opposable-mind",
+        "id": "2027-08-19-site-managing-oneself",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-opposable-mind",
+        "articleSlug": "managing-oneself",
         "publishAt": "2027-08-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-20-site-the-innovators-method",
+        "id": "2027-08-20-site-the-balanced-scorecard",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-innovators-method",
+        "articleSlug": "the-balanced-scorecard",
         "publishAt": "2027-08-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-21-site-the-corporate-startup",
+        "id": "2027-08-21-site-the-design-of-business",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-corporate-startup",
+        "articleSlug": "the-design-of-business",
         "publishAt": "2027-08-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-22-site-the-lean-enterprise",
+        "id": "2027-08-22-site-the-opposable-mind",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-lean-enterprise",
+        "articleSlug": "the-opposable-mind",
         "publishAt": "2027-08-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-23-site-the-devops-handbook",
+        "id": "2027-08-23-site-the-innovators-method",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-devops-handbook",
+        "articleSlug": "the-innovators-method",
         "publishAt": "2027-08-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-24-site-the-staff-engineers-path",
+        "id": "2027-08-24-site-the-corporate-startup",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-staff-engineers-path",
+        "articleSlug": "the-corporate-startup",
         "publishAt": "2027-08-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-25-site-a-philosophy-of-software-design",
+        "id": "2027-08-25-site-the-lean-enterprise",
         "channel": "site",
         "target": "site",
-        "articleSlug": "a-philosophy-of-software-design",
+        "articleSlug": "the-lean-enterprise",
         "publishAt": "2027-08-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-26-site-the-mythical-man-month",
+        "id": "2027-08-26-site-the-devops-handbook",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-mythical-man-month",
+        "articleSlug": "the-devops-handbook",
         "publishAt": "2027-08-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-27-site-peopleware",
+        "id": "2027-08-27-site-the-staff-engineers-path",
         "channel": "site",
         "target": "site",
-        "articleSlug": "peopleware",
+        "articleSlug": "the-staff-engineers-path",
         "publishAt": "2027-08-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-28-site-rocket-surgery-made-easy",
+        "id": "2027-08-28-site-a-philosophy-of-software-design",
         "channel": "site",
         "target": "site",
-        "articleSlug": "rocket-surgery-made-easy",
+        "articleSlug": "a-philosophy-of-software-design",
         "publishAt": "2027-08-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-29-site-content-strategy-for-the-web",
+        "id": "2027-08-29-site-the-mythical-man-month",
         "channel": "site",
         "target": "site",
-        "articleSlug": "content-strategy-for-the-web",
+        "articleSlug": "the-mythical-man-month",
         "publishAt": "2027-08-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-30-site-writing-is-designing",
+        "id": "2027-08-30-site-peopleware",
         "channel": "site",
         "target": "site",
-        "articleSlug": "writing-is-designing",
+        "articleSlug": "peopleware",
         "publishAt": "2027-08-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-08-31-site-the-little-book-of-valuation",
+        "id": "2027-08-31-site-rocket-surgery-made-easy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-little-book-of-valuation",
+        "articleSlug": "rocket-surgery-made-easy",
         "publishAt": "2027-08-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-01-site-financial-intelligence",
+        "id": "2027-09-01-site-content-strategy-for-the-web",
         "channel": "site",
         "target": "site",
-        "articleSlug": "financial-intelligence",
+        "articleSlug": "content-strategy-for-the-web",
         "publishAt": "2027-09-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-02-site-the-art-of-startup-fundraising",
+        "id": "2027-09-02-site-writing-is-designing",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-art-of-startup-fundraising",
+        "articleSlug": "writing-is-designing",
         "publishAt": "2027-09-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-03-site-everybody-writes",
+        "id": "2027-09-03-site-the-little-book-of-valuation",
         "channel": "site",
         "target": "site",
-        "articleSlug": "everybody-writes",
+        "articleSlug": "the-little-book-of-valuation",
         "publishAt": "2027-09-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-04-site-content-inc",
+        "id": "2027-09-04-site-financial-intelligence",
         "channel": "site",
         "target": "site",
-        "articleSlug": "content-inc",
+        "articleSlug": "financial-intelligence",
         "publishAt": "2027-09-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-05-site-spin-selling",
+        "id": "2027-09-05-site-the-art-of-startup-fundraising",
         "channel": "site",
         "target": "site",
-        "articleSlug": "spin-selling",
+        "articleSlug": "the-art-of-startup-fundraising",
         "publishAt": "2027-09-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-06-site-to-sell-is-human",
+        "id": "2027-09-06-site-everybody-writes",
         "channel": "site",
         "target": "site",
-        "articleSlug": "to-sell-is-human",
+        "articleSlug": "everybody-writes",
         "publishAt": "2027-09-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-07-site-customer-success",
+        "id": "2027-09-07-site-content-inc",
         "channel": "site",
         "target": "site",
-        "articleSlug": "customer-success",
+        "articleSlug": "content-inc",
         "publishAt": "2027-09-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-08-site-the-ideal-team-player",
+        "id": "2027-09-08-site-spin-selling",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-ideal-team-player",
+        "articleSlug": "spin-selling",
         "publishAt": "2027-09-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-09-site-primal-leadership",
+        "id": "2027-09-09-site-to-sell-is-human",
         "channel": "site",
         "target": "site",
-        "articleSlug": "primal-leadership",
+        "articleSlug": "to-sell-is-human",
         "publishAt": "2027-09-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-10-site-the-speed-of-trust",
+        "id": "2027-09-10-site-customer-success",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-speed-of-trust",
+        "articleSlug": "customer-success",
         "publishAt": "2027-09-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-11-site-the-7-habits-of-highly-effective-people",
+        "id": "2027-09-11-site-the-ideal-team-player",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-7-habits-of-highly-effective-people",
+        "articleSlug": "the-ideal-team-player",
         "publishAt": "2027-09-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-12-site-how-to-win-friends-and-influence-people",
+        "id": "2027-09-12-site-primal-leadership",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-to-win-friends-and-influence-people",
+        "articleSlug": "primal-leadership",
         "publishAt": "2027-09-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-13-site-the-structure-of-scientific-revolutions",
+        "id": "2027-09-13-site-the-speed-of-trust",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-structure-of-scientific-revolutions",
+        "articleSlug": "the-speed-of-trust",
         "publishAt": "2027-09-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-14-site-the-righteous-mind",
+        "id": "2027-09-14-site-the-7-habits-of-highly-effective-people",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-righteous-mind",
+        "articleSlug": "the-7-habits-of-highly-effective-people",
         "publishAt": "2027-09-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-15-site-fooled-by-randomness",
+        "id": "2027-09-15-site-how-to-win-friends-and-influence-people",
         "channel": "site",
         "target": "site",
-        "articleSlug": "fooled-by-randomness",
+        "articleSlug": "how-to-win-friends-and-influence-people",
         "publishAt": "2027-09-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-16-site-skin-in-the-game",
+        "id": "2027-09-16-site-the-structure-of-scientific-revolutions",
         "channel": "site",
         "target": "site",
-        "articleSlug": "skin-in-the-game",
+        "articleSlug": "the-structure-of-scientific-revolutions",
         "publishAt": "2027-09-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-17-site-digital-minimalism",
+        "id": "2027-09-17-site-the-righteous-mind",
         "channel": "site",
         "target": "site",
-        "articleSlug": "digital-minimalism",
+        "articleSlug": "the-righteous-mind",
         "publishAt": "2027-09-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-18-site-getting-things-done",
+        "id": "2027-09-18-site-fooled-by-randomness",
         "channel": "site",
         "target": "site",
-        "articleSlug": "getting-things-done",
+        "articleSlug": "fooled-by-randomness",
         "publishAt": "2027-09-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-19-site-homo-deus",
+        "id": "2027-09-19-site-skin-in-the-game",
         "channel": "site",
         "target": "site",
-        "articleSlug": "homo-deus",
+        "articleSlug": "skin-in-the-game",
         "publishAt": "2027-09-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-20-site-why-nations-fail",
+        "id": "2027-09-20-site-digital-minimalism",
         "channel": "site",
         "target": "site",
-        "articleSlug": "why-nations-fail",
+        "articleSlug": "digital-minimalism",
         "publishAt": "2027-09-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-21-site-the-managers-path",
+        "id": "2027-09-21-site-getting-things-done",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-managers-path",
+        "articleSlug": "getting-things-done",
         "publishAt": "2027-09-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-22-site-invent-and-wander",
+        "id": "2027-09-22-site-homo-deus",
         "channel": "site",
         "target": "site",
-        "articleSlug": "invent-and-wander",
+        "articleSlug": "homo-deus",
         "publishAt": "2027-09-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-23-site-remote",
+        "id": "2027-09-23-site-why-nations-fail",
         "channel": "site",
         "target": "site",
-        "articleSlug": "remote",
+        "articleSlug": "why-nations-fail",
         "publishAt": "2027-09-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-24-site-indistractable",
+        "id": "2027-09-24-site-the-managers-path",
         "channel": "site",
         "target": "site",
-        "articleSlug": "indistractable",
+        "articleSlug": "the-managers-path",
         "publishAt": "2027-09-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-25-site-storytelling-with-data",
+        "id": "2027-09-25-site-invent-and-wander",
         "channel": "site",
         "target": "site",
-        "articleSlug": "storytelling-with-data",
+        "articleSlug": "invent-and-wander",
         "publishAt": "2027-09-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-26-site-how-to-lie-with-statistics",
+        "id": "2027-09-26-site-remote",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-to-lie-with-statistics",
+        "articleSlug": "remote",
         "publishAt": "2027-09-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-27-site-when",
+        "id": "2027-09-27-site-indistractable",
         "channel": "site",
         "target": "site",
-        "articleSlug": "when",
+        "articleSlug": "indistractable",
         "publishAt": "2027-09-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-28-site-start-with-why",
+        "id": "2027-09-28-site-storytelling-with-data",
         "channel": "site",
         "target": "site",
-        "articleSlug": "start-with-why",
+        "articleSlug": "storytelling-with-data",
         "publishAt": "2027-09-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-29-site-the-infinite-game",
+        "id": "2027-09-29-site-how-to-lie-with-statistics",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-infinite-game",
+        "articleSlug": "how-to-lie-with-statistics",
         "publishAt": "2027-09-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-09-30-site-competitive-advantage",
+        "id": "2027-09-30-site-when",
         "channel": "site",
         "target": "site",
-        "articleSlug": "competitive-advantage",
+        "articleSlug": "when",
         "publishAt": "2027-09-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-01-site-masters-of-scale",
+        "id": "2027-10-01-site-start-with-why",
         "channel": "site",
         "target": "site",
-        "articleSlug": "masters-of-scale",
+        "articleSlug": "start-with-why",
         "publishAt": "2027-10-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-02-site-talking-to-humans",
+        "id": "2027-10-02-site-the-infinite-game",
         "channel": "site",
         "target": "site",
-        "articleSlug": "talking-to-humans",
+        "articleSlug": "the-infinite-game",
         "publishAt": "2027-10-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-03-site-security-analysis",
+        "id": "2027-10-03-site-competitive-advantage",
         "channel": "site",
         "target": "site",
-        "articleSlug": "security-analysis",
+        "articleSlug": "competitive-advantage",
         "publishAt": "2027-10-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-04-site-one-up-on-wall-street",
+        "id": "2027-10-04-site-masters-of-scale",
         "channel": "site",
         "target": "site",
-        "articleSlug": "one-up-on-wall-street",
+        "articleSlug": "masters-of-scale",
         "publishAt": "2027-10-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-05-site-stocks-for-the-long-run",
+        "id": "2027-10-05-site-talking-to-humans",
         "channel": "site",
         "target": "site",
-        "articleSlug": "stocks-for-the-long-run",
+        "articleSlug": "talking-to-humans",
         "publishAt": "2027-10-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-06-site-poor-charlies-almanack",
+        "id": "2027-10-06-site-security-analysis",
         "channel": "site",
         "target": "site",
-        "articleSlug": "poor-charlies-almanack",
+        "articleSlug": "security-analysis",
         "publishAt": "2027-10-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-07-site-guns-germs-and-steel",
+        "id": "2027-10-07-site-one-up-on-wall-street",
         "channel": "site",
         "target": "site",
-        "articleSlug": "guns-germs-and-steel",
+        "articleSlug": "one-up-on-wall-street",
         "publishAt": "2027-10-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-08-site-the-world-is-flat",
+        "id": "2027-10-08-site-stocks-for-the-long-run",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-world-is-flat",
+        "articleSlug": "stocks-for-the-long-run",
         "publishAt": "2027-10-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-09-site-pour-your-heart-into-it",
+        "id": "2027-10-09-site-poor-charlies-almanack",
         "channel": "site",
         "target": "site",
-        "articleSlug": "pour-your-heart-into-it",
+        "articleSlug": "poor-charlies-almanack",
         "publishAt": "2027-10-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-10-site-it-doesnt-have-to-be-crazy-at-work",
+        "id": "2027-10-10-site-guns-germs-and-steel",
         "channel": "site",
         "target": "site",
-        "articleSlug": "it-doesnt-have-to-be-crazy-at-work",
+        "articleSlug": "guns-germs-and-steel",
         "publishAt": "2027-10-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-11-site-the-visual-display-of-quantitative-information",
+        "id": "2027-10-11-site-the-world-is-flat",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-visual-display-of-quantitative-information",
+        "articleSlug": "the-world-is-flat",
         "publishAt": "2027-10-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-12-site-calling-bullshit",
+        "id": "2027-10-12-site-pour-your-heart-into-it",
         "channel": "site",
         "target": "site",
-        "articleSlug": "calling-bullshit",
+        "articleSlug": "pour-your-heart-into-it",
         "publishAt": "2027-10-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-13-site-the-data-detective",
+        "id": "2027-10-13-site-it-doesnt-have-to-be-crazy-at-work",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-data-detective",
+        "articleSlug": "it-doesnt-have-to-be-crazy-at-work",
         "publishAt": "2027-10-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-14-site-the-art-of-strategy",
+        "id": "2027-10-14-site-the-visual-display-of-quantitative-information",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-art-of-strategy",
+        "articleSlug": "the-visual-display-of-quantitative-information",
         "publishAt": "2027-10-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-15-site-strategy-safari",
+        "id": "2027-10-15-site-calling-bullshit",
         "channel": "site",
         "target": "site",
-        "articleSlug": "strategy-safari",
+        "articleSlug": "calling-bullshit",
         "publishAt": "2027-10-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-16-site-the-business-model-navigator",
+        "id": "2027-10-16-site-the-data-detective",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-business-model-navigator",
+        "articleSlug": "the-data-detective",
         "publishAt": "2027-10-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-17-site-rich-dad-poor-dad",
+        "id": "2027-10-17-site-the-art-of-strategy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "rich-dad-poor-dad",
+        "articleSlug": "the-art-of-strategy",
         "publishAt": "2027-10-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-18-site-the-little-book-that-beats-the-market",
+        "id": "2027-10-18-site-strategy-safari",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-little-book-that-beats-the-market",
+        "articleSlug": "strategy-safari",
         "publishAt": "2027-10-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-19-site-the-essays-of-warren-buffett",
+        "id": "2027-10-19-site-the-business-model-navigator",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-essays-of-warren-buffett",
+        "articleSlug": "the-business-model-navigator",
         "publishAt": "2027-10-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-20-site-talking-to-strangers",
+        "id": "2027-10-20-site-rich-dad-poor-dad",
         "channel": "site",
         "target": "site",
-        "articleSlug": "talking-to-strangers",
+        "articleSlug": "rich-dad-poor-dad",
         "publishAt": "2027-10-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-21-site-made-in-america",
+        "id": "2027-10-21-site-the-little-book-that-beats-the-market",
         "channel": "site",
         "target": "site",
-        "articleSlug": "made-in-america",
+        "articleSlug": "the-little-book-that-beats-the-market",
         "publishAt": "2027-10-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-22-site-the-innovators",
+        "id": "2027-10-22-site-the-essays-of-warren-buffett",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-innovators",
+        "articleSlug": "the-essays-of-warren-buffett",
         "publishAt": "2027-10-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-23-site-steve-jobs",
+        "id": "2027-10-23-site-talking-to-strangers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "steve-jobs",
+        "articleSlug": "talking-to-strangers",
         "publishAt": "2027-10-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-24-site-the-wright-brothers",
+        "id": "2027-10-24-site-made-in-america",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-wright-brothers",
+        "articleSlug": "made-in-america",
         "publishAt": "2027-10-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-25-site-moneyball",
+        "id": "2027-10-25-site-the-innovators",
         "channel": "site",
         "target": "site",
-        "articleSlug": "moneyball",
+        "articleSlug": "the-innovators",
         "publishAt": "2027-10-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-26-site-the-big-short",
+        "id": "2027-10-26-site-steve-jobs",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-big-short",
+        "articleSlug": "steve-jobs",
         "publishAt": "2027-10-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-27-site-when-genius-failed",
+        "id": "2027-10-27-site-the-wright-brothers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "when-genius-failed",
+        "articleSlug": "the-wright-brothers",
         "publishAt": "2027-10-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-28-site-a-brief-history-of-time",
+        "id": "2027-10-28-site-moneyball",
         "channel": "site",
         "target": "site",
-        "articleSlug": "a-brief-history-of-time",
+        "articleSlug": "moneyball",
         "publishAt": "2027-10-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-29-site-the-gene",
+        "id": "2027-10-29-site-the-big-short",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-gene",
+        "articleSlug": "the-big-short",
         "publishAt": "2027-10-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-30-site-behave",
+        "id": "2027-10-30-site-when-genius-failed",
         "channel": "site",
         "target": "site",
-        "articleSlug": "behave",
+        "articleSlug": "when-genius-failed",
         "publishAt": "2027-10-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-10-31-site-the-selfish-gene",
+        "id": "2027-10-31-site-a-brief-history-of-time",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-selfish-gene",
+        "articleSlug": "a-brief-history-of-time",
         "publishAt": "2027-10-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-01-site-the-age-of-surveillance-capitalism",
+        "id": "2027-11-01-site-the-gene",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-age-of-surveillance-capitalism",
+        "articleSlug": "the-gene",
         "publishAt": "2027-11-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-02-site-the-attention-merchants",
+        "id": "2027-11-02-site-behave",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-attention-merchants",
+        "articleSlug": "behave",
         "publishAt": "2027-11-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-03-site-amusing-ourselves-to-death",
+        "id": "2027-11-03-site-the-selfish-gene",
         "channel": "site",
         "target": "site",
-        "articleSlug": "amusing-ourselves-to-death",
+        "articleSlug": "the-selfish-gene",
         "publishAt": "2027-11-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-04-site-four-thousand-weeks",
+        "id": "2027-11-04-site-the-age-of-surveillance-capitalism",
         "channel": "site",
         "target": "site",
-        "articleSlug": "four-thousand-weeks",
+        "articleSlug": "the-age-of-surveillance-capitalism",
         "publishAt": "2027-11-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-05-site-stolen-focus",
+        "id": "2027-11-05-site-the-attention-merchants",
         "channel": "site",
         "target": "site",
-        "articleSlug": "stolen-focus",
+        "articleSlug": "the-attention-merchants",
         "publishAt": "2027-11-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-06-site-so-good-they-cant-ignore-you",
+        "id": "2027-11-06-site-amusing-ourselves-to-death",
         "channel": "site",
         "target": "site",
-        "articleSlug": "so-good-they-cant-ignore-you",
+        "articleSlug": "amusing-ourselves-to-death",
         "publishAt": "2027-11-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-07-site-tiny-habits",
+        "id": "2027-11-07-site-four-thousand-weeks",
         "channel": "site",
         "target": "site",
-        "articleSlug": "tiny-habits",
+        "articleSlug": "four-thousand-weeks",
         "publishAt": "2027-11-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-08-site-the-power-of-habit",
+        "id": "2027-11-08-site-stolen-focus",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-power-of-habit",
+        "articleSlug": "stolen-focus",
         "publishAt": "2027-11-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-09-site-nonviolent-communication",
+        "id": "2027-11-09-site-so-good-they-cant-ignore-you",
         "channel": "site",
         "target": "site",
-        "articleSlug": "nonviolent-communication",
+        "articleSlug": "so-good-they-cant-ignore-you",
         "publishAt": "2027-11-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-10-site-difficult-conversations",
+        "id": "2027-11-10-site-tiny-habits",
         "channel": "site",
         "target": "site",
-        "articleSlug": "difficult-conversations",
+        "articleSlug": "tiny-habits",
         "publishAt": "2027-11-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-11-site-meditations",
+        "id": "2027-11-11-site-the-power-of-habit",
         "channel": "site",
         "target": "site",
-        "articleSlug": "meditations",
+        "articleSlug": "the-power-of-habit",
         "publishAt": "2027-11-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-12-site-the-obstacle-is-the-way",
+        "id": "2027-11-12-site-nonviolent-communication",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-obstacle-is-the-way",
+        "articleSlug": "nonviolent-communication",
         "publishAt": "2027-11-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-13-site-ego-is-the-enemy",
+        "id": "2027-11-13-site-difficult-conversations",
         "channel": "site",
         "target": "site",
-        "articleSlug": "ego-is-the-enemy",
+        "articleSlug": "difficult-conversations",
         "publishAt": "2027-11-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-14-site-educated",
+        "id": "2027-11-14-site-meditations",
         "channel": "site",
         "target": "site",
-        "articleSlug": "educated",
+        "articleSlug": "meditations",
         "publishAt": "2027-11-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-15-site-born-a-crime",
+        "id": "2027-11-15-site-the-obstacle-is-the-way",
         "channel": "site",
         "target": "site",
-        "articleSlug": "born-a-crime",
+        "articleSlug": "the-obstacle-is-the-way",
         "publishAt": "2027-11-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-16-site-becoming",
+        "id": "2027-11-16-site-ego-is-the-enemy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "becoming",
+        "articleSlug": "ego-is-the-enemy",
         "publishAt": "2027-11-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-17-site-alexander-hamilton",
+        "id": "2027-11-17-site-educated",
         "channel": "site",
         "target": "site",
-        "articleSlug": "alexander-hamilton",
+        "articleSlug": "educated",
         "publishAt": "2027-11-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-18-site-the-man-who-solved-the-market",
+        "id": "2027-11-18-site-born-a-crime",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-man-who-solved-the-market",
+        "articleSlug": "born-a-crime",
         "publishAt": "2027-11-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-19-site-barbarians-at-the-gate",
+        "id": "2027-11-19-site-becoming",
         "channel": "site",
         "target": "site",
-        "articleSlug": "barbarians-at-the-gate",
+        "articleSlug": "becoming",
         "publishAt": "2027-11-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-20-site-liars-poker",
+        "id": "2027-11-20-site-alexander-hamilton",
         "channel": "site",
         "target": "site",
-        "articleSlug": "liars-poker",
+        "articleSlug": "alexander-hamilton",
         "publishAt": "2027-11-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-21-site-capital-in-the-twenty-first-century",
+        "id": "2027-11-21-site-the-man-who-solved-the-market",
         "channel": "site",
         "target": "site",
-        "articleSlug": "capital-in-the-twenty-first-century",
+        "articleSlug": "the-man-who-solved-the-market",
         "publishAt": "2027-11-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-22-site-the-wealth-of-nations",
+        "id": "2027-11-22-site-barbarians-at-the-gate",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-wealth-of-nations",
+        "articleSlug": "barbarians-at-the-gate",
         "publishAt": "2027-11-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-23-site-the-master-algorithm",
+        "id": "2027-11-23-site-liars-poker",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-master-algorithm",
+        "articleSlug": "liars-poker",
         "publishAt": "2027-11-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-24-site-the-shallows",
+        "id": "2027-11-24-site-capital-in-the-twenty-first-century",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-shallows",
+        "articleSlug": "capital-in-the-twenty-first-century",
         "publishAt": "2027-11-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-25-site-quiet",
+        "id": "2027-11-25-site-the-wealth-of-nations",
         "channel": "site",
         "target": "site",
-        "articleSlug": "quiet",
+        "articleSlug": "the-wealth-of-nations",
         "publishAt": "2027-11-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-26-site-give-and-take",
+        "id": "2027-11-26-site-the-master-algorithm",
         "channel": "site",
         "target": "site",
-        "articleSlug": "give-and-take",
+        "articleSlug": "the-master-algorithm",
         "publishAt": "2027-11-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-27-site-think-again",
+        "id": "2027-11-27-site-the-shallows",
         "channel": "site",
         "target": "site",
-        "articleSlug": "think-again",
+        "articleSlug": "the-shallows",
         "publishAt": "2027-11-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-28-site-the-power-of-moments",
+        "id": "2027-11-28-site-quiet",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-power-of-moments",
+        "articleSlug": "quiet",
         "publishAt": "2027-11-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-29-site-upstream",
+        "id": "2027-11-29-site-give-and-take",
         "channel": "site",
         "target": "site",
-        "articleSlug": "upstream",
+        "articleSlug": "give-and-take",
         "publishAt": "2027-11-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-11-30-site-smart-choices",
+        "id": "2027-11-30-site-think-again",
         "channel": "site",
         "target": "site",
-        "articleSlug": "smart-choices",
+        "articleSlug": "think-again",
         "publishAt": "2027-11-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-01-site-alchemy",
+        "id": "2027-12-01-site-the-power-of-moments",
         "channel": "site",
         "target": "site",
-        "articleSlug": "alchemy",
+        "articleSlug": "the-power-of-moments",
         "publishAt": "2027-12-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-02-site-sales-pitch",
+        "id": "2027-12-02-site-upstream",
         "channel": "site",
         "target": "site",
-        "articleSlug": "sales-pitch",
+        "articleSlug": "upstream",
         "publishAt": "2027-12-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-03-site-outcomes-over-output",
+        "id": "2027-12-03-site-smart-choices",
         "channel": "site",
         "target": "site",
-        "articleSlug": "outcomes-over-output",
+        "articleSlug": "smart-choices",
         "publishAt": "2027-12-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-04-site-sense-and-respond",
+        "id": "2027-12-04-site-alchemy",
         "channel": "site",
         "target": "site",
-        "articleSlug": "sense-and-respond",
+        "articleSlug": "alchemy",
         "publishAt": "2027-12-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-05-site-lean-ux",
+        "id": "2027-12-05-site-sales-pitch",
         "channel": "site",
         "target": "site",
-        "articleSlug": "lean-ux",
+        "articleSlug": "sales-pitch",
         "publishAt": "2027-12-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-06-site-impact-mapping",
+        "id": "2027-12-06-site-outcomes-over-output",
         "channel": "site",
         "target": "site",
-        "articleSlug": "impact-mapping",
+        "articleSlug": "outcomes-over-output",
         "publishAt": "2027-12-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-07-site-the-choice-factory",
+        "id": "2027-12-07-site-sense-and-respond",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-choice-factory",
+        "articleSlug": "sense-and-respond",
         "publishAt": "2027-12-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-08-site-they-ask-you-answer",
+        "id": "2027-12-08-site-lean-ux",
         "channel": "site",
         "target": "site",
-        "articleSlug": "they-ask-you-answer",
+        "articleSlug": "lean-ux",
         "publishAt": "2027-12-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-09-site-clean-code",
+        "id": "2027-12-09-site-impact-mapping",
         "channel": "site",
         "target": "site",
-        "articleSlug": "clean-code",
+        "articleSlug": "impact-mapping",
         "publishAt": "2027-12-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-10-site-working-effectively-with-legacy-code",
+        "id": "2027-12-10-site-the-choice-factory",
         "channel": "site",
         "target": "site",
-        "articleSlug": "working-effectively-with-legacy-code",
+        "articleSlug": "the-choice-factory",
         "publishAt": "2027-12-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-11-site-building-microservices",
+        "id": "2027-12-11-site-they-ask-you-answer",
         "channel": "site",
         "target": "site",
-        "articleSlug": "building-microservices",
+        "articleSlug": "they-ask-you-answer",
         "publishAt": "2027-12-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-12-site-fundamentals-of-software-architecture",
+        "id": "2027-12-12-site-clean-code",
         "channel": "site",
         "target": "site",
-        "articleSlug": "fundamentals-of-software-architecture",
+        "articleSlug": "clean-code",
         "publishAt": "2027-12-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-13-site-designing-machine-learning-systems",
+        "id": "2027-12-13-site-working-effectively-with-legacy-code",
         "channel": "site",
         "target": "site",
-        "articleSlug": "designing-machine-learning-systems",
+        "articleSlug": "working-effectively-with-legacy-code",
         "publishAt": "2027-12-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-14-site-ai-engineering",
+        "id": "2027-12-14-site-building-microservices",
         "channel": "site",
         "target": "site",
-        "articleSlug": "ai-engineering",
+        "articleSlug": "building-microservices",
         "publishAt": "2027-12-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-15-site-database-internals",
+        "id": "2027-12-15-site-fundamentals-of-software-architecture",
         "channel": "site",
         "target": "site",
-        "articleSlug": "database-internals",
+        "articleSlug": "fundamentals-of-software-architecture",
         "publishAt": "2027-12-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-16-site-the-dhandho-investor",
+        "id": "2027-12-16-site-designing-machine-learning-systems",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-dhandho-investor",
+        "articleSlug": "designing-machine-learning-systems",
         "publishAt": "2027-12-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-17-site-richer-wiser-happier",
+        "id": "2027-12-17-site-ai-engineering",
         "channel": "site",
         "target": "site",
-        "articleSlug": "richer-wiser-happier",
+        "articleSlug": "ai-engineering",
         "publishAt": "2027-12-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-18-site-narrative-and-numbers",
+        "id": "2027-12-18-site-database-internals",
         "channel": "site",
         "target": "site",
-        "articleSlug": "narrative-and-numbers",
+        "articleSlug": "database-internals",
         "publishAt": "2027-12-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-19-site-financial-shenanigans",
+        "id": "2027-12-19-site-the-dhandho-investor",
         "channel": "site",
         "target": "site",
-        "articleSlug": "financial-shenanigans",
+        "articleSlug": "the-dhandho-investor",
         "publishAt": "2027-12-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-20-site-the-undercover-economist",
+        "id": "2027-12-20-site-richer-wiser-happier",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-undercover-economist",
+        "articleSlug": "richer-wiser-happier",
         "publishAt": "2027-12-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-21-site-freakonomics",
+        "id": "2027-12-21-site-narrative-and-numbers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "freakonomics",
+        "articleSlug": "narrative-and-numbers",
         "publishAt": "2027-12-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-22-site-average-is-over",
+        "id": "2027-12-22-site-financial-shenanigans",
         "channel": "site",
         "target": "site",
-        "articleSlug": "average-is-over",
+        "articleSlug": "financial-shenanigans",
         "publishAt": "2027-12-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-23-site-the-information",
+        "id": "2027-12-23-site-the-undercover-economist",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-information",
+        "articleSlug": "the-undercover-economist",
         "publishAt": "2027-12-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-24-site-the-emperor-of-all-maladies",
+        "id": "2027-12-24-site-freakonomics",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-emperor-of-all-maladies",
+        "articleSlug": "freakonomics",
         "publishAt": "2027-12-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-25-site-being-mortal",
+        "id": "2027-12-25-site-average-is-over",
         "channel": "site",
         "target": "site",
-        "articleSlug": "being-mortal",
+        "articleSlug": "average-is-over",
         "publishAt": "2027-12-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-26-site-a-short-history-of-nearly-everything",
+        "id": "2027-12-26-site-the-information",
         "channel": "site",
         "target": "site",
-        "articleSlug": "a-short-history-of-nearly-everything",
+        "articleSlug": "the-information",
         "publishAt": "2027-12-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-27-site-leonardo-da-vinci",
+        "id": "2027-12-27-site-the-emperor-of-all-maladies",
         "channel": "site",
         "target": "site",
-        "articleSlug": "leonardo-da-vinci",
+        "articleSlug": "the-emperor-of-all-maladies",
         "publishAt": "2027-12-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-28-site-team-of-rivals",
+        "id": "2027-12-28-site-being-mortal",
         "channel": "site",
         "target": "site",
-        "articleSlug": "team-of-rivals",
+        "articleSlug": "being-mortal",
         "publishAt": "2027-12-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-29-site-the-power-broker",
+        "id": "2027-12-29-site-a-short-history-of-nearly-everything",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-power-broker",
+        "articleSlug": "a-short-history-of-nearly-everything",
         "publishAt": "2027-12-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-30-site-the-paradox-of-choice",
+        "id": "2027-12-30-site-leonardo-da-vinci",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-paradox-of-choice",
+        "articleSlug": "leonardo-da-vinci",
         "publishAt": "2027-12-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2027-12-31-site-stumbling-on-happiness",
+        "id": "2027-12-31-site-team-of-rivals",
         "channel": "site",
         "target": "site",
-        "articleSlug": "stumbling-on-happiness",
+        "articleSlug": "team-of-rivals",
         "publishAt": "2027-12-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-01-site-the-happiness-hypothesis",
+        "id": "2028-01-01-site-the-power-broker",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-happiness-hypothesis",
+        "articleSlug": "the-power-broker",
         "publishAt": "2028-01-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-02-site-moral-tribes",
+        "id": "2028-01-02-site-the-paradox-of-choice",
         "channel": "site",
         "target": "site",
-        "articleSlug": "moral-tribes",
+        "articleSlug": "the-paradox-of-choice",
         "publishAt": "2028-01-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-03-site-the-evolution-of-cooperation",
+        "id": "2028-01-03-site-stumbling-on-happiness",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-evolution-of-cooperation",
+        "articleSlug": "stumbling-on-happiness",
         "publishAt": "2028-01-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-04-site-against-the-gods",
+        "id": "2028-01-04-site-the-happiness-hypothesis",
         "channel": "site",
         "target": "site",
-        "articleSlug": "against-the-gods",
+        "articleSlug": "the-happiness-hypothesis",
         "publishAt": "2028-01-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-05-site-the-four-pillars-of-investing",
+        "id": "2028-01-05-site-moral-tribes",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-four-pillars-of-investing",
+        "articleSlug": "moral-tribes",
         "publishAt": "2028-01-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-06-site-die-with-zero",
+        "id": "2028-01-06-site-the-evolution-of-cooperation",
         "channel": "site",
         "target": "site",
-        "articleSlug": "die-with-zero",
+        "articleSlug": "the-evolution-of-cooperation",
         "publishAt": "2028-01-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-07-site-your-money-or-your-life",
+        "id": "2028-01-07-site-against-the-gods",
         "channel": "site",
         "target": "site",
-        "articleSlug": "your-money-or-your-life",
+        "articleSlug": "against-the-gods",
         "publishAt": "2028-01-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-08-site-doughnut-economics",
+        "id": "2028-01-08-site-the-four-pillars-of-investing",
         "channel": "site",
         "target": "site",
-        "articleSlug": "doughnut-economics",
+        "articleSlug": "the-four-pillars-of-investing",
         "publishAt": "2028-01-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-09-site-the-value-of-everything",
+        "id": "2028-01-09-site-die-with-zero",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-value-of-everything",
+        "articleSlug": "die-with-zero",
         "publishAt": "2028-01-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-10-site-seeing-like-a-state",
+        "id": "2028-01-10-site-your-money-or-your-life",
         "channel": "site",
         "target": "site",
-        "articleSlug": "seeing-like-a-state",
+        "articleSlug": "your-money-or-your-life",
         "publishAt": "2028-01-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-11-site-the-automatic-customer",
+        "id": "2028-01-11-site-doughnut-economics",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-automatic-customer",
+        "articleSlug": "doughnut-economics",
         "publishAt": "2028-01-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-12-site-the-dawn-of-everything",
+        "id": "2028-01-12-site-the-value-of-everything",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-dawn-of-everything",
+        "articleSlug": "the-value-of-everything",
         "publishAt": "2028-01-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-13-site-nexus",
+        "id": "2028-01-13-site-seeing-like-a-state",
         "channel": "site",
         "target": "site",
-        "articleSlug": "nexus",
+        "articleSlug": "seeing-like-a-state",
         "publishAt": "2028-01-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-14-site-an-immense-world",
+        "id": "2028-01-14-site-the-automatic-customer",
         "channel": "site",
         "target": "site",
-        "articleSlug": "an-immense-world",
+        "articleSlug": "the-automatic-customer",
         "publishAt": "2028-01-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-15-site-the-brand-gap",
+        "id": "2028-01-15-site-the-dawn-of-everything",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-brand-gap",
+        "articleSlug": "the-dawn-of-everything",
         "publishAt": "2028-01-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-16-site-built-to-sell",
+        "id": "2028-01-16-site-nexus",
         "channel": "site",
         "target": "site",
-        "articleSlug": "built-to-sell",
+        "articleSlug": "nexus",
         "publishAt": "2028-01-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-17-site-braiding-sweetgrass",
+        "id": "2028-01-17-site-an-immense-world",
         "channel": "site",
         "target": "site",
-        "articleSlug": "braiding-sweetgrass",
+        "articleSlug": "an-immense-world",
         "publishAt": "2028-01-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-18-site-chaos",
+        "id": "2028-01-18-site-the-brand-gap",
         "channel": "site",
         "target": "site",
-        "articleSlug": "chaos",
+        "articleSlug": "the-brand-gap",
         "publishAt": "2028-01-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-19-site-the-beginning-of-infinity",
+        "id": "2028-01-19-site-built-to-sell",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-beginning-of-infinity",
+        "articleSlug": "built-to-sell",
         "publishAt": "2028-01-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-20-site-surely-youre-joking-mr-feynman",
+        "id": "2028-01-20-site-braiding-sweetgrass",
         "channel": "site",
         "target": "site",
-        "articleSlug": "surely-youre-joking-mr-feynman",
+        "articleSlug": "braiding-sweetgrass",
         "publishAt": "2028-01-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-21-site-change-by-design",
+        "id": "2028-01-21-site-chaos",
         "channel": "site",
         "target": "site",
-        "articleSlug": "change-by-design",
+        "articleSlug": "chaos",
         "publishAt": "2028-01-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-22-site-ten-types-of-innovation",
+        "id": "2028-01-22-site-the-beginning-of-infinity",
         "channel": "site",
         "target": "site",
-        "articleSlug": "ten-types-of-innovation",
+        "articleSlug": "the-beginning-of-infinity",
         "publishAt": "2028-01-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-23-site-silent-spring",
+        "id": "2028-01-23-site-surely-youre-joking-mr-feynman",
         "channel": "site",
         "target": "site",
-        "articleSlug": "silent-spring",
+        "articleSlug": "surely-youre-joking-mr-feynman",
         "publishAt": "2028-01-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-24-site-the-sciences-of-the-artificial",
+        "id": "2028-01-24-site-change-by-design",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-sciences-of-the-artificial",
+        "articleSlug": "change-by-design",
         "publishAt": "2028-01-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-25-site-the-double-helix",
+        "id": "2028-01-25-site-ten-types-of-innovation",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-double-helix",
+        "articleSlug": "ten-types-of-innovation",
         "publishAt": "2028-01-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-26-site-the-man-who-mistook-his-wife-for-a-hat",
+        "id": "2028-01-26-site-silent-spring",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-man-who-mistook-his-wife-for-a-hat",
+        "articleSlug": "silent-spring",
         "publishAt": "2028-01-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-27-site-the-organized-mind",
+        "id": "2028-01-27-site-the-sciences-of-the-artificial",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-organized-mind",
+        "articleSlug": "the-sciences-of-the-artificial",
         "publishAt": "2028-01-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-28-site-irresistible",
+        "id": "2028-01-28-site-the-double-helix",
         "channel": "site",
         "target": "site",
-        "articleSlug": "irresistible",
+        "articleSlug": "the-double-helix",
         "publishAt": "2028-01-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-29-site-alone-together",
+        "id": "2028-01-29-site-the-man-who-mistook-his-wife-for-a-hat",
         "channel": "site",
         "target": "site",
-        "articleSlug": "alone-together",
+        "articleSlug": "the-man-who-mistook-his-wife-for-a-hat",
         "publishAt": "2028-01-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-30-site-technopoly",
+        "id": "2028-01-30-site-the-organized-mind",
         "channel": "site",
         "target": "site",
-        "articleSlug": "technopoly",
+        "articleSlug": "the-organized-mind",
         "publishAt": "2028-01-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-01-31-site-the-glass-cage",
+        "id": "2028-01-31-site-irresistible",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-glass-cage",
+        "articleSlug": "irresistible",
         "publishAt": "2028-01-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-01-site-factory-physics",
+        "id": "2028-02-01-site-alone-together",
         "channel": "site",
         "target": "site",
-        "articleSlug": "factory-physics",
+        "articleSlug": "alone-together",
         "publishAt": "2028-02-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-02-site-the-toyota-production-system",
+        "id": "2028-02-02-site-technopoly",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-toyota-production-system",
+        "articleSlug": "technopoly",
         "publishAt": "2028-02-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-03-site-the-art-of-war",
+        "id": "2028-02-03-site-the-glass-cage",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-art-of-war",
+        "articleSlug": "the-glass-cage",
         "publishAt": "2028-02-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-04-site-amp-it-up",
+        "id": "2028-02-04-site-factory-physics",
         "channel": "site",
         "target": "site",
-        "articleSlug": "amp-it-up",
+        "articleSlug": "factory-physics",
         "publishAt": "2028-02-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-05-site-creative-confidence",
+        "id": "2028-02-05-site-the-toyota-production-system",
         "channel": "site",
         "target": "site",
-        "articleSlug": "creative-confidence",
+        "articleSlug": "the-toyota-production-system",
         "publishAt": "2028-02-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-06-site-elon-musk",
+        "id": "2028-02-06-site-the-art-of-war",
         "channel": "site",
         "target": "site",
-        "articleSlug": "elon-musk",
+        "articleSlug": "the-art-of-war",
         "publishAt": "2028-02-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-07-site-super-pumped",
+        "id": "2028-02-07-site-amp-it-up",
         "channel": "site",
         "target": "site",
-        "articleSlug": "super-pumped",
+        "articleSlug": "amp-it-up",
         "publishAt": "2028-02-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-08-site-bad-blood",
+        "id": "2028-02-08-site-creative-confidence",
         "channel": "site",
         "target": "site",
-        "articleSlug": "bad-blood",
+        "articleSlug": "creative-confidence",
         "publishAt": "2028-02-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-09-site-a-random-walk-down-wall-street",
+        "id": "2028-02-09-site-elon-musk",
         "channel": "site",
         "target": "site",
-        "articleSlug": "a-random-walk-down-wall-street",
+        "articleSlug": "elon-musk",
         "publishAt": "2028-02-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-10-site-common-stocks-and-uncommon-profits",
+        "id": "2028-02-10-site-super-pumped",
         "channel": "site",
         "target": "site",
-        "articleSlug": "common-stocks-and-uncommon-profits",
+        "articleSlug": "super-pumped",
         "publishAt": "2028-02-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-11-site-the-most-important-thing",
+        "id": "2028-02-11-site-bad-blood",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-most-important-thing",
+        "articleSlug": "bad-blood",
         "publishAt": "2028-02-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-12-site-quality-investing",
+        "id": "2028-02-12-site-a-random-walk-down-wall-street",
         "channel": "site",
         "target": "site",
-        "articleSlug": "quality-investing",
+        "articleSlug": "a-random-walk-down-wall-street",
         "publishAt": "2028-02-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-13-site-noise",
+        "id": "2028-02-13-site-common-stocks-and-uncommon-profits",
         "channel": "site",
         "target": "site",
-        "articleSlug": "noise",
+        "articleSlug": "common-stocks-and-uncommon-profits",
         "publishAt": "2028-02-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-14-site-evicted",
+        "id": "2028-02-14-site-the-most-important-thing",
         "channel": "site",
         "target": "site",
-        "articleSlug": "evicted",
+        "articleSlug": "the-most-important-thing",
         "publishAt": "2028-02-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-15-site-the-warmth-of-other-suns",
+        "id": "2028-02-15-site-quality-investing",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-warmth-of-other-suns",
+        "articleSlug": "quality-investing",
         "publishAt": "2028-02-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-16-site-the-guns-of-august",
+        "id": "2028-02-16-site-noise",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-guns-of-august",
+        "articleSlug": "noise",
         "publishAt": "2028-02-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-17-site-dont-make-me-think",
+        "id": "2028-02-17-site-evicted",
         "channel": "site",
         "target": "site",
-        "articleSlug": "dont-make-me-think",
+        "articleSlug": "evicted",
         "publishAt": "2028-02-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-18-site-the-mom-test",
+        "id": "2028-02-18-site-the-warmth-of-other-suns",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-mom-test",
+        "articleSlug": "the-warmth-of-other-suns",
         "publishAt": "2028-02-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-19-site-obviously-awesome",
+        "id": "2028-02-19-site-the-guns-of-august",
         "channel": "site",
         "target": "site",
-        "articleSlug": "obviously-awesome",
+        "articleSlug": "the-guns-of-august",
         "publishAt": "2028-02-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-20-site-the-mckinsey-way",
+        "id": "2028-02-20-site-dont-make-me-think",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-mckinsey-way",
+        "articleSlug": "dont-make-me-think",
         "publishAt": "2028-02-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-21-site-valuation",
+        "id": "2028-02-21-site-the-mom-test",
         "channel": "site",
         "target": "site",
-        "articleSlug": "valuation",
+        "articleSlug": "the-mom-test",
         "publishAt": "2028-02-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-22-site-seeking-wisdom",
+        "id": "2028-02-22-site-obviously-awesome",
         "channel": "site",
         "target": "site",
-        "articleSlug": "seeking-wisdom",
+        "articleSlug": "obviously-awesome",
         "publishAt": "2028-02-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-23-site-decisive",
+        "id": "2028-02-23-site-the-mckinsey-way",
         "channel": "site",
         "target": "site",
-        "articleSlug": "decisive",
+        "articleSlug": "the-mckinsey-way",
         "publishAt": "2028-02-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-24-site-the-denial-of-death",
+        "id": "2028-02-24-site-valuation",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-denial-of-death",
+        "articleSlug": "valuation",
         "publishAt": "2028-02-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-25-site-letters-from-a-stoic",
+        "id": "2028-02-25-site-seeking-wisdom",
         "channel": "site",
         "target": "site",
-        "articleSlug": "letters-from-a-stoic",
+        "articleSlug": "seeking-wisdom",
         "publishAt": "2028-02-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-26-site-nicomachean-ethics",
+        "id": "2028-02-26-site-decisive",
         "channel": "site",
         "target": "site",
-        "articleSlug": "nicomachean-ethics",
+        "articleSlug": "decisive",
         "publishAt": "2028-02-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-27-site-the-prince",
+        "id": "2028-02-27-site-the-denial-of-death",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-prince",
+        "articleSlug": "the-denial-of-death",
         "publishAt": "2028-02-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-28-site-on-liberty",
+        "id": "2028-02-28-site-letters-from-a-stoic",
         "channel": "site",
         "target": "site",
-        "articleSlug": "on-liberty",
+        "articleSlug": "letters-from-a-stoic",
         "publishAt": "2028-02-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-02-29-site-democracy-in-america",
+        "id": "2028-02-29-site-nicomachean-ethics",
         "channel": "site",
         "target": "site",
-        "articleSlug": "democracy-in-america",
+        "articleSlug": "nicomachean-ethics",
         "publishAt": "2028-02-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-01-site-cant-hurt-me",
+        "id": "2028-03-01-site-the-prince",
         "channel": "site",
         "target": "site",
-        "articleSlug": "cant-hurt-me",
+        "articleSlug": "the-prince",
         "publishAt": "2028-03-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-02-site-the-making-of-prince-of-persia",
+        "id": "2028-03-02-site-on-liberty",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-making-of-prince-of-persia",
+        "articleSlug": "on-liberty",
         "publishAt": "2028-03-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-03-site-a-peoples-history-of-the-united-states",
+        "id": "2028-03-03-site-democracy-in-america",
         "channel": "site",
         "target": "site",
-        "articleSlug": "a-peoples-history-of-the-united-states",
+        "articleSlug": "democracy-in-america",
         "publishAt": "2028-03-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-04-site-the-new-jim-crow",
+        "id": "2028-03-04-site-cant-hurt-me",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-new-jim-crow",
+        "articleSlug": "cant-hurt-me",
         "publishAt": "2028-03-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-05-site-investment-valuation",
+        "id": "2028-03-05-site-the-making-of-prince-of-persia",
         "channel": "site",
         "target": "site",
-        "articleSlug": "investment-valuation",
+        "articleSlug": "the-making-of-prince-of-persia",
         "publishAt": "2028-03-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-06-site-superintelligence",
+        "id": "2028-03-06-site-a-peoples-history-of-the-united-states",
         "channel": "site",
         "target": "site",
-        "articleSlug": "superintelligence",
+        "articleSlug": "a-peoples-history-of-the-united-states",
         "publishAt": "2028-03-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-07-site-the-hero-with-a-thousand-faces",
+        "id": "2028-03-07-site-the-new-jim-crow",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-hero-with-a-thousand-faces",
+        "articleSlug": "the-new-jim-crow",
         "publishAt": "2028-03-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-08-site-escape-from-freedom",
+        "id": "2028-03-08-site-investment-valuation",
         "channel": "site",
         "target": "site",
-        "articleSlug": "escape-from-freedom",
+        "articleSlug": "investment-valuation",
         "publishAt": "2028-03-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-09-site-leading-change",
+        "id": "2028-03-09-site-superintelligence",
         "channel": "site",
         "target": "site",
-        "articleSlug": "leading-change",
+        "articleSlug": "superintelligence",
         "publishAt": "2028-03-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-10-site-the-art-of-possibility",
+        "id": "2028-03-10-site-the-hero-with-a-thousand-faces",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-art-of-possibility",
+        "articleSlug": "the-hero-with-a-thousand-faces",
         "publishAt": "2028-03-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-11-site-the-trusted-advisor",
+        "id": "2028-03-11-site-escape-from-freedom",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-trusted-advisor",
+        "articleSlug": "escape-from-freedom",
         "publishAt": "2028-03-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-12-site-influence-without-authority",
+        "id": "2028-03-12-site-leading-change",
         "channel": "site",
         "target": "site",
-        "articleSlug": "influence-without-authority",
+        "articleSlug": "leading-change",
         "publishAt": "2028-03-12T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-13-site-working-in-public",
+        "id": "2028-03-13-site-the-art-of-possibility",
         "channel": "site",
         "target": "site",
-        "articleSlug": "working-in-public",
+        "articleSlug": "the-art-of-possibility",
         "publishAt": "2028-03-13T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-14-site-the-cathedral-and-the-bazaar",
+        "id": "2028-03-14-site-the-trusted-advisor",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-cathedral-and-the-bazaar",
+        "articleSlug": "the-trusted-advisor",
         "publishAt": "2028-03-14T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-15-site-a-pattern-language",
+        "id": "2028-03-15-site-influence-without-authority",
         "channel": "site",
         "target": "site",
-        "articleSlug": "a-pattern-language",
+        "articleSlug": "influence-without-authority",
         "publishAt": "2028-03-15T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-16-site-how-buildings-learn",
+        "id": "2028-03-16-site-working-in-public",
         "channel": "site",
         "target": "site",
-        "articleSlug": "how-buildings-learn",
+        "articleSlug": "working-in-public",
         "publishAt": "2028-03-16T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-17-site-out-of-the-crisis",
+        "id": "2028-03-17-site-the-cathedral-and-the-bazaar",
         "channel": "site",
         "target": "site",
-        "articleSlug": "out-of-the-crisis",
+        "articleSlug": "the-cathedral-and-the-bazaar",
         "publishAt": "2028-03-17T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-18-site-competing-for-the-future",
+        "id": "2028-03-18-site-a-pattern-language",
         "channel": "site",
         "target": "site",
-        "articleSlug": "competing-for-the-future",
+        "articleSlug": "a-pattern-language",
         "publishAt": "2028-03-18T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-19-site-the-end-of-competitive-advantage",
+        "id": "2028-03-19-site-how-buildings-learn",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-end-of-competitive-advantage",
+        "articleSlug": "how-buildings-learn",
         "publishAt": "2028-03-19T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-20-site-inside-the-tornado",
+        "id": "2028-03-20-site-out-of-the-crisis",
         "channel": "site",
         "target": "site",
-        "articleSlug": "inside-the-tornado",
+        "articleSlug": "out-of-the-crisis",
         "publishAt": "2028-03-20T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-21-site-zag",
+        "id": "2028-03-21-site-competing-for-the-future",
         "channel": "site",
         "target": "site",
-        "articleSlug": "zag",
+        "articleSlug": "competing-for-the-future",
         "publishAt": "2028-03-21T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-22-site-linchpin",
+        "id": "2028-03-22-site-the-end-of-competitive-advantage",
         "channel": "site",
         "target": "site",
-        "articleSlug": "linchpin",
+        "articleSlug": "the-end-of-competitive-advantage",
         "publishAt": "2028-03-22T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-23-site-make-time",
+        "id": "2028-03-23-site-inside-the-tornado",
         "channel": "site",
         "target": "site",
-        "articleSlug": "make-time",
+        "articleSlug": "inside-the-tornado",
         "publishAt": "2028-03-23T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-24-site-slow-productivity",
+        "id": "2028-03-24-site-zag",
         "channel": "site",
         "target": "site",
-        "articleSlug": "slow-productivity",
+        "articleSlug": "zag",
         "publishAt": "2028-03-24T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-25-site-the-ascent-of-money",
+        "id": "2028-03-25-site-linchpin",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-ascent-of-money",
+        "articleSlug": "linchpin",
         "publishAt": "2028-03-25T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-26-site-narrative-economics",
+        "id": "2028-03-26-site-make-time",
         "channel": "site",
         "target": "site",
-        "articleSlug": "narrative-economics",
+        "articleSlug": "make-time",
         "publishAt": "2028-03-26T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-27-site-poor-economics",
+        "id": "2028-03-27-site-slow-productivity",
         "channel": "site",
         "target": "site",
-        "articleSlug": "poor-economics",
+        "articleSlug": "slow-productivity",
         "publishAt": "2028-03-27T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-28-site-the-entrepreneurial-state",
+        "id": "2028-03-28-site-the-ascent-of-money",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-entrepreneurial-state",
+        "articleSlug": "the-ascent-of-money",
         "publishAt": "2028-03-28T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-29-site-radical-uncertainty",
+        "id": "2028-03-29-site-narrative-economics",
         "channel": "site",
         "target": "site",
-        "articleSlug": "radical-uncertainty",
+        "articleSlug": "narrative-economics",
         "publishAt": "2028-03-29T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-30-site-the-lords-of-finance",
+        "id": "2028-03-30-site-poor-economics",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-lords-of-finance",
+        "articleSlug": "poor-economics",
         "publishAt": "2028-03-30T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-03-31-site-flash-boys",
+        "id": "2028-03-31-site-the-entrepreneurial-state",
         "channel": "site",
         "target": "site",
-        "articleSlug": "flash-boys",
+        "articleSlug": "the-entrepreneurial-state",
         "publishAt": "2028-03-31T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-01-site-the-soul-of-a-new-machine",
+        "id": "2028-04-01-site-radical-uncertainty",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-soul-of-a-new-machine",
+        "articleSlug": "radical-uncertainty",
         "publishAt": "2028-04-01T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-02-site-hackers",
+        "id": "2028-04-02-site-the-lords-of-finance",
         "channel": "site",
         "target": "site",
-        "articleSlug": "hackers",
+        "articleSlug": "the-lords-of-finance",
         "publishAt": "2028-04-02T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-03-site-the-idea-factory",
+        "id": "2028-04-03-site-flash-boys",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-idea-factory",
+        "articleSlug": "flash-boys",
         "publishAt": "2028-04-03T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-04-site-code-and-other-laws-of-cyberspace",
+        "id": "2028-04-04-site-the-soul-of-a-new-machine",
         "channel": "site",
         "target": "site",
-        "articleSlug": "code-and-other-laws-of-cyberspace",
+        "articleSlug": "the-soul-of-a-new-machine",
         "publishAt": "2028-04-04T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-05-site-small-is-beautiful",
+        "id": "2028-04-05-site-hackers",
         "channel": "site",
         "target": "site",
-        "articleSlug": "small-is-beautiful",
+        "articleSlug": "hackers",
         "publishAt": "2028-04-05T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-06-site-collapse",
+        "id": "2028-04-06-site-the-idea-factory",
         "channel": "site",
         "target": "site",
-        "articleSlug": "collapse",
+        "articleSlug": "the-idea-factory",
         "publishAt": "2028-04-06T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-07-site-entangled-life",
+        "id": "2028-04-07-site-code-and-other-laws-of-cyberspace",
         "channel": "site",
         "target": "site",
-        "articleSlug": "entangled-life",
+        "articleSlug": "code-and-other-laws-of-cyberspace",
         "publishAt": "2028-04-07T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-08-site-the-body-keeps-the-score",
+        "id": "2028-04-08-site-small-is-beautiful",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-body-keeps-the-score",
+        "articleSlug": "small-is-beautiful",
         "publishAt": "2028-04-08T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-09-site-the-order-of-time",
+        "id": "2028-04-09-site-collapse",
         "channel": "site",
         "target": "site",
-        "articleSlug": "the-order-of-time",
+        "articleSlug": "collapse",
         "publishAt": "2028-04-09T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-10-site-godel-escher-bach",
+        "id": "2028-04-10-site-entangled-life",
         "channel": "site",
         "target": "site",
-        "articleSlug": "godel-escher-bach",
+        "articleSlug": "entangled-life",
         "publishAt": "2028-04-10T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-11-site-metaphors-we-live-by",
+        "id": "2028-04-11-site-the-body-keeps-the-score",
         "channel": "site",
         "target": "site",
-        "articleSlug": "metaphors-we-live-by",
+        "articleSlug": "the-body-keeps-the-score",
         "publishAt": "2028-04-11T06:00:00+03:30",
         "status": "scheduled"
       },
       {
-        "id": "2028-04-12-site-the-narrow-corridor",
+        "id": "2028-04-12-site-the-order-of-time",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "the-order-of-time",
+        "publishAt": "2028-04-12T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2028-04-13-site-godel-escher-bach",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "godel-escher-bach",
+        "publishAt": "2028-04-13T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2028-04-14-site-metaphors-we-live-by",
+        "channel": "site",
+        "target": "site",
+        "articleSlug": "metaphors-we-live-by",
+        "publishAt": "2028-04-14T06:00:00+03:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "2028-04-15-site-the-narrow-corridor",
         "channel": "site",
         "target": "site",
         "articleSlug": "the-narrow-corridor",
-        "publishAt": "2028-04-12T06:00:00+03:30",
+        "publishAt": "2028-04-15T06:00:00+03:30",
         "status": "scheduled"
       }
     ],
