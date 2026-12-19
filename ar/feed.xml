@@ -6,7 +6,7 @@
   <description>ملاحظات وتجارب ميدانية عن بناء الأعمال والمنتجات والفرق: من تعريف المشكلة والتعلم من المستخدم إلى قرارات النمو الصعبة.</description>
   <atom:link href="https://alisodeyfi.ir/ar/feed.xml" rel="self" type="application/rss+xml" />
   <language>ar</language>
-  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
   <item>
     <title>ملخص كتاب مضاد الهشاشة: الاستفادة من الاضطراب</title>
     <link>https://alisodeyfi.ir/articles/antifragile/ar/</link>
@@ -15,6 +15,15 @@
     <dc:creator>Ali Sodeyfi</dc:creator>
     <description>يميز طالب بين الهش والصلب ومضاد الهشاشة، ويبين كيف تقوى بعض الأنظمة بالصدمات بدل الاكتفاء بالنجاة منها.</description>
     <category>الأفكار والتحقق</category>
+  </item>
+  <item>
+    <title>ملخص كتاب Traction لغابرييل واينبرغ وجاستن مارس</title>
+    <link>https://alisodeyfi.ir/articles/traction/ar/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/traction/ar/</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>توليف موجز يستند إلى تعريف الناشر بكتاب Traction لغابرييل واينبرغ وجاستن مارس (طبعة Portfolio عام 2015)، وليس قراءة كاملة للكتاب ولا يتضمن اقتباسات مباشرة، حول تسع عشرة قناة لاكتساب العملاء واختيار القناة المناسبة لكل مرحلة.</description>
+    <category>النمو والعملاء</category>
   </item>
   <item>
     <title>ملخص كتاب Inspired | مارتي كاغان</title>
