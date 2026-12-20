@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:38:56+03:30",
+  "updatedAt": "2026-12-20T02:38:14.026Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4163,7 +4163,8 @@
         "target": "site",
         "articleSlug": "the-hybrid-start-up",
         "publishAt": "2026-12-20T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-20T06:00:00+03:30"
       },
       {
         "id": "2026-12-21-site-is-a-venture-studio-right-for-your-company",
