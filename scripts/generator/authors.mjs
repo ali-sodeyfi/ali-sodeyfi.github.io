@@ -258,6 +258,21 @@ const bios = {
     en: "Julie Zhuo is a former VP of product design at Facebook and author of The Making of a Manager, a practical book for new managers moving from maker to team leader.",
     ar: "جولي تشو نائبة رئيس تصميم المنتجات سابقاً في فيسبوك ومؤلفة The Making of a Manager، كتاب عملي للمديرين الجدد في انتقالهم من منفّذ إلى قائد فريق.",
   },
+  "Nathan Furr and Kate O'Keeffe": {
+    fa: "نیتن فر استاد استراتژی و نوآوری در INSEAD و نویسنده کتاب‌هایی چون «The Innovator's Method» و «Innovation Capital» است؛ کیت اوکیف هم‌بنیان‌گذار و مدیرعامل Heatseeker است و پیش‌تر شریک BCG Digital Ventures و مدیر نوآوری سیسکو بود و برنامه نوآوری مشترک CHILL را در سیسکو هم‌بنیان گذاشت. مقاله مشترکشان در Harvard Business Review مدل «استارتاپ هیبریدی» را معرفی می‌کند.",
+    en: "Nathan Furr is a professor of strategy and innovation at INSEAD and author of books including The Innovator's Method and Innovation Capital; Kate O'Keeffe is co-founder and CEO of Heatseeker, previously a partner at BCG Digital Ventures and head of innovation at Cisco, where she co-founded the CHILL co-innovation programme. Their joint Harvard Business Review article introduces the hybrid start-up model.",
+    ar: "نيثن فر أستاذ الاستراتيجية والابتكار في INSEAD ومؤلف كتب منها The Innovator's Method وInnovation Capital؛ وكيت أوكيف شريكة مؤسسة ورئيسة تنفيذية في Heatseeker، وكانت شريكة في BCG Digital Ventures ومديرة الابتكار في Cisco حيث شاركت في تأسيس برنامج الابتكار المشترك CHILL. ومقالهما المشترك في Harvard Business Review يقدّم نموذج الشركة الناشئة الهجينة.",
+  },
+  "Constanze Coelsch-Foisner and Fiona E. Murray": {
+    fa: "کنستانتسه کولش‌ـ‌فویسنر پژوهشگر پسادکتری در MIT Sloan است و رساله دکترایش در ETH زوریخ درباره استودیوهای ونچر و نقش آن‌ها در ساختن چند استارتاپ به‌صورت موازی بود؛ فیونا موری استاد کارآفرینی در MIT Sloan و از چهره‌های شناخته‌شده تبدیل پژوهش علمی به شرکت‌های فناورانه است. مقاله مشترکشان در MIT Sloan Management Review شرط‌های موفقیت استودیوی ونچر شرکتی را بررسی می‌کند.",
+    en: "Constanze Coelsch-Foisner is a postdoctoral researcher at MIT Sloan whose ETH Zurich doctorate studied venture studios and how they build several start-ups in parallel; Fiona E. Murray is a professor of entrepreneurship at MIT Sloan known for turning scientific research into technology ventures. Their joint MIT Sloan Management Review article examines the conditions under which a corporate venture studio works.",
+    ar: "كونستانتسه كولش-فويسنر باحثة ما بعد الدكتوراه في MIT Sloan، ودرست في دكتوراهها في ETH زيورخ استوديوهات المشاريع وكيف تبني عدة شركات ناشئة بالتوازي؛ وفيونا موري أستاذة ريادة الأعمال في MIT Sloan ومعروفة بتحويل البحث العلمي إلى شركات تقنية. ومقالهما المشترك في MIT Sloan Management Review يبحث شروط نجاح استوديو المشاريع المؤسسي.",
+  },
+  "Tomas Beerthuis, Ralf Dreischmeier, Tomas Laboutka and Nimal Manuel": {
+    fa: "چهار نویسنده این مقاله از مشاوران و شرکای McKinsey & Company و از تیم ساختن کسب‌وکارهای جدید آن‌اند: توماس بیرتهاوس مشاور دفتر تل‌آویو، رالف درایش‌مایر شریک ارشد دفتر لندن، توماس لابوتکا شریک همکار دفتر سنگاپور و نیمال مانوئل شریک ارشد دفتر کوالالامپور و رهبر این حوزه در آسیا. کارشان کمک به گروه‌های بزرگ برای ساختن و مقیاس‌دادن کسب‌وکارهای جدید است.",
+    en: "The four authors are McKinsey & Company consultants and partners working on new-business building: Tomas Beerthuis, a consultant in the Tel Aviv office; Ralf Dreischmeier, a senior partner in London; Tomas Laboutka, an associate partner in Singapore; and Nimal Manuel, a senior partner in Kuala Lumpur who leads this work in Asia. They help large groups build and scale new businesses.",
+    ar: "مؤلفو هذا المقال الأربعة مستشارون وشركاء في McKinsey & Company يعملون في بناء الأعمال الجديدة: توماس بيرتهاوس مستشار في مكتب تل أبيب، ورالف درايشماير شريك أول في لندن، وتوماس لابوتكا شريك مشارك في سنغافورة، ونيمال مانويل شريك أول في كوالالمبور وقائد هذا العمل في آسيا. ويساعدون المجموعات الكبيرة على بناء أعمال جديدة وتوسيعها.",
+  },
 };
 
 // Display names in fa/ar for authors with a known localised name; the
@@ -305,6 +320,9 @@ const localizedNames = {
   "Teresa Torres": { fa: "ترزا تورس", ar: "تيريزا توريس" },
   "Sean Ellis and Morgan Brown": { fa: "شان الیس و مورگان براون", ar: "شون إليس ومورغان براون" },
   "Julie Zhuo": { fa: "جولی ژو", ar: "جولي تشو" },
+  "Nathan Furr and Kate O'Keeffe": { fa: "نیتن فر و کیت اوکیف", ar: "نيثن فر وكيت أوكيف" },
+  "Constanze Coelsch-Foisner and Fiona E. Murray": { fa: "کنستانتسه کولش‌ـ‌فویسنر و فیونا موری", ar: "كونستانتسه كولش-فويسنر وفيونا موري" },
+  "Tomas Beerthuis, Ralf Dreischmeier, Tomas Laboutka and Nimal Manuel": { fa: "توماس بیرتهاوس، رالف درایش‌مایر، توماس لابوتکا و نیمال مانوئل", ar: "توماس بيرتهاوس ورالف درايشماير وتوماس لابوتكا ونيمال مانويل" },
 };
 
 export function getAuthorDisplayName(name, language) {
@@ -377,12 +395,12 @@ export function getAuthorBio(data, author, language) {
     ?? article.category))].slice(0, 3);
   const topics = labels.join(language === "en" ? ", " : "، ");
   if (language === "fa") {
-    return `آثار ${author.name} در این مجموعه با تمرکز بر ${topics} گردآوری شده است؛ در این صفحه خلاصه‌ها و برداشت‌های منتشرشده از نوشته‌های او در سایت علی سدیفی را می‌بینید.`;
+    return `نوشته‌های ${author.name} با تمرکز بر ${topics} است؛ خلاصه‌ها و برداشت‌های منتشرشده از آثار او در ادامه آمده است.`;
   }
   if (language === "ar") {
-    return `جُمعت أعمال ${author.name} في هذه المجموعة مع التركيز على ${topics}؛ وفي هذه الصفحة تجد الملخصات والملاحظات المنشورة من كتاباته في موقع علي صديفي.`;
+    return `تتركز كتابات ${author.name} على ${topics}؛ وفيما يلي الملخصات والملاحظات المنشورة من أعماله.`;
   }
-  return `Works by ${author.name} are collected here with a focus on ${topics}; this page lists the summaries and notes from their writing published on Ali Sodeyfi's site.`;
+  return `${author.name} writes with a focus on ${topics}; summaries and notes from their work follow below.`;
 }
 
 export function getImageCreditsPath(language) {
@@ -461,31 +479,31 @@ ${items}
 
 const labels = {
   fa: {
-    articles: "مقاله‌های این نویسنده در سایت",
-    books: "کتاب‌های این نویسنده در سایت",
+    articles: "مقاله‌های این نویسنده",
+    books: "کتاب‌های این نویسنده",
     countBooks: (n) => `${n.toLocaleString("fa-IR")} کتاب منتشرشده`,
     topics: "موضوع‌ها",
-    empty: "هنوز مقاله منتشرشده‌ای از این نویسنده در سایت نیست.",
+    empty: "هنوز مقاله منتشرشده‌ای از این نویسنده نیست.",
     count: (n) => `${n.toLocaleString("fa-IR")} مقاله منتشرشده`,
     home: "بازگشت به همه مقاله‌ها",
     profileOf: (name) => `پروفایل ${name}`,
   },
   en: {
-    articles: "Articles by this author on the site",
-    books: "Books by this author on the site",
+    articles: "Articles by this author",
+    books: "Books by this author",
     countBooks: (n) => `${n} published book${n === 1 ? "" : "s"}`,
     topics: "Topics",
-    empty: "No published articles by this author on the site yet.",
+    empty: "No published articles by this author yet.",
     count: (n) => `${n} published article${n === 1 ? "" : "s"}`,
     home: "Back to all articles",
     profileOf: (name) => `${name} profile`,
   },
   ar: {
-    articles: "مقالات هذا الكاتب في الموقع",
-    books: "كتب هذا الكاتب في الموقع",
+    articles: "مقالات هذا الكاتب",
+    books: "كتب هذا الكاتب",
     countBooks: (n) => `${n.toLocaleString("ar-EG")} كتاب منشور`,
     topics: "الموضوعات",
-    empty: "لا توجد بعد مقالات منشورة لهذا الكاتب في الموقع.",
+    empty: "لا توجد بعد مقالات منشورة لهذا الكاتب.",
     count: (n) => `${n.toLocaleString("ar-EG")} مقال منشور`,
     home: "العودة إلى كل المقالات",
     profileOf: (name) => `ملف ${name}`,
@@ -506,13 +524,7 @@ export function getAuthorPageHtml(data, author, language) {
   const canonicalUrl = getAuthorUrl(author.name, language);
   const displayName = getAuthorDisplayName(author.name, language);
   const title = `${displayName} | ${{ fa: "علی سدیفی", en: "Ali Sodeyfi", ar: "علي صديفي" }[language]}`;
-  const description = truncate(
-    language === "en"
-      ? `${displayName} on Ali Sodeyfi's site: ${bio}`
-      : language === "ar"
-        ? `${displayName} في موقع علي صديفي: ${bio}`
-        : `${displayName} در سایت علی سدیفی: ${bio}`,
-  );
+  const description = truncate(`${displayName}: ${bio}`);
   const indexable = author.published.length > 0;
   const photo = getAuthorPhoto(author.name);
   const photoUrl = photo ? `${siteUrl}/assets/authors/${photo.file}` : `${siteUrl}/assets/og-cover.jpg`;
