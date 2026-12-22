@@ -9,13 +9,13 @@ For the overall system map (runtime/style modules, generator, tests), see
 - `translations`: editable site copy.
 - `publishing.queue`: dated items with `publishAt`, `channel`, `target`, `articleSlug`, and `status`.
 
-## Current queue snapshot (2026-12-21)
+## Current queue snapshot (2026-12-22)
 
-<!-- docs-snapshot: catalog=587 book-summaries=458 scheduled-site=481 scheduled-from=2026-12-22 scheduled-through=2028-04-15 test-files=37 -->
+<!-- docs-snapshot: catalog=587 book-summaries=458 scheduled-site=480 scheduled-from=2026-12-23 scheduled-through=2028-04-15 test-files=37 -->
 
 The catalog holds 587 articles (458 book summaries). The queue holds 743
-items: 581 site items (100 published, 481 scheduled daily at 06:00
-Asia/Tehran from 2026-12-22 through 2028-04-15) and 162 external items
+items: 581 site items (101 published, 480 scheduled daily at 06:00
+Asia/Tehran from 2026-12-23 through 2028-04-15) and 162 external items
 (81 LinkedIn, 81 Instagram story) held as `blocked/needs-login` — no
 social account is connected, so they are preparation only and the cron
 never promotes them (it only promotes `scheduled` items). When a batch
