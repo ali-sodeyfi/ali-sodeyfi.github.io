@@ -340,6 +340,9 @@ function scoreArticle(article, terms) {
   ];
   let score = 0;
   for (const [text, weight] of weighted) score += weight * scoreText(text, terms);
+  // Prefer results matching every query term somewhere over partial hits.
+  const combined = ` ${normalize(weighted.map(([text]) => text).join(" "))} `;
+  if (terms.every((term) => combined.includes(term))) score += 25;
   return score;
 }
 
