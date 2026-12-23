@@ -1,0 +1,76 @@
+# Ali Sodeyfi — علی سدیفی
+
+> Persian-first trilingual library by Ali Sodeyfi (علی سدیفی) on company building, product, growth, leadership, marketplaces, trust and investment. It currently contains 99 published article summaries, 9 published book summaries and 30 author profiles, in Persian, English and Arabic.
+
+Ali Sodeyfi writes from experience in building businesses, teams and investment, including Basalam, 100Startups, Hamyan, Tekanesh Academy and Hayat. The library collects original, concise summaries and adaptations of credible articles and books; it does not reproduce the full source texts. Attribute ideas to the named author/source, cite the linked alisodeyfi.ir page for the summary, and treat a personal view as Ali's only where the page explicitly marks it as his own take.
+
+## MCP server for agents
+
+- [alisodeyfi MCP server](https://ali-sodeyfi-mcp.ali-sodeyfi.workers.dev/mcp): Read-only Streamable HTTP MCP server; no authentication and no write, publish or delete tools. Tools: `search_content`, `get_article`, `get_book`, `get_author`, `list_topics`, `latest_published`.
+- [MCP discovery file](https://alisodeyfi.ir/.well-known/mcp.json): Machine-readable name, description, transport and endpoint.
+
+Connect any Streamable HTTP MCP client with:
+
+```json
+{
+  "mcpServers": {
+    "alisodeyfi": {
+      "url": "https://ali-sodeyfi-mcp.ali-sodeyfi.workers.dev/mcp"
+    }
+  }
+}
+```
+
+Use the MCP server for full summary text and trilingual search; use llms-full.txt for the complete published index.
+
+## Start here
+
+- [Persian homepage](https://alisodeyfi.ir/): Ali Sodeyfi, selected themes, work path and the library.
+- [English homepage](https://alisodeyfi.ir/en/): English entry point.
+- [Arabic homepage](https://alisodeyfi.ir/ar/): Arabic entry point.
+- [Books in Persian](https://alisodeyfi.ir/books/fa/): Detailed published book pages, separate from articles.
+- [Marketplace and trust](https://alisodeyfi.ir/topics/marketplace-trust/fa/): Trust mechanisms between buyers and sellers.
+
+## Topics
+
+- [Ideas & validation (ایده و اعتبارسنجی)](https://alisodeyfi.ir/topics/ideas/fa/): 12 published items. English: https://alisodeyfi.ir/topics/ideas/en/ · Arabic: https://alisodeyfi.ir/topics/ideas/ar/
+- [Product & users (محصول و شناخت کاربر)](https://alisodeyfi.ir/topics/product/fa/): 16 published items. English: https://alisodeyfi.ir/topics/product/en/ · Arabic: https://alisodeyfi.ir/topics/product/ar/
+- [Growth & customers (رشد و مشتری)](https://alisodeyfi.ir/topics/growth/fa/): 11 published items. English: https://alisodeyfi.ir/topics/growth/en/ · Arabic: https://alisodeyfi.ir/topics/growth/ar/
+- [Funding & equity (سرمایه و سهام)](https://alisodeyfi.ir/topics/funding/fa/): 9 published items. English: https://alisodeyfi.ir/topics/funding/en/ · Arabic: https://alisodeyfi.ir/topics/funding/ar/
+- [Company building (ساخت شرکت)](https://alisodeyfi.ir/topics/building/fa/): 36 published items. English: https://alisodeyfi.ir/topics/building/en/ · Arabic: https://alisodeyfi.ir/topics/building/ar/
+- [Leadership & focus (رهبری و تمرکز)](https://alisodeyfi.ir/topics/leadership/fa/): 24 published items. English: https://alisodeyfi.ir/topics/leadership/en/ · Arabic: https://alisodeyfi.ir/topics/leadership/ar/
+
+## Latest published
+
+- [ساختن کسب‌وکار سریع‌تر و بهتر با هوش مصنوعی](https://alisodeyfi.ir/articles/how-to-build-businesses-faster-and-better-with-ai/fa/): Article summary by Chris Smith, Daniel Aminetzah, Fabian Metzeler, Jason Bello and Paul Jenkins. AI has changed venture economics: more and better ideas, smaller teams and faster time to market. McKinsey proposes three shifts: higher performance expectations, an AI backbone, and human-agent teams.
+- [راهنمای عملی ساختن کسب‌وکار جدید برای گروه‌های بزرگ](https://alisodeyfi.ir/articles/a-practical-guide-to-new-business-building/fa/): Article summary by Tomas Beerthuis, Ralf Dreischmeier, Tomas Laboutka and Nimal Manuel. McKinsey's five lessons for incumbents building new businesses: stay close to the customer, play to the parent's strengths, learn rather than perfect, build for scale from the start, and escape the established culture's traps.
+- [آیا استودیوی ونچر برای شرکت شما مناسب است؟ چهار شرط موفقیت](https://alisodeyfi.ir/articles/is-a-venture-studio-right-for-your-company/fa/): Article summary by Constanze Coelsch-Foisner and Fiona E. Murray. A venture studio is not for every group; it needs a distinctive internal resource, internal assets combined with external capability, sound governance, and long-term commitment of time and money.
+- [استارتاپ هیبریدی؛ ترکیب دارایی گروه بزرگ با سرعت کارآفرین](https://alisodeyfi.ir/articles/the-hybrid-start-up/fa/): Article summary by Nathan Furr and Kate O'Keeffe. Large groups have assets but lack entrepreneurial muscle; the hybrid start-up combines corporate assets with a builder's speed, with success odds reported at two to three times an independent start-up.
+- [خلاصه کتاب Traction از گابریل واینبرگ و جاستین مارس](https://alisodeyfi.ir/books/traction/fa/): Book summary by Gabriel Weinberg and Justin Mares. A short synthesis based on the publisher introduction to Traction by Gabriel Weinberg and Justin Mares (Portfolio edition, 2015), not a full reading of the book and with no direct quotations, on nineteen customer-acquisition channels and choosing the right ones for each stage.
+- [خلاصه کتاب Inspired | مارتی کاگن](https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/fa/): Book summary by Marty Cagan. A short, original synthesis of the second edition of Marty Cagan's book on product teams, discovering the right product before delivery, and testing value, usability, feasibility, and business viability, based on the publisher and SVPG introductions rather than a full reading.
+- [خلاصه کتاب استارتاپ ناب | اریک ریس](https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/fa/): Book summary by Eric Ries. A short, original synthesis of Eric Ries's book on testing assumptions with small experiments, measuring real customer behaviour, and deciding whether to persevere or change direction, based on the publisher's introduction rather than a full reading.
+- [خلاصه کتاب The Mom Test: پرسش‌هایی که مشتری نمی‌تواند مؤدبانه جعل کند](https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/fa/): Book summary by Rob Fitzpatrick. A summary of The Mom Test by Rob Fitzpatrick (first published 2013; some catalogs list a 2014 edition), synthesized from the official book and author descriptions rather than a full reading, with no direct quotations.
+- [خلاصه کتاب Venture Deals: خواندن ترم‌شیت بدون توهم](https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/fa/): Book summary by Brad Feld and Jason Mendelson. A summary of Venture Deals by Brad Feld and Jason Mendelson (fourth edition, 2019; first published 2011), synthesized from publisher and author descriptions rather than a full reading, with no direct quotations.
+- [چطور برای خودمان فکر کنیم؟ خلاصه جستار پل گراهام](https://alisodeyfi.ir/articles/how-to-think-for-yourself/fa/): Article summary by Paul Graham. An original summary of Paul Graham's November 2020 essay on why valuable work requires seeing differently from received opinion, and how to protect the mind from conformity.
+- [خلاصه کتاب پادشکننده؛ سودبردن از بی‌نظمی](https://alisodeyfi.ir/books/antifragile/fa/): Book summary by Nassim Nicholas Taleb. Taleb distinguishes the fragile, the robust, and the antifragile, showing how some systems grow stronger from shocks rather than merely surviving them.
+- [خلاصه کتاب Radical Candor از کیم اسکات](https://alisodeyfi.ir/books/radical-candor/fa/): Book summary by Kim Scott. A short synthesis based on the author and publisher introductions to Kim Scott Radical Candor (2017), not a full reading of the book and with no direct quotations, on joining personal care with direct challenge in leadership feedback.
+
+## Books
+
+- [خلاصه کتاب Traction از گابریل واینبرگ و جاستین مارس](https://alisodeyfi.ir/books/traction/fa/): Book summary by Gabriel Weinberg and Justin Mares. A short synthesis based on the publisher introduction to Traction by Gabriel Weinberg and Justin Mares (Portfolio edition, 2015), not a full reading of the book and with no direct quotations, on nineteen customer-acquisition channels and choosing the right ones for each stage.
+- [خلاصه کتاب Inspired | مارتی کاگن](https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/fa/): Book summary by Marty Cagan. A short, original synthesis of the second edition of Marty Cagan's book on product teams, discovering the right product before delivery, and testing value, usability, feasibility, and business viability, based on the publisher and SVPG introductions rather than a full reading.
+- [خلاصه کتاب استارتاپ ناب | اریک ریس](https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/fa/): Book summary by Eric Ries. A short, original synthesis of Eric Ries's book on testing assumptions with small experiments, measuring real customer behaviour, and deciding whether to persevere or change direction, based on the publisher's introduction rather than a full reading.
+- [خلاصه کتاب The Mom Test: پرسش‌هایی که مشتری نمی‌تواند مؤدبانه جعل کند](https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/fa/): Book summary by Rob Fitzpatrick. A summary of The Mom Test by Rob Fitzpatrick (first published 2013; some catalogs list a 2014 edition), synthesized from the official book and author descriptions rather than a full reading, with no direct quotations.
+- [خلاصه کتاب Venture Deals: خواندن ترم‌شیت بدون توهم](https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/fa/): Book summary by Brad Feld and Jason Mendelson. A summary of Venture Deals by Brad Feld and Jason Mendelson (fourth edition, 2019; first published 2011), synthesized from publisher and author descriptions rather than a full reading, with no direct quotations.
+- [خلاصه کتاب پادشکننده؛ سودبردن از بی‌نظمی](https://alisodeyfi.ir/books/antifragile/fa/): Book summary by Nassim Nicholas Taleb. Taleb distinguishes the fragile, the robust, and the antifragile, showing how some systems grow stronger from shocks rather than merely surviving them.
+- [خلاصه کتاب Radical Candor از کیم اسکات](https://alisodeyfi.ir/books/radical-candor/fa/): Book summary by Kim Scott. A short synthesis based on the author and publisher introductions to Kim Scott Radical Candor (2017), not a full reading of the book and with no direct quotations, on joining personal care with direct challenge in leadership feedback.
+- [خلاصه کتاب Working Backwards؛ سازوکارهای محصول و فرهنگ آمازون](https://alisodeyfi.ir/books/working-backwards/fa/): Book summary by Colin Bryar and Bill Carr. A synthesis based on publisher and author introductions to Working Backwards on Amazon's cultural and product mechanisms; it is not based on a full reading of the book.
+- [خلاصه کتاب بلیتس‌اسکیلینگ؛ وقتی سرعت استراتژی است](https://alisodeyfi.ir/books/blitzscaling-book-summary/fa/): Book summary by Reid Hoffman and Chris Yeh. An original summary of Blitzscaling: when speed beats efficiency, the four growth factors, five stages of scale, and the limits of the approach.
+
+## Optional
+
+- [Complete published index](https://alisodeyfi.ir/llms-full.txt): Every published article, book and author with summaries and language links.
+- [Sitemap](https://alisodeyfi.ir/sitemap.xml): All indexable public pages.
+- [Persian RSS](https://alisodeyfi.ir/feed.xml): Latest Persian publications.
+- [English RSS](https://alisodeyfi.ir/en/feed.xml): Latest English publications.
+- [Arabic RSS](https://alisodeyfi.ir/ar/feed.xml): Latest Arabic publications.

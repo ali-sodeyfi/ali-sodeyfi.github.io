@@ -60,6 +60,24 @@ wrangler deploy worker/mcp.js --name ali-sodeyfi-mcp --compatibility-date 2026-0
 `MCP_DATA_URL` نشانی فایل داده را عوض می‌کند؛ پیش‌فرض
 `https://alisodeyfi.ir/data/mcp-content.json` است.
 
-تست نگهبان: `node --test scripts/mcp.test.mjs`.
+## کشف توسط ایجنت‌ها و دایرکتوری‌ها
+
+- `https://alisodeyfi.ir/llms.txt` نقشه کوتاه سایت برای مدل‌های
+  زبانی است و `https://alisodeyfi.ir/llms-full.txt` نمایه کامل
+  منتشرشده‌ها و نویسنده‌ها را دارد. هر دو هنگام تولید صفحات از همان
+  داده فقط‌منتشرشده MCP ساخته می‌شوند؛ شمارش‌ها و تازه‌ترین‌ها خودکار
+  تازه می‌شوند و مقاله آینده واردشان نمی‌شود.
+- مشخصات ثبت در رجیستری رسمی MCP در `server.json` ریشه ریپو است؛ نام
+  سرور `ir.alisodeyfi/alisodeyfi-mcp` و انتقالش همان endpoint
+  ریموت بالاست.
+- اثبات مالکیت دامنه برای رجیستری در
+  `.well-known/mcp-registry-auth` منتشر می‌شود و فقط کلید عمومی است.
+  کلید خصوصی در ریپو نگه داشته نمی‌شود؛ برای انتشار نسخه بعدی یک
+  جفت‌کلید تازه بساز، فایل عمومی را جایگزین و سایت را منتشر کن، بعد
+  با `mcp-publisher login http --domain alisodeyfi.ir` و کلید خصوصی
+  موقت وارد شو و `mcp-publisher publish` را اجرا کن. نسخه
+  `server.json` باید برای هر انتشار یکتا باشد.
+
+تست نگهبان: `node --test scripts/mcp.test.mjs scripts/llms.test.mjs`.
 
 </div>

@@ -18,6 +18,7 @@ import { collectAuthors, getAuthorPageHtml, getImageCreditsPageHtml } from "./ge
 import { collectBooks, getBookPageHtml, getBooksIndexHtml } from "./generator/books.mjs";
 import { authorPhotos } from "./generator/author-photos.mjs";
 import { buildMcpContent } from "./generator/mcp-data.mjs";
+import { buildLlmsFullTxt, buildLlmsTxt } from "./generator/llms.mjs";
 
 const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const scriptPath = join(siteRoot, "js");
@@ -46,7 +47,9 @@ async function main() {
     .map((item) => [item.articleSlug, item.publishAt.slice(0, 10)]));
   const buildDate = validateSitemapDate(process.env.SITEMAP_LASTMOD ?? new Date().toISOString().slice(0, 10));
 
-  await writeFile(join(siteRoot, "data", "mcp-content.json"), `${JSON.stringify(buildMcpContent(data, queue, now))}\n`, "utf8");
+  const mcpContent = buildMcpContent(data, queue, now);
+  await writeFile(join(siteRoot, "data", "mcp-content.json"), `${JSON.stringify(mcpContent)}\n`, "utf8");
+  await writeFile(join(siteRoot, "llms.txt"), buildLlmsTxt(mcpContent), "utf8"); await writeFile(join(siteRoot, "llms-full.txt"), buildLlmsFullTxt(mcpContent), "utf8");
   await writeFile(join(siteRoot, "styles.css"), await buildStyleBundle(siteRoot), "utf8");
   await writeFile(
     join(siteRoot, "data", "author-photos.json"),

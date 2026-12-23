@@ -12,7 +12,8 @@ and Node scripts that generate the static output committed to this repo.
   book summaries, and the step-by-step workflow for adding an article
 - `ADMIN_SETUP.md` — optional admin panel and its Cloudflare Worker
 - `MCP_SETUP.md` — read-only MCP server for agents (search/read published
-  articles, books and authors in fa/en/ar)
+  articles, books and authors in fa/en/ar), plus generated `llms.txt` /
+  `llms-full.txt` discovery maps and official-registry `server.json`
 
 ## Structure
 

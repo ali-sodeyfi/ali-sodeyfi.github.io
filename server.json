@@ -1,0 +1,24 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Read-only Persian, English and Arabic library on building companies, product, growth and investment.",
+    "icons": [
+        {
+            "mimeType": "image/svg+xml",
+            "src": "https://alisodeyfi.ir/favicon.svg"
+        }
+    ],
+    "name": "ir.alisodeyfi/alisodeyfi-mcp",
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://ali-sodeyfi-mcp.ali-sodeyfi.workers.dev/mcp"
+        }
+    ],
+    "repository": {
+        "source": "github",
+        "url": "https://github.com/ali-sodeyfi/ali-sodeyfi.github.io"
+    },
+    "title": "Ali Sodeyfi Library",
+    "version": "1.0.0",
+    "websiteUrl": "https://alisodeyfi.ir/"
+}
