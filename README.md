@@ -11,6 +11,8 @@ and Node scripts that generate the static output committed to this repo.
 - `CONTENT_AUTOMATION.md` — scheduled publishing, article requests,
   book summaries, and the step-by-step workflow for adding an article
 - `ADMIN_SETUP.md` — optional admin panel and its Cloudflare Worker
+- `MCP_SETUP.md` — read-only MCP server for agents (search/read published
+  articles, books and authors in fa/en/ar)
 
 ## Structure
 
@@ -37,7 +39,9 @@ and Node scripts that generate the static output committed to this repo.
 - `scripts/generate-article-pages.mjs` — static-site generator (thin entry
   point; rendering in `scripts/generator/`)
 - `scripts/*.test.mjs` — test suite (Node's built-in runner)
-- `admin/` and `worker/` — optional admin panel and its Cloudflare Worker
+- `admin/` and `worker/` — optional admin panel and its Cloudflare Worker,
+  plus `worker/mcp.js`, the read-only MCP worker fed by the generated
+  published-only `data/mcp-content.json`
 - `manifest.webmanifest`, `service-worker.js`, `offline.html`,
   `assets/icons/` — installable PWA: pages and article data are
   network-first (daily publishing is never masked by cache), static
@@ -53,7 +57,7 @@ and Node scripts that generate the static output committed to this repo.
 
 Snapshot, kept in sync by `scripts/docs-audit.test.mjs`: 587 catalog
 articles (458 book summaries), 479 scheduled site items running daily
-from 2026-12-24 to 2028-04-15, and 160 tests in 36 test files. The queue
+from 2026-12-24 to 2028-04-15, and 169 tests in 38 test files. The queue
 details live in `CONTENT_AUTOMATION.md`.
 
 ## Development

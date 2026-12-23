@@ -1,0 +1,8 @@
+# Read-only MCP worker for alisodeyfi.ir (see MCP_SETUP.md).
+# No secrets, no KV: it only reads data/mcp-content.json from the site.
+name = "ali-sodeyfi-mcp"
+main = "mcp.js"
+compatibility_date = "2026-08-13"
+
+[vars]
+MCP_DATA_URL = "https://alisodeyfi.ir/data/mcp-content.json"

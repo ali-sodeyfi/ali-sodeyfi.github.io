@@ -11,7 +11,7 @@ For the overall system map (runtime/style modules, generator, tests), see
 
 ## Current queue snapshot (2026-12-23)
 
-<!-- docs-snapshot: catalog=587 book-summaries=458 scheduled-site=479 scheduled-from=2026-12-24 scheduled-through=2028-04-15 test-files=37 -->
+<!-- docs-snapshot: catalog=587 book-summaries=458 scheduled-site=479 scheduled-from=2026-12-24 scheduled-through=2028-04-15 test-files=38 -->
 
 The catalog holds 587 articles (458 book summaries). The queue holds 743
 items: 581 site items (102 published, 479 scheduled daily at 06:00
