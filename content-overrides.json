@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T02:30:03.110Z",
+  "updatedAt": "2026-12-24T02:30:03.082Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4199,7 +4199,8 @@
         "target": "site",
         "articleSlug": "high-output-management",
         "publishAt": "2026-12-24T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-24T06:00:00+03:30"
       },
       {
         "id": "2026-12-25-site-cities-and-ambition",
