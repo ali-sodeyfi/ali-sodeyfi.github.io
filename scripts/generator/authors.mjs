@@ -224,9 +224,9 @@ const bios = {
     ar: "غابرييل واينبرغ أسس محرك بحث DuckDuckGo وجاستين مارز رائد أعمال؛ وكتابهما Traction يضع إطاراً لقنوات اكتساب العملاء التي تستخدمها الشركات الناشئة لتحقيق الجذب في السوق.",
   },
   "Andrew S. Grove": {
-    fa: "اندرو گروو هم‌بنیان‌گذار و مدیرعامل پیشین Intel بود؛ کتاب «High Output Management» او از متن‌های کلاسیک مدیریت، با تمرکز بر خروجی تیم و اهرم تصمیم‌های مدیر، است.",
+    fa: "اندرو گروو هم‌بنیان‌گذار و مدیرعامل پیشین ⁦Intel⁩ بود؛ کتاب ⁦«High Output Management»⁩ او از متن‌های کلاسیک مدیریت، با تمرکز بر خروجی تیم و اهرم تصمیم‌های مدیر، است.",
     en: "Andrew S. Grove was co-founder and former CEO of Intel; his book High Output Management is a management classic focused on team output and the leverage of a manager's decisions.",
-    ar: "أندرو غروف شريك مؤسس والرئيس التنفيذي السابق لشركة Intel؛ وكتابه High Output Management من كلاسيكيات الإدارة ويركز على إنتاجية الفريق وأثر قرارات المدير.",
+    ar: "أندرو غروف شريك مؤسس والرئيس التنفيذي السابق لشركة ⁦Intel⁩؛ وكتابه ⁦High Output Management⁩ من كلاسيكيات الإدارة ويركز على إنتاجية الفريق وأثر قرارات المدير.",
   },
   "Scott Kupor": {
     fa: "اسکات کوپور شریک مدیریتی Andreessen Horowitz است؛ کتاب «Secrets of Sand Hill Road» او دنیای سرمایه خطرپذیر را از نگاه سرمایه‌گذار برای بنیان‌گذاران توضیح می‌دهد.",

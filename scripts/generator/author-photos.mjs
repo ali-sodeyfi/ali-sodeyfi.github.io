@@ -155,6 +155,12 @@ export const authorPhotos = {
     licence: "CC BY-SA 4.0",
     credit: "Bo Lu, via Wikimedia Commons; cropped",
   },
+  "Andrew S. Grove": {
+    file: "andrew-s-grove.jpg",
+    source: "https://commons.wikimedia.org/wiki/File:Andrew_Grove.jpg",
+    licence: "CC BY-SA 2.0",
+    credit: "World Economic Forum, via Wikimedia Commons; cropped",
+  },
   "First Round Review": {
     file: "first-round-review.svg",
     source: "https://commons.wikimedia.org/wiki/File:First-round-capital-logo-2024.png",
