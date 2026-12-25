@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T02:30:03.082Z",
+  "updatedAt": "2026-12-25T02:30:03.384Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4208,7 +4208,8 @@
         "target": "site",
         "articleSlug": "cities-and-ambition",
         "publishAt": "2026-12-25T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-25T06:00:00+03:30"
       },
       {
         "id": "2026-12-26-site-secrets-of-sand-hill-road",
