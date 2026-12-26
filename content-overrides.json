@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T02:30:03.384Z",
+  "updatedAt": "2026-12-26T02:30:02.830Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4217,7 +4217,8 @@
         "target": "site",
         "articleSlug": "secrets-of-sand-hill-road",
         "publishAt": "2026-12-26T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-26T06:00:00+03:30"
       },
       {
         "id": "2026-12-27-site-good-strategy-bad-strategy",
