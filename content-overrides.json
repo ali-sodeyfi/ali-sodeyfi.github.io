@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:30:02.830Z",
+  "updatedAt": "2026-12-27T02:30:02.755Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4226,7 +4226,8 @@
         "target": "site",
         "articleSlug": "good-strategy-bad-strategy",
         "publishAt": "2026-12-27T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-27T06:00:00+03:30"
       },
       {
         "id": "2026-12-28-site-zero-to-one",
