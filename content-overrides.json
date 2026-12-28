@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:30:02.755Z",
+  "updatedAt": "2026-12-28T02:30:03.203Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4235,7 +4235,8 @@
         "target": "site",
         "articleSlug": "zero-to-one",
         "publishAt": "2026-12-28T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-28T06:00:00+03:30"
       },
       {
         "id": "2026-12-29-site-continuous-discovery-habits",
