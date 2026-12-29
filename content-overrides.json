@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:30:03.203Z",
+  "updatedAt": "2026-12-29T02:30:02.986Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4244,7 +4244,8 @@
         "target": "site",
         "articleSlug": "continuous-discovery-habits",
         "publishAt": "2026-12-29T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2026-12-29T06:00:00+03:30"
       },
       {
         "id": "2026-12-30-site-hacking-growth",
