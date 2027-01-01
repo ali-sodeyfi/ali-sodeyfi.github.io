@@ -6,7 +6,7 @@
   <description>Notes and field lessons on building businesses, products, and teams: from problem definition and user learning to hard growth decisions.</description>
   <atom:link href="https://alisodeyfi.ir/en/feed.xml" rel="self" type="application/rss+xml" />
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
   <item>
     <title>How to Build Businesses Faster and Better with AI</title>
     <link>https://alisodeyfi.ir/articles/how-to-build-businesses-faster-and-better-with-ai/en/</link>
@@ -51,6 +51,24 @@
     <dc:creator>Ali Sodeyfi</dc:creator>
     <description>Taleb distinguishes the fragile, the robust, and the antifragile, showing how some systems grow stronger from shocks rather than merely surviving them.</description>
     <category>Ideas &amp; validation</category>
+  </item>
+  <item>
+    <title>Life is Short: Paul Graham on Time and Priorities</title>
+    <link>https://alisodeyfi.ir/articles/life-is-short/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/life-is-short/en/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>A short original reading of Paul Graham&#039;s essay on the real finiteness of time and the need to cut low-value obligations and stop postponing what matters.</description>
+    <category>Ideas &amp; validation</category>
+  </item>
+  <item>
+    <title>The Making of a Manager Book Summary: Trust and Feedback for New Managers</title>
+    <link>https://alisodeyfi.ir/articles/the-making-of-a-manager/en/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-making-of-a-manager/en/</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>A short, original synthesis based on publisher and author introductions to The Making of a Manager on moving into management and building trust and feedback; it is not based on a full reading of the book.</description>
+    <category>Leadership &amp; focus</category>
   </item>
   <item>
     <title>Hacking Growth Book Summary: Team-Based, Experiment-Driven Growth</title>

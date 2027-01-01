@@ -6,7 +6,7 @@
   <description>ملاحظات وتجارب ميدانية عن بناء الأعمال والمنتجات والفرق: من تعريف المشكلة والتعلم من المستخدم إلى قرارات النمو الصعبة.</description>
   <atom:link href="https://alisodeyfi.ir/ar/feed.xml" rel="self" type="application/rss+xml" />
   <language>ar</language>
-  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
   <item>
     <title>بناء الأعمال أسرع وأفضل بالذكاء الاصطناعي</title>
     <link>https://alisodeyfi.ir/articles/how-to-build-businesses-faster-and-better-with-ai/ar/</link>
@@ -51,6 +51,24 @@
     <dc:creator>Ali Sodeyfi</dc:creator>
     <description>يميز طالب بين الهش والصلب ومضاد الهشاشة، ويبين كيف تقوى بعض الأنظمة بالصدمات بدل الاكتفاء بالنجاة منها.</description>
     <category>الأفكار والتحقق</category>
+  </item>
+  <item>
+    <title>الحياة قصيرة: بول غراهام عن الوقت والأولويات</title>
+    <link>https://alisodeyfi.ir/articles/life-is-short/ar/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/life-is-short/ar/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>قراءة أصلية موجزة في مقال بول غراهام عن محدودية الوقت فعلًا وضرورة حذف الالتزامات قليلة القيمة وعدم تأجيل ما يهم.</description>
+    <category>الأفكار والتحقق</category>
+  </item>
+  <item>
+    <title>ملخص كتاب The Making of a Manager: الثقة والتغذية الراجعة للمدير الجديد</title>
+    <link>https://alisodeyfi.ir/articles/the-making-of-a-manager/ar/</link>
+    <guid isPermaLink="true">https://alisodeyfi.ir/articles/the-making-of-a-manager/ar/</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ali Sodeyfi</dc:creator>
+    <description>تركيب أصيل وموجز مبني على تقديم الناشر والمؤلفة لكتاب The Making of a Manager حول الانتقال إلى الإدارة وبناء الثقة والتغذية الراجعة، وليس نتيجة قراءة كاملة للكتاب.</description>
+    <category>القيادة والتركيز</category>
   </item>
   <item>
     <title>ملخص كتاب Hacking Growth: النمو بالفريق والتجريب المستمر</title>

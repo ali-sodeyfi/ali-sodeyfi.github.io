@@ -54,11 +54,11 @@ and Node scripts that generate the static output committed to this repo.
   not-found page, crawler rules, security contact, and host header rules
   (the last only applies on hosts that read `_headers`)
 
-## Current state (2026-12-30)
+## Current state (2027-01-01)
 
 Snapshot, kept in sync by `scripts/docs-audit.test.mjs`: 587 catalog
-articles (458 book summaries), 472 scheduled site items running daily
-from 2026-12-31 to 2028-04-15, and 172 tests in 39 test files. The queue
+articles (458 book summaries), 470 scheduled site items running daily
+from 2027-01-02 to 2028-04-15, and 172 tests in 39 test files. The queue
 details live in `CONTENT_AUTOMATION.md`.
 
 ## Development
