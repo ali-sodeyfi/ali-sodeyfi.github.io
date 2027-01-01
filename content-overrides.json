@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:30:03.162Z",
+  "updatedAt": "2027-01-01T02:30:02.951Z",
   "translations": {
     "fa": {
       "documentTitle": "علی سدیفی | یادداشت‌هایی درباره ساختن",
@@ -4271,7 +4271,8 @@
         "target": "site",
         "articleSlug": "life-is-short",
         "publishAt": "2027-01-01T06:00:00+03:30",
-        "status": "scheduled"
+        "status": "published",
+        "publishedAt": "2027-01-01T06:00:00+03:30"
       },
       {
         "id": "2027-01-02-site-angel",
