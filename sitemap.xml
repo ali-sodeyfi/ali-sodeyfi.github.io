@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://alisodeyfi.ir/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/en/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/ar/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/ar/" />
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/funding/fa/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/funding/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/funding/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/funding/ar/" />
@@ -106,7 +106,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/funding/en/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/funding/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/funding/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/funding/ar/" />
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/topics/funding/ar/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/topics/funding/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/topics/funding/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/topics/funding/ar/" />
@@ -2881,6 +2881,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/life-is-short/fa/" />
   </url>
   <url>
+    <loc>https://alisodeyfi.ir/articles/angel/fa/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/angel/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/angel/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/angel/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/angel/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/articles/angel/en/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/angel/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/angel/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/angel/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/angel/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/articles/angel/ar/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/angel/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/articles/angel/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/articles/angel/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/articles/angel/fa/" />
+  </url>
+  <url>
     <loc>https://alisodeyfi.ir/articles/antifragile/fa/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/articles/antifragile/fa/" />
@@ -3002,7 +3026,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/fa/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/ar/" />
@@ -3010,7 +3034,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/en/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/ar/" />
@@ -3018,7 +3042,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/ar/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/ar/" />
@@ -3026,7 +3050,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/antifragile/fa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/antifragile/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/antifragile/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/antifragile/ar/" />
@@ -3034,7 +3058,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/antifragile/en/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/antifragile/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/antifragile/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/antifragile/ar/" />
@@ -3042,15 +3066,39 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/antifragile/ar/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/antifragile/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/antifragile/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/antifragile/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/books/antifragile/fa/" />
   </url>
   <url>
+    <loc>https://alisodeyfi.ir/books/angel/fa/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/angel/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/angel/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/angel/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/books/angel/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/books/angel/en/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/angel/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/angel/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/angel/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/books/angel/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/books/angel/ar/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/angel/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/angel/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/angel/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/books/angel/fa/" />
+  </url>
+  <url>
     <loc>https://alisodeyfi.ir/books/blitzscaling-book-summary/fa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/ar/" />
@@ -3058,7 +3106,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/blitzscaling-book-summary/en/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/ar/" />
@@ -3066,7 +3114,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/blitzscaling-book-summary/ar/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/blitzscaling-book-summary/ar/" />
@@ -3074,7 +3122,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/continuous-discovery-habits/fa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/continuous-discovery-habits/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/continuous-discovery-habits/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/continuous-discovery-habits/ar/" />
@@ -3082,7 +3130,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/continuous-discovery-habits/en/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/continuous-discovery-habits/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/continuous-discovery-habits/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/continuous-discovery-habits/ar/" />
@@ -3090,7 +3138,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/continuous-discovery-habits/ar/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/continuous-discovery-habits/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/continuous-discovery-habits/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/continuous-discovery-habits/ar/" />
@@ -3098,7 +3146,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/good-strategy-bad-strategy/fa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/ar/" />
@@ -3106,7 +3154,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/good-strategy-bad-strategy/en/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/ar/" />
@@ -3114,7 +3162,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/good-strategy-bad-strategy/ar/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/good-strategy-bad-strategy/ar/" />
@@ -3122,7 +3170,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/hacking-growth/fa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/hacking-growth/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/hacking-growth/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/hacking-growth/ar/" />
@@ -3130,7 +3178,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/hacking-growth/en/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/hacking-growth/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/hacking-growth/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/hacking-growth/ar/" />
@@ -3138,7 +3186,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/hacking-growth/ar/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/hacking-growth/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/hacking-growth/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/hacking-growth/ar/" />
@@ -3146,7 +3194,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/high-output-management/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/high-output-management/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/high-output-management/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/high-output-management/ar/" />
@@ -3154,7 +3202,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/high-output-management/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/high-output-management/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/high-output-management/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/high-output-management/ar/" />
@@ -3162,7 +3210,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/high-output-management/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/high-output-management/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/high-output-management/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/high-output-management/ar/" />
@@ -3170,7 +3218,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/ar/" />
@@ -3178,7 +3226,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/ar/" />
@@ -3186,7 +3234,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/inspired-discovering-products-customers-love/ar/" />
@@ -3194,7 +3242,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/radical-candor/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/radical-candor/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/radical-candor/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/radical-candor/ar/" />
@@ -3202,7 +3250,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/radical-candor/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/radical-candor/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/radical-candor/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/radical-candor/ar/" />
@@ -3210,7 +3258,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/radical-candor/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/radical-candor/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/radical-candor/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/radical-candor/ar/" />
@@ -3218,7 +3266,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/secrets-of-sand-hill-road/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/ar/" />
@@ -3226,7 +3274,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/secrets-of-sand-hill-road/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/ar/" />
@@ -3234,7 +3282,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/secrets-of-sand-hill-road/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/secrets-of-sand-hill-road/ar/" />
@@ -3242,7 +3290,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/ar/" />
@@ -3250,7 +3298,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/ar/" />
@@ -3258,7 +3306,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-lean-startup-learning-before-scaling/ar/" />
@@ -3266,7 +3314,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-making-of-a-manager/fa/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-making-of-a-manager/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-making-of-a-manager/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-making-of-a-manager/ar/" />
@@ -3274,7 +3322,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-making-of-a-manager/en/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-making-of-a-manager/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-making-of-a-manager/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-making-of-a-manager/ar/" />
@@ -3282,7 +3330,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-making-of-a-manager/ar/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-making-of-a-manager/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-making-of-a-manager/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-making-of-a-manager/ar/" />
@@ -3290,7 +3338,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/ar/" />
@@ -3298,7 +3346,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/ar/" />
@@ -3306,7 +3354,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/the-mom-test-questions-customers-cannot-politely-fake/ar/" />
@@ -3314,7 +3362,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/traction/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/traction/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/traction/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/traction/ar/" />
@@ -3322,7 +3370,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/traction/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/traction/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/traction/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/traction/ar/" />
@@ -3330,7 +3378,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/traction/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/traction/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/traction/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/traction/ar/" />
@@ -3338,7 +3386,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/ar/" />
@@ -3346,7 +3394,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/ar/" />
@@ -3354,7 +3402,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/venture-deals-reading-a-term-sheet-without-illusions/ar/" />
@@ -3362,7 +3410,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/working-backwards/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/working-backwards/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/working-backwards/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/working-backwards/ar/" />
@@ -3370,7 +3418,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/working-backwards/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/working-backwards/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/working-backwards/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/working-backwards/ar/" />
@@ -3378,7 +3426,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/working-backwards/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/working-backwards/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/working-backwards/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/working-backwards/ar/" />
@@ -3386,7 +3434,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/zero-to-one/fa/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/zero-to-one/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/zero-to-one/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/zero-to-one/ar/" />
@@ -3394,7 +3442,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/zero-to-one/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/zero-to-one/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/zero-to-one/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/zero-to-one/ar/" />
@@ -3402,7 +3450,7 @@
   </url>
   <url>
     <loc>https://alisodeyfi.ir/books/zero-to-one/ar/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/books/zero-to-one/fa/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/books/zero-to-one/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/books/zero-to-one/ar/" />
@@ -3743,6 +3791,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/authors/harj-taggar/en/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/authors/harj-taggar/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/authors/harj-taggar/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/authors/jason-calacanis/fa/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/authors/jason-calacanis/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/authors/jason-calacanis/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/authors/jason-calacanis/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/authors/jason-calacanis/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/authors/jason-calacanis/en/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/authors/jason-calacanis/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/authors/jason-calacanis/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/authors/jason-calacanis/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/authors/jason-calacanis/fa/" />
+  </url>
+  <url>
+    <loc>https://alisodeyfi.ir/authors/jason-calacanis/ar/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://alisodeyfi.ir/authors/jason-calacanis/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alisodeyfi.ir/authors/jason-calacanis/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alisodeyfi.ir/authors/jason-calacanis/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alisodeyfi.ir/authors/jason-calacanis/fa/" />
   </url>
   <url>
     <loc>https://alisodeyfi.ir/authors/jon-xu/fa/</loc>
